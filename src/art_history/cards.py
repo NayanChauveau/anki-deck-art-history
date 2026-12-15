@@ -27,6 +27,11 @@ Step 1.5:
 Step 1.6:
 - `term-definition`, `definition-term`: the painter's vocabulary, both ways, with an example work
   shown on the back.
+Step 1.7:
+- `museum-city`: a major museum's city.
+- `museum-works`: three works to see in a museum (shown on the back).
+- `work-museum`: a work held in a major museum is shown; where can you see it?
+Every card about a work held in a major museum carries the tag `museum::<id>`.
 Step 1.3:
 - `style-painter`: a less famous work is shown; name its painter. Back: style hints.
 - `style-pair`: two works by painters one confuses; say who painted each.
@@ -147,6 +152,7 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
         cards += style_cards(level, w)
         cards += reading_cards(level, w)
         cards += vocabulary_cards(level, w)
+        cards += museum_cards(level, works, w)
     return cards
 
 
@@ -174,7 +180,8 @@ def work_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
         movement = w.text["movement"].format(value=level.movement(work.movement).name[w.lang])
         title = w.text["title"].format(title=w.title(work))
         image, sources = image_of(w, work)
-        common = dict(image=image, sources=sources, tags=(f"movement::{work.movement}",))
+        tags = (f"movement::{work.movement}", *museum_tags(level, work))
+        common = dict(image=image, sources=sources, tags=tags)
         painted_by.append(
             card(
                 level,
@@ -443,7 +450,7 @@ def chronology_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
                 ],
                 image=image,
                 sources=sources,
-                tags=(f"movement::{work.movement}",),
+                tags=(f"movement::{work.movement}", *museum_tags(level, work)),
             )
         )
     for event in level.events:
@@ -686,3 +693,63 @@ def vocabulary_cards(level: Level, w: Writer) -> list[Card]:
             )
         )
     return forward + backward
+
+
+def museum_tags(level: Level, work: Work) -> tuple[str, ...]:
+    museum = level.museum_of(work) if isinstance(work, Work) else None
+    return (f"museum::{museum.id}",) if museum else ()
+
+
+def museum_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
+    """Each museum's city and highlights, then where to see each work held in one of them."""
+    lang = w.lang
+    by_id = {x.id: x for x in works}
+    cities, highlights, held = [], [], []
+    for museum in level.museums:
+        name = museum.name[lang]
+        tags = (f"museum::{museum.id}",)
+        count = sum(1 for x in works if level.museum_of(x) == museum)
+        common = dict(level=level, module="museums", key=museum.id, image=None, tags=tags)
+        cities.append(
+            card(
+                kind="museum-city",
+                question=w.text["museum_city"].format(museum=name),
+                answer=museum.city[lang],
+                details=[w.text["museum_count"].format(count=count)],
+                sources=[],
+                **common,
+            )
+        )
+        shown = [by_id[i] for i in museum.highlights]
+        pictures = [image_of(w, x) for x in shown[:2]]
+        highlights.append(
+            card(
+                kind="museum-works",
+                question=w.text["museum_works"].format(museum=name),
+                answer=" · ".join(w.quoted(w.title(x)) for x in shown),
+                details=[museum.city[lang]],
+                back_images=tuple(image for image, _ in pictures),
+                sources=[source for _, sources in pictures for source in sources],
+                **common,
+            )
+        )
+    for work in works:
+        museum = level.museum_of(work)
+        if museum is None:
+            continue
+        image, sources = image_of(w, work)
+        held.append(
+            card(
+                level,
+                "museums",
+                "work-museum",
+                work.id,
+                question=w.text["work_museum"],
+                answer=work.place[lang],
+                details=[w.work_answer(work)],
+                image=image,
+                sources=sources,
+                tags=(f"museum::{museum.id}",),
+            )
+        )
+    return cities + highlights + held

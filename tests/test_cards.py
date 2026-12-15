@@ -520,3 +520,42 @@ def test_vocabulary_cards():
 def test_every_term_of_level_1_has_both_languages():
     level = load_levels(ROOT)[0]
     assert len(level.terms) >= 25
+
+
+MUSEUM_LEVEL = {
+    **LEVEL,
+    "works": [
+        WORK,
+        {**WORK, "id": "Q5", "place": {"fr": "Ailleurs, Rome", "en": "Elsewhere, Rome"}},
+    ],
+    "museums": [
+        {
+            "id": "musee",
+            "name": {"fr": "Le Musée", "en": "The Museum"},
+            "city": {"fr": "Paris", "en": "Paris"},
+            "place": "Musée, Paris",
+            "highlights": ["Q1"],
+        }
+    ],
+}
+MUSEUM_CATALOG = {**CATALOG, "works": {**CATALOG["works"], "Q5": CATALOG["works"]["Q1"]}}
+
+
+def test_museum_cards_and_tags():
+    built = cards(level=MUSEUM_LEVEL, catalog=MUSEUM_CATALOG)
+    assert built["museum-city::musee"].answer == "Paris"
+    assert built["museum-city::musee"].details == ["1 œuvres du niveau y sont conservées"]
+    highlights = built["museum-works::musee"]
+    assert highlights.answer == "« Tableau »" and len(highlights.back_images) == 1
+    held = built["work-museum::Q1"]
+    assert held.question == "Où peut-on voir cette œuvre ?" and held.answer == "Musée, Paris"
+    assert "work-museum::Q5" not in built
+    assert "museum::musee" in built["painting-painter::Q1"].tags
+    assert "museum::musee" in built["work-date::Q1"].tags
+    assert not any(t.startswith("museum::") for t in built["painting-painter::Q5"].tags)
+
+
+def test_museum_highlights_must_be_held_there():
+    broken = {**MUSEUM_LEVEL, "museums": [{**MUSEUM_LEVEL["museums"][0], "highlights": ["Q5"]}]}
+    with pytest.raises(ValueError, match="held there"):
+        Level.model_validate(broken)

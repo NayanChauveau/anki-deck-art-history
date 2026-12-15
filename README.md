@@ -4,10 +4,10 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étapes 1.1 à 1.6** — 174 chefs-d'œuvre, 55 grands peintres et
-27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés, 112 œuvres
-d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles et 26 termes de
-vocabulaire, soit 1 226 cartes par édition, en français et en anglais (installables côte à côte).
+Aujourd'hui : **le niveau 1 complet** — 174 chefs-d'œuvre, 55 grands peintres et 27 de
+leurs autoportraits, 22 mouvements, la frise, 16 événements clés, 112 œuvres d'entraînement
+au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes de vocabulaire et 8 grands
+musées, soit 1 331 cartes par édition, en français et en anglais (installables côte à côte).
 
 ## Les cartes
 
@@ -36,10 +36,14 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
 | Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |
 | Vocabulaire | « Que désigne le terme sfumato ? », et l'inverse | la définition ou le terme, avec une œuvre en exemple |
+| Musées | une œuvre : « Où peut-on voir cette œuvre ? » | le musée et la ville |
+| Musées | « Musée du Prado : quelles œuvres phares y voir ? » · « … : dans quelle ville ? » | trois œuvres, en images · la ville |
 | Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
 | Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 
-Chaque carte porte les tags `level::1`, `kind::…` et `movement::…`.
+Chaque carte porte les tags `level::1`, `kind::…` et, selon le cas, `movement::…`,
+`painter::…` ou `museum::…` : le tag d'un musée réunit toutes les cartes des œuvres qu'on y
+voit, pour réviser avant une visite.
 
 **Les images ne sont pas dans le deck** : les cartes contiennent des liens vers
 [notre site d'images](https://github.com/NayanChauveau/anki-deck-art-history-media), servi par
