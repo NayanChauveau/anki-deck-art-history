@@ -270,3 +270,74 @@ def test_every_movement_of_level_1_is_complete():
         if movement.outside:
             continue
         assert movement.traits and movement.reaction and movement.leaders and movement.emblem
+
+
+STYLE_CATALOG = {
+    "works": {
+        **CATALOG["works"],
+        **{
+            f"Q{n}": {
+                "title": {"fr": f"T{n}", "en": f"T{n}"},
+                "painters": [painter],
+                "source": f"commons.wikimedia.org/{n}.jpg",
+                "file": f"art-{n}.jpg",
+            }
+            for n, painter in [(11, "Q2"), (12, "Q2"), (21, "Q3")]
+        },
+    },
+    "painters": {
+        **CATALOG["painters"],
+        "Q3": {"name": {"fr": "Autre", "en": "Other"}},
+    },
+}
+STYLE_LEVEL = {
+    **LEVEL,
+    "styles": {
+        "Q2": {"fr": "Touche douce.", "en": "Soft touch."},
+        "Q3": {"fr": "Touche dure.", "en": "Hard touch."},
+    },
+    "training": [
+        {
+            "id": f"Q{n}",
+            "painter": p,
+            "movement": "renaissance",
+            "title": {"fr": f"T{n}", "en": f"T{n}"},
+        }
+        for n, p in [(11, "Q2"), (12, "Q2"), (21, "Q3")]
+    ],
+    "pairs": [
+        {"id": "peintre-autre", "works": ["Q11", "Q21"], "clue": {"fr": "Indice.", "en": "Clue."}}
+    ],
+}
+
+
+def test_style_cards():
+    built = cards(level=STYLE_LEVEL, catalog=STYLE_CATALOG)
+    style = built["style-painter::Q11"]
+    assert style.module == "style"
+    assert style.question == "Œuvre moins connue : qui l'a peinte ?"
+    assert style.answer == "Peintre"
+    assert style.details == ["« T11 »", "Mouvement : Renaissance", "Touche douce."]
+    pair = built["style-pair::peintre-autre"]
+    assert pair.question == "Autre ou Peintre : qui a peint chacune ?"
+    assert pair.answer == "À gauche : Peintre · À droite : Autre"
+    assert pair.image.endswith("art-11.jpg") and pair.second_image.endswith("art-21.jpg")
+    assert '<div class="two">' in fields(pair)[2]
+
+
+def test_same_painter_never_twice_in_a_row():
+    built = cards(level=STYLE_LEVEL, catalog=STYLE_CATALOG)
+    painters = [c.answer for c in built.values() if c.kind == "style-painter"]
+    assert painters == ["Peintre", "Autre", "Peintre"]
+
+
+def test_pairs_need_two_painters_and_training_works():
+    same = {**STYLE_LEVEL, "pairs": [{**STYLE_LEVEL["pairs"][0], "works": ["Q11", "Q12"]}]}
+    with pytest.raises(ValueError, match="two painters"):
+        Level.model_validate(same)
+    unknown = {**STYLE_LEVEL, "pairs": [{**STYLE_LEVEL["pairs"][0], "works": ["Q1", "Q21"]}]}
+    with pytest.raises(ValueError, match="training works"):
+        Level.model_validate(unknown)
+    no_hint = {**STYLE_LEVEL, "styles": {"Q2": STYLE_LEVEL["styles"]["Q2"]}}
+    with pytest.raises(ValueError, match="style hint"):
+        Level.model_validate(no_hint)

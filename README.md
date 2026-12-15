@@ -4,9 +4,9 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étapes 1.1 et 1.2** — 174 chefs-d'œuvre, 55 grands peintres,
-22 mouvements, la frise et 16 événements clés, soit 755 cartes par édition, en français et en
-anglais (installables côte à côte).
+Aujourd'hui : **niveau 1, étapes 1.1 à 1.3** — 174 chefs-d'œuvre, 55 grands peintres,
+22 mouvements, la frise, 16 événements clés et 112 œuvres d'entraînement au style, soit 873
+cartes par édition, en français et en anglais (installables côte à côte).
 
 ## Les cartes
 
@@ -25,6 +25,8 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
 | Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
 | Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
+| Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
+| Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 
 Chaque carte porte les tags `level::1`, `kind::…` et `movement::…`.
 

@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-MODULES = ("works", "painters", "movements", "chronology")  # Subdeck order inside a level.
+MODULES = ("works", "painters", "movements", "chronology", "style")  # Subdeck order inside a level.
 
 
 @dataclass(frozen=True)
@@ -34,6 +34,7 @@ EDITIONS = {
             "1/painters": 1417995437,
             "1/movements": 1384297336,
             "1/chronology": 1886021421,
+            "1/style": 2109157909,
         },
         text={
             "root_deck": "Histoire de l'art",
@@ -42,6 +43,7 @@ EDITIONS = {
             "painters": "Peintres",
             "movements": "Mouvements",
             "chronology": "Chronologie",
+            "style": "Style",
             "heading": "Histoire de l'art",
             "sources": "Sources",
             "model_name": "Histoire de l'art",
@@ -74,6 +76,9 @@ EDITIONS = {
             "year_event": "{place}, {year} : quel événement marque la peinture ?",
             "period": "{start}–{end} · {place}",
             "century": "{n} siècle",
+            "style_painter": "Œuvre moins connue : qui l'a peinte ?",
+            "style_pair": "{a} ou {b} : qui a peint chacune ?",
+            "left_right": "À gauche : {left} · À droite : {right}",
         },
     ),
     "en": Edition(
@@ -86,6 +91,7 @@ EDITIONS = {
             "1/painters": 1862461458,
             "1/movements": 1880265579,
             "1/chronology": 1988963459,
+            "1/style": 1315106283,
         },
         text={
             "root_deck": "Art history",
@@ -94,6 +100,7 @@ EDITIONS = {
             "painters": "Painters",
             "movements": "Movements",
             "chronology": "Chronology",
+            "style": "Style",
             "heading": "Art history",
             "sources": "Sources",
             "model_name": "Art history",
@@ -126,6 +133,9 @@ EDITIONS = {
             "year_event": "{place}, {year}: what event marks painting?",
             "period": "{start}–{end} · {place}",
             "century": "{n} century",
+            "style_painter": "A less famous work: who painted it?",
+            "style_pair": "{a} or {b}: who painted each?",
+            "left_right": "Left: {left} · Right: {right}",
         },
     ),
 }

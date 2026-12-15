@@ -20,3 +20,5 @@ h1 { font-size: 24px; font-weight: 500; margin: 8px 0 16px; }
 .details { font-size: 17px; line-height: 1.6; }
 details { margin-top: 16px; font: 13px -apple-system, sans-serif; opacity: .7; }
 details a { color: inherit; word-break: break-all; }
+.artwork .two { display: flex; gap: 12px; justify-content: center; align-items: center; }
+.artwork .two img { max-width: calc(50% - 6px); max-height: 50vh; }

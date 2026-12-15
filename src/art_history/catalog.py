@@ -89,7 +89,7 @@ SELECT ?item ?site ?title WHERE {{
 
 def fetch(levels: list[Level], cache: Path, target: Path, report=print) -> Catalog:
     """Facts for every work of the levels; new reduced images are written into `target`."""
-    works = [w for level in levels for w in level.works]
+    works = [w for level in levels for w in [*level.works, *level.training]]
     ids = [w.id for w in works]
     claims: dict[str, dict[str, list[str]]] = {}
     for chunk in batches(ids):

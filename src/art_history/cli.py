@@ -25,7 +25,8 @@ def main():
             print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return
         base = catalog.load(root / CATALOG)
-        missing = {w.id for level in levels for w in level.works} - base.works.keys()
+        listed = {w.id for level in levels for w in [*level.works, *level.training]}
+        missing = listed - base.works.keys()
         if missing:
             raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")
         editions = {lang: generate(levels, base, edition) for lang, edition in EDITIONS.items()}
