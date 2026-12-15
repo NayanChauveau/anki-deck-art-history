@@ -1,0 +1,33 @@
+[project]
+name = "art-history-anki"
+version = "0.1.0"
+description = "Cartes Anki et Engrami d'histoire de l'art, générées depuis Wikidata"
+requires-python = ">=3.13"
+dependencies = ["genanki>=0.13.1", "pydantic>=2.9", "pyyaml>=6.0.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.9", "engrami"]
+
+[project.scripts]
+art-history = "art_history.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/art_history"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.uv.sources]
+engrami = { git = "https://github.com/NayanChauveau/engrami", tag = "v0.4.1", subdirectory = "cli" }

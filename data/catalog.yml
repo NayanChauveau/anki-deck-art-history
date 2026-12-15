@@ -1,0 +1,311 @@
+# Généré par `make fetch` depuis Wikidata le 2026-12-15.
+# Ne pas corriger à la main : le fichier est réécrit à chaque import.
+paintings:
+- id: Q12418
+  title:
+    fr: La Joconde
+    en: Mona Lisa
+  painter: Q762
+  year: 1503
+  movements:
+  - Q1404472
+  collections:
+  - Q3044768
+  image: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
+  fame: 147
+- id: Q45585
+  title:
+    fr: La Nuit étoilée
+    en: The Starry Night
+  painter: Q5582
+  year: 1889
+  movements:
+  - Q166713
+  collections:
+  - Q188740
+  image: Starry Night.webp
+  fame: 77
+- id: Q185372
+  title:
+    fr: La Jeune Fille à la perle
+    en: Girl with a Pearl Earring
+  painter: Q41264
+  year: 1665
+  movements:
+  - Q2352880
+  collections:
+  - Q221092
+  image: 1665 Girl with a Pearl Earring.jpg
+  fame: 72
+- id: Q175036
+  title:
+    fr: Guernica
+    en: Guernica
+  painter: Q5593
+  year: 1937
+  movements:
+  - Q42934
+  collections:
+  - Q460889
+  image: Mural del "Guernica" de Picasso.jpg
+  fame: 71
+- id: Q29530
+  title:
+    fr: La Liberté guidant le peuple
+    en: Liberty Leading the People
+  painter: Q33477
+  year: 1830
+  movements:
+  - Q37068
+  collections:
+  - Q3044768
+  image: La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration
+    2024.jpg
+  fame: 67
+- id: Q219831
+  title:
+    fr: La Ronde de nuit
+    en: The Night Watch
+  painter: Q5598
+  year: 1642
+  movements:
+  - Q2352880
+  collections:
+  - Q1820897
+  - Q190804
+  image: La ronda de noche, por Rembrandt van Rijn.jpg
+  fame: 59
+- id: Q151047
+  title:
+    fr: La Naissance de Vénus
+    en: The Birth of Venus
+  painter: Q5669
+  year: 1485
+  movements:
+  - Q1472236
+  collections:
+  - Q51252
+  image: Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg
+  fame: 57
+- id: Q208758
+  title:
+    fr: Les Ménines
+    en: Las Meninas
+  painter: Q297
+  year: 1656
+  movements:
+  - Q37853
+  collections:
+  - Q160112
+  image: Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg
+  fame: 57
+- id: Q154469
+  title:
+    fr: Les Mangeurs de pommes de terre
+    en: The Potato Eaters
+  painter: Q5582
+  year: 1885
+  movements:
+  - Q166713
+  collections:
+  - Q224124
+  image: De aardappeleters - s0005V1962 - Van Gogh Museum.jpg
+  fame: 54
+- id: Q1752990
+  title:
+    fr: La Mort de Socrate
+    en: The Death of Socrates
+  painter: Q83155
+  year: 1787
+  movements:
+  - Q189458
+  - Q577147
+  collections:
+  - Q160236
+  image: The Death of Socrates MET DP-13139-001.jpg
+  fame: 52
+painters:
+  Q297:
+    name:
+      fr: Diego Vélasquez
+      en: Diego Velázquez
+    born: 1599
+    died: 1660
+    movements:
+    - Q37853
+  Q33477:
+    name:
+      fr: Eugène Delacroix
+      en: Eugène Delacroix
+    born: 1798
+    died: 1863
+    movements:
+    - Q37068
+  Q41264:
+    name:
+      fr: Johannes Vermeer
+      en: Johannes Vermeer
+    born: 1632
+    died: 1675
+    movements:
+    - Q2352880
+    - Q808561
+  Q5582:
+    name:
+      fr: Vincent van Gogh
+      en: Vincent van Gogh
+    born: 1853
+    died: 1890
+    movements:
+    - Q166713
+    - Q80113
+  Q5593:
+    name:
+      fr: Pablo Picasso
+      en: Pablo Picasso
+    born: 1881
+    died: 1973
+    movements:
+    - Q166713
+    - Q39427
+    - Q42934
+  Q5598:
+    name:
+      fr: Rembrandt
+      en: Rembrandt
+    born: 1606
+    died: 1669
+    movements:
+    - Q2352880
+  Q5669:
+    name:
+      fr: Sandro Botticelli
+      en: Sandro Botticelli
+    born: 1445
+    died: 1510
+    movements:
+    - Q1472236
+    - Q3357314
+  Q762:
+    name:
+      fr: Léonard de Vinci
+      en: Leonardo da Vinci
+    born: 1452
+    died: 1519
+    movements:
+    - Q1474884
+    - Q4692
+  Q83155:
+    name:
+      fr: Jacques-Louis David
+      en: Jacques-Louis David
+    born: 1748
+    died: 1825
+    movements:
+    - Q14378
+movements:
+  Q1404472:
+    name:
+      fr: Renaissance italienne
+      en: Italian Renaissance
+  Q14378:
+    name:
+      fr: néo-classicisme
+      en: Neoclassicism
+  Q1472236:
+    name:
+      fr: Première Renaissance
+      en: Early Renaissance
+  Q1474884:
+    name:
+      fr: Haute Renaissance
+      en: High Renaissance
+  Q166713:
+    name:
+      fr: postimpressionnisme
+      en: Post-impressionism
+  Q189458:
+    name:
+      fr: académisme
+      en: academic art
+  Q2352880:
+    name:
+      fr: âge d'or de la peinture néerlandaise
+      en: Dutch Golden Age painting
+  Q3357314:
+    name:
+      fr: École florentine
+      en: Florentine School
+  Q37068:
+    name:
+      fr: romantisme
+      en: Romanticism
+  Q37853:
+    name:
+      fr: baroque
+      en: Baroque
+  Q39427:
+    name:
+      fr: surréalisme
+      en: surrealism
+  Q42934:
+    name:
+      fr: cubisme
+      en: cubism
+  Q4692:
+    name:
+      fr: Renaissance
+      en: Renaissance
+  Q577147:
+    name:
+      fr: peinture néo-classique
+      en: Neoclassical painting
+  Q80113:
+    name:
+      fr: expressionnisme
+      en: Expressionism
+  Q808561:
+    name:
+      fr: peinture baroque
+      en: Baroque painting
+collections:
+  Q160112:
+    name:
+      fr: musée du Prado
+      en: Museo del Prado
+  Q160236:
+    name:
+      fr: Metropolitan Museum of Art
+      en: Metropolitan Museum of Art
+  Q1820897:
+    name:
+      fr: musée d'Amsterdam
+      en: Amsterdam Museum
+  Q188740:
+    name:
+      fr: Museum of Modern Art
+      en: Museum of Modern Art
+  Q190804:
+    name:
+      fr: Rijksmuseum
+      en: Rijksmuseum
+  Q221092:
+    name:
+      fr: Mauritshuis
+      en: Mauritshuis
+  Q224124:
+    name:
+      fr: musée Van-Gogh
+      en: Van Gogh Museum
+  Q3044768:
+    name:
+      fr: département des peintures du musée du Louvre
+      en: Department of Paintings of the Louvre
+  Q460889:
+    name:
+      fr: musée national centre d'art Reina Sofía
+      en: Museo Nacional Centro de Arte Reina Sofía
+  Q51252:
+    name:
+      fr: galerie des Offices
+      en: Uffizi Gallery
