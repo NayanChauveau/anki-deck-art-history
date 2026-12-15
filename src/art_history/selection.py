@@ -165,6 +165,16 @@ class Term(Strict):
     example: QID | None = None
 
 
+class Museum(Strict):
+    """A major museum (step 1.7): its works are those whose place reads exactly `place`."""
+
+    id: str
+    name: Label
+    city: Label
+    place: str  # The French place of its works, as written in works.
+    highlights: list[QID]  # Three works to see there.
+
+
 class Level(Strict):
     level: int
     movements: list[Movement]
@@ -180,6 +190,7 @@ class Level(Strict):
     genre_hierarchy: Label | None = None  # Why the genres are ranked this way.
     symbols: list[Symbol] = []
     terms: list[Term] = []
+    museums: list[Museum] = []
     works: list[Work]
     training: list[TrainingWork] = []
     self_portraits: list[SelfPortrait] = []
@@ -245,6 +256,12 @@ class Level(Strict):
         for genre in self.genres:
             if genre.example not in shown:
                 raise ValueError(f"{genre.id}: example {genre.example} is not in the level")
+        for museum in self.museums:
+            held = {w.id for w in self.works if w.place["fr"] == museum.place}
+            if not held:
+                raise ValueError(f"{museum.id}: no work of the level is held at {museum.place}")
+            if not set(museum.highlights) <= held:
+                raise ValueError(f"{museum.id}: highlights must be held there")
         for term in self.terms:
             if term.example and term.example not in shown:
                 raise ValueError(f"{term.id}: example {term.example} is not in the level")
@@ -260,6 +277,9 @@ class Level(Strict):
     def all_works(self) -> list:
         """Every work whose facts and image come from Wikidata."""
         return [*self.works, *self.training, *self.self_portraits]
+
+    def museum_of(self, work: Work) -> Museum | None:
+        return next((m for m in self.museums if m.place == work.place["fr"]), None)
 
     def movement(self, key: str) -> Movement:
         return next(m for m in self.movements if m.id == key)

@@ -18,6 +18,7 @@ MODULES = (
     "style",
     "reading",
     "vocabulary",
+    "museums",
 )  # Subdeck order inside a level.
 
 
@@ -45,6 +46,7 @@ EDITIONS = {
             "1/style": 2109157909,
             "1/reading": 1587902612,
             "1/vocabulary": 1149514031,
+            "1/museums": 1888095712,
         },
         text={
             "root_deck": "Histoire de l'art",
@@ -56,6 +58,7 @@ EDITIONS = {
             "style": "Style",
             "reading": "Lire un tableau",
             "vocabulary": "Vocabulaire",
+            "museums": "Musées",
             "heading": "Histoire de l'art",
             "sources": "Sources",
             "model_name": "Histoire de l'art",
@@ -104,6 +107,10 @@ EDITIONS = {
             "term_definition": "Que désigne le terme « {term} » ?",
             "definition_term": "Quel terme ? {definition}",
             "example": "Exemple : {value}",
+            "work_museum": "Où peut-on voir cette œuvre ?",
+            "museum_city": "{museum} : dans quelle ville ?",
+            "museum_works": "{museum} : quelles œuvres phares y voir ?",
+            "museum_count": "{count} œuvres du niveau y sont conservées",
             "style_pair": "{a} ou {b} : qui a peint chacune ?",
             "left_right": "À gauche : {left} · À droite : {right}",
         },
@@ -121,6 +128,7 @@ EDITIONS = {
             "1/style": 1315106283,
             "1/reading": 1449957337,
             "1/vocabulary": 1670448975,
+            "1/museums": 1151286453,
         },
         text={
             "root_deck": "Art history",
@@ -132,6 +140,7 @@ EDITIONS = {
             "style": "Style",
             "reading": "Reading a painting",
             "vocabulary": "Vocabulary",
+            "museums": "Museums",
             "heading": "Art history",
             "sources": "Sources",
             "model_name": "Art history",
@@ -180,6 +189,10 @@ EDITIONS = {
             "term_definition": "What does the term '{term}' mean?",
             "definition_term": "Which term? {definition}",
             "example": "Example: {value}",
+            "work_museum": "Where can you see this work?",
+            "museum_city": "{museum}: in which city?",
+            "museum_works": "{museum}: which major works can you see there?",
+            "museum_count": "{count} works of this level hang there",
             "style_pair": "{a} or {b}: who painted each?",
             "left_right": "Left: {left} · Right: {right}",
         },

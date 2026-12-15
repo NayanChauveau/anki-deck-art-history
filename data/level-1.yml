@@ -13,6 +13,8 @@
 # scenes, saints, genres, genre_hierarchy, symbols : lire un tableau (étape 1.5) ; chaque scène et
 #                chaque genre est illustré par une œuvre déjà dans le niveau.
 # terms        : le vocabulaire (étape 1.6), avec une œuvre du niveau en exemple quand c'est possible.
+# museums      : les grands musées (étape 1.7) : place = le lieu des œuvres tel qu'écrit dans works,
+#                highlights = trois œuvres phares à y voir.
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
 #                lieu de conservation et « à retenir » sont éditoriaux, en français et en anglais ;
 #                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
@@ -2366,6 +2368,103 @@ terms:
   definition:
     fr: 'Nature morte qui rappelle la brièveté de la vie : crâne, bougie, sablier, fleurs fanées.'
     en: 'A still life recalling the brevity of life: skull, candle, hourglass, wilting flowers.'
+museums:
+- id: louvre
+  name:
+    fr: Musée du Louvre
+    en: The Louvre
+  city:
+    fr: Paris
+    en: Paris
+  place: Louvre, Paris
+  highlights:
+  - Q12418
+  - Q29530
+  - Q212616
+- id: orsay
+  name:
+    fr: Musée d'Orsay
+    en: Musée d'Orsay
+  city:
+    fr: Paris
+    en: Paris
+  place: Musée d'Orsay, Paris
+  highlights:
+  - Q152509
+  - Q683274
+  - Q737062
+- id: moma
+  name:
+    fr: MoMA
+    en: MoMA
+  city:
+    fr: New York
+    en: New York
+  place: MoMA, New York
+  highlights:
+  - Q45585
+  - Q910199
+  - Q25729
+- id: offices
+  name:
+    fr: Galerie des Offices
+    en: Uffizi Gallery
+  city:
+    fr: Florence
+    en: Florence
+  place: Offices, Florence
+  highlights:
+  - Q151047
+  - Q549847
+  - Q727875
+- id: national-gallery
+  name:
+    fr: National Gallery
+    en: National Gallery
+  city:
+    fr: Londres
+    en: London
+  place: National Gallery, Londres
+  highlights:
+  - Q220859
+  - Q21948567
+  - Q1212937
+- id: prado
+  name:
+    fr: Musée du Prado
+    en: Prado Museum
+  city:
+    fr: Madrid
+    en: Madrid
+  place: Prado, Madrid
+  highlights:
+  - Q208758
+  - Q321303
+  - Q1091086
+- id: art-institute
+  name:
+    fr: Art Institute of Chicago
+    en: Art Institute of Chicago
+  city:
+    fr: Chicago
+    en: Chicago
+  place: Art Institute, Chicago
+  highlights:
+  - Q1044742
+  - Q83872
+  - Q464782
+- id: mauritshuis
+  name:
+    fr: Mauritshuis
+    en: Mauritshuis
+  city:
+    fr: La Haye
+    en: The Hague
+  place: Mauritshuis, La Haye
+  highlights:
+  - Q185372
+  - Q523974
+  - Q661378
 works:
 - id: Q2067212
   title:
