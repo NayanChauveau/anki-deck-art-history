@@ -1,8 +1,8 @@
 """Cards are generated from the selection and the catalog, never written by hand.
 
 Level 1 (see docs/ROADMAP.md). Step 1.1:
-- `painting-painter`: the work is shown; give its title and painter. Back: date, movement,
-  place and the « à retenir ».
+- `painting-painter`: the work is shown; give its painter. Back: title, date, movement.
+- `painting-title`: the work is shown; give its title. Back: painter, place, « à retenir ».
 - `painter-movement`: a key painter is named; give their main movement.
 - `movement-period`: a movement is named; give its period and place.
 Step 1.2:
@@ -136,30 +136,45 @@ def image_of(w: Writer, work: Work) -> tuple[str | None, list[str]]:
 
 
 def work_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
-    cards = []
+    """Two cards per work, each asking one thing: its painter, then its title.
+
+    All painter cards come before all title cards, so the same image is never shown twice in a row.
+    """
+    painted_by, titled = [], []
     for work in works:
-        movement = level.movement(work.movement)
+        movement = w.text["movement"].format(value=level.movement(work.movement).name[w.lang])
+        title = w.text["title"].format(title=w.title(work))
         image, sources = image_of(w, work)
-        cards.append(
+        common = dict(image=image, sources=sources, tags=(f"movement::{work.movement}",))
+        painted_by.append(
             card(
                 level,
                 "works",
                 "painting-painter",
                 work.id,
-                question=w.text["what_work"],
-                answer=w.work_answer(work),
+                question=w.text["who_painted"],
+                answer=w.painter(work),
+                details=[title, w.date(work), movement],
+                **common,
+            )
+        )
+        titled.append(
+            card(
+                level,
+                "works",
+                "painting-title",
+                work.id,
+                question=w.text["what_title"],
+                answer=title,
                 details=[
-                    w.date(work),
-                    w.text["movement"].format(value=movement.name[w.lang]),
+                    w.painter(work),
                     w.text["place"].format(value=work.place[w.lang]),
                     work.note[w.lang],
                 ],
-                image=image,
-                sources=sources,
-                tags=(f"movement::{work.movement}",),
+                **common,
             )
         )
-    return cards
+    return painted_by + titled
 
 
 def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[Card]:

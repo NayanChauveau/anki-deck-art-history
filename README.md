@@ -5,7 +5,7 @@ deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
 Aujourd'hui : **niveau 1, étapes 1.1 et 1.2** — 174 chefs-d'œuvre, 55 grands peintres,
-22 mouvements, la frise et 16 événements clés, soit 581 cartes par édition, en français et en
+22 mouvements, la frise et 16 événements clés, soit 755 cartes par édition, en français et en
 anglais (installables côte à côte).
 
 ## Les cartes
@@ -15,7 +15,8 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 
 | Module | Recto | Verso |
 | --- | --- | --- |
-| Chefs-d'œuvre | l'image : « Quelle est cette œuvre ? » | titre et peintre, puis date, mouvement, lieu de conservation et un « à retenir » |
+| Chefs-d'œuvre | l'image : « Qui a peint cette œuvre ? » | le peintre, puis le titre, la date et le mouvement |
+| Chefs-d'œuvre | l'image : « Quel est le titre de cette œuvre ? » | le titre, puis le peintre, le lieu de conservation et un « à retenir » |
 | Peintres | « À quel mouvement rattache-t-on Vermeer ? » | le mouvement principal, les dates, ses œuvres du deck |
 | Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
 | Mouvements | « Impressionnisme : quels traits visuels ? », et l'inverse | trois traits qui le reconnaissent |

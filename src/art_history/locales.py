@@ -48,7 +48,8 @@ EDITIONS = {
             "template_name": "Carte",
             "description": "Histoire de l'art par niveaux : reconnaître les chefs-d'œuvre, "
             "leurs peintres et leurs mouvements, de Giotto au pop art.",
-            "what_work": "Quelle est cette œuvre ?",
+            "who_painted": "Qui a peint cette œuvre ?",
+            "what_title": "Quel est le titre de cette œuvre ?",
             "work_answer": "{title} — {painter}",
             "title": "« {title} »",
             "circa": "v. {date}",
@@ -99,7 +100,8 @@ EDITIONS = {
             "template_name": "Card",
             "description": "Art history by levels: recognize masterpieces, their painters and "
             "their movements, from Giotto to Pop Art.",
-            "what_work": "What is this work?",
+            "who_painted": "Who painted this work?",
+            "what_title": "What is the title of this work?",
             "work_answer": "{title} — {painter}",
             "title": "“{title}”",
             "circa": "c. {date}",
