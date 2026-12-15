@@ -71,38 +71,47 @@ def test_versioned_data_is_consistent(language):
     assert all(c.image for c in built if c.kind == "painting-painter")
 
 
-def test_work_card_uses_editorial_title_and_wikidata_painter():
-    card = cards()["painting-painter::Q1"]
-    assert card.question == "Quelle est cette œuvre ?"
-    assert card.answer == "« Tableau » — Peintre"
-    assert card.details == [
-        "v. 1500–1505",
-        "Mouvement : Renaissance",
-        "Conservé à : Musée, Paris",
-        "À retenir.",
-    ]
-    assert card.image == "https://nayanchauveau.github.io/anki-deck-art-history-media/art-abc.jpg"
-    assert card.sources[-1] == "https://commons.wikimedia.org/wiki/File:Painting.jpg"
-    assert "movement::renaissance" in card.tags
+def test_each_work_has_a_painter_card_and_a_title_card():
+    built = cards()
+    painter = built["painting-painter::Q1"]
+    assert painter.question == "Qui a peint cette œuvre ?"
+    assert painter.answer == "Peintre"
+    assert painter.details == ["« Tableau »", "v. 1500–1505", "Mouvement : Renaissance"]
+    assert (
+        painter.image == "https://nayanchauveau.github.io/anki-deck-art-history-media/art-abc.jpg"
+    )
+    assert painter.sources[-1] == "https://commons.wikimedia.org/wiki/File:Painting.jpg"
+    assert "movement::renaissance" in painter.tags
+    title = built["painting-title::Q1"]
+    assert title.question == "Quel est le titre de cette œuvre ?"
+    assert title.answer == "« Tableau »"
+    assert title.details == ["Peintre", "Conservé à : Musée, Paris", "À retenir."]
+    assert title.image == painter.image
 
 
 def test_english_edition():
-    card = cards("en")["painting-painter::Q1"]
-    assert card.answer == "“Painting” — Painter"
-    assert card.details[0] == "c. 1500–1505"
-    assert card.details[-1] == "Worth knowing."
+    built = cards("en")
+    assert built["painting-painter::Q1"].question == "Who painted this work?"
+    assert built["painting-title::Q1"].answer == "“Painting”"
+    assert built["painting-title::Q1"].details[-1] == "Worth knowing."
+    assert built["work-date::Q1"].answer == "c. 1500–1505"
+
+
+def test_painter_cards_come_before_title_cards():
+    kinds = [c.kind for c in cards().values() if c.module == "works"]
+    assert kinds == ["painting-painter", "painting-title"]
 
 
 def test_painter_name_corrections():
     level = {**LEVEL, "painter_names": {"Q2": {"fr": "Le Peintre", "en": "The Painter"}}}
     built = cards(level=level)
-    assert built["painting-painter::Q1"].answer == "« Tableau » — Le Peintre"
+    assert built["painting-painter::Q1"].answer == "Le Peintre"
     assert built["painter-movement::Q2"].question == "À quel mouvement rattache-t-on Le Peintre ?"
 
 
 def test_painter_name_override():
     level = {**LEVEL, "works": [{**WORK, "painter_name": {"fr": "Atelier", "en": "Workshop"}}]}
-    assert cards(level=level)["painting-painter::Q1"].answer == "« Tableau » — Atelier"
+    assert cards(level=level)["painting-painter::Q1"].answer == "Atelier"
 
 
 def test_painter_and_movement_cards():

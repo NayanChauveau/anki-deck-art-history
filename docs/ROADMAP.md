@@ -65,7 +65,8 @@ Savoir nommer un tableau célèbre et son auteur dès qu'on le voit, même en pa
 
 | Recto | Verso |
 | --- | --- |
-| le tableau | titre, peintre, date ; une ligne « à retenir » |
+| le tableau : « Qui l'a peint ? » | le peintre, puis titre, date, mouvement |
+| le tableau : « Quel est son titre ? » | le titre, puis peintre, lieu ; une ligne « à retenir » |
 | un **détail** recadré (le sourire, la perle, les montres molles) | le tableau entier, titre, peintre |
 | titre et peintre | le tableau (on se le représente avant de retourner) |
 | le tableau | le musée et la ville où il est conservé |
