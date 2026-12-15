@@ -37,10 +37,15 @@ def links(urls: list[str]) -> str:
 
 def fields(card: Card) -> list[str]:
     """The note's fields. Images are links to our image site: the decks carry no image file."""
-    image = ""
-    if card.image:
-        alt = html.escape(card.question, quote=True)
-        image = f'<img src="{html.escape(card.image, quote=True)}" alt="{alt}">'
+    alt = html.escape(card.question, quote=True)
+    pictures = [
+        f'<img src="{html.escape(url, quote=True)}" alt="{alt}">'
+        for url in (card.image, card.second_image)
+        if url
+    ]
+    image = "".join(pictures)
+    if len(pictures) == 2:
+        image = f'<div class="two">{image}</div>'
     return [
         card.id,
         html.escape(card.question),

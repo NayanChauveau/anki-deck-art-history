@@ -7,9 +7,13 @@
 # events       : les événements clés qui ont changé la peinture (une année chacun).
 # key_painters : les grands peintres qui ont leurs propres cartes, avec leur mouvement principal.
 # painter_names: corrections des noms de peintres venus de Wikidata.
+# styles       : les indices qui trahissent le style de chaque peintre entraîné (étape 1.3).
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
 #                lieu de conservation et « à retenir » sont éditoriaux, en français et en anglais ;
 #                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
+# training     : œuvres d'entraînement (étape 1.3), moins connues, pour reconnaître un style ;
+#                peintre et mouvement donnés ici, image importée par make fetch.
+# pairs        : paires de peintres qu'on confond, chacune montrée avec une œuvre de chacun.
 level: 1
 movements:
 - id: trecento
@@ -1070,6 +1074,101 @@ painter_names:
   Q214074:
     fr: Claude Lorrain
     en: Claude Lorrain
+styles:
+  Q130531:
+    fr: Créatures hybrides et monstres, foules minuscules, paysages fantastiques et moralisateurs.
+    en: Hybrid creatures and monsters, tiny crowds, fantastical, moralising landscapes.
+  Q5669:
+    fr: Lignes souples et gracieuses, corps élancés, visages mélancoliques, draperies flottantes.
+    en: Supple, graceful lines, slender bodies, melancholy faces, floating drapery.
+  Q5597:
+    fr: Harmonie et douceur, compositions en pyramide, Vierges sereines au visage ovale.
+    en: Harmony and gentleness, pyramid compositions, serene oval-faced Madonnas.
+  Q47551:
+    fr: Couleurs chaudes et riches, rouges profonds, touche de plus en plus libre, nus sensuels.
+    en: Warm, rich colours, deep reds, ever freer brushwork, sensual nudes.
+  Q43270:
+    fr: Vue plongeante sur des foules de paysans, scènes de village et de saisons, couleurs terreuses.
+    en: Bird's-eye views of peasant crowds, village and seasonal scenes, earthy colours.
+  Q301:
+    fr: Corps très étirés, couleurs froides et acides, lumière d'orage, visages extatiques.
+    en: Very elongated bodies, cold, acid colours, stormy light, ecstatic faces.
+  Q42207:
+    fr: Fond noir, lumière crue venue de côté, modèles populaires, réalisme brutal.
+    en: Black background, harsh side lighting, common people as models, brutal realism.
+  Q5599:
+    fr: Corps charnus et nacrés, tourbillon de mouvement, couleurs éclatantes, compositions en diagonale.
+    en: Fleshy, pearly bodies, a whirl of movement, vivid colours, diagonal compositions.
+  Q5598:
+    fr: Clair-obscur doré, visages qui sortent de l'ombre, matière épaisse, nombreux autoportraits.
+    en: Golden chiaroscuro, faces emerging from shadow, thick paint, many self-portraits.
+  Q41264:
+    fr: Intérieur calme, lumière d'une fenêtre à gauche, un personnage absorbé, bleu et jaune.
+    en: A calm interior, light from a window on the left, an absorbed figure, blue and yellow.
+  Q127171:
+    fr: Touche rapide et virevoltante, scènes galantes, rose et vert tendre.
+    en: Quick, fluttering brushwork, gallant scenes, soft pinks and greens.
+  Q23380:
+    fr: Contours d'une pureté parfaite, peau lisse comme de la porcelaine, anatomie étirée au profit de la ligne.
+    en: Perfectly pure outlines, porcelain-smooth skin, anatomy stretched for the sake of line.
+  Q33477:
+    fr: Couleur vibrante, touche fougueuse, drames, chevaux, fauves et Orient.
+    en: Vibrant colour, fiery brushwork, drama, horses, wild beasts and the Orient.
+  Q159758:
+    fr: Lumière et brume qui dissolvent les formes, mers et ciels en tourbillons, jaunes dorés.
+    en: Light and mist dissolving forms, swirling seas and skies, golden yellows.
+  Q296:
+    fr: Petites touches juxtaposées, reflets sur l'eau, séries d'un même motif à différentes heures.
+    en: Small juxtaposed strokes, reflections on water, series of one motif at different times of day.
+  Q46373:
+    fr: Danseuses et coulisses, cadrages coupés comme en photographie, vues plongeantes, pastel.
+    en: Dancers and backstage scenes, photograph-like cropped framing, high viewpoints, pastel.
+  Q39931:
+    fr: Chair rose et lumineuse, visages ronds et souriants, lumière tamisée par les feuillages.
+    en: Rosy, glowing skin, round smiling faces, light dappled through foliage.
+  Q35548:
+    fr: Formes construites en petits plans de couleur, pommes, montagne Sainte-Victoire, contours appuyés.
+    en: Forms built in small planes of colour, apples, Mont Sainte-Victoire, firm outlines.
+  Q5582:
+    fr: Touche épaisse en virgules et tourbillons, jaunes et bleus intenses, contours cernés.
+    en: Thick paint in commas and swirls, intense yellows and blues, outlined forms.
+  Q37693:
+    fr: Aplats de couleurs vives et arbitraires, contours cernés, Bretagne puis Tahiti.
+    en: Flat areas of bright, arbitrary colour, outlined forms, Brittany then Tahiti.
+  Q34661:
+    fr: Feuille d'or, motifs géométriques en mosaïque, femmes sensuelles au visage réaliste.
+    en: Gold leaf, mosaic-like geometric patterns, sensual women with realistic faces.
+  Q5589:
+    fr: Grands aplats de couleurs pures, arabesques, motifs décoratifs, dessin simplifié.
+    en: Large flat areas of pure colour, arabesques, decorative patterns, simplified drawing.
+  Q5593:
+    fr: Visages vus de face et de profil à la fois, formes fragmentées, lignes anguleuses.
+    en: Faces seen frontally and in profile at once, fragmented forms, angular lines.
+  Q7836:
+    fr: Objets ordinaires dans des situations impossibles, ciels bleus nuageux, hommes en chapeau melon, peinture
+      lisse.
+    en: Ordinary objects in impossible situations, blue cloudy skies, men in bowler hats, smooth paint.
+  Q151803:
+    fr: Lignes noires verticales et horizontales, rectangles rouges, jaunes et bleus sur fond blanc.
+    en: Black vertical and horizontal lines, red, yellow and blue rectangles on white.
+  Q40599:
+    fr: Aplats contrastés, noirs profonds, figures de la vie moderne qui fixent le spectateur.
+    en: Flat, contrasting areas, deep blacks, figures of modern life staring at the viewer.
+  Q153793:
+    fr: Cubisme aux tons bruns et gris, natures mortes et instruments de musique, lettres au pochoir.
+    en: Cubism in browns and greys, still lifes and musical instruments, stencilled letters.
+  Q180932:
+    fr: Nus nacrés et roses, ciels bleu tendre, mythologie galante, chairs potelées.
+    en: Pearly pink nudes, soft blue skies, gallant mythology, plump flesh.
+  Q83155:
+    fr: Compositions en frise, gestes héroïques, décor antique, couleurs franches et dessin net.
+    en: Frieze-like compositions, heroic gestures, classical settings, frank colours and crisp drawing.
+  Q102272:
+    fr: Huile minutieuse, reflets et textures précis, donateurs en prière, paysages lointains.
+    en: Meticulous oil paint, precise reflections and textures, praying donors, distant landscapes.
+  Q68631:
+    fr: Émotion intense, larmes et visages douloureux, figures sculpturales sur fond resserré.
+    en: Intense emotion, tears and grieving faces, sculptural figures in a shallow space.
 works:
 - id: Q2067212
   title:
@@ -3238,3 +3337,725 @@ works:
   note:
     fr: 'Un diner éclairé dans la nuit et des clients silencieux : la solitude urbaine selon Hopper.'
     en: 'A lit diner at night with silent customers: urban loneliness according to Hopper.'
+training:
+- id: Q405814
+  painter: Q130531
+  movement: primitifs-flamands
+  title:
+    fr: La Nef des fous
+    en: Ship of Fools
+- id: Q1217288
+  painter: Q130531
+  movement: primitifs-flamands
+  title:
+    fr: La Tentation de saint Antoine
+    en: Temptation of Saint Anthony
+- id: Q680128
+  painter: Q130531
+  movement: primitifs-flamands
+  title:
+    fr: Le Portement de Croix
+    en: Christ Carrying the Cross
+- id: Q2270768
+  painter: Q130531
+  movement: primitifs-flamands
+  title:
+    fr: La Lithotomie
+    en: Cutting the Stone
+- id: Q2293953
+  painter: Q5669
+  movement: premiere-renaissance
+  title:
+    fr: Vénus et Mars
+    en: Venus and Mars
+- id: Q488825
+  painter: Q5669
+  movement: premiere-renaissance
+  title:
+    fr: L'Adoration des mages
+    en: Adoration of the Magi
+- id: Q2551625
+  painter: Q5669
+  movement: premiere-renaissance
+  title:
+    fr: La Madone du Magnificat
+    en: Madonna of the Magnificat
+- id: Q2426058
+  painter: Q5669
+  movement: premiere-renaissance
+  title:
+    fr: Pallas et le Centaure
+    en: Pallas and the Centaur
+- id: Q2344505
+  painter: Q5597
+  movement: haute-renaissance
+  title:
+    fr: La Vierge au chardonneret
+    en: Madonna of the Goldfinch
+- id: Q2030685
+  painter: Q5597
+  movement: haute-renaissance
+  title:
+    fr: Le Mariage de la Vierge
+    en: The Marriage of the Virgin
+- id: Q254923
+  painter: Q5597
+  movement: haute-renaissance
+  title:
+    fr: La Madone d'Alba
+    en: Alba Madonna
+- id: Q153441
+  painter: Q5597
+  movement: haute-renaissance
+  title:
+    fr: La Fornarina
+    en: La fornarina
+- id: Q794077
+  painter: Q47551
+  movement: renaissance-venitienne
+  title:
+    fr: Amour sacré et Amour profane
+    en: Sacred and Profane Love
+- id: Q2046100
+  painter: Q47551
+  movement: renaissance-venitienne
+  title:
+    fr: Flore
+    en: Flora
+- id: Q2528177
+  painter: Q47551
+  movement: renaissance-venitienne
+  title:
+    fr: Diane et Actéon
+    en: Diana and Actaeon
+- id: Q1123378
+  painter: Q47551
+  movement: renaissance-venitienne
+  title:
+    fr: Charles Quint à cheval à Mühlberg
+    en: Equestrian Portrait of Charles V
+- id: Q533619
+  painter: Q43270
+  movement: renaissance-nordique
+  title:
+    fr: Les Proverbes flamands
+    en: Netherlandish Proverbs
+- id: Q644856
+  painter: Q43270
+  movement: renaissance-nordique
+  title:
+    fr: Le Triomphe de la Mort
+    en: The Triumph of Death
+- id: Q776175
+  painter: Q43270
+  movement: renaissance-nordique
+  title:
+    fr: Les Moissonneurs
+    en: The Harvesters
+- id: Q697332
+  painter: Q43270
+  movement: renaissance-nordique
+  title:
+    fr: Les Jeux d’enfants
+    en: Children's Games
+- id: Q2714617
+  painter: Q301
+  movement: manierisme
+  title:
+    fr: Le Dépouillement du Christ
+    en: The Disrobing of Christ
+- id: Q1220013
+  painter: Q301
+  movement: manierisme
+  title:
+    fr: L'Ouverture du cinquième sceau
+    en: The Opening of the Fifth Seal
+- id: Q2255224
+  painter: Q301
+  movement: manierisme
+  title:
+    fr: Laocoon
+    en: Laocoön
+- id: Q6402081
+  painter: Q301
+  movement: manierisme
+  title:
+    fr: Le Gentilhomme à la main sur la poitrine
+    en: The Nobleman with his Hand on his Chest
+- id: Q318947
+  painter: Q42207
+  movement: baroque
+  title:
+    fr: Le Souper à Emmaüs
+    en: Supper at Emmaus
+- id: Q2293905
+  painter: Q42207
+  movement: baroque
+  title:
+    fr: Méduse
+    en: Medusa
+- id: Q663133
+  painter: Q42207
+  movement: baroque
+  title:
+    fr: Les Tricheurs
+    en: The Cardsharps
+- id: Q2727560
+  painter: Q42207
+  movement: baroque
+  title:
+    fr: La Décollation de saint Jean-Baptiste
+    en: The Beheading of Saint John the Baptist
+- id: Q644936
+  painter: Q5599
+  movement: baroque
+  title:
+    fr: L'Enlèvement des filles de Leucippe
+    en: The Rape of the Daughters of Leucippus
+- id: Q2268524
+  painter: Q5599
+  movement: baroque
+  title:
+    fr: Les Trois Grâces
+    en: The Three Graces
+- id: Q2594673
+  painter: Q5599
+  movement: baroque
+  title:
+    fr: Samson et Dalila
+    en: Samson and Delilah
+- id: Q2667782
+  painter: Q5599
+  movement: baroque
+  title:
+    fr: La Descente de Croix
+    en: The Descent from the Cross
+- id: Q766782
+  painter: Q5598
+  movement: age-or-hollandais
+  title:
+    fr: La Fiancée juive
+    en: The Jewish Bride
+- id: Q2246489
+  painter: Q5598
+  movement: age-or-hollandais
+  title:
+    fr: La Tempête sur la mer de Galilée
+    en: The Storm on the Sea of Galilee
+- id: Q1167932
+  painter: Q5598
+  movement: age-or-hollandais
+  title:
+    fr: Le Festin de Balthazar
+    en: Belshazzar's Feast
+- id: Q1170480
+  painter: Q5598
+  movement: age-or-hollandais
+  title:
+    fr: Les Syndics de la guilde des drapiers
+    en: Syndics of the Drapers' Guild
+- id: Q544315
+  painter: Q41264
+  movement: age-or-hollandais
+  title:
+    fr: L'Astronome
+    en: The Astronomer
+- id: Q588695
+  painter: Q41264
+  movement: age-or-hollandais
+  title:
+    fr: L'Art de la peinture
+    en: The Art of Painting
+- id: Q700251
+  painter: Q41264
+  movement: age-or-hollandais
+  title:
+    fr: La Liseuse à la fenêtre
+    en: Girl Reading a Letter at an Open Window
+- id: Q969367
+  painter: Q41264
+  movement: age-or-hollandais
+  title:
+    fr: La Femme à la balance
+    en: Woman Holding a Balance
+- id: Q2629423
+  painter: Q127171
+  movement: rococo
+  title:
+    fr: La Liseuse
+    en: A Young Girl Reading
+- id: Q3220204
+  painter: Q127171
+  movement: rococo
+  title:
+    fr: Le Baiser à la dérobée
+    en: The Stolen Kiss
+- id: Q974414
+  painter: Q127171
+  movement: rococo
+  title:
+    fr: Le Colin-Maillard
+    en: Blind Man's Bluff
+- id: Q3828528
+  painter: Q127171
+  movement: rococo
+  title:
+    fr: Les Baigneuses
+    en: The Bathers
+- id: Q1215604
+  painter: Q23380
+  movement: neoclassicisme
+  title:
+    fr: La Source
+    en: The Source
+- id: Q3080509
+  painter: Q23380
+  movement: neoclassicisme
+  title:
+    fr: La Baigneuse Valpinçon
+    en: The Valpinçon Bather
+- id: Q1282840
+  painter: Q23380
+  movement: neoclassicisme
+  title:
+    fr: Napoléon Ier sur le trône impérial
+    en: Napoleon I on his Imperial Throne
+- id: Q3137278
+  painter: Q23380
+  movement: neoclassicisme
+  title:
+    fr: Madame Moitessier
+    en: Madame Moitessier
+- id: Q2290433
+  painter: Q33477
+  movement: romantisme
+  title:
+    fr: Scènes des massacres de Scio
+    en: The Massacre at Chios
+- id: Q2354251
+  painter: Q33477
+  movement: romantisme
+  title:
+    fr: La Barque de Dante
+    en: The Barque of Dante
+- id: Q1212737
+  painter: Q33477
+  movement: romantisme
+  title:
+    fr: Femmes d'Alger dans leur appartement
+    en: The Women of Algiers
+- id: Q3181999
+  painter: Q33477
+  movement: romantisme
+  title:
+    fr: La Grèce sur les ruines de Missolonghi
+    en: Greece on the Ruins of Missolonghi
+- id: Q219344
+  painter: Q159758
+  movement: romantisme
+  title:
+    fr: Le Négrier
+    en: The Slave Ship
+- id: Q16038731
+  painter: Q159758
+  movement: romantisme
+  title:
+    fr: 'Tempête de neige : bateau à vapeur au large d''un port'
+    en: 'Snow Storm: Steam-Boat off a Harbour''s Mouth'
+- id: Q3646554
+  painter: Q159758
+  movement: romantisme
+  title:
+    fr: Hannibal traversant les Alpes
+    en: 'Snow Storm: Hannibal and his Army Crossing the Alps'
+- id: Q4003071
+  painter: Q159758
+  movement: romantisme
+  title:
+    fr: Ulysse se moquant de Polyphème
+    en: Ulysses deriding Polyphemus
+- id: Q2395218
+  painter: Q296
+  movement: impressionnisme
+  title:
+    fr: La Femme à l'ombrelle
+    en: Woman with a Parasol
+- id: Q432253
+  painter: Q296
+  movement: impressionnisme
+  title:
+    fr: Terrasse à Sainte-Adresse
+    en: Garden at Sainte-Adresse
+- id: Q4429116
+  painter: Q296
+  movement: impressionnisme
+  title:
+    fr: La Pie
+    en: The Magpie
+- id: Q941549
+  painter: Q296
+  movement: impressionnisme
+  title:
+    fr: La Grenouillère
+    en: La Grenouillère
+- id: Q3874376
+  painter: Q46373
+  movement: impressionnisme
+  title:
+    fr: Chez la modiste
+    en: The Millinery Shop
+- id: Q2912117
+  painter: Q46373
+  movement: impressionnisme
+  title:
+    fr: Le Tub
+    en: The Tub
+- id: Q3842349
+  painter: Q46373
+  movement: impressionnisme
+  title:
+    fr: Mademoiselle La La au cirque Fernando
+    en: Miss La La at the Cirque Fernando
+- id: Q7200240
+  painter: Q46373
+  movement: impressionnisme
+  title:
+    fr: Place de la Concorde
+    en: Place de la Concorde
+- id: Q1118456
+  painter: Q39931
+  movement: impressionnisme
+  title:
+    fr: La Balançoire
+    en: The Swing
+- id: Q1114571
+  painter: Q39931
+  movement: impressionnisme
+  title:
+    fr: Les Parapluies
+    en: The Umbrellas
+- id: Q3808227
+  painter: Q39931
+  movement: impressionnisme
+  title:
+    fr: Jeunes Filles au piano
+    en: Girls at the Piano
+- id: Q74339
+  painter: Q39931
+  movement: impressionnisme
+  title:
+    fr: La Loge
+    en: The Theatre Box
+- id: Q3956440
+  painter: Q35548
+  movement: postimpressionnisme
+  title:
+    fr: La Corbeille de pommes
+    en: The Basket of Apples
+- id: Q2270805
+  painter: Q35548
+  movement: postimpressionnisme
+  title:
+    fr: Le Garçon au gilet rouge
+    en: The Boy in the Red Vest
+- id: Q3138984
+  painter: Q35548
+  movement: postimpressionnisme
+  title:
+    fr: Mardi gras
+    en: Mardi Gras
+- id: Q3210778
+  painter: Q35548
+  movement: postimpressionnisme
+  title:
+    fr: La Montagne Sainte-Victoire vue de Bellevue
+    en: Mont Sainte-Victoire seen from Bellevue
+- id: Q634122
+  painter: Q5582
+  movement: postimpressionnisme
+  title:
+    fr: Champ de blé aux corbeaux
+    en: Wheatfield with Crows
+- id: Q2282256
+  painter: Q5582
+  movement: postimpressionnisme
+  title:
+    fr: Les Iris
+    en: Irises
+- id: Q674846
+  painter: Q5582
+  movement: postimpressionnisme
+  title:
+    fr: Le Café de nuit
+    en: The Night Café
+- id: Q1213917
+  painter: Q5582
+  movement: postimpressionnisme
+  title:
+    fr: L'Église d'Auvers-sur-Oise
+    en: The Church at Auvers
+- id: Q500951
+  painter: Q37693
+  movement: postimpressionnisme
+  title:
+    fr: Le Christ jaune
+    en: The Yellow Christ
+- id: Q3869871
+  painter: Q37693
+  movement: postimpressionnisme
+  title:
+    fr: Quand te maries-tu ?
+    en: When Will You Marry?
+- id: Q930535
+  painter: Q37693
+  movement: postimpressionnisme
+  title:
+    fr: Femmes de Tahiti
+    en: Tahitian Women on the Beach
+- id: Q1118465
+  painter: Q37693
+  movement: postimpressionnisme
+  title:
+    fr: Ia Orana Maria
+    en: Ia Orana Maria
+- id: Q1445107
+  painter: Q34661
+  movement: symbolisme
+  title:
+    fr: Danaé
+    en: Danaë
+- id: Q2324643
+  painter: Q34661
+  movement: symbolisme
+  title:
+    fr: Judith I
+    en: Judith I
+- id: Q3829156
+  painter: Q34661
+  movement: symbolisme
+  title:
+    fr: Les Trois Âges de la femme
+    en: The Three Ages of Woman
+- id: Q17001535
+  painter: Q34661
+  movement: symbolisme
+  title:
+    fr: La Mort et la Vie
+    en: Death and Life
+- id: Q2538580
+  painter: Q5589
+  movement: fauvisme-expressionnisme
+  title:
+    fr: La Joie de vivre
+    en: The Joy of Life
+- id: Q2902188
+  painter: Q5589
+  movement: fauvisme-expressionnisme
+  title:
+    fr: La Raie verte
+    en: The Green Stripe
+- id: Q882584
+  painter: Q5589
+  movement: fauvisme-expressionnisme
+  title:
+    fr: Nu bleu (souvenir de Biskra)
+    en: Blue Nude
+- id: Q6455615
+  painter: Q5589
+  movement: fauvisme-expressionnisme
+  title:
+    fr: L'Atelier rouge
+    en: The Red Studio
+- id: Q3267954
+  painter: Q5593
+  movement: cubisme-futurisme
+  title:
+    fr: La Femme qui pleure
+    en: Weeping Woman
+- id: Q75564
+  painter: Q5593
+  movement: cubisme-futurisme
+  title:
+    fr: Dora Maar au chat
+    en: Dora Maar with Cat
+- id: Q1810165
+  painter: Q5593
+  movement: cubisme-futurisme
+  title:
+    fr: Le Rêve
+    en: The Dream
+- id: Q1571678
+  painter: Q5593
+  movement: cubisme-futurisme
+  title:
+    fr: Le Pigeon aux petits pois
+    en: The Pigeon with Peas
+- id: Q663481
+  painter: Q7836
+  movement: surrealisme
+  title:
+    fr: Golconde
+    en: Golconda
+- id: Q2022606
+  painter: Q7836
+  movement: surrealisme
+  title:
+    fr: La Reproduction interdite
+    en: Not to be Reproduced
+- id: Q1923232
+  painter: Q7836
+  movement: surrealisme
+  title:
+    fr: Le Château des Pyrénées
+    en: The Castle of the Pyrenees
+- id: Q134533
+  painter: Q7836
+  movement: surrealisme
+  title:
+    fr: Les Mystères de l'horizon
+    en: The Mysteries of the Horizon
+- id: Q1248830
+  painter: Q151803
+  movement: abstraction
+  title:
+    fr: Victory Boogie-Woogie
+    en: Victory Boogie Woogie
+- id: Q19609193
+  painter: Q151803
+  movement: abstraction
+  title:
+    fr: Composition II en rouge, bleu et jaune
+    en: Composition II in Red, Blue, and Yellow
+- id: Q15965694
+  painter: Q151803
+  movement: abstraction
+  title:
+    fr: Composition avec jaune, bleu et rouge
+    en: Composition with Red, Yellow and Blue
+- id: Q18710663
+  painter: Q151803
+  movement: abstraction
+  title:
+    fr: New York City
+    en: New York City
+- id: Q775407
+  painter: Q40599
+  movement: realisme
+  title:
+    fr: Le Balcon
+    en: The Balcony
+- id: Q26250
+  painter: Q40599
+  movement: realisme
+  title:
+    fr: Le Fifre
+    en: The Fifer
+- id: Q6025964
+  painter: Q153793
+  movement: cubisme-futurisme
+  title:
+    fr: Femme tenant une mandoline
+    en: Woman with a Mandolin
+- id: Q6748133
+  painter: Q153793
+  movement: cubisme-futurisme
+  title:
+    fr: La Mandore
+    en: Mandola
+- id: Q18783512
+  painter: Q180932
+  movement: rococo
+  title:
+    fr: L'Odalisque brune
+    en: The Brown Odalisque
+- id: Q3227830
+  painter: Q180932
+  movement: rococo
+  title:
+    fr: Le Triomphe de Vénus
+    en: The Triumph of Venus
+- id: Q1314013
+  painter: Q83155
+  movement: neoclassicisme
+  title:
+    fr: Les Sabines
+    en: The Intervention of the Sabine Women
+- id: Q2619037
+  painter: Q83155
+  movement: neoclassicisme
+  title:
+    fr: Madame Récamier
+    en: Portrait of Madame Récamier
+- id: Q2480921
+  painter: Q102272
+  movement: primitifs-flamands
+  title:
+    fr: La Vierge au chanoine Van der Paele
+    en: Madonna with Canon Joris van der Paele
+- id: Q474409
+  painter: Q102272
+  movement: primitifs-flamands
+  title:
+    fr: La Vierge de Lucques
+    en: Lucca Madonna
+- id: Q1169199
+  painter: Q68631
+  movement: primitifs-flamands
+  title:
+    fr: Le Jugement dernier (retable de Beaune)
+    en: The Last Judgment (Beaune Altarpiece)
+- id: Q286096
+  painter: Q68631
+  movement: primitifs-flamands
+  title:
+    fr: Saint Luc dessinant la Vierge
+    en: Saint Luke Drawing the Virgin
+pairs:
+- id: monet-manet
+  works:
+  - Q2395218
+  - Q775407
+  clue:
+    fr: Monet peint en petites touches la lumière en plein air ; Manet, plus tôt, des figures nettes en aplats aux
+      noirs profonds.
+    en: Monet paints outdoor light in small strokes; Manet, earlier, crisp figures in flat areas with deep blacks.
+- id: picasso-braque
+  works:
+  - Q1571678
+  - Q6025964
+  clue:
+    fr: 'Entre 1908 et 1912, ils peignent presque pareil : Braque préfère natures mortes, instruments et lettres
+      au pochoir ; Picasso, les figures et les visages.'
+    en: 'Between 1908 and 1912 they paint almost alike: Braque prefers still lifes, instruments and stencilled letters;
+      Picasso, figures and faces.'
+- id: van-gogh-gauguin
+  works:
+  - Q674846
+  - Q500951
+  clue:
+    fr: 'Van Gogh : touche épaisse et tourbillonnante. Gauguin : aplats lisses de couleur cernés, figures calmes.'
+    en: 'Van Gogh: thick, swirling brushwork. Gauguin: smooth outlined areas of colour, calm figures.'
+- id: fragonard-boucher
+  works:
+  - Q3828528
+  - Q3227830
+  clue:
+    fr: Boucher, plus ancien, peint des nus nacrés lisses et décoratifs ; Fragonard, son élève, a une touche plus
+      rapide et vivante.
+    en: Boucher, the elder, paints smooth, decorative pearly nudes; Fragonard, his pupil, has quicker, livelier
+      brushwork.
+- id: ingres-david
+  works:
+  - Q3137278
+  - Q2619037
+  clue:
+    fr: David, le maître, peint des scènes héroïques en frise ; Ingres, son élève, des lignes plus pures et des
+      corps plus étirés.
+    en: David, the master, paints heroic frieze-like scenes; Ingres, his pupil, purer lines and more elongated bodies.
+- id: van-eyck-van-der-weyden
+  works:
+  - Q2480921
+  - Q286096
+  clue:
+    fr: Van Eyck décrit le monde avec une précision calme ; Van der Weyden met l'accent sur l'émotion et les larmes.
+    en: Van Eyck describes the world with calm precision; Van der Weyden stresses emotion and tears.

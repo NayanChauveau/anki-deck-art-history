@@ -87,6 +87,24 @@ class Work(Strict):
         return int(re.match(r"\d+", self.date).group())
 
 
+class TrainingWork(Strict):
+    """A less famous work, used to learn to recognise a painter's style (step 1.3)."""
+
+    id: QID
+    painter: QID
+    movement: str
+    title: Label
+    image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
+
+
+class Pair(Strict):
+    """Two painters one confuses, each shown with one of their training works."""
+
+    id: str
+    works: tuple[QID, QID]
+    clue: Label  # How to tell them apart.
+
+
 class Level(Strict):
     level: int
     movements: list[Movement]
@@ -94,7 +112,10 @@ class Level(Strict):
     events: list[Event] = []
     key_painters: dict[QID, KeyPainter]
     painter_names: dict[QID, Label] = {}  # Corrections of Wikidata's painter names.
+    styles: dict[QID, Label] = {}  # Hints that give away each trained painter's style.
     works: list[Work]
+    training: list[TrainingWork] = []
+    pairs: list[Pair] = []
 
     @model_validator(mode="after")
     def references_resolve(self):
@@ -124,6 +145,19 @@ class Level(Strict):
             raise ValueError(f"unknown timeline movements: {sorted(unknown)}")
         if len(set(self.timeline)) != len(self.timeline):
             raise ValueError("a movement appears twice in the timeline")
+        training = {t.id: t for t in self.training}
+        if len(training) != len(self.training) or training.keys() & works.keys():
+            raise ValueError("a training work appears twice, or is also a masterpiece")
+        for t in self.training:
+            if t.movement not in movements:
+                raise ValueError(f"{t.id}: unknown movement {t.movement}")
+            if t.painter not in self.styles:
+                raise ValueError(f"{t.id}: no style hint for painter {t.painter}")
+        for pair in self.pairs:
+            if not all(w in training for w in pair.works):
+                raise ValueError(f"{pair.id}: pairs show training works")
+            if training[pair.works[0]].painter == training[pair.works[1]].painter:
+                raise ValueError(f"{pair.id}: a pair needs two painters")
         years = [e.year for e in self.events]
         if len(set(years)) != len(years) or len({e.id for e in self.events}) != len(years):
             raise ValueError("events need distinct ids and years")
@@ -136,7 +170,7 @@ class Level(Strict):
 def load_levels(root: Path) -> list[Level]:
     paths = sorted((root / "data").glob("level-*.yml"))
     levels = [Level.model_validate(yaml.safe_load(p.read_text(encoding="utf-8"))) for p in paths]
-    works = [w.id for level in levels for w in level.works]
+    works = [w.id for level in levels for w in [*level.works, *level.training]]
     if len(works) != len(set(works)):
         raise ValueError("a work appears in two levels")
     return levels

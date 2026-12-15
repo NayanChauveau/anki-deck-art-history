@@ -6,13 +6,16 @@ The official endpoint times out on the larger queries; QLever answers them in se
 from __future__ import annotations
 
 import json
+import os
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
 
-ENDPOINT = "https://qlever.dev/api/wikidata"
+# QLever by default; ART_HISTORY_SPARQL=https://query.wikidata.org/sparql switches to the official
+# endpoint, which is slower on large queries but has its own rate limits.
+ENDPOINT = os.environ.get("ART_HISTORY_SPARQL") or "https://qlever.dev/api/wikidata"
 USER_AGENT = "art-history-anki/0.1 (personal study deck)"
 PREFIXES = """PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>

@@ -13,6 +13,9 @@ Step 1.2:
 - `timeline-gap`: the main timeline with one movement missing.
 - `work-date`: the work is shown; give its date.
 - `event-year`, `year-event`: the key events that changed painting, both ways.
+Step 1.3:
+- `style-painter`: a less famous work is shown; name its painter. Back: style hints.
+- `style-pair`: two works by painters one confuses; say who painted each.
 """
 
 from __future__ import annotations
@@ -39,6 +42,7 @@ class Card:
     image: str | None  # URL of the image on our image site, see media.py.
     sources: list[str]
     tags: tuple[str, ...] = ()
+    second_image: str | None = None  # Shown to the right of `image` (confusable pairs).
 
 
 def roman(n: int) -> str:
@@ -120,6 +124,7 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
         cards += painter_cards(level, works, painters, w)
         cards += movement_cards(level, works, painters, w)
         cards += chronology_cards(level, works, w)
+        cards += style_cards(level, w)
     return cards
 
 
@@ -131,6 +136,8 @@ def image_of(w: Writer, work: Work) -> tuple[str | None, list[str]]:
     """The work's image URL, and its sources (Wikidata, then the image's own page)."""
     facts = w.catalog.works[work.id]
     image = media.url(facts.file) if facts.file else None
+    if image is None:
+        raise ValueError(f"{work.id}: no image, run make fetch or set image: in the selection")
     sources = [WIKIDATA + work.id] + ([media.page_url(facts.source)] if facts.source else [])
     return image, sources
 
@@ -352,6 +359,66 @@ def chronology_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
                 details=[event.impact[lang]],
                 image=None,
                 sources=[],
+            )
+        )
+    return cards
+
+
+def style_cards(level: Level, w: Writer) -> list[Card]:
+    """Training works in rounds (one work per painter, then the next), so the same painter does not
+    come twice in a row; then the confusable pairs."""
+    lang = w.lang
+    by_painter: dict[str, list] = {}
+    for t in level.training:
+        by_painter.setdefault(t.painter, []).append(t)
+    rounds = max((len(v) for v in by_painter.values()), default=0)
+    ordered = [v[i] for i in range(rounds) for v in by_painter.values() if i < len(v)]
+    cards = []
+    for t in ordered:
+        image, sources = image_of(w, t)
+        cards.append(
+            card(
+                level,
+                "style",
+                "style-painter",
+                t.id,
+                question=w.text["style_painter"],
+                answer=w.name(t.painter),
+                details=[
+                    w.text["title"].format(title=t.title[lang]),
+                    w.text["movement"].format(value=level.movement(t.movement).name[lang]),
+                    level.styles[t.painter][lang],
+                ],
+                image=image,
+                sources=sources,
+                tags=(f"movement::{t.movement}", f"painter::{t.painter}"),
+            )
+        )
+    training = {t.id: t for t in level.training}
+    for pair in level.pairs:
+        left, right = (training[i] for i in pair.works)
+        names = sorted([w.name(left.painter), w.name(right.painter)])
+        left_image, left_sources = image_of(w, left)
+        right_image, right_sources = image_of(w, right)
+        cards.append(
+            card(
+                level,
+                "style",
+                "style-pair",
+                pair.id,
+                question=w.text["style_pair"].format(a=names[0], b=names[1]),
+                answer=w.text["left_right"].format(
+                    left=w.name(left.painter), right=w.name(right.painter)
+                ),
+                details=[
+                    w.text["title"].format(title=left.title[lang])
+                    + " · "
+                    + w.text["title"].format(title=right.title[lang]),
+                    pair.clue[lang],
+                ],
+                image=left_image,
+                second_image=right_image,
+                sources=left_sources + right_sources,
             )
         )
     return cards
