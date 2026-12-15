@@ -28,6 +28,17 @@ def complete(label: dict[str, str]) -> dict[str, str]:
 
 
 Label = Annotated[dict[str, str], AfterValidator(complete)]
+
+
+def complete_lists(label: dict[str, list[str]]) -> dict[str, list[str]]:
+    if set(label) != set(LANGUAGES) or len({len(v) for v in label.values()}) != 1:
+        raise ValueError(f"a list needs {LANGUAGES}, with as many items in each: {label}")
+    if not all(item.strip() for items in label.values() for item in items):
+        raise ValueError(f"empty item: {label}")
+    return label
+
+
+Labels = Annotated[dict[str, list[str]], AfterValidator(complete_lists)]
 QID = Annotated[str, AfterValidator(lambda v: v if re.fullmatch(r"Q\d+", v) else _bad(v))]
 
 
@@ -41,6 +52,18 @@ class Movement(Strict):
     period: tuple[int, int]
     place: Label
     outside: bool = False  # A grouping of independents, not a movement: no movement cards.
+    traits: Labels | None = None  # Three visual hallmarks.
+    reaction: Label | None = None  # What it reacts against, what it brings.
+    leaders: list[Label] = []  # Its leading figures, at most three.
+    emblem: QID | None = None  # One of its works, shown to name the movement.
+
+
+class Event(Strict):
+    id: str
+    year: int
+    place: Label
+    name: Label
+    impact: Label  # What it changes for painting.
 
 
 class KeyPainter(Strict):
@@ -67,6 +90,8 @@ class Work(Strict):
 class Level(Strict):
     level: int
     movements: list[Movement]
+    timeline: list[str] = []  # The main sequence of movements, in order (step 1.2).
+    events: list[Event] = []
     key_painters: dict[QID, KeyPainter]
     painter_names: dict[QID, Label] = {}  # Corrections of Wikidata's painter names.
     works: list[Work]
@@ -85,6 +110,23 @@ class Level(Strict):
         ids = [w.id for w in self.works]
         if len(ids) != len(set(ids)):
             raise ValueError("duplicate work ids")
+        works = {w.id: w for w in self.works}
+        for movement in self.movements:
+            if movement.emblem and works.get(movement.emblem, None) is None:
+                raise ValueError(f"{movement.id}: emblem {movement.emblem} is not a work")
+            if movement.emblem and works[movement.emblem].movement != movement.id:
+                raise ValueError(f"{movement.id}: emblem {movement.emblem} is in another movement")
+            if movement.traits and len(movement.traits["fr"]) != 3:
+                raise ValueError(f"{movement.id}: three traits expected")
+            if len(movement.leaders) > 3:
+                raise ValueError(f"{movement.id}: at most three leaders")
+        if unknown := set(self.timeline) - movements:
+            raise ValueError(f"unknown timeline movements: {sorted(unknown)}")
+        if len(set(self.timeline)) != len(self.timeline):
+            raise ValueError("a movement appears twice in the timeline")
+        years = [e.year for e in self.events]
+        if len(set(years)) != len(years) or len({e.id for e in self.events}) != len(years):
+            raise ValueError("events need distinct ids and years")
         return self
 
     def movement(self, key: str) -> Movement:
