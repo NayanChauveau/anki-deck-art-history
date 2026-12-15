@@ -69,6 +69,26 @@ class Event(Strict):
 class KeyPainter(Strict):
     name: str  # Editorial reminder only; the displayed name comes from Wikidata.
     movement: str
+    country: Label | None = None  # Where they worked (step 1.4).
+    anecdote: Label | None = None  # One memorable fact (step 1.4).
+
+
+class SelfPortrait(Strict):
+    """A key painter's self-portrait (step 1.4)."""
+
+    id: QID
+    painter: QID
+    title: Label
+    image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
+
+
+class Relation(Strict):
+    """A master, a pupil or a rival, as a question and its answer (step 1.4)."""
+
+    id: str
+    question: Label
+    answer: Label
+    detail: Label
 
 
 class Work(Strict):
@@ -112,9 +132,11 @@ class Level(Strict):
     events: list[Event] = []
     key_painters: dict[QID, KeyPainter]
     painter_names: dict[QID, Label] = {}  # Corrections of Wikidata's painter names.
+    relations: list[Relation] = []
     styles: dict[QID, Label] = {}  # Hints that give away each trained painter's style.
     works: list[Work]
     training: list[TrainingWork] = []
+    self_portraits: list[SelfPortrait] = []
     pairs: list[Pair] = []
 
     @model_validator(mode="after")
@@ -158,10 +180,25 @@ class Level(Strict):
                 raise ValueError(f"{pair.id}: pairs show training works")
             if training[pair.works[0]].painter == training[pair.works[1]].painter:
                 raise ValueError(f"{pair.id}: a pair needs two painters")
+        portraits = [p.id for p in self.self_portraits]
+        if len(set(portraits)) != len(portraits) or set(portraits) & (
+            works.keys() | training.keys()
+        ):
+            raise ValueError("a self-portrait appears twice, or is also another kind of work")
+        for portrait in self.self_portraits:
+            if portrait.painter not in self.key_painters:
+                raise ValueError(f"{portrait.id}: self-portraits are of key painters")
+        if len({r.id for r in self.relations}) != len(self.relations):
+            raise ValueError("duplicate relation ids")
         years = [e.year for e in self.events]
         if len(set(years)) != len(years) or len({e.id for e in self.events}) != len(years):
             raise ValueError("events need distinct ids and years")
         return self
+
+    @property
+    def all_works(self) -> list:
+        """Every work whose facts and image come from Wikidata."""
+        return [*self.works, *self.training, *self.self_portraits]
 
     def movement(self, key: str) -> Movement:
         return next(m for m in self.movements if m.id == key)
@@ -170,7 +207,7 @@ class Level(Strict):
 def load_levels(root: Path) -> list[Level]:
     paths = sorted((root / "data").glob("level-*.yml"))
     levels = [Level.model_validate(yaml.safe_load(p.read_text(encoding="utf-8"))) for p in paths]
-    works = [w.id for level in levels for w in [*level.works, *level.training]]
+    works = [w.id for level in levels for w in level.all_works]
     if len(works) != len(set(works)):
         raise ValueError("a work appears in two levels")
     return levels

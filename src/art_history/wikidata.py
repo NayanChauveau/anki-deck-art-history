@@ -40,9 +40,9 @@ def query(sparql: str) -> list[dict[str, str]]:
                 bindings = json.load(response)["results"]["bindings"]
             break
         except urllib.error.HTTPError as error:
-            if error.code != 429 or attempt == 5:
+            if error.code not in (429, 502, 503, 504) or attempt == 5:
                 raise
-            time.sleep(15 * 2**attempt)  # QLever rate limit: wait 15 s, 30 s, 60 s…
+            time.sleep(15 * 2**attempt)  # Rate limit or overloaded server: wait 15 s, 30 s, 60 s…
     rows = []
     for row in bindings:
         flat = {key: value["value"] for key, value in row.items()}

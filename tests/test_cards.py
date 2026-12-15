@@ -341,3 +341,73 @@ def test_pairs_need_two_painters_and_training_works():
     no_hint = {**STYLE_LEVEL, "styles": {"Q2": STYLE_LEVEL["styles"]["Q2"]}}
     with pytest.raises(ValueError, match="style hint"):
         Level.model_validate(no_hint)
+
+
+PAINTER_LEVEL = {
+    **STYLE_LEVEL,
+    "key_painters": {
+        "Q2": {
+            "name": "Peintre",
+            "movement": "renaissance",
+            "country": {"fr": "Italie", "en": "Italy"},
+            "anecdote": {"fr": "Il peignait la nuit.", "en": "He painted at night."},
+        }
+    },
+    "works": [WORK, {**WORK, "id": "Q5", "title": {"fr": "Second", "en": "Second"}}],
+    "self_portraits": [
+        {"id": "Q31", "painter": "Q2", "title": {"fr": "Autoportrait", "en": "Self-Portrait"}}
+    ],
+    "relations": [
+        {
+            "id": "maitre-peintre",
+            "question": {"fr": "Qui fut le maître du Peintre ?", "en": "Who taught the Painter?"},
+            "answer": {"fr": "Le Maître", "en": "The Master"},
+            "detail": {"fr": "Détail.", "en": "Detail."},
+        }
+    ],
+}
+PAINTER_CATALOG = {
+    **STYLE_CATALOG,
+    "works": {
+        **STYLE_CATALOG["works"],
+        **{
+            q: {
+                "title": {"fr": q, "en": q},
+                "painters": ["Q2"],
+                "source": f"commons.wikimedia.org/{q}.jpg",
+                "file": f"art-{q}.jpg",
+            }
+            for q in ("Q5", "Q31")
+        },
+    },
+}
+
+
+def test_painter_cards_of_step_14():
+    built = cards(level=PAINTER_LEVEL, catalog=PAINTER_CATALOG)
+    assert built["painter-origin::Q2"].answer == "Italie · né en 1450"
+    assert built["painter-anecdote::Q2"].question == "Quel peintre ? Il peignait la nuit."
+    assert built["painter-anecdote::Q2"].answer == "Peintre"
+    works = built["painter-works::Q2"]
+    assert works.answer == "« Tableau » · « Second »"
+    assert works.image is None and len(works.back_images) == 2
+    back = fields(works)[4]
+    assert back.startswith('<div class="artwork"><div class="two"><img')
+    portrait = built["painter-self-portrait::Q2"]
+    assert portrait.image.endswith("art-Q31.jpg") and portrait.answer == "Peintre"
+    relation = built["painter-relation::maitre-peintre"]
+    assert (relation.question, relation.answer) == ("Qui fut le maître du Peintre ?", "Le Maître")
+
+
+def test_self_portraits_are_of_key_painters():
+    broken = {
+        **PAINTER_LEVEL,
+        "self_portraits": [{**PAINTER_LEVEL["self_portraits"][0], "painter": "Q3"}],
+    }
+    with pytest.raises(ValueError, match="key painters"):
+        Level.model_validate(broken)
+
+
+def test_every_key_painter_of_level_1_is_complete():
+    level = load_levels(ROOT)[0]
+    assert all(p.country and p.anecdote for p in level.key_painters.values())

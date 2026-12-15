@@ -2344,6 +2344,223 @@ works:
     - Q68631
     source: commons.wikimedia.org/Weyden madonna 1440.jpg
     file: art-b2ec6b988a71dbfd6f48.jpg
+  Q993743:
+    title:
+      fr: autoportrait
+      en: Portrait of a Man in Red Chalk
+    painters:
+    - Q762
+    source: commons.wikimedia.org/Leonardo da Vinci - presumed self-portrait - WGA12798.jpg
+    file: art-e977e09286a514bac3d7.jpg
+  Q555821:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q5597
+    source: commons.wikimedia.org/Raffaello Sanzio.jpg
+    file: art-7e1995edfba69278c293.jpg
+  Q7447991:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Vecellio di Gregorio Tiziano - autoritratto.jpg
+    file: art-5fce59968d56222e9981.jpg
+  Q2388965:
+    title:
+      fr: Autoportrait à 26 ans
+      en: Self-Portrait
+    painters:
+    - Q5580
+    source: commons.wikimedia.org/Selbstporträt, by Albrecht Dürer, from Prado in Google Earth.jpg
+    file: art-a6af779ff3c11bb86c2d.jpg
+  Q2293936:
+    title:
+      fr: Le Petit Bacchus malade
+      en: Self-Portrait as Bacchus
+    painters:
+    - Q42207
+    source: commons.wikimedia.org/Young Sick Bacchus-Caravaggio (1593).jpg
+    file: art-21e1cba8edc1b9c45ad1.jpg
+  Q3630745:
+    title:
+      fr: Autoportrait en allégorie de la Peinture
+      en: Self-Portrait as the Allegory of Painting
+    painters:
+    - Q212657
+    source: commons.wikimedia.org/Self-Portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg
+    file: art-ddf961cf984980664045.jpg
+  Q3630731:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens - Self-Portrait (Kunsthistorisches Museum).jpg
+    file: art-538f13951c8718d70e5f.jpg
+  Q2872725:
+    title:
+      fr: Autoportrait aux deux cercles
+      en: Self Portrait with Two Circles
+    painters:
+    - Q5598
+    source: commons.wikimedia.org/Rembrandt Self-portrait (Kenwood).jpg
+    file: art-8c46ccabe8c00e7faf54.jpg
+  Q16690724:
+    title:
+      fr: Portrait de l'artiste
+      en: Self-portrait
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Nicolas Poussin 078.jpg
+    file: art-2597a434d2ce1e32f0c6.jpg
+  Q2872714:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q83155
+    source: commons.wikimedia.org/David Self Portrait.jpg
+    file: art-1c051d123ae19b41a595.jpg
+  Q15844756:
+    title:
+      fr: Autoportrait à vingt-quatre ans
+      en: Self-Portrait Aged 24
+    painters:
+    - Q23380
+    source: commons.wikimedia.org/Jean-Auguste-Dominique Ingres - Autoportrait à vingt-quatre ans - Google
+      Art Project.jpg
+    file: art-f6aceeed7c78ff4ae5f3.jpg
+  Q18719540:
+    title:
+      fr: Autoportrait au chapeau de paille
+      en: Self Portrait in a Straw Hat
+    painters:
+    - Q213163
+    source: commons.wikimedia.org/Self-portrait in a Straw Hat by Elisabeth-Louise Vigée-Lebrun.jpg
+    file: art-b02f7b46a8655b756edb.jpg
+  Q3825991:
+    title:
+      fr: Autoportrait dans l'atelier
+      en: Self-portrait in the Studio
+    painters:
+    - Q5432
+    source: commons.wikimedia.org/Goya, Autorretrato en el taller, c.1790-1795.jpg
+    file: art-df854ec30d88df9fead7.jpg
+  Q11907350:
+    title:
+      fr: Autoportrait au gilet vert
+      en: Self-portrait with Green Vest
+    painters:
+    - Q33477
+    source: commons.wikimedia.org/Autoportrait - Eugène Delacroix - Musée du Louvre Peintures RF 25.jpg
+    file: art-c39f4a400c72052a170b.jpg
+  Q28540717:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait
+    painters:
+    - Q159758
+    source: commons.wikimedia.org/Joseph Mallord William Turner auto-retrato.jpg
+    file: art-eca3781582d0465f194c.jpg
+  Q3222585:
+    title:
+      fr: Le Désespéré
+      en: Le Désespéré
+    painters:
+    - Q34618
+    source: commons.wikimedia.org/Gustave Courbet - Le Désespéré (1843).jpg
+    file: art-3c208d8148545ba865d1.jpg
+  Q661803:
+    title:
+      fr: Autoportrait à la palette
+      en: Self-Portrait with Palette
+    painters:
+    - Q40599
+    source: commons.wikimedia.org/Manet Self-Portrait with Palette v3.jpg
+    file: art-0f42a1ea989e46f42830.jpg
+  Q48977623:
+    title:
+      fr: Autoportrait coiffé d'un béret
+      en: Self-portrait in Beret
+    painters:
+    - Q296
+    source: commons.wikimedia.org/Autoportret Claude Monet.jpg
+    file: art-52e07c4afcd55946bc6c.jpg
+  Q3630723:
+    title:
+      fr: Portrait de l'artiste
+      en: Self-portrait
+    painters:
+    - Q46373
+    source: commons.wikimedia.org/Edgar Degas self portrait 1855FXD.jpg
+    file: art-fa3e8032b9aa08e13cad.jpg
+  Q2872718:
+    title:
+      fr: Autoportrait au chapeau blanc
+      en: Self-portrait
+    painters:
+    - Q39931
+    source: commons.wikimedia.org/Pierre-Auguste Renoir - Autoportrait 5.JPG
+    file: art-d97bc7193dc8bd40b7d6.jpg
+  Q19363211:
+    title:
+      fr: Autoportrait à l'oreille bandée
+      en: Self-Portrait with Bandaged Ear
+    painters:
+    - Q5582
+    source: commons.wikimedia.org/Self-Portrait with a Bandaged Ear - Vincent van Gogh.jpg
+    file: art-ee9e9e1e4dfe62cfdfff.jpg
+  Q9162690:
+    title:
+      fr: Portrait de l'artiste au Christ jaune
+      en: Portrait of the Artist with the Yellow Christ
+    painters:
+    - Q37693
+    source: commons.wikimedia.org/Gauguin - Self-Portrait with the Yellow Christ (1890-91).jpg
+    file: art-bdb82de93f7d8a18b6fc.jpg
+  Q3630752:
+    title:
+      fr: Autoportrait au chapeau
+      en: Self-portrait in a Soft Hat
+    painters:
+    - Q35548
+    source: commons.wikimedia.org/Paul Cezanne - Self-Portrait with a Hat - Google Art Project.jpg
+    file: art-14107a713645ebc1e418.jpg
+  Q3630732:
+    title:
+      fr: Autoportrait devant un miroir
+      en: Self-portrait in front of a mirror
+    painters:
+    - Q82445
+    source: commons.wikimedia.org/(Albi) Auto-portrait devant un miroir - 1882 Toulouse-Lautrec - MLT.20.jpg
+    file: art-28a4bac7ff3a071cffb9.jpg
+  Q18890834:
+    title:
+      fr: Autoportrait. Entre l'horloge et le lit
+      en: Self-Portrait. Between the Clock and the Bed
+    painters:
+    - Q41406
+    source: commons.wikimedia.org/Edvard Munch, Selvportrett. Mellom klokken og sengen.JPG
+    file: art-abf0809985e1f38192de.jpg
+  Q7447987:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait in a Striped T-shirt
+    painters:
+    - Q5589
+    source: commons.wikimedia.org/Autoportrait, par Henri Matisse.jpg
+    file: art-dc2396fe5c46676ad5ee.jpg
+  Q23022070:
+    title:
+      fr: Yo, Picasso
+      en: Yo, Picasso
+    painters:
+    - Q5593
+    source: en.wikipedia.org/Yo, Picasso.jpg
+    file: art-cadaf5e1e7fe2aeb1a43.jpg
 painters:
   Q102272:
     name:
