@@ -54,7 +54,9 @@ def tags(card: Card, edition: Edition) -> list[str]:
     return [
         "art-history",
         f"language::{edition.language}",
+        f"level::{card.level}",
         f"kind::{card.kind}",
+        *card.tags,
         f"id::{card.id}",
     ]
 
@@ -70,8 +72,14 @@ def css(root: Path) -> str:
     return (root / "templates/anki/style.css").read_text(encoding="utf-8")
 
 
-def subdeck_name(card: Card, edition: Edition) -> str:
-    return edition.text[card.subdeck]
+def deck_key(card: Card) -> str:
+    return f"{card.level}/{card.module}"
+
+
+def subdeck_name(key: str, edition: Edition) -> str:
+    """`<level>::<module>`, below the root deck, e.g. `1 · Incontournables::Chefs-d'œuvre`."""
+    level, module = key.split("/")
+    return f"{edition.text['level_' + level]}::{edition.text[module]}"
 
 
 def build_apkg(
@@ -93,11 +101,11 @@ def build_apkg(
     )
     root_deck = edition.text["root_deck"]
     decks = {
-        key: genanki.Deck(deck_id, f"{root_deck}::{edition.text[key]}")
+        key: genanki.Deck(deck_id, f"{root_deck}::{subdeck_name(key, edition)}")
         for key, deck_id in edition.deck_ids.items()
     }
     for position, card in enumerate(cards, start=1):
-        decks[card.subdeck].add_note(
+        decks[deck_key(card)].add_note(
             genanki.Note(
                 model=model,
                 guid=guid(card, edition),
@@ -160,7 +168,7 @@ def build_engrami(
             {
                 "guid": guid(card, edition),
                 "notetype": "artwork",
-                "deck": subdeck_name(card, edition),
+                "deck": subdeck_name(deck_key(card), edition),
                 "fields": dict(zip(FIELDS, fields(card, files), strict=True)),
                 "tags": tags(card, edition),
             }

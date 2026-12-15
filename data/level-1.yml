@@ -1,0 +1,2585 @@
+# Niveau 1 — Les incontournables. Sélection éditoriale, écrite à la main.
+#
+# movements    : les mouvements du niveau, dans l'ordre chronologique (id permanent).
+# key_painters : les grands peintres qui ont leurs propres cartes, avec leur mouvement principal.
+# painter_names: corrections des noms de peintres venus de Wikidata.
+# works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
+#                lieu de conservation et « à retenir » sont éditoriaux, en français et en anglais ;
+#                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
+level: 1
+movements:
+- id: trecento
+  name:
+    fr: Pré-Renaissance italienne
+    en: Italian Proto-Renaissance
+  period:
+  - 1280
+  - 1400
+  place:
+    fr: Florence et Sienne
+    en: Florence and Siena
+- id: primitifs-flamands
+  name:
+    fr: Primitifs flamands
+    en: Early Netherlandish painting
+  period:
+  - 1420
+  - 1520
+  place:
+    fr: Flandres
+    en: Flanders
+- id: premiere-renaissance
+  name:
+    fr: Première Renaissance
+    en: Early Renaissance
+  period:
+  - 1420
+  - 1490
+  place:
+    fr: Florence
+    en: Florence
+- id: haute-renaissance
+  name:
+    fr: Haute Renaissance
+    en: High Renaissance
+  period:
+  - 1490
+  - 1530
+  place:
+    fr: Florence, Rome, Milan
+    en: Florence, Rome, Milan
+- id: renaissance-venitienne
+  name:
+    fr: Renaissance vénitienne
+    en: Venetian Renaissance
+  period:
+  - 1470
+  - 1590
+  place:
+    fr: Venise
+    en: Venice
+- id: renaissance-nordique
+  name:
+    fr: Renaissance nordique
+    en: Northern Renaissance
+  period:
+  - 1490
+  - 1570
+  place:
+    fr: Allemagne et Pays-Bas
+    en: Germany and the Low Countries
+- id: manierisme
+  name:
+    fr: Maniérisme
+    en: Mannerism
+  period:
+  - 1520
+  - 1600
+  place:
+    fr: Italie, France, Espagne
+    en: Italy, France, Spain
+- id: baroque
+  name:
+    fr: Baroque et caravagisme
+    en: Baroque and Caravaggism
+  period:
+  - 1600
+  - 1700
+  place:
+    fr: Italie, Flandre, Espagne, France
+    en: Italy, Flanders, Spain, France
+- id: age-or-hollandais
+  name:
+    fr: Âge d'or hollandais
+    en: Dutch Golden Age
+  period:
+  - 1600
+  - 1680
+  place:
+    fr: Provinces-Unies
+    en: Dutch Republic
+- id: classicisme
+  name:
+    fr: Classicisme français
+    en: French Classicism
+  period:
+  - 1630
+  - 1700
+  place:
+    fr: France
+    en: France
+- id: rococo
+  name:
+    fr: Rococo et XVIIIe siècle
+    en: Rococo and the 18th century
+  period:
+  - 1720
+  - 1780
+  place:
+    fr: France et Italie
+    en: France and Italy
+- id: neoclassicisme
+  name:
+    fr: Néoclassicisme
+    en: Neoclassicism
+  period:
+  - 1760
+  - 1830
+  place:
+    fr: France
+    en: France
+- id: romantisme
+  name:
+    fr: Romantisme
+    en: Romanticism
+  period:
+  - 1800
+  - 1850
+  place:
+    fr: Europe
+    en: Europe
+- id: realisme
+  name:
+    fr: Réalisme
+    en: Realism
+  period:
+  - 1840
+  - 1880
+  place:
+    fr: France et Russie
+    en: France and Russia
+- id: impressionnisme
+  name:
+    fr: Impressionnisme
+    en: Impressionism
+  period:
+  - 1860
+  - 1890
+  place:
+    fr: France
+    en: France
+- id: postimpressionnisme
+  name:
+    fr: Postimpressionnisme
+    en: Post-Impressionism
+  period:
+  - 1885
+  - 1905
+  place:
+    fr: France
+    en: France
+- id: symbolisme
+  name:
+    fr: Symbolisme et Art nouveau
+    en: Symbolism and Art Nouveau
+  period:
+  - 1850
+  - 1910
+  place:
+    fr: Europe
+    en: Europe
+- id: fauvisme-expressionnisme
+  name:
+    fr: Fauvisme et expressionnisme
+    en: Fauvism and Expressionism
+  period:
+  - 1905
+  - 1925
+  place:
+    fr: France et Allemagne
+    en: France and Germany
+- id: cubisme-futurisme
+  name:
+    fr: Cubisme et futurisme
+    en: Cubism and Futurism
+  period:
+  - 1907
+  - 1925
+  place:
+    fr: Paris et Milan
+    en: Paris and Milan
+- id: surrealisme
+  name:
+    fr: Surréalisme
+    en: Surrealism
+  period:
+  - 1924
+  - 1950
+  place:
+    fr: Paris
+    en: Paris
+- id: abstraction
+  name:
+    fr: Abstraction et expressionnisme abstrait
+    en: Abstraction and Abstract Expressionism
+  period:
+  - 1910
+  - 1960
+  place:
+    fr: Europe puis New York
+    en: Europe, then New York
+- id: pop-art
+  name:
+    fr: Pop art
+    en: Pop Art
+  period:
+  - 1955
+  - 1970
+  place:
+    fr: Londres et New York
+    en: London and New York
+- id: independants
+  name:
+    fr: Indépendants du XXe siècle
+    en: 20th-century independents
+  period:
+  - 1910
+  - 1950
+  place:
+    fr: Europe et États-Unis
+    en: Europe and the United States
+  outside: true
+key_painters:
+  Q7814:
+    name: Giotto
+    movement: trecento
+  Q102272:
+    name: Jan van Eyck
+    movement: primitifs-flamands
+  Q130531:
+    name: Jérôme Bosch
+    movement: primitifs-flamands
+  Q5811:
+    name: Masaccio
+    movement: premiere-renaissance
+  Q5669:
+    name: Sandro Botticelli
+    movement: premiere-renaissance
+  Q762:
+    name: Léonard de Vinci
+    movement: haute-renaissance
+  Q5592:
+    name: Michel-Ange
+    movement: haute-renaissance
+  Q5597:
+    name: Raphaël
+    movement: haute-renaissance
+  Q47551:
+    name: Titien
+    movement: renaissance-venitienne
+  Q5580:
+    name: Albrecht Dürer
+    movement: renaissance-nordique
+  Q43270:
+    name: Pieter Bruegel l'Ancien
+    movement: renaissance-nordique
+  Q48319:
+    name: Hans Holbein le Jeune
+    movement: renaissance-nordique
+  Q301:
+    name: Le Greco
+    movement: manierisme
+  Q42207:
+    name: Le Caravage
+    movement: baroque
+  Q212657:
+    name: Artemisia Gentileschi
+    movement: baroque
+  Q5599:
+    name: Pierre Paul Rubens
+    movement: baroque
+  Q297:
+    name: Diego Vélasquez
+    movement: baroque
+  Q5598:
+    name: Rembrandt
+    movement: age-or-hollandais
+  Q41264:
+    name: Johannes Vermeer
+    movement: age-or-hollandais
+  Q167654:
+    name: Frans Hals
+    movement: age-or-hollandais
+  Q41554:
+    name: Nicolas Poussin
+    movement: classicisme
+  Q183221:
+    name: Antoine Watteau
+    movement: rococo
+  Q127171:
+    name: Jean-Honoré Fragonard
+    movement: rococo
+  Q83155:
+    name: Jacques-Louis David
+    movement: neoclassicisme
+  Q23380:
+    name: Jean-Auguste-Dominique Ingres
+    movement: neoclassicisme
+  Q213163:
+    name: Élisabeth Vigée Le Brun
+    movement: neoclassicisme
+  Q5432:
+    name: Francisco de Goya
+    movement: romantisme
+  Q104884:
+    name: Caspar David Friedrich
+    movement: romantisme
+  Q184212:
+    name: Théodore Géricault
+    movement: romantisme
+  Q33477:
+    name: Eugène Delacroix
+    movement: romantisme
+  Q159758:
+    name: William Turner
+    movement: romantisme
+  Q34618:
+    name: Gustave Courbet
+    movement: realisme
+  Q148458:
+    name: Jean-François Millet
+    movement: realisme
+  Q40599:
+    name: Édouard Manet
+    movement: realisme
+  Q296:
+    name: Claude Monet
+    movement: impressionnisme
+  Q46373:
+    name: Edgar Degas
+    movement: impressionnisme
+  Q39931:
+    name: Auguste Renoir
+    movement: impressionnisme
+  Q105320:
+    name: Berthe Morisot
+    movement: impressionnisme
+  Q34013:
+    name: Georges Seurat
+    movement: postimpressionnisme
+  Q5582:
+    name: Vincent van Gogh
+    movement: postimpressionnisme
+  Q37693:
+    name: Paul Gauguin
+    movement: postimpressionnisme
+  Q35548:
+    name: Paul Cézanne
+    movement: postimpressionnisme
+  Q82445:
+    name: Henri de Toulouse-Lautrec
+    movement: postimpressionnisme
+  Q34661:
+    name: Gustav Klimt
+    movement: symbolisme
+  Q41406:
+    name: Edvard Munch
+    movement: symbolisme
+  Q5589:
+    name: Henri Matisse
+    movement: fauvisme-expressionnisme
+  Q5593:
+    name: Pablo Picasso
+    movement: cubisme-futurisme
+  Q153793:
+    name: Georges Braque
+    movement: cubisme-futurisme
+  Q5577:
+    name: Salvador Dalí
+    movement: surrealisme
+  Q7836:
+    name: René Magritte
+    movement: surrealisme
+  Q61064:
+    name: Vassily Kandinsky
+    movement: abstraction
+  Q151803:
+    name: Piet Mondrian
+    movement: abstraction
+  Q37571:
+    name: Jackson Pollock
+    movement: abstraction
+  Q5603:
+    name: Andy Warhol
+    movement: pop-art
+  Q151679:
+    name: Roy Lichtenstein
+    movement: pop-art
+painter_names:
+  Q5592:
+    fr: Michel-Ange
+    en: Michelangelo
+  Q9348:
+    fr: Le Parmesan
+    en: Parmigianino
+  Q214074:
+    fr: Claude Lorrain
+    en: Claude Lorrain
+works:
+- id: Q2067212
+  title:
+    fr: Lamentation sur le Christ mort
+    en: Lamentation (The Mourning of Christ)
+  date: '1305'
+  circa: true
+  movement: trecento
+  place:
+    fr: Chapelle Scrovegni, Padoue
+    en: Scrovegni Chapel, Padua
+  note:
+    fr: 'Figures vues de dos, anges en pleurs : Giotto donne à la scène une émotion humaine et rompt avec la raideur
+      byzantine.'
+    en: 'Mourners seen from behind and weeping angels: Giotto gives the scene human emotion and breaks with Byzantine
+      stiffness.'
+- id: Q3504778
+  title:
+    fr: Le Baiser de Judas
+    en: The Kiss of Judas
+  date: '1305'
+  circa: true
+  movement: trecento
+  place:
+    fr: Chapelle Scrovegni, Padoue
+    en: Scrovegni Chapel, Padua
+  note:
+    fr: 'Les profils du Christ et de Judas face à face, au cœur d''une foule agitée : un drame lisible d''un coup
+      d''œil.'
+    en: 'Christ and Judas face to face in profile amid a surging crowd: drama readable at a glance.'
+- id: Q1569622
+  title:
+    fr: Maestà de Santa Trinita
+    en: Santa Trinita Maestà
+  date: '1285'
+  circa: true
+  movement: trecento
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: Encore byzantine (fond d'or, tailles hiérarchiques), mais le trône esquisse déjà une profondeur.
+    en: Still Byzantine (gold ground, hierarchical scale), but the throne already hints at depth.
+- id: Q667202
+  title:
+    fr: Maestà
+    en: Maestà
+  date: 1308-1311
+  movement: trecento
+  place:
+    fr: Museo dell'Opera del Duomo, Sienne
+    en: Museo dell'Opera del Duomo, Siena
+  note:
+    fr: 'Retable géant porté en procession dans Sienne en 1311 : le sommet de l''école siennoise.'
+    en: 'A giant altarpiece carried in procession through Siena in 1311: the peak of the Sienese school.'
+- id: Q979440
+  title:
+    fr: L'Annonciation
+    en: Annunciation with Saints Maxima and Ansanus
+  date: '1333'
+  movement: trecento
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: 'Gothique siennois raffiné : fond d''or, lignes élégantes, et les paroles de l''ange gravées dans l''or.'
+    en: 'Refined Sienese Gothic: gold ground, elegant lines, and the angel''s words tooled into the gold.'
+  painter_name:
+    fr: Simone Martini et Lippo Memmi
+    en: Simone Martini and Lippo Memmi
+- id: Q2401235
+  title:
+    fr: Allégorie du bon et du mauvais gouvernement
+    en: The Allegory of Good and Bad Government
+  date: 1338-1339
+  movement: trecento
+  place:
+    fr: Palazzo Pubblico, Sienne
+    en: Palazzo Pubblico, Siena
+  note:
+    fr: 'L''une des premières grandes vues de ville et de campagne : une peinture politique dans le palais du gouvernement
+      de Sienne.'
+    en: 'One of the first great views of town and countryside: political painting in Siena''s seat of government.'
+- id: Q220859
+  title:
+    fr: Les Époux Arnolfini
+    en: Arnolfini Portrait
+  date: '1434'
+  movement: primitifs-flamands
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Miroir convexe, chien, chandelier : la virtuosité de la peinture à l''huile et des symboles à décoder.'
+    en: 'Convex mirror, dog, chandelier: oil-painting virtuosity and symbols to decode.'
+- id: Q734834
+  title:
+    fr: L'Agneau mystique (retable de Gand)
+    en: Ghent Altarpiece
+  date: '1432'
+  movement: primitifs-flamands
+  place:
+    fr: Cathédrale Saint-Bavon, Gand
+    en: St Bavo's Cathedral, Ghent
+  note:
+    fr: Polyptyque monumental, l'un des premiers chefs-d'œuvre à l'huile, et l'œuvre d'art la plus souvent volée
+      de l'histoire.
+    en: A monumental polyptych, one of the first oil masterpieces, and the most frequently stolen artwork in history.
+  painter_name:
+    fr: Hubert et Jan van Eyck
+    en: Hubert and Jan van Eyck
+- id: Q1516449
+  title:
+    fr: La Vierge du chancelier Rolin
+    en: Madonna of Chancellor Rolin
+  date: '1435'
+  circa: true
+  movement: primitifs-flamands
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: Le donateur face à la Vierge, et derrière eux un paysage minutieux qui s'étend à perte de vue.
+    en: The donor faces the Virgin, with a minutely detailed landscape stretching away behind them.
+- id: Q568847
+  title:
+    fr: La Descente de croix
+    en: The Descent from the Cross
+  date: '1435'
+  circa: true
+  movement: primitifs-flamands
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: Les corps du Christ et de la Vierge évanouie se répondent, dans un espace resserré comme une sculpture peinte.
+    en: The bodies of Christ and the fainting Virgin echo each other, in a shallow space like painted sculpture.
+- id: Q701035
+  title:
+    fr: Le Jugement dernier
+    en: The Last Judgment
+  date: 1467-1471
+  movement: primitifs-flamands
+  place:
+    fr: Musée national, Gdańsk
+    en: National Museum, Gdańsk
+  note:
+    fr: 'Triptyque destiné à Florence, capturé en mer par un corsaire de Dantzig : il n''a jamais atteint l''Italie.'
+    en: 'A triptych bound for Florence, seized at sea by a Danzig privateer: it never reached Italy.'
+- id: Q18686031
+  title:
+    fr: Triptyque Portinari
+    en: Portinari Triptych
+  date: '1475'
+  circa: true
+  movement: primitifs-flamands
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: Arrivé à Florence vers 1483, son réalisme flamand, en particulier les bergers, a frappé les peintres italiens.
+    en: Arriving in Florence around 1483, its Flemish realism, especially the shepherds, struck Italian painters.
+- id: Q321303
+  title:
+    fr: Le Jardin des délices
+    en: The Garden of Earthly Delights
+  date: 1490-1510
+  circa: true
+  movement: primitifs-flamands
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: 'Triptyque : le Paradis, un jardin des plaisirs, l''Enfer. Un monde fantastique sans équivalent.'
+    en: 'A triptych: Paradise, a garden of pleasures, Hell. A fantastical world without equal.'
+- id: Q977200
+  title:
+    fr: La Trinité
+    en: Holy Trinity
+  date: '1427'
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Santa Maria Novella, Florence
+    en: Santa Maria Novella, Florence
+  note:
+    fr: 'Première application rigoureuse de la perspective linéaire en peinture : une chapelle feinte s''ouvre dans
+      le mur.'
+    en: 'The first rigorous use of linear perspective in painting: a fictive chapel opens into the wall.'
+- id: Q1759631
+  title:
+    fr: Le Paiement du tribut
+    en: The Tribute Money
+  date: '1425'
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Chapelle Brancacci, Florence
+    en: Brancacci Chapel, Florence
+  note:
+    fr: 'Figures massives éclairées par une source de lumière unique : Masaccio prolonge Giotto avec la perspective.'
+    en: 'Massive figures lit by a single light source: Masaccio extends Giotto with perspective.'
+- id: Q2378534
+  title:
+    fr: L'Annonciation
+    en: Annunciation
+  date: 1440-1445
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Couvent San Marco, Florence
+    en: Convent of San Marco, Florence
+  note:
+    fr: 'Fresque peinte pour les moines de San Marco : douceur, couleurs claires et architecture en perspective.'
+    en: 'A fresco painted for the friars of San Marco: gentleness, light colours and perspective architecture.'
+- id: Q2265370
+  title:
+    fr: La Bataille de San Romano
+    en: The Battle of San Romano
+  date: 1438-1440
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Offices, Louvre, National Gallery
+    en: Uffizi, Louvre, National Gallery
+  note:
+    fr: Trois panneaux aujourd'hui dispersés entre Florence, Paris et Londres ; lances et chevaux tracés en perspective.
+    en: Three panels now split between Florence, Paris and London; lances and horses plotted in perspective.
+- id: Q1212920
+  title:
+    fr: La Flagellation du Christ
+    en: Flagellation of Christ
+  date: 1455-1460
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Galleria Nazionale delle Marche, Urbino
+    en: Galleria Nazionale delle Marche, Urbino
+  note:
+    fr: 'Une composition géométrique parfaite et une énigme jamais résolue : qui sont les trois hommes au premier
+      plan ?'
+    en: 'A perfect geometric composition and an unsolved riddle: who are the three men in the foreground?'
+- id: Q546297
+  title:
+    fr: Le Christ mort
+    en: Lamentation of Christ
+  date: '1480'
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Pinacothèque de Brera, Milan
+    en: Pinacoteca di Brera, Milan
+  note:
+    fr: 'Un raccourci saisissant : on voit le corps du Christ depuis ses pieds, à hauteur de la dalle.'
+    en: 'Striking foreshortening: Christ''s body is seen from his feet, at the level of the slab.'
+- id: Q549847
+  title:
+    fr: Le Printemps
+    en: Primavera
+  date: '1480'
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: Allégorie mythologique où l'on compte plusieurs centaines d'espèces de plantes, peinte pour l'entourage
+      des Médicis.
+    en: A mythological allegory with hundreds of plant species, painted for the Medici circle.
+- id: Q151047
+  title:
+    fr: La Naissance de Vénus
+    en: The Birth of Venus
+  date: '1485'
+  circa: true
+  movement: premiere-renaissance
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: 'Premier grand nu féminin profane depuis l''Antiquité : Vénus sur sa coquille, poussée vers le rivage par
+      les vents.'
+    en: 'The first large secular female nude since Antiquity: Venus on her shell, blown ashore by the winds.'
+- id: Q11935346
+  title:
+    fr: La Vierge aux rochers
+    en: Virgin of the Rocks
+  date: 1483-1486
+  movement: haute-renaissance
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: Il en existe deux versions (Louvre, Londres) ; la grotte, l'ombre et le sfumato annoncent la Joconde.
+    en: Two versions exist (Louvre, London); the grotto, the shadows and the sfumato foreshadow the Mona Lisa.
+- id: Q474338
+  title:
+    fr: La Dame à l'hermine
+    en: Lady with an Ermine
+  date: '1490'
+  circa: true
+  movement: haute-renaissance
+  place:
+    fr: Musée Czartoryski, Cracovie
+    en: Czartoryski Museum, Kraków
+  note:
+    fr: Portrait de Cecilia Gallerani, l'un des quatre seuls portraits de femme peints par Léonard.
+    en: A portrait of Cecilia Gallerani, one of only four female portraits painted by Leonardo.
+- id: Q128910
+  title:
+    fr: La Cène
+    en: The Last Supper
+  date: 1495-1498
+  movement: haute-renaissance
+  place:
+    fr: Santa Maria delle Grazie, Milan
+    en: Santa Maria delle Grazie, Milan
+  note:
+    fr: Peinte sur le mur d'un réfectoire avec une technique expérimentale, elle s'est dégradée très tôt.
+    en: Painted on a refectory wall with an experimental technique, it began to deteriorate very early.
+- id: Q12418
+  title:
+    fr: La Joconde
+    en: Mona Lisa
+  date: 1503-1519
+  movement: haute-renaissance
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: Sourire et contours fondus grâce au sfumato ; sa célébrité mondiale date de son vol en 1911.
+    en: A smile and soft contours thanks to sfumato; its worldwide fame dates from its theft in 1911.
+- id: Q500242
+  title:
+    fr: La Création d'Adam
+    en: The Creation of Adam
+  date: '1512'
+  circa: true
+  movement: haute-renaissance
+  place:
+    fr: Chapelle Sixtine, Vatican
+    en: Sistine Chapel, Vatican
+  note:
+    fr: 'Les deux index qui se frôlent au plafond de la chapelle Sixtine : l''image la plus reproduite de la Renaissance.'
+    en: 'Two almost-touching fingers on the Sistine Chapel ceiling: the most reproduced image of the Renaissance.'
+- id: Q567861
+  title:
+    fr: Le Jugement dernier
+    en: The Last Judgment
+  date: 1536-1541
+  movement: haute-renaissance
+  place:
+    fr: Chapelle Sixtine, Vatican
+    en: Sistine Chapel, Vatican
+  note:
+    fr: Fresque géante derrière l'autel de la Sixtine ; ses nus ont été en partie voilés après le concile de Trente.
+    en: A huge fresco behind the Sistine altar; its nudes were partly covered after the Council of Trent.
+- id: Q186953
+  title:
+    fr: L'École d'Athènes
+    en: The School of Athens
+  date: 1509-1511
+  movement: haute-renaissance
+  place:
+    fr: Chambres de Raphaël, Vatican
+    en: Raphael Rooms, Vatican
+  note:
+    fr: Les philosophes antiques réunis, Platon et Aristote au centre ; Platon a les traits de Léonard.
+    en: The ancient philosophers gathered, with Plato and Aristotle at the centre; Plato has Leonardo's features.
+- id: Q328079
+  title:
+    fr: La Madone Sixtine
+    en: Sistine Madonna
+  date: '1512'
+  movement: haute-renaissance
+  place:
+    fr: Gemäldegalerie Alte Meister, Dresde
+    en: Gemäldegalerie Alte Meister, Dresden
+  note:
+    fr: Les deux angelots accoudés au bas du tableau sont devenus une image populaire à part entière.
+    en: The two leaning cherubs at the bottom have become a popular image in their own right.
+- id: Q546977
+  title:
+    fr: Portrait de Baldassare Castiglione
+    en: Portrait of Baldassare Castiglione
+  date: '1515'
+  circa: true
+  movement: haute-renaissance
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: Portrait de l'auteur du Livre du courtisan, une harmonie de gris et de noirs copiée par Rubens et esquissée
+      par Rembrandt.
+    en: A portrait of the author of The Book of the Courtier, a harmony of greys and blacks copied by Rubens and
+      sketched by Rembrandt.
+- id: Q3947115
+  title:
+    fr: Saint François dans le désert
+    en: Saint Francis in the Desert
+  date: '1480'
+  circa: true
+  movement: renaissance-venitienne
+  place:
+    fr: Frick Collection, New York
+    en: Frick Collection, New York
+  note:
+    fr: 'Le saint en extase dans un paysage baigné de lumière : la nature devient un sujet à part entière.'
+    en: 'The saint in ecstasy in a light-filled landscape: nature becomes a subject in its own right.'
+- id: Q930137
+  title:
+    fr: La Tempête
+    en: The Tempest
+  date: '1508'
+  circa: true
+  movement: renaissance-venitienne
+  place:
+    fr: Gallerie dell'Accademia, Venise
+    en: Gallerie dell'Accademia, Venice
+  note:
+    fr: 'Un paysage d''orage dont le sujet reste une énigme : l''un des premiers tableaux où l''atmosphère prime
+      sur l''histoire.'
+    en: 'A stormy landscape whose subject remains a mystery: one of the first paintings where atmosphere matters
+      more than story.'
+- id: Q1899740
+  title:
+    fr: L'Assomption de la Vierge
+    en: Assumption of the Virgin
+  date: 1516-1518
+  movement: renaissance-venitienne
+  place:
+    fr: Basilique des Frari, Venise
+    en: Frari Basilica, Venice
+  note:
+    fr: 'Retable de près de 7 mètres de haut qui a fait la gloire de Titien : couleur et mouvement.'
+    en: 'An altarpiece nearly 7 metres high that made Titian famous: colour and movement.'
+- id: Q1206860
+  title:
+    fr: Bacchus et Ariane
+    en: Bacchus and Ariadne
+  date: 1520-1523
+  movement: renaissance-venitienne
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Bacchus bondit de son char vers Ariane : couleurs éclatantes et ciel d''un bleu outremer intense.'
+    en: 'Bacchus leaps from his chariot towards Ariadne: brilliant colours and an intense ultramarine sky.'
+- id: Q727875
+  title:
+    fr: La Vénus d'Urbin
+    en: Venus of Urbino
+  date: '1538'
+  movement: renaissance-venitienne
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: Un nu allongé qui regarde le spectateur, modèle de l'Olympia de Manet trois siècles plus tard.
+    en: A reclining nude gazing at the viewer, the model for Manet's Olympia three centuries later.
+- id: Q185255
+  title:
+    fr: Les Noces de Cana
+    en: The Wedding at Cana
+  date: '1563'
+  movement: renaissance-venitienne
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Le plus grand tableau du Louvre, près de 70 m², face à la Joconde : un banquet vénitien fastueux.'
+    en: 'The largest painting in the Louvre, nearly 70 m², facing the Mona Lisa: a sumptuous Venetian banquet.'
+- id: Q2472983
+  title:
+    fr: La Cène
+    en: The Last Supper
+  date: 1592-1594
+  movement: renaissance-venitienne
+  place:
+    fr: San Giorgio Maggiore, Venise
+    en: San Giorgio Maggiore, Venice
+  note:
+    fr: 'Table en diagonale, lumière surnaturelle et anges fantomatiques : tout l''inverse de la Cène sereine de
+      Léonard.'
+    en: 'A diagonal table, supernatural light and ghostly angels: the opposite of Leonardo''s serene Last Supper.'
+- id: Q2546309
+  title:
+    fr: Autoportrait à la fourrure
+    en: Self-Portrait with Fur-Trimmed Robe
+  date: '1500'
+  movement: renaissance-nordique
+  place:
+    fr: Alte Pinakothek, Munich
+    en: Alte Pinakothek, Munich
+  note:
+    fr: 'Dürer se peint de face, comme le Christ : l''artiste affirme sa dignité de créateur.'
+    en: 'Dürer paints himself frontally, like Christ: the artist asserts his dignity as a creator.'
+- id: Q699388
+  title:
+    fr: Le Lièvre
+    en: Young Hare
+  date: '1502'
+  movement: renaissance-nordique
+  place:
+    fr: Albertina, Vienne
+    en: Albertina, Vienna
+  note:
+    fr: 'Aquarelle et gouache d''une précision poil par poil : une étude d''après nature devenue une icône.'
+    en: 'Watercolour and gouache precise down to each hair: a study from nature that became an icon.'
+- id: Q591762
+  title:
+    fr: Retable d'Issenheim
+    en: Isenheim Altarpiece
+  date: 1512-1516
+  movement: renaissance-nordique
+  place:
+    fr: Musée Unterlinden, Colmar
+    en: Unterlinden Museum, Colmar
+  note:
+    fr: 'Retable à volets peint pour un hôpital : un Christ en croix couvert de plaies, d''un réalisme bouleversant.'
+    en: 'A folding altarpiece painted for a hospital: a crucified Christ covered in sores, harrowingly real.'
+  painter_name:
+    fr: Matthias Grünewald
+    en: Matthias Grünewald
+- id: Q3605055
+  title:
+    fr: Adam et Ève
+    en: Adam and Eve
+  date: '1528'
+  movement: renaissance-nordique
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: 'Corps élancés sur fond sombre : le nu nordique, élégant et stylisé, loin des modèles italiens.'
+    en: 'Slender bodies on a dark ground: the elegant, stylised Northern nude, far from Italian models.'
+- id: Q1212937
+  title:
+    fr: Les Ambassadeurs
+    en: The Ambassadors
+  date: '1533'
+  movement: renaissance-nordique
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Une forme étrange au premier plan devient un crâne vue de biais : une anamorphose qui rappelle la mort.'
+    en: 'An odd shape in the foreground becomes a skull when seen at an angle: an anamorphosis reminding us of death.'
+- id: Q15293656
+  title:
+    fr: La Tour de Babel
+    en: The Tower of Babel
+  date: '1563'
+  movement: renaissance-nordique
+  place:
+    fr: Kunsthistorisches Museum, Vienne
+    en: Kunsthistorisches Museum, Vienna
+  note:
+    fr: 'Une tour inspirée du Colisée, grouillante de chantiers : la vanité des ambitions humaines.'
+    en: 'A tower inspired by the Colosseum, teeming with building work: the vanity of human ambition.'
+- id: Q500985
+  title:
+    fr: Les Chasseurs dans la neige
+    en: The Hunters in the Snow
+  date: '1565'
+  movement: renaissance-nordique
+  place:
+    fr: Kunsthistorisches Museum, Vienne
+    en: Kunsthistorisches Museum, Vienna
+  note:
+    fr: 'Paysage d''hiver vu d''en haut, d''une série sur les mois de l''année : la vie paysanne au rythme des saisons.'
+    en: 'A winter landscape seen from above, from a series on the months of the year: peasant life following the
+      seasons.'
+- id: Q3705703
+  title:
+    fr: La Déposition
+    en: The Deposition from the Cross
+  date: 1525-1528
+  movement: manierisme
+  place:
+    fr: Santa Felicita, Florence
+    en: Santa Felicita, Florence
+  note:
+    fr: 'Couleurs acides, figures qui flottent sans sol ni croix : le maniérisme rompt avec l''équilibre classique.'
+    en: 'Acid colours, figures floating with no ground and no cross: Mannerism breaks with classical balance.'
+- id: Q867403
+  title:
+    fr: La Madone au long cou
+    en: Madonna with the Long Neck
+  date: 1534-1540
+  movement: manierisme
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: 'Une Vierge au cou démesurément étiré et une colonne isolée : l''élégance par la déformation.'
+    en: 'A Virgin with an elongated neck and a lone column: elegance through distortion.'
+- id: Q1430990
+  title:
+    fr: Allégorie du triomphe de Vénus
+    en: Venus, Cupid, Folly and Time
+  date: '1545'
+  circa: true
+  movement: manierisme
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: Allégorie érotique et énigmatique aux corps lisses comme du marbre, offerte au roi François Ier.
+    en: An erotic, enigmatic allegory with marble-smooth bodies, sent as a gift to King Francis I.
+- id: Q94802
+  title:
+    fr: L'Enterrement du comte d'Orgaz
+    en: The Burial of the Count of Orgaz
+  date: 1586-1588
+  movement: manierisme
+  place:
+    fr: Église Santo Tomé, Tolède
+    en: Church of Santo Tomé, Toledo
+  note:
+    fr: 'Deux registres : l''enterrement sur terre en bas, l''âme accueillie au ciel en haut, avec des figures étirées.'
+    en: 'Two zones: the burial on earth below, the soul received into heaven above, with elongated figures.'
+- id: Q883994
+  title:
+    fr: Vue de Tolède
+    en: View of Toledo
+  date: '1600'
+  circa: true
+  movement: manierisme
+  place:
+    fr: Metropolitan Museum, New York
+    en: Metropolitan Museum, New York
+  note:
+    fr: L'un des rares paysages purs de son temps, sous un ciel d'orage presque expressionniste.
+    en: One of the rare pure landscapes of its time, under an almost expressionist stormy sky.
+- id: Q16333797
+  title:
+    fr: Vertumne
+    en: Rudolf II as Vertumnus
+  date: '1591'
+  movement: manierisme
+  place:
+    fr: Château de Skokloster, Suède
+    en: Skokloster Castle, Sweden
+  note:
+    fr: L'empereur Rodolphe II en dieu des saisons, composé de fruits, de légumes et de fleurs.
+    en: Emperor Rudolf II as the god of the seasons, made of fruit, vegetables and flowers.
+- id: Q542066
+  title:
+    fr: Gabrielle d'Estrées et une de ses sœurs
+    en: Gabrielle d'Estrées and One of Her Sisters
+  date: '1594'
+  circa: true
+  movement: manierisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Une sœur pince le sein de Gabrielle, maîtresse d''Henri IV : sans doute une allusion à sa grossesse.'
+    en: 'One sister pinches the breast of Gabrielle, Henry IV''s mistress: probably an allusion to her pregnancy.'
+  painter_name:
+    fr: École de Fontainebleau
+    en: School of Fontainebleau
+- id: Q969377
+  title:
+    fr: La Vocation de saint Matthieu
+    en: The Calling of Saint Matthew
+  date: 1599-1600
+  movement: baroque
+  place:
+    fr: Saint-Louis-des-Français, Rome
+    en: San Luigi dei Francesi, Rome
+  note:
+    fr: 'Un rayon de lumière désigne Matthieu : le clair-obscur dramatique du Caravage fait école dans toute l''Europe.'
+    en: 'A shaft of light singles out Matthew: Caravaggio''s dramatic chiaroscuro spreads across Europe.'
+- id: Q2470123
+  title:
+    fr: Judith décapitant Holopherne
+    en: Judith Beheading Holofernes
+  date: '1599'
+  circa: true
+  movement: baroque
+  place:
+    fr: Palazzo Barberini, Rome
+    en: Palazzo Barberini, Rome
+  note:
+    fr: 'La violence montrée sans détour, sous un éclairage de théâtre sur fond noir : le ténébrisme.'
+    en: 'Violence shown head-on, under stage lighting against black: tenebrism.'
+- id: Q597114
+  title:
+    fr: La Mort de la Vierge
+    en: Death of the Virgin
+  date: 1601-1606
+  movement: baroque
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Refusée par l''église qui l''avait commandée : une Vierge trop humaine, au ventre gonflé et aux pieds nus.'
+    en: 'Rejected by the church that commissioned it: a Virgin too human, with swollen belly and bare feet.'
+- id: Q3769169
+  title:
+    fr: Judith décapitant Holopherne
+    en: Judith Beheading Holofernes
+  date: '1620'
+  circa: true
+  movement: baroque
+  place:
+    fr: Offices, Florence
+    en: Uffizi, Florence
+  note:
+    fr: 'Plus violente encore que celle du Caravage : deux femmes déterminées accomplissent l''acte ensemble.'
+    en: 'Even more violent than Caravaggio''s: two determined women carry out the act together.'
+- id: Q2653851
+  title:
+    fr: L'Érection de la Croix
+    en: The Elevation of the Cross
+  date: 1610-1611
+  movement: baroque
+  place:
+    fr: Cathédrale Notre-Dame, Anvers
+    en: Cathedral of Our Lady, Antwerp
+  note:
+    fr: 'Une diagonale puissante et des corps musclés en plein effort : l''énergie du baroque flamand.'
+    en: 'A powerful diagonal and straining muscular bodies: the energy of Flemish Baroque.'
+- id: Q2843410
+  title:
+    fr: Le Débarquement de Marie de Médicis à Marseille
+    en: The Disembarkation of Marie de' Medici at Marseilles
+  date: 1622-1625
+  movement: baroque
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'L''un des 24 tableaux sur la vie de la reine : néréides et dieux marins saluent son arrivée en France.'
+    en: 'One of 24 canvases on the queen''s life: nereids and sea gods greet her arrival in France.'
+- id: Q1133420
+  title:
+    fr: La Reddition de Breda
+    en: The Surrender of Breda
+  date: 1634-1635
+  movement: baroque
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: Le vainqueur réconforte le vaincu au lieu de l'humilier ; la forêt de lances lui vaut son surnom, Las Lanzas.
+    en: The victor comforts the vanquished instead of humiliating him; the forest of lances gives it its nickname,
+      Las Lanzas.
+- id: Q208758
+  title:
+    fr: Les Ménines
+    en: Las Meninas
+  date: '1656'
+  movement: baroque
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: Vélasquez se peint au travail ; le couple royal n'apparaît que dans le miroir du fond.
+    en: Velázquez paints himself at work; the royal couple appear only in the mirror at the back.
+- id: Q1193312
+  title:
+    fr: Le Tricheur à l'as de carreau
+    en: The Cheat with the Ace of Diamonds
+  date: '1635'
+  circa: true
+  movement: baroque
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Regards en coin et carte cachée dans le dos : une scène de genre morale, à la lumière nette.'
+    en: 'Sidelong glances and a card hidden behind the back: a moralising genre scene in crisp light.'
+- id: Q965124
+  title:
+    fr: Le Cavalier riant
+    en: Laughing Cavalier
+  date: '1624'
+  movement: age-or-hollandais
+  place:
+    fr: Wallace Collection, Londres
+    en: Wallace Collection, London
+  note:
+    fr: 'Touche rapide et sourire en coin : Hals saisit la vie sur le vif. Le cavalier, en fait, ne rit pas.'
+    en: 'Quick brushwork and a sly smile: Hals captures life on the spot. The cavalier is not actually laughing.'
+- id: Q661378
+  title:
+    fr: La Leçon d'anatomie du docteur Tulp
+    en: The Anatomy Lesson of Dr. Nicolaes Tulp
+  date: '1632'
+  movement: age-or-hollandais
+  place:
+    fr: Mauritshuis, La Haye
+    en: Mauritshuis, The Hague
+  note:
+    fr: 'Le premier grand portrait de groupe de Rembrandt, à 26 ans : une leçon d''anatomie publique à Amsterdam.'
+    en: 'Rembrandt''s first great group portrait, at 26: a public anatomy lesson in Amsterdam.'
+- id: Q219831
+  title:
+    fr: La Ronde de nuit
+    en: The Night Watch
+  date: '1642'
+  movement: age-or-hollandais
+  place:
+    fr: Rijksmuseum, Amsterdam
+    en: Rijksmuseum, Amsterdam
+  note:
+    fr: Portrait de groupe d'une milice en plein mouvement ; c'est le vernis assombri qui lui a valu son titre «
+      de nuit ».
+    en: A group portrait of a civic militia in motion; darkened varnish earned it its 'night' title.
+- id: Q512755
+  title:
+    fr: Le Retour du fils prodigue
+    en: The Return of the Prodigal Son
+  date: '1668'
+  circa: true
+  movement: age-or-hollandais
+  place:
+    fr: Ermitage, Saint-Pétersbourg
+    en: Hermitage, Saint Petersburg
+  note:
+    fr: 'Œuvre tardive : le père pose les mains sur le fils agenouillé, la miséricorde dans une lumière chaude.'
+    en: 'A late work: the father lays his hands on his kneeling son, mercy rendered in warm light.'
+- id: Q13726073
+  title:
+    fr: Le Chardonneret
+    en: The Goldfinch
+  date: '1654'
+  movement: age-or-hollandais
+  place:
+    fr: Mauritshuis, La Haye
+    en: Mauritshuis, The Hague
+  note:
+    fr: Petit trompe-l'œil peint l'année de la mort de Fabritius, tué dans l'explosion de la poudrière de Delft.
+    en: A small trompe-l'œil painted the year Fabritius died, killed in the Delft gunpowder explosion.
+- id: Q167605
+  title:
+    fr: La Laitière
+    en: The Milkmaid
+  date: '1658'
+  circa: true
+  movement: age-or-hollandais
+  place:
+    fr: Rijksmuseum, Amsterdam
+    en: Rijksmuseum, Amsterdam
+  note:
+    fr: 'Un geste simple, la lumière d''une fenêtre et des points lumineux sur le pain : la poésie du quotidien.'
+    en: 'A simple gesture, window light and dots of light on the bread: the poetry of everyday life.'
+- id: Q523974
+  title:
+    fr: Vue de Delft
+    en: View of Delft
+  date: '1660'
+  circa: true
+  movement: age-or-hollandais
+  place:
+    fr: Mauritshuis, La Haye
+    en: Mauritshuis, The Hague
+  note:
+    fr: La ville sous un ciel nuageux ; Proust y fait mourir son écrivain Bergotte devant « le petit pan de mur
+      jaune ».
+    en: The town under a cloudy sky; Proust has his writer Bergotte die before its 'little patch of yellow wall'.
+- id: Q185372
+  title:
+    fr: La Jeune Fille à la perle
+    en: Girl with a Pearl Earring
+  date: '1665'
+  circa: true
+  movement: age-or-hollandais
+  place:
+    fr: Mauritshuis, La Haye
+    en: Mauritshuis, The Hague
+  note:
+    fr: 'Une tronie (tête de fantaisie) et non un portrait : regard par-dessus l''épaule, turban bleu et perle lumineuse.'
+    en: 'A tronie (a character head), not a portrait: a glance over the shoulder, a blue turban and a glowing pearl.'
+- id: Q1140358
+  title:
+    fr: Les Bergers d'Arcadie
+    en: The Arcadian Shepherds (Et in Arcadia ego)
+  date: 1637-1638
+  movement: classicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Des bergers déchiffrent « Et in Arcadia ego » sur un tombeau : même au paradis, la mort est présente.'
+    en: 'Shepherds read ''Et in Arcadia ego'' on a tomb: even in paradise, death is present.'
+- id: Q24939883
+  title:
+    fr: Port de mer au soleil couchant
+    en: Seaport at Sunset
+  date: '1639'
+  movement: classicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Soleil bas face au spectateur et architectures antiques : le paysage idéal du classicisme.'
+    en: 'A low sun facing the viewer and classical buildings: the ideal landscape of Classicism.'
+- id: Q3066077
+  title:
+    fr: Famille de paysans dans un intérieur
+    en: Peasant Family in an Interior
+  date: '1642'
+  circa: true
+  movement: classicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Des paysans graves et dignes, peints sans caricature : un réalisme rare dans la France du XVIIe siècle.'
+    en: 'Grave, dignified peasants painted without caricature: rare realism in 17th-century France.'
+  painter_name:
+    fr: Louis Le Nain
+    en: Louis Le Nain
+- id: Q5419125
+  title:
+    fr: Ex-voto de 1662
+    en: Ex-Voto of 1662
+  date: '1662'
+  movement: classicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Peint pour remercier de la guérison de sa fille, religieuse à Port-Royal : la sobriété janséniste.'
+    en: 'Painted in thanks for the cure of his daughter, a nun at Port-Royal: Jansenist restraint.'
+- id: Q3399440
+  title:
+    fr: Louis XIV en costume de sacre
+    en: Louis XIV in Coronation Robes
+  date: '1701'
+  movement: classicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'L''image officielle de la monarchie absolue : manteau d''hermine, perruque et jambes de danseur.'
+    en: 'The official image of absolute monarchy: ermine mantle, wig and a dancer''s legs.'
+- id: Q531329
+  title:
+    fr: Pèlerinage à l'île de Cythère
+    en: The Embarkation for Cythera
+  date: '1717'
+  movement: rococo
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Son morceau de réception à l''Académie, qui crée un genre nouveau : la fête galante.'
+    en: 'His Academy reception piece, which created a new genre: the fête galante.'
+- id: Q3387944
+  title:
+    fr: Pierrot, dit Gilles
+    en: Pierrot (Gilles)
+  date: '1718'
+  circa: true
+  movement: rococo
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Le comédien seul, debout, bras ballants : une mélancolie mystérieuse au cœur de la fête.'
+    en: 'The actor alone, standing with arms hanging: a mysterious melancholy at the heart of the festivity.'
+- id: Q3212142
+  title:
+    fr: La Raie
+    en: The Ray
+  date: '1728'
+  movement: rococo
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: Nature morte saisissante où la raie éventrée semble sourire ; elle valut à Chardin d'entrer à l'Académie.
+    en: A striking still life in which the gutted ray seems to smile; it earned Chardin his place in the Academy.
+- id: Q3556817
+  title:
+    fr: Diane sortant du bain
+    en: Diana Leaving Her Bath
+  date: '1742'
+  movement: rococo
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Un nu nacré et charmant, plus galant que mythologique : l''art de la cour de Louis XV.'
+    en: 'A pearly, charming nude, more gallant than mythological: the art of Louis XV''s court.'
+- id: Q976734
+  title:
+    fr: Plafond de l'escalier de la Résidence
+    en: Ceiling fresco of the Würzburg Residence staircase
+  date: 1752-1753
+  movement: rococo
+  place:
+    fr: Résidence de Wurtzbourg
+    en: Würzburg Residence
+  note:
+    fr: 'L''une des plus grandes fresques de plafond au monde : les quatre continents rendent hommage au prince-évêque.'
+    en: 'One of the largest ceiling frescoes in the world: the four continents pay homage to the prince-bishop.'
+- id: Q2629559
+  title:
+    fr: Les Hasards heureux de l'escarpolette
+    en: The Swing
+  date: '1767'
+  movement: rococo
+  place:
+    fr: Wallace Collection, Londres
+    en: Wallace Collection, London
+  note:
+    fr: 'La jeune femme lance son soulier tandis que l''amant caché regarde sous sa robe : l''audace légère du rococo.'
+    en: 'The young woman kicks off her shoe while her hidden lover looks up her skirt: Rococo''s playful daring.'
+- id: Q3228069
+  title:
+    fr: Le Verrou
+    en: The Lock
+  date: '1777'
+  circa: true
+  movement: rococo
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Un amant pousse le verrou d''une chambre en désordre : la scène galante bascule dans le drame.'
+    en: 'A lover bolts the door of a disordered room: the gallant scene tips into drama.'
+- id: Q476458
+  title:
+    fr: Le Serment des Horaces
+    en: The Oath of the Horatii
+  date: '1784'
+  movement: neoclassicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Le manifeste du néoclassicisme : lignes nettes, décor antique et sacrifice pour la patrie.'
+    en: 'The manifesto of Neoclassicism: crisp lines, a classical setting and sacrifice for the fatherland.'
+- id: Q1752990
+  title:
+    fr: La Mort de Socrate
+    en: The Death of Socrates
+  date: '1787'
+  movement: neoclassicisme
+  place:
+    fr: Metropolitan Museum, New York
+    en: Metropolitan Museum, New York
+  note:
+    fr: 'Socrate tend la main vers la ciguë tout en continuant d''enseigner : la vertu face à la mort.'
+    en: 'Socrates reaches for the hemlock while still teaching: virtue in the face of death.'
+- id: Q636537
+  title:
+    fr: La Mort de Marat
+    en: The Death of Marat
+  date: '1793'
+  movement: neoclassicisme
+  place:
+    fr: Musées royaux des Beaux-Arts, Bruxelles
+    en: Royal Museums of Fine Arts, Brussels
+  note:
+    fr: Le révolutionnaire assassiné dans sa baignoire, peint comme un martyr chrétien.
+    en: The revolutionary murdered in his bath, painted like a Christian martyr.
+- id: Q1231009
+  title:
+    fr: Le Sacre de Napoléon
+    en: The Coronation of Napoleon
+  date: 1805-1807
+  movement: neoclassicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Immense tableau de cérémonie, près de 10 mètres de large : Napoléon couronne lui-même Joséphine.'
+    en: 'A vast ceremonial canvas nearly 10 metres wide: Napoleon himself crowns Josephine.'
+- id: Q19273424
+  title:
+    fr: Autoportrait avec sa fille Julie
+    en: Self-Portrait with Her Daughter, Julie
+  date: '1789'
+  movement: neoclassicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: La portraitiste de Marie-Antoinette se peint en mère tendre, dans une simplicité à l'antique.
+    en: Marie Antoinette's portraitist paints herself as a tender mother, with classical simplicity.
+- id: Q1978815
+  title:
+    fr: La Grande Odalisque
+    en: Grande Odalisque
+  date: '1814'
+  movement: neoclassicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'On lui reprocha d''avoir trois vertèbres de trop : Ingres sacrifie l''anatomie à la beauté de la ligne.'
+    en: 'Critics said she had extra vertebrae: Ingres sacrifices anatomy to the beauty of line.'
+- id: Q2027662
+  title:
+    fr: Le Bain turc
+    en: The Turkish Bath
+  date: '1862'
+  movement: neoclassicisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Peint à plus de 80 ans dans un format rond : une vision fantasmée du harem.'
+    en: 'Painted when Ingres was over 80, in a round format: a fantasised vision of the harem.'
+- id: Q1091086
+  title:
+    fr: Tres de mayo
+    en: The Third of May 1808
+  date: '1814'
+  movement: romantisme
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: 'L''homme en blanc, bras levés face à un peloton sans visage : la première grande image moderne de la guerre.'
+    en: 'The man in white, arms raised before a faceless firing squad: the first great modern image of war.'
+- id: Q1150997
+  title:
+    fr: Saturne dévorant un de ses fils
+    en: Saturn Devouring His Son
+  date: 1819-1823
+  movement: romantisme
+  place:
+    fr: Prado, Madrid
+    en: Prado, Madrid
+  note:
+    fr: L'une des « peintures noires » que Goya a peintes sur les murs de sa maison, à la fin de sa vie.
+    en: One of the 'Black Paintings' Goya painted on the walls of his house late in life.
+- id: Q311243
+  title:
+    fr: Le Voyageur contemplant une mer de nuages
+    en: Wanderer above the Sea of Fog
+  date: '1818'
+  circa: true
+  movement: romantisme
+  place:
+    fr: Kunsthalle, Hambourg
+    en: Kunsthalle, Hamburg
+  note:
+    fr: 'Un homme de dos face au brouillard : la contemplation du sublime, image même du romantisme allemand.'
+    en: 'A man seen from behind, facing the fog: contemplation of the sublime, the very image of German Romanticism.'
+- id: Q212616
+  title:
+    fr: Le Radeau de la Méduse
+    en: The Raft of the Medusa
+  date: 1818-1819
+  movement: romantisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Un naufrage récent peint à l''échelle d''un tableau d''histoire : un scandale politique au Salon de 1819.'
+    en: 'A recent shipwreck painted on the scale of a history painting: a political scandal at the 1819 Salon.'
+- id: Q2366825
+  title:
+    fr: La Charrette de foin
+    en: The Hay Wain
+  date: '1821'
+  movement: romantisme
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: La campagne anglaise peinte d'après nature ; son succès au Salon de Paris de 1824 a marqué les peintres
+      français.
+    en: The English countryside painted from nature; its success at the 1824 Paris Salon impressed French painters.
+- id: Q1133821
+  title:
+    fr: La Mort de Sardanapale
+    en: Death of Sardanapalus
+  date: '1827'
+  movement: romantisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Le roi assiste impassible au massacre de son harem : couleur, violence et Orient rêvé.'
+    en: 'The king watches impassively as his harem is slaughtered: colour, violence and an imagined Orient.'
+- id: Q29530
+  title:
+    fr: La Liberté guidant le peuple
+    en: Liberty Leading the People
+  date: '1830'
+  movement: romantisme
+  place:
+    fr: Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: La Liberté, drapeau en main, mène le peuple sur les barricades des Trois Glorieuses, en juillet 1830.
+    en: Liberty, flag in hand, leads the people over the barricades of the July Revolution of 1830.
+- id: Q257580
+  title:
+    fr: Le Dernier Voyage du Téméraire
+    en: The Fighting Temeraire
+  date: '1839'
+  movement: romantisme
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Un vieux vaisseau de guerre remorqué par un vapeur au soleil couchant : la fin d''une époque.'
+    en: 'An old warship towed by a steam tug at sunset: the end of an era.'
+- id: Q2339059
+  title:
+    fr: Pluie, vapeur et vitesse
+    en: Rain, Steam and Speed – The Great Western Railway
+  date: '1844'
+  movement: romantisme
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Une locomotive surgit de la brume : Turner peint la vitesse et l''atmosphère plus que les objets.'
+    en: 'A locomotive bursts out of the mist: Turner paints speed and atmosphere rather than objects.'
+- id: Q14127232
+  title:
+    fr: Le Labourage nivernais
+    en: Ploughing in the Nivernais
+  date: '1849'
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: Des bœufs peints avec une précision d'anatomiste par Rosa Bonheur, la peintre animalière la plus célèbre
+      de son temps.
+    en: Oxen painted with an anatomist's precision by Rosa Bonheur, the most famous animal painter of her day.
+- id: Q540488
+  title:
+    fr: Un enterrement à Ornans
+    en: A Burial at Ornans
+  date: 1849-1850
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Un enterrement de village à l''échelle d''un tableau d''histoire : le manifeste du réalisme.'
+    en: 'A village funeral on the scale of a history painting: the manifesto of Realism.'
+- id: Q1167178
+  title:
+    fr: L'Atelier du peintre
+    en: The Painter's Studio
+  date: '1855'
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Une « allégorie réelle » : Courbet au centre, entouré de ses amis et du monde qu''il peint.'
+    en: 'A ''real allegory'': Courbet at the centre, surrounded by his friends and the world he paints.'
+- id: Q1368055
+  title:
+    fr: Les Glaneuses
+    en: The Gleaners
+  date: '1857'
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Trois paysannes ramassent les épis oubliés : la pauvreté rurale montrée avec dignité.'
+    en: 'Three peasant women gather leftover ears of wheat: rural poverty shown with dignity.'
+- id: Q2571560
+  title:
+    fr: L'Angélus
+    en: The Angelus
+  date: 1857-1859
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: Deux paysans s'interrompent pour prier au son de la cloche ; le tableau est devenu une image populaire.
+    en: Two peasants pause to pray at the sound of the bell; the painting became a popular icon.
+- id: Q152509
+  title:
+    fr: Le Déjeuner sur l'herbe
+    en: Luncheon on the Grass
+  date: '1863'
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Une femme nue d''aujourd''hui parmi des hommes habillés : la vedette du Salon des refusés en 1863.'
+    en: 'A contemporary nude woman among clothed men: the star of the 1863 Salon des Refusés.'
+- id: Q737062
+  title:
+    fr: Olympia
+    en: Olympia
+  date: '1863'
+  movement: realisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Une courtisane qui fixe le spectateur, reprise de la Vénus d''Urbin : scandale au Salon de 1865.'
+    en: 'A courtesan staring at the viewer, after Titian''s Venus of Urbino: a scandal at the 1865 Salon.'
+- id: Q175628
+  title:
+    fr: Les Haleurs de la Volga
+    en: Barge Haulers on the Volga
+  date: 1870-1873
+  movement: realisme
+  place:
+    fr: Musée russe, Saint-Pétersbourg
+    en: Russian Museum, Saint Petersburg
+  note:
+    fr: 'Onze hommes épuisés tirent une barge : le réalisme russe montre la condition des travailleurs.'
+    en: 'Eleven exhausted men haul a barge: Russian Realism shows the plight of workers.'
+- id: Q328523
+  title:
+    fr: Impression, soleil levant
+    en: Impression, Sunrise
+  date: '1872'
+  movement: impressionnisme
+  place:
+    fr: Musée Marmottan Monet, Paris
+    en: Musée Marmottan Monet, Paris
+  note:
+    fr: 'Le port du Havre dans la brume : un critique moqueur en tira le nom du mouvement en 1874.'
+    en: 'Le Havre harbour in the mist: a mocking critic took the movement''s name from it in 1874.'
+- id: Q3231771
+  title:
+    fr: Les Coquelicots
+    en: The Poppy Field near Argenteuil
+  date: '1873'
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Des taches rouges posées en touches rapides : Monet peint la sensation plus que le détail.'
+    en: 'Red dabs laid down in quick strokes: Monet paints sensation rather than detail.'
+- id: Q2270028
+  title:
+    fr: La Gare Saint-Lazare
+    en: The Gare Saint-Lazare
+  date: '1877'
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'La vapeur des locomotives sous la verrière : la modernité devient un sujet de peinture.'
+    en: 'Locomotive steam under the glass roof: modernity becomes a subject for painting.'
+- id: Q1189907
+  title:
+    fr: Les Nymphéas
+    en: Water Lilies
+  date: 1914-1926
+  movement: impressionnisme
+  place:
+    fr: Musée de l'Orangerie, Paris
+    en: Musée de l'Orangerie, Paris
+  note:
+    fr: De grandes toiles sans horizon peintes dans le jardin de Giverny, offertes par Monet à l'État après 1918.
+    en: Huge canvases with no horizon painted in his Giverny garden, given by Monet to the French State after 1918.
+- id: Q5966403
+  title:
+    fr: Le Berceau
+    en: The Cradle
+  date: '1872'
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: Première femme du groupe impressionniste, Morisot peint sa sœur veillant sur son bébé.
+    en: The first woman in the Impressionist group, Morisot paints her sister watching over her baby.
+- id: Q3821820
+  title:
+    fr: La Classe de danse
+    en: The Ballet Class
+  date: 1873-1876
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: Degas peint les coulisses de l'Opéra avec des cadrages décentrés, comme saisis sur le vif.
+    en: Degas paints behind the scenes at the Opéra with off-centre framing, as if caught on the spot.
+- id: Q1239950
+  title:
+    fr: L'Absinthe
+    en: L'Absinthe
+  date: 1875-1876
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Deux buveurs silencieux dans un café : la solitude dans la ville moderne.'
+    en: 'Two silent drinkers in a café: loneliness in the modern city.'
+- id: Q1766454
+  title:
+    fr: Les Raboteurs de parquet
+    en: The Floor Scrapers
+  date: '1875'
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Refusé au Salon pour sa « vulgarité » : des ouvriers torse nu, vus en perspective plongeante.'
+    en: 'Rejected by the Salon as ''vulgar'': bare-chested workers seen in steep perspective.'
+- id: Q683274
+  title:
+    fr: Bal du moulin de la Galette
+    en: Bal du moulin de la Galette
+  date: '1876'
+  movement: impressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Un bal du dimanche à Montmartre, avec des taches de soleil filtrées par les arbres : la joie de vivre.'
+    en: 'A Sunday dance in Montmartre, with sunlight dappled through the trees: the joy of living.'
+- id: Q1167907
+  title:
+    fr: Le Déjeuner des canotiers
+    en: Luncheon of the Boating Party
+  date: 1880-1881
+  movement: impressionnisme
+  place:
+    fr: Phillips Collection, Washington
+    en: Phillips Collection, Washington
+  note:
+    fr: Les amis de Renoir sur une terrasse au bord de la Seine ; sa future femme joue avec un petit chien.
+    en: Renoir's friends on a terrace by the Seine; his future wife plays with a little dog.
+- id: Q1245354
+  title:
+    fr: Un bar aux Folies Bergère
+    en: A Bar at the Folies-Bergère
+  date: '1882'
+  movement: impressionnisme
+  place:
+    fr: Courtauld Gallery, Londres
+    en: Courtauld Gallery, London
+  note:
+    fr: 'Le dernier grand tableau de Manet : le reflet dans le miroir ne correspond pas tout à fait à la scène.'
+    en: 'Manet''s last major painting: the reflection in the mirror does not quite match the scene.'
+- id: Q1044742
+  title:
+    fr: Un dimanche après-midi à l'île de la Grande Jatte
+    en: A Sunday Afternoon on the Island of La Grande Jatte
+  date: 1884-1886
+  movement: postimpressionnisme
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: 'Peint par petits points de couleur pure : le pointillisme, ou néo-impressionnisme.'
+    en: 'Painted in small dots of pure colour: Pointillism, or Neo-Impressionism.'
+- id: Q21948567
+  title:
+    fr: Les Tournesols
+    en: Sunflowers
+  date: '1888'
+  movement: postimpressionnisme
+  place:
+    fr: National Gallery, Londres
+    en: National Gallery, London
+  note:
+    fr: 'Série peinte à Arles pour décorer la chambre de Gauguin : jaunes éclatants et peinture épaisse.'
+    en: 'A series painted in Arles to decorate Gauguin''s room: vivid yellows and thick paint.'
+- id: Q18713070
+  title:
+    fr: La Chambre à Arles
+    en: Bedroom in Arles
+  date: '1888'
+  movement: postimpressionnisme
+  place:
+    fr: Musée Van Gogh, Amsterdam
+    en: Van Gogh Museum, Amsterdam
+  note:
+    fr: 'Sa chambre de la Maison jaune en couleurs franches : Van Gogh voulait y exprimer le repos.'
+    en: 'His bedroom in the Yellow House in bold colours: Van Gogh meant it to express rest.'
+- id: Q1025704
+  title:
+    fr: Terrasse du café le soir
+    en: Café Terrace at Night
+  date: '1888'
+  movement: postimpressionnisme
+  place:
+    fr: Musée Kröller-Müller, Otterlo
+    en: Kröller-Müller Museum, Otterlo
+  note:
+    fr: Le premier tableau de Van Gogh avec un ciel étoilé, peint de nuit sur place à Arles.
+    en: Van Gogh's first painting with a starry sky, painted on the spot at night in Arles.
+- id: Q45585
+  title:
+    fr: La Nuit étoilée
+    en: The Starry Night
+  date: '1889'
+  movement: postimpressionnisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: Un ciel tourbillonnant peint depuis l'asile de Saint-Rémy-de-Provence, un an avant sa mort.
+    en: A swirling sky painted from the asylum at Saint-Rémy-de-Provence, a year before his death.
+- id: Q1764395
+  title:
+    fr: La Vision après le sermon
+    en: Vision After the Sermon
+  date: '1888'
+  movement: postimpressionnisme
+  place:
+    fr: National Galleries of Scotland, Édimbourg
+    en: National Galleries of Scotland, Edinburgh
+  note:
+    fr: 'Des Bretonnes voient la lutte de Jacob avec l''ange sur un fond rouge pur : le synthétisme.'
+    en: 'Breton women see Jacob wrestling the angel on a pure red ground: Synthetism.'
+- id: Q890678
+  title:
+    fr: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?
+    en: Where Do We Come From? What Are We? Where Are We Going?
+  date: 1897-1898
+  movement: postimpressionnisme
+  place:
+    fr: Museum of Fine Arts, Boston
+    en: Museum of Fine Arts, Boston
+  note:
+    fr: Le testament pictural de Gauguin à Tahiti, à lire de droite à gauche, de la naissance à la mort.
+    en: Gauguin's painted testament in Tahiti, read from right to left, from birth to death.
+- id: Q6903108
+  title:
+    fr: La Montagne Sainte-Victoire au grand pin
+    en: Mont Sainte-Victoire with Large Pine
+  date: '1887'
+  circa: true
+  movement: postimpressionnisme
+  place:
+    fr: Courtauld Gallery, Londres
+    en: Courtauld Gallery, London
+  note:
+    fr: 'Une montagne peinte plus de 80 fois : Cézanne construit le paysage par plans de couleur.'
+    en: 'A mountain painted more than 80 times: Cézanne builds the landscape in planes of colour.'
+- id: Q1165042
+  title:
+    fr: Les Joueurs de cartes
+    en: The Card Players
+  date: 1890-1895
+  movement: postimpressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Une série de cinq versions : des paysans immobiles, solides comme une architecture.'
+    en: 'A series of five versions: motionless peasants, solid as architecture.'
+- id: Q2270938
+  title:
+    fr: Les Grandes Baigneuses
+    en: The Large Bathers
+  date: 1898-1905
+  movement: postimpressionnisme
+  place:
+    fr: Philadelphia Museum of Art
+    en: Philadelphia Museum of Art
+  note:
+    fr: 'Des nus géométrisés dans un paysage en forme d''arche : l''œuvre qui a inspiré Picasso et Matisse.'
+    en: 'Geometric nudes in an arching landscape: the work that inspired Picasso and Matisse.'
+- id: Q3607521
+  title:
+    fr: Au Moulin Rouge
+    en: At the Moulin Rouge
+  date: 1892-1895
+  movement: postimpressionnisme
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: La nuit à Montmartre, un visage verdi par l'éclairage au gaz ; Lautrec se glisse lui-même au fond.
+    en: Montmartre nightlife, a face turned green by gaslight; Lautrec slips himself into the background.
+- id: Q1065493
+  title:
+    fr: Ophélie
+    en: Ophelia
+  date: 1851-1852
+  movement: symbolisme
+  place:
+    fr: Tate Britain, Londres
+    en: Tate Britain, London
+  note:
+    fr: 'Ophélie se noie au milieu d''une nature peinte fleur par fleur : un chef-d''œuvre préraphaélite.'
+    en: 'Ophelia drowns amid nature painted flower by flower: a Pre-Raphaelite masterpiece.'
+- id: Q18009717
+  title:
+    fr: L'Île des morts
+    en: Isle of the Dead
+  date: '1880'
+  movement: symbolisme
+  place:
+    fr: Kunstmuseum, Bâle
+    en: Kunstmuseum, Basel
+  note:
+    fr: Une barque mène un cercueil vers une île de cyprès ; Böcklin en a peint cinq versions.
+    en: A boat carries a coffin to an island of cypresses; Böcklin painted five versions.
+- id: Q3236211
+  title:
+    fr: Les Yeux clos
+    en: Closed Eyes
+  date: '1890'
+  movement: symbolisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Un visage aux paupières baissées qui émerge de l''eau : le rêve intérieur cher aux symbolistes.'
+    en: 'A face with lowered eyelids rising from the water: the inner dream dear to the Symbolists.'
+- id: Q471379
+  title:
+    fr: Le Cri
+    en: The Scream
+  date: '1893'
+  movement: symbolisme
+  place:
+    fr: Galerie nationale, Oslo
+    en: National Gallery, Oslo
+  note:
+    fr: 'Un personnage hurle sous un ciel rouge sang : l''angoisse moderne. Il en existe plusieurs versions.'
+    en: 'A figure screams under a blood-red sky: modern anxiety. Several versions exist.'
+- id: Q354396
+  title:
+    fr: Portrait d'Adele Bloch-Bauer I
+    en: Portrait of Adele Bloch-Bauer I
+  date: '1907'
+  movement: symbolisme
+  place:
+    fr: Neue Galerie, New York
+    en: Neue Galerie, New York
+  note:
+    fr: Feuille d'or et motifs ornementaux ; spolié par les nazis, il a été restitué à la famille en 2006.
+    en: Gold leaf and ornamental patterns; looted by the Nazis, it was returned to the family in 2006.
+- id: Q698487
+  title:
+    fr: Le Baiser
+    en: The Kiss
+  date: 1907-1908
+  movement: symbolisme
+  place:
+    fr: Belvédère, Vienne
+    en: Belvedere, Vienna
+  note:
+    fr: 'Un couple enlacé fondu dans l''or : le sommet de la « période dorée » de Klimt et de la Sécession viennoise.'
+    en: 'An embracing couple dissolved in gold: the peak of Klimt''s ''golden period'' and the Vienna Secession.'
+- id: Q1437492
+  title:
+    fr: Femme au chapeau
+    en: Woman with a Hat
+  date: '1905'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: SFMOMA, San Francisco
+    en: SFMOMA, San Francisco
+  note:
+    fr: 'Visage vert et chapeau multicolore : le scandale du Salon d''automne de 1905, d''où naît le fauvisme.'
+    en: 'A green face and a multicoloured hat: the scandal of the 1905 Salon d''Automne, where Fauvism was born.'
+- id: Q17495048
+  title:
+    fr: Le Pont de Charing Cross
+    en: Charing Cross Bridge
+  date: '1906'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Londres en couleurs arbitraires, ciel jaune et eau verte : la réponse de Derain aux vues de Monet.'
+    en: 'London in arbitrary colours, yellow sky and green water: Derain''s answer to Monet''s views.'
+- id: Q921429
+  title:
+    fr: La Desserte rouge
+    en: 'The Dessert: Harmony in Red (The Red Room)'
+  date: '1908'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: Ermitage, Saint-Pétersbourg
+    en: Hermitage, Saint Petersburg
+  note:
+    fr: 'Le rouge envahit tout, la nappe et le mur se confondent : la couleur seule organise l''espace.'
+    en: 'Red takes over everything, tablecloth and wall merge: colour alone organises the space.'
+- id: Q164517
+  title:
+    fr: La Danse
+    en: Dance
+  date: 1909-1910
+  movement: fauvisme-expressionnisme
+  place:
+    fr: Ermitage, Saint-Pétersbourg
+    en: Hermitage, Saint Petersburg
+  note:
+    fr: Cinq danseurs rouges sur fond bleu et vert, commandés par le collectionneur russe Chtchoukine.
+    en: Five red dancers on a blue and green ground, commissioned by the Russian collector Shchukin.
+- id: Q15461864
+  title:
+    fr: Les Grands Chevaux bleus
+    en: The Large Blue Horses
+  date: '1911'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: Walker Art Center, Minneapolis
+    en: Walker Art Center, Minneapolis
+  note:
+    fr: Le bleu, couleur spirituelle pour Franz Marc, cofondateur du Cavalier bleu à Munich.
+    en: Blue, a spiritual colour for Franz Marc, co-founder of the Blue Rider in Munich.
+- id: Q28797693
+  title:
+    fr: Autoportrait au coqueret
+    en: Self-Portrait with Physalis
+  date: '1912'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: Leopold Museum, Vienne
+    en: Leopold Museum, Vienna
+  note:
+    fr: 'Regard en biais et corps anguleux : l''expressionnisme viennois, intense et dérangeant.'
+    en: 'A sidelong gaze and an angular body: Viennese Expressionism, intense and unsettling.'
+- id: Q19883652
+  title:
+    fr: Rue, Berlin
+    en: Street, Berlin
+  date: '1913'
+  movement: fauvisme-expressionnisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Des passantes aux visages de masques dans une rue berlinoise : l''aliénation de la grande ville, par un
+      peintre de Die Brücke.'
+    en: 'Mask-faced women in a Berlin street: big-city alienation, by a painter of Die Brücke.'
+- id: Q910199
+  title:
+    fr: Les Demoiselles d'Avignon
+    en: Les Demoiselles d'Avignon
+  date: '1907'
+  movement: cubisme-futurisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Corps anguleux et visages-masques : la rupture qui ouvre la voie au cubisme.'
+    en: 'Angular bodies and mask-like faces: the break that opened the way to Cubism.'
+- id: Q1162671
+  title:
+    fr: Maisons à l'Estaque
+    en: Houses at l'Estaque
+  date: '1908'
+  movement: cubisme-futurisme
+  place:
+    fr: Kunstmuseum, Berne
+    en: Kunstmuseum, Bern
+  note:
+    fr: 'Des maisons réduites à des volumes simples : un critique y vit des « petits cubes », d''où le nom du mouvement.'
+    en: 'Houses reduced to simple volumes: a critic saw ''little cubes'', which gave the movement its name.'
+  image: en.wikipedia.org/Georges Braque, 1908, Maisons à l'Estaque (Houses at L'Estaque), oil on canvas, 73 x 59.5
+    cm, Kunst Museum Bern.jpg
+- id: Q41702235
+  title:
+    fr: Broc et violon
+    en: Pitcher and Violin
+  date: 1909-1910
+  movement: cubisme-futurisme
+  place:
+    fr: Kunstmuseum, Bâle
+    en: Kunstmuseum, Basel
+  note:
+    fr: 'Cubisme analytique : objets éclatés en facettes, palette de bruns et de gris, et un clou en trompe-l''œil.'
+    en: 'Analytic Cubism: objects broken into facets, a palette of browns and greys, and a trompe-l''œil nail.'
+- id: Q3937459
+  title:
+    fr: Portrait d'Ambroise Vollard
+    en: Portrait of Ambroise Vollard
+  date: '1910'
+  movement: cubisme-futurisme
+  place:
+    fr: Musée Pouchkine, Moscou
+    en: Pushkin Museum, Moscow
+  note:
+    fr: 'Le marchand d''art reste reconnaissable malgré les facettes : un sommet du cubisme analytique.'
+    en: 'The art dealer is still recognisable despite the facets: a peak of Analytic Cubism.'
+- id: Q587514
+  title:
+    fr: La ville qui monte
+    en: The City Rises
+  date: '1910'
+  movement: cubisme-futurisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Chevaux et ouvriers en plein effort : le futurisme italien célèbre la vitesse et la ville moderne.'
+    en: 'Horses and workers straining: Italian Futurism celebrates speed and the modern city.'
+- id: Q19018655
+  title:
+    fr: Champ de Mars, la tour rouge
+    en: 'Champ de Mars: The Red Tower'
+  date: 1911-1923
+  movement: cubisme-futurisme
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: 'La tour Eiffel disloquée en couleurs vives : l''orphisme, un cubisme de la couleur et du mouvement.'
+    en: 'The Eiffel Tower shattered in bright colours: Orphism, a Cubism of colour and movement.'
+- id: Q3399451
+  title:
+    fr: Portrait de Picasso
+    en: Portrait of Pablo Picasso
+  date: '1912'
+  movement: cubisme-futurisme
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: 'L''hommage de Juan Gris à son aîné, en facettes nettes et colorées : vers le cubisme synthétique.'
+    en: 'Juan Gris''s tribute to his elder, in crisp coloured facets: towards Synthetic Cubism.'
+- id: Q421716
+  title:
+    fr: Nu descendant un escalier n° 2
+    en: Nude Descending a Staircase, No. 2
+  date: '1912'
+  movement: cubisme-futurisme
+  place:
+    fr: Philadelphia Museum of Art
+    en: Philadelphia Museum of Art
+  note:
+    fr: Une figure décomposée en mouvements successifs ; jugée trop futuriste par les cubistes, elle fit sensation
+      à New York en 1913.
+    en: A figure broken into successive movements; too Futurist for the Cubists, it caused a sensation in New York
+      in 1913.
+- id: Q175036
+  title:
+    fr: Guernica
+    en: Guernica
+  date: '1937'
+  movement: cubisme-futurisme
+  place:
+    fr: Musée Reina Sofía, Madrid
+    en: Reina Sofía Museum, Madrid
+  note:
+    fr: 'Peint après le bombardement de la ville basque en 1937 : un cri contre la guerre, en noir, blanc et gris.'
+    en: 'Painted after the bombing of the Basque town in 1937: a cry against war, in black, white and grey.'
+  image: en.wikipedia.org/PicassoGuernica.jpg
+- id: Q1154410
+  title:
+    fr: Chant d'amour
+    en: The Song of Love
+  date: '1914'
+  movement: surrealisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Une tête de statue antique et un gant de caoutchouc : la peinture métaphysique, qui fascina les surréalistes.'
+    en: 'A classical statue head and a rubber glove: Metaphysical painting, which fascinated the Surrealists.'
+- id: Q782079
+  title:
+    fr: Le Carnaval d'Arlequin
+    en: The Harlequin's Carnival
+  date: 1924-1925
+  movement: surrealisme
+  place:
+    fr: Buffalo AKG Art Museum
+    en: Buffalo AKG Art Museum
+  note:
+    fr: Un monde joyeux de créatures biomorphiques, peint, selon Miró, sous l'effet de la faim.
+    en: A joyful world of biomorphic creatures, painted, Miró said, under the effect of hunger.
+- id: Q3230453
+  title:
+    fr: Les Amants
+    en: The Lovers
+  date: '1928'
+  movement: surrealisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Deux amants s''embrassent, la tête enveloppée d''un drap : l''amour impossible à voir.'
+    en: 'Two lovers kiss with their heads wrapped in cloth: love that cannot be seen.'
+- id: Q1061035
+  title:
+    fr: La Trahison des images
+    en: The Treachery of Images
+  date: '1929'
+  movement: surrealisme
+  place:
+    fr: LACMA, Los Angeles
+    en: LACMA, Los Angeles
+  note:
+    fr: '« Ceci n''est pas une pipe » : l''image d''un objet n''est pas l''objet lui-même.'
+    en: '''This is not a pipe'': the image of an object is not the object itself.'
+- id: Q25729
+  title:
+    fr: La Persistance de la mémoire
+    en: The Persistence of Memory
+  date: '1931'
+  movement: surrealisme
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Des montres molles dans un paysage de Catalogne : le temps qui fond, avec la précision d''un rêve.'
+    en: 'Soft watches in a Catalan landscape: melting time, with dreamlike precision.'
+- id: Q3232010
+  title:
+    fr: Les Deux Frida
+    en: The Two Fridas
+  date: '1939'
+  movement: surrealisme
+  place:
+    fr: Museo de Arte Moderno, Mexico
+    en: Museo de Arte Moderno, Mexico City
+  note:
+    fr: Deux Frida reliées par une artère, peintes pendant son divorce d'avec Diego Rivera.
+    en: Two Fridas joined by an artery, painted during her divorce from Diego Rivera.
+- id: Q1052784
+  title:
+    fr: L'Éléphant Célèbes
+    en: The Elephant Celebes
+  date: '1921'
+  movement: surrealisme
+  place:
+    fr: Tate Modern, Londres
+    en: Tate Modern, London
+  note:
+    fr: 'Une chaudière-éléphant et une femme sans tête : le premier grand tableau de Max Ernst, entre dada et surréalisme.'
+    en: 'A boiler-elephant and a headless woman: Max Ernst''s first major painting, between Dada and Surrealism.'
+- id: Q1151384
+  title:
+    fr: Le Fils de l'homme
+    en: The Son of Man
+  date: '1964'
+  movement: surrealisme
+  place:
+    fr: Collection privée
+    en: Private collection
+  note:
+    fr: 'Une pomme verte cache le visage : Magritte joue avec ce que le visible dissimule.'
+    en: 'A green apple hides the face: Magritte plays with what the visible conceals.'
+- id: Q2990634
+  title:
+    fr: Composition VII
+    en: Composition VII
+  date: '1913'
+  movement: abstraction
+  place:
+    fr: Galerie Tretiakov, Moscou
+    en: Tretyakov Gallery, Moscow
+  note:
+    fr: 'Le sommet de l''abstraction lyrique de Kandinsky : la peinture comme une symphonie de couleurs.'
+    en: 'The peak of Kandinsky''s lyrical abstraction: painting as a symphony of colour.'
+- id: Q1170315
+  title:
+    fr: Carré noir sur fond blanc
+    en: Black Square
+  date: '1915'
+  movement: abstraction
+  place:
+    fr: Galerie Tretiakov, Moscou
+    en: Tretyakov Gallery, Moscow
+  note:
+    fr: 'Exposé en 1915 dans le coin réservé aux icônes : le degré zéro de la peinture, ou suprématisme.'
+    en: 'Hung in 1915 in the corner reserved for icons: painting''s zero point, or Suprematism.'
+- id: Q18710661
+  title:
+    fr: Composition avec grand plan rouge, jaune, noir, gris et bleu
+    en: Composition with Large Red Plane, Yellow, Black, Grey and Blue
+  date: '1921'
+  movement: abstraction
+  place:
+    fr: Kunstmuseum, La Haye
+    en: Kunstmuseum, The Hague
+  note:
+    fr: 'Lignes noires et aplats de couleurs primaires : le néoplasticisme cherche une harmonie universelle.'
+    en: 'Black lines and flat primary colours: Neoplasticism seeks universal harmony.'
+- id: Q18705525
+  title:
+    fr: Jaune-rouge-bleu
+    en: Yellow-Red-Blue
+  date: '1925'
+  movement: abstraction
+  place:
+    fr: Centre Pompidou, Paris
+    en: Centre Pompidou, Paris
+  note:
+    fr: 'Peint au Bauhaus : formes géométriques à gauche, lignes libres à droite, un dialogue de couleurs.'
+    en: 'Painted at the Bauhaus: geometric shapes on the left, free lines on the right, a dialogue of colours.'
+- id: Q2915406
+  title:
+    fr: Broadway Boogie-Woogie
+    en: Broadway Boogie Woogie
+  date: 1942-1943
+  movement: abstraction
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Dernière œuvre achevée de Mondrian, à New York : les rues et le jazz en petits carrés colorés.'
+    en: 'Mondrian''s last finished work, in New York: the streets and jazz in small coloured squares.'
+- id: Q2873092
+  title:
+    fr: Autumn Rhythm (Number 30)
+    en: Autumn Rhythm (Number 30)
+  date: '1950'
+  movement: abstraction
+  place:
+    fr: Metropolitan Museum, New York
+    en: Metropolitan Museum, New York
+  note:
+    fr: 'Peint au sol en faisant couler la peinture (dripping) : l''action painting de Pollock.'
+    en: 'Painted on the floor by pouring and dripping paint: Pollock''s action painting.'
+- id: Q3569753
+  title:
+    fr: Woman I
+    en: Woman I
+  date: 1950-1952
+  movement: abstraction
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Une figure féminine brossée avec violence : de Kooning ramène la figure dans l''expressionnisme abstrait.'
+    en: 'A violently brushed female figure: de Kooning brings the figure back into Abstract Expressionism.'
+- id: Q4922407
+  title:
+    fr: Noir sur marron
+    en: Black on Maroon
+  date: '1958'
+  movement: abstraction
+  place:
+    fr: Tate Modern, Londres
+    en: Tate Modern, London
+  note:
+    fr: L'une des toiles peintes pour le restaurant Four Seasons, que Rothko refusa de livrer et donna à la Tate.
+    en: One of the canvases painted for the Four Seasons restaurant, which Rothko withheld and gave to the Tate.
+- id: Q3190307
+  title:
+    fr: Just what is it that makes today's homes so different, so appealing?
+    en: Just what is it that makes today's homes so different, so appealing?
+  date: '1956'
+  movement: pop-art
+  place:
+    fr: Kunsthalle, Tübingen
+    en: Kunsthalle, Tübingen
+  note:
+    fr: 'Un petit collage de 1956, souvent vu comme la première œuvre pop : on y lit le mot « POP ».'
+    en: 'A small 1956 collage often seen as the first Pop work: the word ''POP'' appears in it.'
+- id: Q2697937
+  title:
+    fr: Campbell's Soup Cans
+    en: Campbell's Soup Cans
+  date: '1962'
+  movement: pop-art
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: '32 toiles, une par parfum de soupe : un produit de consommation devient œuvre d''art.'
+    en: '32 canvases, one for each soup flavour: a consumer product becomes art.'
+- id: Q573949
+  title:
+    fr: Marilyn Diptych
+    en: Marilyn Diptych
+  date: '1962'
+  movement: pop-art
+  place:
+    fr: Tate Modern, Londres
+    en: Tate Modern, London
+  note:
+    fr: Cinquante Marilyn sérigraphiées peu après sa mort, en couleur, puis en noir et blanc qui s'efface.
+    en: Fifty silkscreened Marilyns made soon after her death, in colour, then in fading black and white.
+- id: Q3567592
+  title:
+    fr: Whaam!
+    en: Whaam!
+  date: '1963'
+  movement: pop-art
+  place:
+    fr: Tate Modern, Londres
+    en: Tate Modern, London
+  note:
+    fr: Une case de bande dessinée agrandie à l'échelle d'un tableau d'histoire, trame de points comprise.
+    en: A comic-book panel blown up to the scale of a history painting, Ben-Day dots included.
+  image: en.wikipedia.org/Roy Lichtenstein Whaam.jpg
+- id: Q5308687
+  title:
+    fr: Drowning Girl
+    en: Drowning Girl
+  date: '1963'
+  movement: pop-art
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: Le mélodrame des comics, avec sa bulle et ses vagues stylisées, repris avec ironie.
+    en: Comic-book melodrama, with its speech bubble and stylised waves, taken up with irony.
+  image: en.wikipedia.org/Roy Lichtenstein Drowning Girl.jpg
+- id: Q673984
+  title:
+    fr: A Bigger Splash
+    en: A Bigger Splash
+  date: '1967'
+  movement: pop-art
+  place:
+    fr: Tate Britain, Londres
+    en: Tate Britain, London
+  note:
+    fr: 'Une piscine californienne où seule la gerbe d''eau trahit le plongeon : Hockney à Los Angeles.'
+    en: 'A Californian pool where only the splash reveals the dive: Hockney in Los Angeles.'
+- id: Q2272215
+  title:
+    fr: Moi et le village
+    en: I and the Village
+  date: '1911'
+  movement: independants
+  place:
+    fr: MoMA, New York
+    en: MoMA, New York
+  note:
+    fr: 'Souvenirs du village natal en Biélorussie, avec des couleurs et des échelles libres : la poésie de Chagall.'
+    en: 'Memories of his native Belarusian village, with free colours and scales: Chagall''s poetry.'
+- id: Q3877556
+  title:
+    fr: Nu couché
+    en: Reclining Nude
+  date: 1917-1918
+  movement: independants
+  place:
+    fr: Collection privée
+    en: Private collection
+  note:
+    fr: Un nu aux formes allongées, vendu 170 millions de dollars en 2015 ; la police fit fermer l'exposition de
+      ses nus en 1917.
+    en: An elongated nude sold for $170 million in 2015; police closed the 1917 exhibition of his nudes.
+- id: Q464782
+  title:
+    fr: American Gothic
+    en: American Gothic
+  date: '1930'
+  movement: independants
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: 'Un fermier et sa fille devant une maison de style gothique : l''image la plus parodiée de l''art américain.'
+    en: 'A farmer and his daughter in front of a Gothic-style house: the most parodied image in American art.'
+- id: Q83872
+  title:
+    fr: Nighthawks
+    en: Nighthawks
+  date: '1942'
+  movement: independants
+  place:
+    fr: Art Institute, Chicago
+    en: Art Institute of Chicago
+  note:
+    fr: 'Un diner éclairé dans la nuit et des clients silencieux : la solitude urbaine selon Hopper.'
+    en: 'A lit diner at night with silent customers: urban loneliness according to Hopper.'
