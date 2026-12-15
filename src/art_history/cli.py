@@ -13,14 +13,14 @@ CATALOG = Path("data/catalog.yml")
 
 def main():
     parser = argparse.ArgumentParser(description="Histoire de l'art — decks Anki et Engrami")
-    parser.add_argument("command", choices=["fetch", "validate", "build", "check"])
+    parser.add_argument("command", choices=["fetch", "validate", "build", "check", "verify-media"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
     args = parser.parse_args()
     root = args.root.resolve()
     try:
         levels = load_levels(root)
         if args.command == "fetch":
-            base = catalog.fetch(levels, root / "build/cache")
+            base = catalog.fetch(levels, root / "build/cache", media.media_dir(root))
             catalog.save(base, root / CATALOG)
             print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return
@@ -37,13 +37,19 @@ def main():
         if args.command == "validate":
             print(f"Cartes valides : {summary}.")
         elif args.command == "build":
-            images = {c.image for cards in editions.values() for c in cards if c.image}
-            files = media.bundle(images, root)
             for lang, cards in editions.items():
                 edition = EDITIONS[lang]
-                print(deck.build_apkg(cards, files, root, root / "dist", edition))
-                print(deck.build_engrami(cards, files, root, root / "dist/engrami", edition))
-                print(deck.build_preview(cards, files, root, root / "build/preview", edition))
+                print(deck.build_apkg(cards, root, root / "dist", edition))
+                print(deck.build_engrami(cards, root, root / "dist/engrami", edition))
+                print(deck.build_preview(cards, root, root / "build/preview", edition))
+        elif args.command == "verify-media":
+            files = sorted({w.file for w in base.works.values() if w.file})
+            missing = media.missing_online(files)
+            if missing:
+                raise ValueError(
+                    f"{len(missing)} images not served yet, run make publish-media: {missing[:5]}"
+                )
+            print(f"{len(files)} images servies par {media.HOST_URL}")
         else:
             for command in [["ruff", "check", "."], ["ruff", "format", "--check", "."], ["pytest"]]:
                 subprocess.run([sys.executable, "-m", *command], cwd=root, check=True)

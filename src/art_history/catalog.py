@@ -1,7 +1,8 @@
 """Facts from Wikidata about the works the selection lists, frozen in `data/catalog.yml`.
 
 `make fetch` rewrites this file; builds only read it. For each work: its English and French
-title, its painter(s) and an image; for each painter: name and dates.
+title, its painter(s), the source of its image and the name of the reduced copy hosted on our
+GitHub Pages site (see media.py); for each painter: name and dates.
 """
 
 from __future__ import annotations
@@ -24,7 +25,8 @@ WIKIPEDIAS = ("en.wikipedia.org", "fr.wikipedia.org")  # English first: it keeps
 class WorkFacts(Strict):
     title: Label
     painters: list[QID] = []
-    image: str | None = None  # "<wiki host>/<file name>", see media.py.
+    source: str | None = None  # Where the image comes from: "<wiki host>/<file name>".
+    file: str | None = None  # The reduced copy on our image site: "art-<sha256>.jpg".
 
 
 class Painter(Strict):
@@ -85,7 +87,8 @@ SELECT ?item ?site ?title WHERE {{
     }
 
 
-def fetch(levels: list[Level], cache: Path, report=print) -> Catalog:
+def fetch(levels: list[Level], cache: Path, target: Path, report=print) -> Catalog:
+    """Facts for every work of the levels; new reduced images are written into `target`."""
     works = [w for level in levels for w in level.works]
     ids = [w.id for w in works]
     claims: dict[str, dict[str, list[str]]] = {}
@@ -121,7 +124,8 @@ def fetch(levels: list[Level], cache: Path, report=print) -> Catalog:
         facts[work.id] = WorkFacts(
             title=names[work.id],
             painters=[c for c in props.get("creator", []) if re.fullmatch(r"Q\d+", c)],
-            image=image,
+            source=image,
+            file=media.host_file(image, cache, target) if image else None,
         )
     return Catalog(
         works=facts,

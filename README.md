@@ -20,6 +20,10 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 
 Chaque carte porte les tags `level::1`, `kind::…` et `movement::…`.
 
+**Les images ne sont pas dans le deck** : les cartes contiennent des liens vers
+[notre site d'images](https://github.com/NayanChauveau/anki-deck-art-history-media), servi par
+GitHub Pages. Le deck reste léger (environ 300 Ko), mais il faut Internet pour voir les images.
+
 ## Fonctionnement
 
 ```text
@@ -34,15 +38,18 @@ data/level-1.yml ─────────────────────
   peintres et leur mouvement principal, et pour chaque œuvre son identifiant Wikidata, son
   titre français, sa date, son mouvement, son lieu de conservation et son « à retenir », en
   français et en anglais. C'est là qu'on corrige ou qu'on ajoute.
-- **`make fetch`** complète ces œuvres depuis Wikidata, via [QLever](https://qlever.dev) : titre
-  anglais, peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de
-  Wikimedia Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir,
-  c'est l'image de l'article Wikipédia anglais, puis français.
-- **`make build`** ne lit que ces deux fichiers. Les images sont téléchargées dans
-  `build/cache/` (jamais versionnées), puis intégrées aux paquets sous un nom dérivé de leur
-  contenu.
-- **`make check`** lance ruff et pytest. La CI construit le deck, le valide avec
-  `engrami check` et le publie sur engrami.app à chaque push sur `main`.
+- **`make fetch`** complète ces œuvres depuis Wikidata, via [QLever](https://qlever.dev) :
+  peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de Wikimedia
+  Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir, c'est
+  l'image de l'article Wikipédia anglais, puis français (`image:` dans la sélection pour en
+  imposer une). Chaque image est réduite (1 000 px au plus, JPEG) et écrite dans le dépôt
+  d'images voisin, `../anki-deck-art-history-media`, sous un nom tiré de son contenu : un
+  fichier publié ne change jamais.
+- **`make publish-media`** pousse ce dépôt ; GitHub Pages sert les nouvelles images en une
+  minute environ. `make verify-media` vérifie qu'elles sont toutes en ligne.
+- **`make build`** ne lit que `data/` et n'utilise pas le réseau.
+- **`make check`** lance ruff et pytest. La CI vérifie aussi les images en ligne, construit le
+  deck, le valide avec `engrami check` et le publie sur engrami.app à chaque push sur `main`.
 
 Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
 (requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
@@ -52,7 +59,8 @@ Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale)
 
 ```sh
 uv sync --frozen --extra dev
-make fetch    # après avoir modifié data/level-*.yml
+make fetch           # après avoir modifié data/level-*.yml
+make publish-media   # avant de pousser le deck : la CI refuse les images absentes
 make build
 make check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory build   # puis /preview/fr/ ou /preview/en/

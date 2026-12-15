@@ -17,13 +17,9 @@ jobs:
           version: '0.9.4'
           enable-cache: true
       - run: uv sync --frozen --extra dev --python 3.13
-      - uses: actions/cache@v4
-        with:
-          path: build/cache
-          key: images-${{ hashFiles('data/catalog.yml') }}
-          restore-keys: |
-            images-
       - run: make check
+      # Cards link to images on our GitHub Pages site: never publish a deck whose images are not online.
+      - run: make verify-media
       - name: Set the Engrami deck version
         run: |
           committed="$(TZ=UTC git show -s --format=%cd --date=format-local:%Y-%m-%dT%H:%M:%SZ HEAD)"
@@ -49,4 +45,3 @@ jobs:
           path: |
             dist/*.apkg
             build/preview/
-            build/media/

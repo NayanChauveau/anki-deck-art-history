@@ -7,5 +7,7 @@ add a card kind in `src/art_history/cards.py` instead.
 Every editorial text exists in French and English.
 Never rename or reuse a released card id (`<kind>::<id>`), a movement id, the namespaces, the
 model ids or the deck ids.
-Builds read only `data/`; images are downloaded at build time and never versioned.
+Builds read only `data/`. Cards link to images hosted on the GitHub Pages site of
+anki-deck-art-history-media (written by `make fetch`, pushed by `make publish-media`); decks
+carry no image file. Never rename or delete a published image file.
 Do not copy content or identifiers from the other deck repositories.
