@@ -411,3 +411,74 @@ def test_self_portraits_are_of_key_painters():
 def test_every_key_painter_of_level_1_is_complete():
     level = load_levels(ROOT)[0]
     assert all(p.country and p.anecdote for p in level.key_painters.values())
+
+
+READING_LEVEL = {
+    **STYLE_LEVEL,
+    "scenes": [
+        {
+            "id": "annonciation",
+            "kind": "bible",
+            "name": {"fr": "L'Annonciation", "en": "The Annunciation"},
+            "work": "Q1",
+            "clues": {"fr": "Un ange et Marie.", "en": "An angel and Mary."},
+        }
+    ],
+    "saints": [
+        {
+            "id": "pierre",
+            "name": {"fr": "Saint Pierre", "en": "Saint Peter"},
+            "attribute": {"fr": "Les clés", "en": "The keys"},
+        }
+    ],
+    "genres": [
+        {
+            "id": "portrait",
+            "name": {"fr": "Portrait", "en": "Portrait"},
+            "definition": {"fr": "Une personne.", "en": "A person."},
+            "example": "Q11",
+        },
+        {
+            "id": "paysage",
+            "name": {"fr": "Paysage", "en": "Landscape"},
+            "definition": {"fr": "La nature.", "en": "Nature."},
+            "example": "Q1",
+        },
+    ],
+    "genre_hierarchy": {"fr": "Pourquoi.", "en": "Why."},
+    "symbols": [
+        {
+            "id": "crane",
+            "symbol": {"fr": "Un crâne", "en": "A skull"},
+            "meaning": {"fr": "La mort", "en": "Death"},
+        }
+    ],
+}
+
+
+def test_reading_cards():
+    built = cards(level=READING_LEVEL, catalog=STYLE_CATALOG)
+    scene = built["scene-image::annonciation"]
+    assert scene.module == "reading" and scene.image
+    assert scene.answer == "L'Annonciation"
+    assert scene.details == ["Un ange et Marie.", "« Tableau » — Peintre"]
+    assert built["scene-clues::annonciation"].answer == "Un ange et Marie."
+    assert built["saint-attribute::pierre"].answer == "Les clés"
+    assert built["attribute-saint::pierre"].question == "Quel saint ? Les clés"
+    assert built["genre-image::portrait"].details[1] == "« T11 » — Peintre"
+    assert built["genre-hierarchy::academie"].answer == "Portrait › Paysage"
+    assert built["symbol-meaning::crane"].question == "Que symbolise « un crâne » dans un tableau ?"
+    english = cards("en", level=READING_LEVEL, catalog=STYLE_CATALOG)
+    assert english["symbol-meaning::crane"].question == "What does a skull symbolise in a painting?"
+
+
+def test_reverse_reading_cards_come_last():
+    kinds = [c.kind for c in cards(level=READING_LEVEL, catalog=STYLE_CATALOG).values()]
+    assert kinds.index("attribute-saint") > kinds.index("symbol-meaning")
+    assert kinds.index("scene-clues") > kinds.index("scene-image")
+
+
+def test_scene_work_must_be_in_the_level():
+    broken = {**READING_LEVEL, "scenes": [{**READING_LEVEL["scenes"][0], "work": "Q99"}]}
+    with pytest.raises(ValueError, match="not in the level"):
+        Level.model_validate(broken)

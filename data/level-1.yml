@@ -10,6 +10,8 @@
 # relations    : maîtres, élèves et rivaux, en question et réponse (étape 1.4).
 # painter_names: corrections des noms de peintres venus de Wikidata.
 # styles       : les indices qui trahissent le style de chaque peintre entraîné (étape 1.3).
+# scenes, saints, genres, genre_hierarchy, symbols : lire un tableau (étape 1.5) ; chaque scène et
+#                chaque genre est illustré par une œuvre déjà dans le niveau.
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
 #                lieu de conservation et « à retenir » sont éditoriaux, en français et en anglais ;
 #                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
@@ -1643,6 +1645,518 @@ styles:
   Q68631:
     fr: Émotion intense, larmes et visages douloureux, figures sculpturales sur fond resserré.
     en: Intense emotion, tears and grieving faces, sculptural figures in a shallow space.
+scenes:
+- id: annonciation
+  kind: bible
+  name:
+    fr: L'Annonciation
+    en: The Annunciation
+  work: Q2378534
+  clues:
+    fr: L'ange Gabriel annonce à Marie qu'elle portera le Christ ; lys blanc, colombe du Saint-Esprit, Marie souvent
+      en train de lire.
+    en: The angel Gabriel tells Mary she will bear Christ; white lily, dove of the Holy Spirit, Mary often reading.
+- id: adoration-mages
+  kind: bible
+  name:
+    fr: L'Adoration des mages
+    en: The Adoration of the Magi
+  work: Q488825
+  clues:
+    fr: Trois rois, souvent de trois âges, offrent or, encens et myrrhe à l'Enfant ; étoile, crèche et cortège.
+    en: Three kings, often of three ages, offer gold, frankincense and myrrh to the Child; star, stable and retinue.
+- id: cene
+  kind: bible
+  name:
+    fr: La Cène
+    en: The Last Supper
+  work: Q128910
+  clues:
+    fr: Le Christ et les douze apôtres à table, la veille de sa mort ; Judas souvent isolé, tenant la bourse ; pain
+      et vin.
+    en: Christ and the twelve apostles at table on the eve of his death; Judas often set apart, holding the purse;
+      bread and wine.
+- id: baiser-judas
+  kind: bible
+  name:
+    fr: Le Baiser de Judas
+    en: The Kiss of Judas
+  work: Q3504778
+  clues:
+    fr: Judas embrasse Jésus pour le désigner aux soldats ; torches, lances, Pierre tranchant l'oreille d'un serviteur.
+    en: Judas kisses Jesus to point him out to the soldiers; torches, lances, Peter cutting off a servant's ear.
+- id: descente-croix
+  kind: bible
+  name:
+    fr: La Descente de croix
+    en: The Descent from the Cross
+  work: Q568847
+  clues:
+    fr: Joseph d'Arimathie et Nicodème descendent de la croix le corps du Christ ; échelle, linceul, Marie évanouie.
+    en: Joseph of Arimathea and Nicodemus lower Christ's body from the cross; ladder, shroud, the fainting Virgin.
+- id: lamentation
+  kind: bible
+  name:
+    fr: La Lamentation sur le Christ mort
+    en: The Lamentation
+  work: Q2067212
+  clues:
+    fr: Les proches pleurent autour du corps du Christ étendu ; avec la Vierge seule tenant son fils sur ses genoux,
+      c'est une Pietà.
+    en: His followers mourn around Christ's body laid out; with the Virgin alone holding her son on her lap, it
+      is a Pietà.
+- id: emmaus
+  kind: bible
+  name:
+    fr: Les Pèlerins d'Emmaüs
+    en: The Supper at Emmaus
+  work: Q318947
+  clues:
+    fr: Deux disciples reconnaissent le Christ ressuscité au moment où il bénit le pain, à l'auberge.
+    en: Two disciples recognise the risen Christ as he blesses the bread at an inn.
+- id: jugement-dernier
+  kind: bible
+  name:
+    fr: Le Jugement dernier
+    en: The Last Judgment
+  work: Q567861
+  clues:
+    fr: Le Christ juge au centre ; à sa droite les élus montent au ciel, à sa gauche les damnés tombent en enfer
+      ; anges aux trompettes.
+    en: Christ the judge at the centre; on his right the blessed rise to heaven, on his left the damned fall to
+      hell; angels with trumpets.
+- id: vocation-matthieu
+  kind: bible
+  name:
+    fr: La Vocation de saint Matthieu
+    en: The Calling of Saint Matthew
+  work: Q969377
+  clues:
+    fr: Le Christ désigne du doigt Matthieu, collecteur d'impôts assis à sa table avec ses pièces.
+    en: Christ points at Matthew, a tax collector sitting at his table with his coins.
+- id: decollation
+  kind: bible
+  name:
+    fr: La Décollation de saint Jean-Baptiste
+    en: The Beheading of Saint John the Baptist
+  work: Q2727560
+  clues:
+    fr: Le prophète est décapité dans sa prison à la demande de Salomé ; un plateau attend sa tête.
+    en: The prophet is beheaded in his prison at Salome's request; a dish waits for his head.
+- id: tempete-galilee
+  kind: bible
+  name:
+    fr: La Tempête apaisée
+    en: Christ Calming the Storm
+  work: Q2246489
+  clues:
+    fr: Les disciples luttent dans une barque secouée par la tempête ; le Christ, réveillé, va calmer les flots.
+    en: The disciples struggle in a boat tossed by the storm; Christ, woken, is about to calm the waves.
+- id: fils-prodigue
+  kind: bible
+  name:
+    fr: Le Retour du fils prodigue
+    en: The Return of the Prodigal Son
+  work: Q512755
+  clues:
+    fr: Le fils qui a dilapidé son héritage revient en haillons et s'agenouille ; son père l'accueille et lui pardonne.
+    en: The son who squandered his inheritance returns in rags and kneels; his father welcomes and forgives him.
+- id: mariage-vierge
+  kind: bible
+  name:
+    fr: Le Mariage de la Vierge
+    en: The Marriage of the Virgin
+  work: Q2030685
+  clues:
+    fr: Joseph passe l'anneau au doigt de Marie devant le grand prêtre ; un prétendant éconduit brise sa baguette
+      restée sans fleurs.
+    en: Joseph places the ring on Mary's finger before the high priest; a rejected suitor breaks his rod, which
+      did not flower.
+- id: creation-adam
+  kind: bible
+  name:
+    fr: La Création d'Adam
+    en: The Creation of Adam
+  work: Q500242
+  clues:
+    fr: Dieu, porté par des anges, tend le doigt vers Adam allongé pour lui donner la vie.
+    en: God, borne by angels, reaches a finger towards the reclining Adam to give him life.
+- id: babel
+  kind: bible
+  name:
+    fr: La Tour de Babel
+    en: The Tower of Babel
+  work: Q15293656
+  clues:
+    fr: Les hommes bâtissent une tour pour atteindre le ciel ; Dieu les punit en confondant leurs langues.
+    en: People build a tower to reach heaven; God punishes them by confusing their languages.
+- id: judith
+  kind: bible
+  name:
+    fr: Judith et Holopherne
+    en: Judith and Holofernes
+  work: Q3769169
+  clues:
+    fr: La veuve Judith décapite le général assyrien Holopherne pour sauver sa ville, aidée de sa servante.
+    en: The widow Judith beheads the Assyrian general Holofernes to save her town, helped by her maid.
+- id: samson-dalila
+  kind: bible
+  name:
+    fr: Samson et Dalila
+    en: Samson and Delilah
+  work: Q2594673
+  clues:
+    fr: Samson dort sur les genoux de Dalila ; on lui coupe les cheveux, source de sa force, avant de le livrer
+      aux Philistins.
+    en: Samson sleeps on Delilah's lap; his hair, the source of his strength, is cut before he is handed to the
+      Philistines.
+- id: balthazar
+  kind: bible
+  name:
+    fr: Le Festin de Balthazar
+    en: Belshazzar's Feast
+  work: Q1167932
+  clues:
+    fr: Pendant un banquet, une main mystérieuse écrit sur le mur la chute prochaine du roi de Babylone.
+    en: During a banquet, a mysterious hand writes on the wall the coming fall of the king of Babylon.
+- id: naissance-venus
+  kind: myth
+  name:
+    fr: La Naissance de Vénus
+    en: The Birth of Venus
+  work: Q151047
+  clues:
+    fr: Née de l'écume de la mer, Vénus arrive sur le rivage debout sur une coquille, poussée par les vents.
+    en: Born from the sea foam, Venus comes ashore standing on a shell, blown by the winds.
+- id: diane-acteon
+  kind: myth
+  name:
+    fr: Diane et Actéon
+    en: Diana and Actaeon
+  work: Q2528177
+  clues:
+    fr: Le chasseur Actéon surprend Diane au bain avec ses nymphes ; elle le changera en cerf, dévoré par ses chiens.
+    en: The hunter Actaeon surprises Diana bathing with her nymphs; she will turn him into a stag, torn apart by
+      his hounds.
+- id: bacchus-ariane
+  kind: myth
+  name:
+    fr: Bacchus et Ariane
+    en: Bacchus and Ariadne
+  work: Q1206860
+  clues:
+    fr: Abandonnée par Thésée sur l'île de Naxos, Ariane voit arriver Bacchus sur un char tiré par des fauves.
+    en: Abandoned by Theseus on the island of Naxos, Ariadne sees Bacchus arrive on a chariot drawn by big cats.
+- id: leucippe
+  kind: myth
+  name:
+    fr: L'Enlèvement des filles de Leucippe
+    en: The Rape of the Daughters of Leucippus
+  work: Q644936
+  clues:
+    fr: Les jumeaux Castor et Pollux, à cheval, enlèvent les deux filles du roi Leucippe.
+    en: The twins Castor and Pollux, on horseback, carry off the two daughters of King Leucippus.
+- id: mars-venus
+  kind: myth
+  name:
+    fr: Vénus et Mars
+    en: Venus and Mars
+  work: Q2293953
+  clues:
+    fr: 'Mars, dieu de la guerre, dort désarmé tandis que Vénus veille : l''amour l''emporte sur la guerre.'
+    en: 'Mars, god of war, sleeps disarmed while Venus watches: love triumphs over war.'
+- id: danae
+  kind: myth
+  name:
+    fr: Danaé
+    en: Danaë
+  work: Q1445107
+  clues:
+    fr: Enfermée par son père, Danaé reçoit Jupiter changé en pluie d'or ; de leur union naîtra Persée.
+    en: Locked away by her father, Danaë receives Jupiter in the form of a shower of gold; Perseus will be born
+      of their union.
+- id: laocoon
+  kind: myth
+  name:
+    fr: Laocoon
+    en: Laocoön
+  work: Q2255224
+  clues:
+    fr: Le prêtre troyen et ses fils sont étouffés par des serpents envoyés par les dieux pour avoir mis en garde
+      contre le cheval de Troie.
+    en: The Trojan priest and his sons are crushed by serpents sent by the gods for warning against the Trojan Horse.
+saints:
+- id: pierre
+  name:
+    fr: Saint Pierre
+    en: Saint Peter
+  attribute:
+    fr: Les clés du paradis, souvent deux
+    en: The keys of heaven, often two
+- id: paul
+  name:
+    fr: Saint Paul
+    en: Saint Paul
+  attribute:
+    fr: L'épée de son martyre et un livre
+    en: The sword of his martyrdom and a book
+- id: jean-baptiste
+  name:
+    fr: Saint Jean-Baptiste
+    en: Saint John the Baptist
+  attribute:
+    fr: Un vêtement en peau de bête, une croix de roseau, un agneau
+    en: A camel-hair garment, a reed cross, a lamb
+- id: jean-evangeliste
+  name:
+    fr: Saint Jean l'Évangéliste
+    en: Saint John the Evangelist
+  attribute:
+    fr: L'aigle
+    en: The eagle
+- id: matthieu
+  name:
+    fr: Saint Matthieu
+    en: Saint Matthew
+  attribute:
+    fr: Un ange, ou un homme ailé
+    en: An angel, or a winged man
+- id: marc
+  name:
+    fr: Saint Marc
+    en: Saint Mark
+  attribute:
+    fr: Le lion ailé
+    en: The winged lion
+- id: luc
+  name:
+    fr: Saint Luc
+    en: Saint Luke
+  attribute:
+    fr: Le taureau ailé ; souvent en train de peindre la Vierge
+    en: The winged ox; often painting the Virgin
+- id: catherine
+  name:
+    fr: Sainte Catherine d'Alexandrie
+    en: Saint Catherine of Alexandria
+  attribute:
+    fr: Une roue dentée brisée
+    en: A broken spiked wheel
+- id: sebastien
+  name:
+    fr: Saint Sébastien
+    en: Saint Sebastian
+  attribute:
+    fr: Un corps percé de flèches, attaché à un arbre ou à une colonne
+    en: A body pierced with arrows, tied to a tree or a column
+- id: laurent
+  name:
+    fr: Saint Laurent
+    en: Saint Lawrence
+  attribute:
+    fr: Le gril sur lequel il fut brûlé
+    en: The gridiron on which he was burned
+- id: barbe
+  name:
+    fr: Sainte Barbe
+    en: Saint Barbara
+  attribute:
+    fr: Une tour
+    en: A tower
+- id: lucie
+  name:
+    fr: Sainte Lucie
+    en: Saint Lucy
+  attribute:
+    fr: Ses yeux posés sur un plateau
+    en: Her eyes on a dish
+- id: madeleine
+  name:
+    fr: Marie-Madeleine
+    en: Mary Magdalene
+  attribute:
+    fr: Un vase de parfum et de longs cheveux défaits
+    en: A jar of ointment and long loose hair
+- id: jerome
+  name:
+    fr: Saint Jérôme
+    en: Saint Jerome
+  attribute:
+    fr: Un lion, un chapeau rouge de cardinal, un crâne
+    en: A lion, a red cardinal's hat, a skull
+- id: georges
+  name:
+    fr: Saint Georges
+    en: Saint George
+  attribute:
+    fr: Un chevalier qui terrasse un dragon
+    en: A knight slaying a dragon
+- id: christophe
+  name:
+    fr: Saint Christophe
+    en: Saint Christopher
+  attribute:
+    fr: Un géant qui porte l'Enfant Jésus sur ses épaules à travers une rivière
+    en: A giant carrying the Christ Child on his shoulders across a river
+- id: francois
+  name:
+    fr: Saint François d'Assise
+    en: Saint Francis of Assisi
+  attribute:
+    fr: Une robe de bure, les stigmates, des oiseaux
+    en: A brown habit, the stigmata, birds
+genres:
+- id: histoire
+  name:
+    fr: Peinture d'histoire
+    en: History painting
+  definition:
+    fr: Grandes scènes religieuses, mythologiques ou historiques, avec des figures humaines.
+    en: Large religious, mythological or historical scenes with human figures.
+  example: Q476458
+- id: portrait
+  name:
+    fr: Portrait
+    en: Portrait
+  definition:
+    fr: Une personne réelle, seule ou en groupe, représentée pour elle-même.
+    en: A real person, alone or in a group, depicted for their own sake.
+  example: Q546977
+- id: scene-de-genre
+  name:
+    fr: Scène de genre
+    en: Genre scene
+  definition:
+    fr: Un moment de la vie quotidienne, avec des gens ordinaires et anonymes.
+    en: A moment of everyday life, with ordinary, anonymous people.
+  example: Q167605
+- id: paysage
+  name:
+    fr: Paysage
+    en: Landscape
+  definition:
+    fr: La nature, la campagne ou la ville pour elles-mêmes ; les personnages restent secondaires.
+    en: Nature, countryside or town for their own sake; figures remain secondary.
+  example: Q523974
+- id: nature-morte
+  name:
+    fr: Nature morte
+    en: Still life
+  definition:
+    fr: 'Des objets inanimés : fruits, fleurs, vaisselle, gibier ou poissons.'
+    en: 'Inanimate objects: fruit, flowers, tableware, game or fish.'
+  example: Q3212142
+genre_hierarchy:
+  fr: 'Fixée par l''Académie royale au XVIIe siècle (Félibien, 1667) : plus un genre représente l''homme et ses
+    actions, plus il est noble.'
+  en: 'Set by the Royal Academy in the 17th century (Félibien, 1667): the more a genre shows people and their deeds,
+    the nobler it is.'
+symbols:
+- id: crane
+  symbol:
+    fr: Un crâne
+    en: A skull
+  meaning:
+    fr: 'La mort qui attend chacun : memento mori'
+    en: 'The death awaiting everyone: memento mori'
+- id: bougie
+  symbol:
+    fr: Une bougie éteinte ou qui fume
+    en: A snuffed or smoking candle
+  meaning:
+    fr: La vie qui s'éteint
+    en: Life going out
+- id: sablier
+  symbol:
+    fr: Un sablier
+    en: An hourglass
+  meaning:
+    fr: Le temps qui s'écoule
+    en: Time running out
+- id: fleurs-fanees
+  symbol:
+    fr: Des fleurs fanées ou des fruits gâtés
+    en: Wilting flowers or rotting fruit
+  meaning:
+    fr: La beauté et la vie passent
+    en: Beauty and life fade
+- id: bulle
+  symbol:
+    fr: Une bulle de savon
+    en: A soap bubble
+  meaning:
+    fr: La fragilité de la vie
+    en: The fragility of life
+- id: chien
+  symbol:
+    fr: Un chien
+    en: A dog
+  meaning:
+    fr: La fidélité
+    en: Fidelity
+- id: lys
+  symbol:
+    fr: Un lys blanc
+    en: A white lily
+  meaning:
+    fr: La pureté de la Vierge
+    en: The Virgin's purity
+- id: pomme
+  symbol:
+    fr: Une pomme
+    en: An apple
+  meaning:
+    fr: Le péché originel ; tenue par l'Enfant Jésus, la rédemption
+    en: Original sin; held by the Christ Child, redemption
+- id: agneau
+  symbol:
+    fr: Un agneau
+    en: A lamb
+  meaning:
+    fr: Le Christ sacrifié
+    en: Christ sacrificed
+- id: colombe
+  symbol:
+    fr: Une colombe
+    en: A dove
+  meaning:
+    fr: Le Saint-Esprit, ou la paix
+    en: The Holy Spirit, or peace
+- id: coquille
+  symbol:
+    fr: Une coquille Saint-Jacques
+    en: A scallop shell
+  meaning:
+    fr: Le pèlerinage ; sous Vénus, la naissance dans la mer
+    en: Pilgrimage; under Venus, birth from the sea
+- id: miroir
+  symbol:
+    fr: Un miroir
+    en: A mirror
+  meaning:
+    fr: La vanité et l'orgueil, ou la connaissance de soi
+    en: Vanity and pride, or self-knowledge
+- id: citron
+  symbol:
+    fr: Un citron à demi pelé
+    en: A half-peeled lemon
+  meaning:
+    fr: Une belle apparence qui cache l'amertume
+    en: A fair appearance hiding bitterness
+- id: instruments
+  symbol:
+    fr: Des instruments de musique
+    en: Musical instruments
+  meaning:
+    fr: Les plaisirs éphémères, ou l'harmonie
+    en: Fleeting pleasures, or harmony
+- id: balance
+  symbol:
+    fr: Une balance
+    en: A pair of scales
+  meaning:
+    fr: La justice, ou le Jugement dernier
+    en: Justice, or the Last Judgment
 works:
 - id: Q2067212
   title:

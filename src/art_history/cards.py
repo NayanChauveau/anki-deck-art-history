@@ -19,6 +19,11 @@ Step 1.4:
 - `painter-relation`: masters, pupils and rivals.
 - `painter-works`: name a key painter's major works (shown on the back).
 - `painter-self-portrait`: a self-portrait is shown; name the painter.
+Step 1.5:
+- `scene-image`, `scene-clues`: a biblical or mythological scene, shown by a work, and its clues.
+- `saint-attribute`, `attribute-saint`: saints and their attributes, both ways.
+- `genre-image`, `genre-definition`, `genre-hierarchy`: the genres and their academic ranking.
+- `symbol-meaning`: what a symbol means in a painting.
 Step 1.3:
 - `style-painter`: a less famous work is shown; name its painter. Back: style hints.
 - `style-pair`: two works by painters one confuses; say who painted each.
@@ -31,7 +36,7 @@ from dataclasses import dataclass
 from art_history import media
 from art_history.catalog import Catalog
 from art_history.locales import Edition
-from art_history.selection import Level, Work
+from art_history.selection import Level, TrainingWork, Work
 
 WIKIDATA = "https://www.wikidata.org/wiki/"
 
@@ -78,7 +83,9 @@ class Writer:
         """The painter's name: the selection's correction, else Wikidata's."""
         return (self.names.get(painter) or self.catalog.painters[painter].name)[self.lang]
 
-    def painter(self, work: Work) -> str:
+    def painter(self, work: Work | TrainingWork) -> str:
+        if isinstance(work, TrainingWork):
+            return self.name(work.painter)
         if work.painter_name:
             return work.painter_name[self.lang]
         painters = self.catalog.works[work.id].painters
@@ -135,6 +142,7 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
         cards += movement_cards(level, works, painters, w)
         cards += chronology_cards(level, works, w)
         cards += style_cards(level, w)
+        cards += reading_cards(level, w)
     return cards
 
 
@@ -509,3 +517,126 @@ def style_cards(level: Level, w: Writer) -> list[Card]:
             )
         )
     return cards
+
+
+def lower_first(text: str) -> str:
+    return text[:1].lower() + text[1:]
+
+
+def reading_cards(level: Level, w: Writer) -> list[Card]:
+    """Grouped by kind, reverses last: a card and its reverse are never introduced together."""
+    lang = w.lang
+    shown = {x.id: x for x in [*level.works, *level.training]}
+    kinds: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "scene-image",
+            "saint-attribute",
+            "genre-image",
+            "genre-hierarchy",
+            "symbol-meaning",
+            "scene-clues",
+            "attribute-saint",
+            "genre-definition",
+        )
+    }
+    text = dict(level=level, module="reading", image=None, sources=[])
+    for scene in level.scenes:
+        work = shown[scene.work]
+        image, sources = image_of(w, work)
+        tags = (f"scene::{scene.kind}",)
+        kinds["scene-image"].append(
+            card(
+                level,
+                "reading",
+                "scene-image",
+                scene.id,
+                question=w.text["scene_image"],
+                answer=scene.name[lang],
+                details=[scene.clues[lang], w.work_answer(work)],
+                image=image,
+                sources=sources,
+                tags=tags,
+            )
+        )
+        kinds["scene-clues"].append(
+            card(
+                kind="scene-clues",
+                key=scene.id,
+                question=w.text["scene_clues"].format(name=scene.name[lang]),
+                answer=scene.clues[lang],
+                details=[],
+                tags=tags,
+                **text,
+            )
+        )
+    for saint in level.saints:
+        kinds["saint-attribute"].append(
+            card(
+                kind="saint-attribute",
+                key=saint.id,
+                question=w.text["saint_attribute"].format(name=saint.name[lang]),
+                answer=saint.attribute[lang],
+                details=[],
+                **text,
+            )
+        )
+        kinds["attribute-saint"].append(
+            card(
+                kind="attribute-saint",
+                key=saint.id,
+                question=w.text["attribute_saint"].format(attribute=saint.attribute[lang]),
+                answer=saint.name[lang],
+                details=[],
+                **text,
+            )
+        )
+    for genre in level.genres:
+        work = shown[genre.example]
+        image, sources = image_of(w, work)
+        kinds["genre-image"].append(
+            card(
+                level,
+                "reading",
+                "genre-image",
+                genre.id,
+                question=w.text["genre_image"],
+                answer=genre.name[lang],
+                details=[genre.definition[lang], w.work_answer(work)],
+                image=image,
+                sources=sources,
+            )
+        )
+        kinds["genre-definition"].append(
+            card(
+                kind="genre-definition",
+                key=genre.id,
+                question=w.text["genre_definition"].format(definition=genre.definition[lang]),
+                answer=genre.name[lang],
+                details=[],
+                **text,
+            )
+        )
+    if level.genres and level.genre_hierarchy:
+        kinds["genre-hierarchy"].append(
+            card(
+                kind="genre-hierarchy",
+                key="academie",
+                question=w.text["genre_hierarchy"],
+                answer=" › ".join(g.name[lang] for g in level.genres),
+                details=[level.genre_hierarchy[lang]],
+                **text,
+            )
+        )
+    for symbol in level.symbols:
+        kinds["symbol-meaning"].append(
+            card(
+                kind="symbol-meaning",
+                key=symbol.id,
+                question=w.text["symbol_meaning"].format(symbol=lower_first(symbol.symbol[lang])),
+                answer=symbol.meaning[lang],
+                details=[],
+                **text,
+            )
+        )
+    return [c for group in kinds.values() for c in group]
