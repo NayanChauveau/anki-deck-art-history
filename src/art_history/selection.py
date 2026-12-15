@@ -156,6 +156,15 @@ class Symbol(Strict):
     meaning: Label
 
 
+class Term(Strict):
+    """A word of the painter's vocabulary, with a work of the level as example (step 1.6)."""
+
+    id: str
+    term: Label
+    definition: Label
+    example: QID | None = None
+
+
 class Level(Strict):
     level: int
     movements: list[Movement]
@@ -170,6 +179,7 @@ class Level(Strict):
     genres: list[Genre] = []  # From the noblest.
     genre_hierarchy: Label | None = None  # Why the genres are ranked this way.
     symbols: list[Symbol] = []
+    terms: list[Term] = []
     works: list[Work]
     training: list[TrainingWork] = []
     self_portraits: list[SelfPortrait] = []
@@ -235,7 +245,10 @@ class Level(Strict):
         for genre in self.genres:
             if genre.example not in shown:
                 raise ValueError(f"{genre.id}: example {genre.example} is not in the level")
-        for items in (self.scenes, self.saints, self.genres, self.symbols):
+        for term in self.terms:
+            if term.example and term.example not in shown:
+                raise ValueError(f"{term.id}: example {term.example} is not in the level")
+        for items in (self.scenes, self.saints, self.genres, self.symbols, self.terms):
             if len({x.id for x in items}) != len(items):
                 raise ValueError("duplicate ids in scenes, saints, genres or symbols")
         years = [e.year for e in self.events]

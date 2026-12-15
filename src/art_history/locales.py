@@ -17,6 +17,7 @@ MODULES = (
     "chronology",
     "style",
     "reading",
+    "vocabulary",
 )  # Subdeck order inside a level.
 
 
@@ -43,6 +44,7 @@ EDITIONS = {
             "1/chronology": 1886021421,
             "1/style": 2109157909,
             "1/reading": 1587902612,
+            "1/vocabulary": 1149514031,
         },
         text={
             "root_deck": "Histoire de l'art",
@@ -53,6 +55,7 @@ EDITIONS = {
             "chronology": "Chronologie",
             "style": "Style",
             "reading": "Lire un tableau",
+            "vocabulary": "Vocabulaire",
             "heading": "Histoire de l'art",
             "sources": "Sources",
             "model_name": "Histoire de l'art",
@@ -98,6 +101,9 @@ EDITIONS = {
             "genre_definition": "Quel genre ? {definition}",
             "genre_hierarchy": "La hiérarchie des genres, du plus noble au moins noble ?",
             "symbol_meaning": "Que symbolise « {symbol} » dans un tableau ?",
+            "term_definition": "Que désigne le terme « {term} » ?",
+            "definition_term": "Quel terme ? {definition}",
+            "example": "Exemple : {value}",
             "style_pair": "{a} ou {b} : qui a peint chacune ?",
             "left_right": "À gauche : {left} · À droite : {right}",
         },
@@ -114,6 +120,7 @@ EDITIONS = {
             "1/chronology": 1988963459,
             "1/style": 1315106283,
             "1/reading": 1449957337,
+            "1/vocabulary": 1670448975,
         },
         text={
             "root_deck": "Art history",
@@ -124,6 +131,7 @@ EDITIONS = {
             "chronology": "Chronology",
             "style": "Style",
             "reading": "Reading a painting",
+            "vocabulary": "Vocabulary",
             "heading": "Art history",
             "sources": "Sources",
             "model_name": "Art history",
@@ -169,6 +177,9 @@ EDITIONS = {
             "genre_definition": "Which genre? {definition}",
             "genre_hierarchy": "The hierarchy of genres, from noblest to least noble?",
             "symbol_meaning": "What does {symbol} symbolise in a painting?",
+            "term_definition": "What does the term '{term}' mean?",
+            "definition_term": "Which term? {definition}",
+            "example": "Example: {value}",
             "style_pair": "{a} or {b}: who painted each?",
             "left_right": "Left: {left} · Right: {right}",
         },

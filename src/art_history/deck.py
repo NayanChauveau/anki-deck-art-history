@@ -52,7 +52,8 @@ def fields(card: Card) -> list[str]:
         back = "".join(
             f'<img src="{html.escape(url, quote=True)}" alt="">' for url in card.back_images
         )
-        details = f'<div class="artwork"><div class="two">{back}</div></div>' + details
+        frame = '<div class="two">{}</div>' if len(card.back_images) > 1 else "{}"
+        details = f'<div class="artwork">{frame.format(back)}</div>' + details
     return [
         card.id,
         html.escape(card.question),
