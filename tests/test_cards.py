@@ -482,3 +482,41 @@ def test_scene_work_must_be_in_the_level():
     broken = {**READING_LEVEL, "scenes": [{**READING_LEVEL["scenes"][0], "work": "Q99"}]}
     with pytest.raises(ValueError, match="not in the level"):
         Level.model_validate(broken)
+
+
+VOCABULARY_LEVEL = {
+    **STYLE_LEVEL,
+    "terms": [
+        {
+            "id": "sfumato",
+            "term": {"fr": "Sfumato", "en": "Sfumato"},
+            "definition": {"fr": "Un modelé vaporeux.", "en": "Smoky modelling."},
+            "example": "Q1",
+        },
+        {
+            "id": "vanite",
+            "term": {"fr": "Vanité", "en": "Vanitas"},
+            "definition": {"fr": "Une nature morte.", "en": "A still life."},
+        },
+    ],
+}
+
+
+def test_vocabulary_cards():
+    built = cards(level=VOCABULARY_LEVEL, catalog=STYLE_CATALOG)
+    forward = built["term-definition::sfumato"]
+    assert forward.module == "vocabulary"
+    assert forward.question == "Que désigne le terme « Sfumato » ?"
+    assert forward.answer == "Un modelé vaporeux."
+    assert forward.details == ["Exemple : « Tableau » — Peintre"]
+    assert forward.image is None and len(forward.back_images) == 1
+    assert fields(forward)[4].startswith('<div class="artwork"><img')
+    assert built["definition-term::sfumato"].answer == "Sfumato"
+    assert built["term-definition::vanite"].back_images == ()
+    kinds = [c.kind for c in built.values() if c.module == "vocabulary"]
+    assert kinds == ["term-definition", "term-definition", "definition-term", "definition-term"]
+
+
+def test_every_term_of_level_1_has_both_languages():
+    level = load_levels(ROOT)[0]
+    assert len(level.terms) >= 25

@@ -12,6 +12,7 @@
 # styles       : les indices qui trahissent le style de chaque peintre entraîné (étape 1.3).
 # scenes, saints, genres, genre_hierarchy, symbols : lire un tableau (étape 1.5) ; chaque scène et
 #                chaque genre est illustré par une œuvre déjà dans le niveau.
+# terms        : le vocabulaire (étape 1.6), avec une œuvre du niveau en exemple quand c'est possible.
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
 #                lieu de conservation et « à retenir » sont éditoriaux, en français et en anglais ;
 #                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
@@ -2157,6 +2158,214 @@ symbols:
   meaning:
     fr: La justice, ou le Jugement dernier
     en: Justice, or the Last Judgment
+terms:
+- id: sfumato
+  term:
+    fr: Sfumato
+    en: Sfumato
+  definition:
+    fr: Modelé vaporeux, sans contour net, obtenu par de fines couches superposées.
+    en: Smoky modelling without sharp outlines, built up from thin superimposed layers.
+  example: Q12418
+- id: clair-obscur
+  term:
+    fr: Clair-obscur
+    en: Chiaroscuro
+  definition:
+    fr: Contraste marqué entre la lumière et l'ombre, qui modèle les volumes.
+    en: Strong contrast between light and shade, which models volumes.
+  example: Q219831
+- id: tenebrisme
+  term:
+    fr: Ténébrisme
+    en: Tenebrism
+  definition:
+    fr: 'Clair-obscur poussé à l''extrême : les figures surgissent d''un fond presque noir.'
+    en: 'Chiaroscuro taken to the extreme: figures emerge from an almost black background.'
+  example: Q2470123
+- id: perspective-lineaire
+  term:
+    fr: Perspective linéaire
+    en: Linear perspective
+  definition:
+    fr: Construction géométrique où les lignes fuyantes convergent vers un point de fuite pour créer la profondeur.
+    en: A geometric construction in which receding lines converge on a vanishing point to create depth.
+  example: Q977200
+- id: perspective-atmospherique
+  term:
+    fr: Perspective atmosphérique
+    en: Aerial perspective
+  definition:
+    fr: Les lointains deviennent plus pâles, plus bleus et plus flous, comme vus à travers l'air.
+    en: Distant things become paler, bluer and hazier, as if seen through the air.
+  example: Q1516449
+- id: raccourci
+  term:
+    fr: Raccourci
+    en: Foreshortening
+  definition:
+    fr: Une forme vue en profondeur est raccourcie pour donner l'illusion du volume.
+    en: A form seen receding is shortened to give the illusion of volume.
+  example: Q546297
+- id: trompe-l-oeil
+  term:
+    fr: Trompe-l'œil
+    en: Trompe-l'œil
+  definition:
+    fr: Représentation si réaliste qu'elle donne l'illusion de l'objet réel.
+    en: A depiction so realistic that it creates the illusion of the real object.
+  example: Q13726073
+- id: anamorphose
+  term:
+    fr: Anamorphose
+    en: Anamorphosis
+  definition:
+    fr: Image déformée qu'on ne reconnaît que sous un angle précis ou dans un miroir.
+    en: A distorted image that can only be recognised from a particular angle or in a mirror.
+  example: Q1212937
+- id: fresque
+  term:
+    fr: Fresque
+    en: Fresco
+  definition:
+    fr: Peinture sur un enduit de chaux encore frais, dans lequel les pigments se fixent en séchant.
+    en: Painting on fresh lime plaster, into which the pigments bind as it dries.
+  example: Q500242
+- id: tempera
+  term:
+    fr: Tempera
+    en: Tempera
+  definition:
+    fr: Pigments liés à l'œuf, employés avant l'huile, aux couleurs mates et nettes.
+    en: Pigments bound with egg, used before oil, giving matt, crisp colours.
+  example: Q151047
+- id: huile
+  term:
+    fr: Peinture à l'huile
+    en: Oil painting
+  definition:
+    fr: Pigments liés à l'huile, qui sèchent lentement et permettent transparences et détails.
+    en: Pigments bound with oil, which dry slowly and allow transparency and detail.
+  example: Q220859
+- id: glacis
+  term:
+    fr: Glacis
+    en: Glaze
+  definition:
+    fr: Couche de peinture très fine et transparente, posée sur une couche sèche pour approfondir la couleur.
+    en: A very thin, transparent layer of paint laid over a dry one to deepen the colour.
+  example: Q727875
+- id: empatement
+  term:
+    fr: Empâtement
+    en: Impasto
+  definition:
+    fr: Peinture posée en couche épaisse, qui garde la trace du pinceau ou du couteau.
+    en: Paint laid on thickly, keeping the marks of the brush or knife.
+  example: Q45585
+- id: plein-air
+  term:
+    fr: Peinture en plein air
+    en: Plein air painting
+  definition:
+    fr: Peindre dehors, face au motif, plutôt qu'en atelier.
+    en: Painting outdoors, in front of the subject, rather than in the studio.
+  example: Q3231771
+- id: pointillisme
+  term:
+    fr: Pointillisme
+    en: Pointillism
+  definition:
+    fr: Petits points de couleur pure juxtaposés, que l'œil mélange à distance.
+    en: Small dots of pure colour placed side by side, which the eye blends at a distance.
+  example: Q1044742
+- id: aplat
+  term:
+    fr: Aplat
+    en: Flat colour
+  definition:
+    fr: Surface de couleur uniforme, sans modelé ni dégradé.
+    en: An area of uniform colour, without modelling or gradation.
+  example: Q1764395
+- id: cerne
+  term:
+    fr: Cerne
+    en: Outline
+  definition:
+    fr: Contour sombre et appuyé qui entoure les formes.
+    en: A dark, heavy line drawn around forms.
+  example: Q18713070
+- id: grisaille
+  term:
+    fr: Grisaille
+    en: Grisaille
+  definition:
+    fr: Peinture en une seule couleur, en tons de gris.
+    en: Painting in a single colour, in shades of grey.
+  example: Q175036
+- id: collage
+  term:
+    fr: Collage
+    en: Collage
+  definition:
+    fr: Papiers, images ou objets collés sur le support.
+    en: Papers, pictures or objects stuck onto the support.
+  example: Q3190307
+- id: dripping
+  term:
+    fr: Dripping
+    en: Drip painting
+  definition:
+    fr: Peinture coulée ou projetée sur une toile posée au sol.
+    en: Paint poured or flung onto a canvas laid on the floor.
+  example: Q2873092
+- id: serigraphie
+  term:
+    fr: Sérigraphie
+    en: Screen printing
+  definition:
+    fr: Impression à travers un écran de soie, qui permet de répéter une image.
+    en: Printing through a silk screen, which allows an image to be repeated.
+  example: Q573949
+- id: retable
+  term:
+    fr: Retable
+    en: Altarpiece
+  definition:
+    fr: Grand ensemble peint ou sculpté placé derrière l'autel d'une église.
+    en: A large painted or carved work placed behind a church altar.
+  example: Q734834
+- id: triptyque
+  term:
+    fr: Triptyque
+    en: Triptych
+  definition:
+    fr: Œuvre en trois panneaux, dont deux volets qui se referment souvent sur le panneau central.
+    en: A work in three panels, often with two wings that close over the central one.
+  example: Q321303
+- id: contrapposto
+  term:
+    fr: Contrapposto
+    en: Contrapposto
+  definition:
+    fr: Pose où le poids du corps repose sur une jambe, ce qui donne au corps une courbe naturelle.
+    en: A pose with the weight on one leg, which gives the body a natural curve.
+  example: Q151047
+- id: mise-en-abyme
+  term:
+    fr: Mise en abyme
+    en: Mise en abyme
+  definition:
+    fr: 'Une image dans l''image : le tableau montre sa propre création ou se reflète en lui-même.'
+    en: 'A picture within the picture: the painting shows its own making or reflects itself.'
+  example: Q208758
+- id: vanite
+  term:
+    fr: Vanité
+    en: Vanitas
+  definition:
+    fr: 'Nature morte qui rappelle la brièveté de la vie : crâne, bougie, sablier, fleurs fanées.'
+    en: 'A still life recalling the brevity of life: skull, candle, hourglass, wilting flowers.'
 works:
 - id: Q2067212
   title:

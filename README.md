@@ -4,10 +4,10 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étapes 1.1 à 1.5** — 174 chefs-d'œuvre, 55 grands peintres et
+Aujourd'hui : **niveau 1, étapes 1.1 à 1.6** — 174 chefs-d'œuvre, 55 grands peintres et
 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés, 112 œuvres
-d'entraînement au style, 25 scènes, 17 saints, les genres et 15 symboles, soit 1 174 cartes
-par édition, en français et en anglais (installables côte à côte).
+d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles et 26 termes de
+vocabulaire, soit 1 226 cartes par édition, en français et en anglais (installables côte à côte).
 
 ## Les cartes
 
@@ -35,6 +35,7 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Lire un tableau | « Saint Pierre : à quel attribut le reconnaît-on ? », et l'inverse | l'attribut ou le saint |
 | Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
 | Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |
+| Vocabulaire | « Que désigne le terme sfumato ? », et l'inverse | la définition ou le terme, avec une œuvre en exemple |
 | Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
 | Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 

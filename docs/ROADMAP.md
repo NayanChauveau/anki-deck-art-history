@@ -179,7 +179,7 @@ l'ordre de leur utilité, et chaque étape est publiée seule, dans les deux lan
 | 1.3 ✅ | Reconnaître un style | 3 à 5 œuvres d'entraînement pour ≈ 25 peintres majeurs ; les paires confusables les plus courantes |
 | 1.4 ✅ | Peintres | identité, œuvres phares, autoportraits, quelques relations maître et élève |
 | 1.5 ✅ | Lire un tableau | ≈ 20 scènes bibliques et mythologiques, ≈ 15 attributs de saints, les genres et leur hiérarchie, les symboles de la vanité |
-| 1.6 | Vocabulaire | ≈ 25 termes essentiels, avec un exemple en image |
+| 1.6 ✅ | Vocabulaire | ≈ 25 termes essentiels, avec un exemple en image |
 | 1.7 | Musées | les œuvres du niveau dans ≈ 8 grands musées, tag par musée |
 
 À la fin du niveau 1, on reconnaît les grands tableaux, on situe un tableau inconnu dans l'un

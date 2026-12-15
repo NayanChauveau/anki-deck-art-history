@@ -24,6 +24,9 @@ Step 1.5:
 - `saint-attribute`, `attribute-saint`: saints and their attributes, both ways.
 - `genre-image`, `genre-definition`, `genre-hierarchy`: the genres and their academic ranking.
 - `symbol-meaning`: what a symbol means in a painting.
+Step 1.6:
+- `term-definition`, `definition-term`: the painter's vocabulary, both ways, with an example work
+  shown on the back.
 Step 1.3:
 - `style-painter`: a less famous work is shown; name its painter. Back: style hints.
 - `style-pair`: two works by painters one confuses; say who painted each.
@@ -143,6 +146,7 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
         cards += chronology_cards(level, works, w)
         cards += style_cards(level, w)
         cards += reading_cards(level, w)
+        cards += vocabulary_cards(level, w)
     return cards
 
 
@@ -640,3 +644,45 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
             )
         )
     return [c for group in kinds.values() for c in group]
+
+
+def vocabulary_cards(level: Level, w: Writer) -> list[Card]:
+    """Every term to its definition, then every definition to its term; the example work shows on
+    the back only."""
+    lang = w.lang
+    shown = {x.id: x for x in [*level.works, *level.training]}
+    forward, backward = [], []
+    for term in level.terms:
+        details, back, sources = [], (), []
+        if term.example:
+            work = shown[term.example]
+            image, sources = image_of(w, work)
+            details = [w.text["example"].format(value=w.work_answer(work))]
+            back = (image,)
+        common = dict(
+            level=level,
+            module="vocabulary",
+            key=term.id,
+            image=None,
+            back_images=back,
+            sources=sources,
+        )
+        forward.append(
+            card(
+                kind="term-definition",
+                question=w.text["term_definition"].format(term=term.term[lang]),
+                answer=term.definition[lang],
+                details=details,
+                **common,
+            )
+        )
+        backward.append(
+            card(
+                kind="definition-term",
+                question=w.text["definition_term"].format(definition=term.definition[lang]),
+                answer=term.term[lang],
+                details=details,
+                **common,
+            )
+        )
+    return forward + backward
