@@ -26,6 +26,15 @@ WORK = {
     "place": {"fr": "Musée, Paris", "en": "Museum, Paris"},
     "note": {"fr": "À retenir.", "en": "Worth knowing."},
 }
+RICH_MOVEMENTS = [
+    {
+        **MOVEMENT,
+        "id": m,
+        "name": {"fr": m.capitalize(), "en": m.capitalize()},
+        "period": [1400 + 100 * i, 1500 + 100 * i],
+    }
+    for i, m in enumerate(["avant", "milieu", "apres"])
+]
 LEVEL = {
     "level": 1,
     "movements": [MOVEMENT],
@@ -173,3 +182,82 @@ def test_reduce_fits_size_and_returns_jpeg():
     out = Image.open(io.BytesIO(reduce(source.getvalue())))
     assert out.format == "JPEG"
     assert max(out.size) == 1000
+
+
+STEP_12 = {
+    **LEVEL,
+    "movements": [
+        {
+            **MOVEMENT,
+            "traits": {"fr": ["a", "b", "c"], "en": ["x", "y", "z"]},
+            "reaction": {"fr": "Contre le gothique.", "en": "Against Gothic."},
+            "leaders": [{"fr": "Peintre", "en": "Painter"}],
+            "emblem": "Q1",
+        },
+        *RICH_MOVEMENTS,
+    ],
+    "timeline": ["avant", "milieu", "apres"],
+    "events": [
+        {
+            "id": "tube",
+            "year": 1841,
+            "place": {"fr": "Londres", "en": "London"},
+            "name": {"fr": "Le tube de peinture", "en": "The paint tube"},
+            "impact": {"fr": "Le plein air.", "en": "Painting outdoors."},
+        }
+    ],
+}
+
+
+def test_movement_cards_of_step_12():
+    built = cards(level=STEP_12)
+    assert built["movement-traits::renaissance"].answer == "a · b · c"
+    assert built["trait-movement::renaissance"].question == "Quel mouvement ? a · b · c"
+    assert built["trait-movement::renaissance"].answer == "Renaissance"
+    assert built["movement-reaction::renaissance"].answer == "Contre le gothique."
+    assert built["movement-leaders::renaissance"].answer == "Peintre"
+    emblem = built["movement-emblem::renaissance"]
+    assert emblem.image and emblem.answer == "Renaissance"
+    assert emblem.details[0] == "« Tableau » — Peintre"
+
+
+def test_a_card_and_its_reverse_are_not_introduced_together():
+    kinds = [c.kind for c in cards(level=STEP_12).values() if c.module == "movements"]
+    assert kinds.index("trait-movement") > kinds.index("movement-emblem")
+
+
+def test_chronology_cards():
+    built = cards(level=STEP_12)
+    gap = built["timeline-gap::milieu"]
+    assert gap.question == "Frise : Avant → … → Apres"
+    assert gap.answer == "Milieu"
+    assert "timeline-gap::avant" not in built and "timeline-gap::apres" not in built
+    assert built["event-year::tube"].answer == "1841"
+    assert built["year-event::tube"].question.startswith("Londres, 1841")
+    date = built["work-date::Q1"]
+    assert date.answer == "v. 1500–1505"
+    assert date.details[1] == "XVe siècle"
+    assert cards("en", level=STEP_12)["work-date::Q1"].details[1] == "15th century"
+    assert date.module == "chronology"
+
+
+def test_emblem_must_belong_to_its_movement():
+    broken = {**STEP_12, "movements": [{**STEP_12["movements"][1], "emblem": "Q1"}, MOVEMENT]}
+    with pytest.raises(ValueError, match="another movement"):
+        Level.model_validate(broken)
+
+
+def test_timeline_and_events_are_checked():
+    with pytest.raises(ValueError, match="unknown timeline"):
+        Level.model_validate({**STEP_12, "timeline": ["baroque"]})
+    twice = {**STEP_12, "events": STEP_12["events"] * 2}
+    with pytest.raises(ValueError, match="distinct"):
+        Level.model_validate(twice)
+
+
+def test_every_movement_of_level_1_is_complete():
+    level = load_levels(ROOT)[0]
+    for movement in level.movements:
+        if movement.outside:
+            continue
+        assert movement.traits and movement.reaction and movement.leaders and movement.emblem

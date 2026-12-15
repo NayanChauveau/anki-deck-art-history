@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-MODULES = ("works", "painters", "movements")  # Subdeck order inside a level.
+MODULES = ("works", "painters", "movements", "chronology")  # Subdeck order inside a level.
 
 
 @dataclass(frozen=True)
@@ -29,13 +29,19 @@ EDITIONS = {
         filename="art-history-fr.apkg",
         namespace="art-history-v1",
         model_id=1725505381,
-        deck_ids={"1/works": 1382362111, "1/painters": 1417995437, "1/movements": 1384297336},
+        deck_ids={
+            "1/works": 1382362111,
+            "1/painters": 1417995437,
+            "1/movements": 1384297336,
+            "1/chronology": 1886021421,
+        },
         text={
             "root_deck": "Histoire de l'art",
             "level_1": "1 · Incontournables",
             "works": "Chefs-d'œuvre",
             "painters": "Peintres",
             "movements": "Mouvements",
+            "chronology": "Chronologie",
             "heading": "Histoire de l'art",
             "sources": "Sources",
             "model_name": "Histoire de l'art",
@@ -56,6 +62,17 @@ EDITIONS = {
             "born": "né en {year}",
             "died": "mort en {year}",
             "preview": "{deck} — {count} cartes",
+            "movement_traits": "{name} : quels traits visuels ?",
+            "trait_movement": "Quel mouvement ? {traits}",
+            "movement_reaction": "{name} : en réaction à quoi ?",
+            "movement_leaders": "{name} : quels chefs de file ?",
+            "movement_emblem": "À quel mouvement appartient cette œuvre ?",
+            "timeline_gap": "Frise : {before} → … → {after}",
+            "work_date": "De quand date cette œuvre ?",
+            "event_year": "{name} : en quelle année ?",
+            "year_event": "{place}, {year} : quel événement marque la peinture ?",
+            "period": "{start}–{end} · {place}",
+            "century": "{n} siècle",
         },
     ),
     "en": Edition(
@@ -63,13 +80,19 @@ EDITIONS = {
         filename="art-history-en.apkg",
         namespace="art-history-v1-en",
         model_id=1849109135,
-        deck_ids={"1/works": 1911882970, "1/painters": 1862461458, "1/movements": 1880265579},
+        deck_ids={
+            "1/works": 1911882970,
+            "1/painters": 1862461458,
+            "1/movements": 1880265579,
+            "1/chronology": 1988963459,
+        },
         text={
             "root_deck": "Art history",
             "level_1": "1 · Essentials",
             "works": "Masterpieces",
             "painters": "Painters",
             "movements": "Movements",
+            "chronology": "Chronology",
             "heading": "Art history",
             "sources": "Sources",
             "model_name": "Art history",
@@ -90,6 +113,17 @@ EDITIONS = {
             "born": "born {year}",
             "died": "died {year}",
             "preview": "{deck} — {count} cards",
+            "movement_traits": "{name}: what are its visual hallmarks?",
+            "trait_movement": "Which movement? {traits}",
+            "movement_reaction": "{name}: a reaction against what?",
+            "movement_leaders": "{name}: who are its leading figures?",
+            "movement_emblem": "Which movement does this work belong to?",
+            "timeline_gap": "Timeline: {before} → … → {after}",
+            "work_date": "When was this work made?",
+            "event_year": "{name}: what year?",
+            "year_event": "{place}, {year}: what event marks painting?",
+            "period": "{start}–{end} · {place}",
+            "century": "{n} century",
         },
     ),
 }

@@ -4,8 +4,9 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étape 1.1** — 174 chefs-d'œuvre, 55 grands peintres et 22
-mouvements, en deux éditions complètes, française et anglaise, installables côte à côte.
+Aujourd'hui : **niveau 1, étapes 1.1 et 1.2** — 174 chefs-d'œuvre, 55 grands peintres,
+22 mouvements, la frise et 16 événements clés, soit 581 cartes par édition, en français et en
+anglais (installables côte à côte).
 
 ## Les cartes
 
@@ -17,6 +18,12 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Chefs-d'œuvre | l'image : « Quelle est cette œuvre ? » | titre et peintre, puis date, mouvement, lieu de conservation et un « à retenir » |
 | Peintres | « À quel mouvement rattache-t-on Vermeer ? » | le mouvement principal, les dates, ses œuvres du deck |
 | Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
+| Mouvements | « Impressionnisme : quels traits visuels ? », et l'inverse | trois traits qui le reconnaissent |
+| Mouvements | « Réalisme : en réaction à quoi ? » · « … : quels chefs de file ? » | ce contre quoi il réagit · ses chefs de file |
+| Mouvements | une œuvre emblématique : « À quel mouvement appartient-elle ? » | le mouvement |
+| Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
+| Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
+| Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
 
 Chaque carte porte les tags `level::1`, `kind::…` et `movement::…`.
 

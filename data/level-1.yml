@@ -1,6 +1,10 @@
 # Niveau 1 — Les incontournables. Sélection éditoriale, écrite à la main.
 #
-# movements    : les mouvements du niveau, dans l'ordre chronologique (id permanent).
+# movements    : les mouvements du niveau, dans l'ordre chronologique (id permanent), avec leurs
+#                traits visuels, ce contre quoi ils réagissent, leurs chefs de file et une œuvre
+#                emblématique (emblem : id d'une œuvre du mouvement).
+# timeline     : la grande frise, du Trecento au pop art (les écoles parallèles n'y sont pas).
+# events       : les événements clés qui ont changé la peinture (une année chacun).
 # key_painters : les grands peintres qui ont leurs propres cartes, avec leur mouvement principal.
 # painter_names: corrections des noms de peintres venus de Wikidata.
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
@@ -18,6 +22,26 @@ movements:
   place:
     fr: Florence et Sienne
     en: Florence and Siena
+  traits:
+    fr:
+    - Fonds d'or hérités de Byzance
+    - Premiers volumes et émotions humaines
+    - Fresques et retables religieux
+    en:
+    - Gold grounds inherited from Byzantium
+    - First sense of volume and human emotion
+    - Religious frescoes and altarpieces
+  reaction:
+    fr: 'Rompt peu à peu avec la raideur de l''art byzantin : Giotto donne aux figures un poids et des sentiments.'
+    en: 'Gradually breaks with Byzantine stiffness: Giotto gives figures weight and feelings.'
+  leaders:
+  - fr: Giotto
+    en: Giotto
+  - fr: Duccio
+    en: Duccio
+  - fr: Simone Martini
+    en: Simone Martini
+  emblem: Q2067212
 - id: primitifs-flamands
   name:
     fr: Primitifs flamands
@@ -28,6 +52,28 @@ movements:
   place:
     fr: Flandres
     en: Flanders
+  traits:
+    fr:
+    - Peinture à l'huile minutieuse
+    - Détails et textures d'une précision extrême
+    - Symboles cachés dans les objets du quotidien
+    en:
+    - Meticulous oil painting
+    - Extremely precise details and textures
+    - Symbols hidden in everyday objects
+  reaction:
+    fr: 'Naît en Flandre en même temps que la Renaissance italienne : l''huile permet un réalisme inédit, objet
+      par objet.'
+    en: 'Arises in Flanders alongside the Italian Renaissance: oil paint allows unprecedented realism, object by
+      object.'
+  leaders:
+  - fr: Jan van Eyck
+    en: Jan van Eyck
+  - fr: Rogier van der Weyden
+    en: Rogier van der Weyden
+  - fr: Hans Memling
+    en: Hans Memling
+  emblem: Q220859
 - id: premiere-renaissance
   name:
     fr: Première Renaissance
@@ -38,6 +84,27 @@ movements:
   place:
     fr: Florence
     en: Florence
+  traits:
+    fr:
+    - Perspective linéaire
+    - Retour aux modèles antiques
+    - Figures solides dans un espace mesuré
+    en:
+    - Linear perspective
+    - Return to classical models
+    - Solid figures in a measured space
+  reaction:
+    fr: Abandonne le fond d'or gothique pour un espace construit selon la perspective, mise au point à Florence
+      vers 1420.
+    en: Drops the Gothic gold ground for space built in perspective, worked out in Florence around 1420.
+  leaders:
+  - fr: Masaccio
+    en: Masaccio
+  - fr: Fra Angelico
+    en: Fra Angelico
+  - fr: Botticelli
+    en: Botticelli
+  emblem: Q151047
 - id: haute-renaissance
   name:
     fr: Haute Renaissance
@@ -48,6 +115,26 @@ movements:
   place:
     fr: Florence, Rome, Milan
     en: Florence, Rome, Milan
+  traits:
+    fr:
+    - Compositions harmonieuses et équilibrées
+    - Sfumato et modelé subtil
+    - Idéal de beauté classique
+    en:
+    - Harmonious, balanced compositions
+    - Sfumato and subtle modelling
+    - Classical ideal of beauty
+  reaction:
+    fr: 'Porte à leur sommet les conquêtes du Quattrocento : perspective, anatomie et harmonie atteignent l''idéal.'
+    en: 'Brings the Quattrocento''s achievements to their peak: perspective, anatomy and harmony reach an ideal.'
+  leaders:
+  - fr: Léonard de Vinci
+    en: Leonardo da Vinci
+  - fr: Michel-Ange
+    en: Michelangelo
+  - fr: Raphaël
+    en: Raphael
+  emblem: Q186953
 - id: renaissance-venitienne
   name:
     fr: Renaissance vénitienne
@@ -58,6 +145,26 @@ movements:
   place:
     fr: Venise
     en: Venice
+  traits:
+    fr:
+    - La couleur prime sur le dessin
+    - Lumière dorée et atmosphère
+    - Nus et sujets mythologiques sensuels
+    en:
+    - Colour comes before drawing
+    - Golden light and atmosphere
+    - Sensual nudes and mythological subjects
+  reaction:
+    fr: Face au dessin florentin, Venise fait de la couleur et de la lumière l'âme de la peinture.
+    en: Against Florentine drawing, Venice makes colour and light the soul of painting.
+  leaders:
+  - fr: Giovanni Bellini
+    en: Giovanni Bellini
+  - fr: Giorgione
+    en: Giorgione
+  - fr: Titien
+    en: Titian
+  emblem: Q727875
 - id: renaissance-nordique
   name:
     fr: Renaissance nordique
@@ -68,6 +175,27 @@ movements:
   place:
     fr: Allemagne et Pays-Bas
     en: Germany and the Low Countries
+  traits:
+    fr:
+    - Précision du dessin et de la gravure
+    - Réalisme sans idéalisation
+    - Paysages et scènes paysannes
+    en:
+    - Precise drawing and engraving
+    - Unidealised realism
+    - Landscapes and peasant scenes
+  reaction:
+    fr: L'Europe du Nord adopte les idées italiennes sans renoncer à la minutie flamande, sur fond de Réforme.
+    en: Northern Europe takes up Italian ideas without giving up Flemish precision, against the backdrop of the
+      Reformation.
+  leaders:
+  - fr: Albrecht Dürer
+    en: Albrecht Dürer
+  - fr: Hans Holbein le Jeune
+    en: Hans Holbein the Younger
+  - fr: Pieter Bruegel l'Ancien
+    en: Pieter Bruegel the Elder
+  emblem: Q500985
 - id: manierisme
   name:
     fr: Maniérisme
@@ -78,6 +206,27 @@ movements:
   place:
     fr: Italie, France, Espagne
     en: Italy, France, Spain
+  traits:
+    fr:
+    - Corps étirés et poses contorsionnées
+    - Couleurs acides et irréelles
+    - Espace instable, sans repères
+    en:
+    - Elongated bodies and contorted poses
+    - Acid, unreal colours
+    - Unstable space without bearings
+  reaction:
+    fr: Après la perfection de la Haute Renaissance, les peintres cherchent l'élégance et la surprise dans la «
+      manière ».
+    en: After the perfection of the High Renaissance, painters seek elegance and surprise through 'manner'.
+  leaders:
+  - fr: Pontormo
+    en: Pontormo
+  - fr: Le Parmesan
+    en: Parmigianino
+  - fr: Le Greco
+    en: El Greco
+  emblem: Q867403
 - id: baroque
   name:
     fr: Baroque et caravagisme
@@ -88,6 +237,27 @@ movements:
   place:
     fr: Italie, Flandre, Espagne, France
     en: Italy, Flanders, Spain, France
+  traits:
+    fr:
+    - Clair-obscur dramatique
+    - Mouvement et diagonales
+    - Émotion et théâtralité
+    en:
+    - Dramatic chiaroscuro
+    - Movement and diagonals
+    - Emotion and theatricality
+  reaction:
+    fr: 'Arme de la Contre-Réforme : après le maniérisme, l''Église veut une peinture qui saisit et émeut les fidèles.'
+    en: 'A weapon of the Counter-Reformation: after Mannerism, the Church wants painting that grips and moves the
+      faithful.'
+  leaders:
+  - fr: Le Caravage
+    en: Caravaggio
+  - fr: Rubens
+    en: Rubens
+  - fr: Vélasquez
+    en: Velázquez
+  emblem: Q969377
 - id: age-or-hollandais
   name:
     fr: Âge d'or hollandais
@@ -98,6 +268,28 @@ movements:
   place:
     fr: Provinces-Unies
     en: Dutch Republic
+  traits:
+    fr:
+    - Scènes de la vie quotidienne
+    - Portraits, paysages et natures mortes
+    - Lumière douce et intime
+    en:
+    - Scenes of everyday life
+    - Portraits, landscapes and still lifes
+    - Soft, intimate light
+  reaction:
+    fr: Dans une république protestante et marchande, sans commandes d'Église, les peintres vendent des sujets profanes
+      aux bourgeois.
+    en: In a Protestant merchant republic without church commissions, painters sell secular subjects to the middle
+      class.
+  leaders:
+  - fr: Rembrandt
+    en: Rembrandt
+  - fr: Vermeer
+    en: Vermeer
+  - fr: Frans Hals
+    en: Frans Hals
+  emblem: Q167605
 - id: classicisme
   name:
     fr: Classicisme français
@@ -108,6 +300,27 @@ movements:
   place:
     fr: France
     en: France
+  traits:
+    fr:
+    - Composition claire et ordonnée
+    - Sujets antiques et bibliques
+    - Paysage idéal
+    en:
+    - Clear, ordered composition
+    - Classical and biblical subjects
+    - Ideal landscape
+  reaction:
+    fr: Face à l'exubérance baroque, la France de Louis XIII et de Louis XIV privilégie la raison, l'ordre et la
+      mesure.
+    en: Against Baroque exuberance, the France of Louis XIII and Louis XIV favours reason, order and restraint.
+  leaders:
+  - fr: Nicolas Poussin
+    en: Nicolas Poussin
+  - fr: Claude Lorrain
+    en: Claude Lorrain
+  - fr: Philippe de Champaigne
+    en: Philippe de Champaigne
+  emblem: Q1140358
 - id: rococo
   name:
     fr: Rococo et XVIIIe siècle
@@ -118,6 +331,26 @@ movements:
   place:
     fr: France et Italie
     en: France and Italy
+  traits:
+    fr:
+    - Couleurs pastel et légèreté
+    - Fêtes galantes et scènes amoureuses
+    - Courbes et grâce décorative
+    en:
+    - Pastel colours and lightness
+    - Fêtes galantes and love scenes
+    - Curves and decorative grace
+  reaction:
+    fr: Après la solennité du règne de Louis XIV, l'aristocratie veut une peinture légère, intime et plaisante.
+    en: After the solemnity of Louis XIV's reign, the aristocracy wants light, intimate and pleasing painting.
+  leaders:
+  - fr: Antoine Watteau
+    en: Antoine Watteau
+  - fr: François Boucher
+    en: François Boucher
+  - fr: Jean-Honoré Fragonard
+    en: Jean-Honoré Fragonard
+  emblem: Q2629559
 - id: neoclassicisme
   name:
     fr: Néoclassicisme
@@ -128,6 +361,24 @@ movements:
   place:
     fr: France
     en: France
+  traits:
+    fr:
+    - Lignes nettes, dessin précis
+    - Sujets et décors antiques
+    - Vertu civique et héroïsme
+    en:
+    - Crisp lines, precise drawing
+    - Classical subjects and settings
+    - Civic virtue and heroism
+  reaction:
+    fr: Contre la frivolité du rococo, et nourri par les fouilles de Pompéi, il prône la vertu et la rigueur antiques.
+    en: Against Rococo frivolity, and fed by the excavations of Pompeii, it extols classical virtue and rigour.
+  leaders:
+  - fr: Jacques-Louis David
+    en: Jacques-Louis David
+  - fr: Ingres
+    en: Ingres
+  emblem: Q476458
 - id: romantisme
   name:
     fr: Romantisme
@@ -138,6 +389,26 @@ movements:
   place:
     fr: Europe
     en: Europe
+  traits:
+    fr:
+    - L'émotion et la passion avant la raison
+    - Couleur vive et touche libre
+    - Nature sublime, drames et Orient
+    en:
+    - Emotion and passion before reason
+    - Vivid colour and free brushwork
+    - Sublime nature, drama and the Orient
+  reaction:
+    fr: Contre la raison et la ligne néoclassiques, il exalte l'émotion, l'individu et la couleur.
+    en: Against Neoclassical reason and line, it exalts emotion, the individual and colour.
+  leaders:
+  - fr: Eugène Delacroix
+    en: Eugène Delacroix
+  - fr: Caspar David Friedrich
+    en: Caspar David Friedrich
+  - fr: William Turner
+    en: J. M. W. Turner
+  emblem: Q29530
 - id: realisme
   name:
     fr: Réalisme
@@ -148,6 +419,27 @@ movements:
   place:
     fr: France et Russie
     en: France and Russia
+  traits:
+    fr:
+    - Vie quotidienne et travail
+    - Gens ordinaires à l'échelle de la peinture d'histoire
+    - Refus de l'idéalisation
+    en:
+    - Everyday life and work
+    - Ordinary people on the scale of history painting
+    - Refusal of idealisation
+  reaction:
+    fr: Contre les rêves romantiques et l'idéal académique, il peint le monde tel qu'il est, paysans et ouvriers
+      compris.
+    en: Against Romantic dreams and the academic ideal, it paints the world as it is, peasants and workers included.
+  leaders:
+  - fr: Gustave Courbet
+    en: Gustave Courbet
+  - fr: Jean-François Millet
+    en: Jean-François Millet
+  - fr: Édouard Manet
+    en: Édouard Manet
+  emblem: Q540488
 - id: impressionnisme
   name:
     fr: Impressionnisme
@@ -158,6 +450,27 @@ movements:
   place:
     fr: France
     en: France
+  traits:
+    fr:
+    - Touches rapides et visibles
+    - Couleurs claires, ombres colorées
+    - Lumière changeante, peinte en plein air
+    en:
+    - Quick, visible brushstrokes
+    - Light colours, coloured shadows
+    - Changing light, painted outdoors
+  reaction:
+    fr: Écartés du Salon officiel, ces peintres exposent seuls dès 1874 et peignent l'instant plutôt que l'histoire.
+    en: Shut out of the official Salon, these painters exhibit on their own from 1874 and paint the moment rather
+      than history.
+  leaders:
+  - fr: Claude Monet
+    en: Claude Monet
+  - fr: Auguste Renoir
+    en: Pierre-Auguste Renoir
+  - fr: Edgar Degas
+    en: Edgar Degas
+  emblem: Q328523
 - id: postimpressionnisme
   name:
     fr: Postimpressionnisme
@@ -168,6 +481,28 @@ movements:
   place:
     fr: France
     en: France
+  traits:
+    fr:
+    - Couleurs pures et expressives
+    - Formes simplifiées ou construites
+    - 'Touche personnelle : points, tourbillons, aplats'
+    en:
+    - Pure, expressive colours
+    - Simplified or constructed forms
+    - 'Personal brushwork: dots, swirls, flat areas'
+  reaction:
+    fr: 'Héritiers de l''impressionnisme, ils veulent aller au-delà de l''impression : la structure (Cézanne), l''émotion
+      (Van Gogh), le symbole (Gauguin).'
+    en: 'Heirs to Impressionism, they want to go beyond the impression: structure (Cézanne), emotion (Van Gogh),
+      symbol (Gauguin).'
+  leaders:
+  - fr: Paul Cézanne
+    en: Paul Cézanne
+  - fr: Vincent van Gogh
+    en: Vincent van Gogh
+  - fr: Paul Gauguin
+    en: Paul Gauguin
+  emblem: Q45585
 - id: symbolisme
   name:
     fr: Symbolisme et Art nouveau
@@ -178,6 +513,26 @@ movements:
   place:
     fr: Europe
     en: Europe
+  traits:
+    fr:
+    - Rêve, mythe et mystère
+    - Lignes ornementales, or et motifs
+    - Angoisse et vie intérieure
+    en:
+    - Dream, myth and mystery
+    - Ornamental lines, gold and patterns
+    - Anxiety and inner life
+  reaction:
+    fr: 'Contre le réalisme et le naturalisme, il veut suggérer l''invisible : les idées, les rêves, l''âme.'
+    en: 'Against Realism and Naturalism, it seeks to suggest the invisible: ideas, dreams, the soul.'
+  leaders:
+  - fr: Gustav Klimt
+    en: Gustav Klimt
+  - fr: Edvard Munch
+    en: Edvard Munch
+  - fr: Odilon Redon
+    en: Odilon Redon
+  emblem: Q698487
 - id: fauvisme-expressionnisme
   name:
     fr: Fauvisme et expressionnisme
@@ -188,6 +543,27 @@ movements:
   place:
     fr: France et Allemagne
     en: France and Germany
+  traits:
+    fr:
+    - Couleurs pures et arbitraires
+    - Formes simplifiées ou déformées
+    - Expression de la sensation ou de l'angoisse
+    en:
+    - Pure, arbitrary colours
+    - Simplified or distorted forms
+    - Expression of sensation or anxiety
+  reaction:
+    fr: Dans le sillage de Van Gogh et de Gauguin, la couleur se libère de la réalité pour exprimer ce que ressent
+      le peintre.
+    en: Following Van Gogh and Gauguin, colour breaks free of reality to express what the painter feels.
+  leaders:
+  - fr: Henri Matisse
+    en: Henri Matisse
+  - fr: André Derain
+    en: André Derain
+  - fr: Ernst Ludwig Kirchner
+    en: Ernst Ludwig Kirchner
+  emblem: Q164517
 - id: cubisme-futurisme
   name:
     fr: Cubisme et futurisme
@@ -198,6 +574,28 @@ movements:
   place:
     fr: Paris et Milan
     en: Paris and Milan
+  traits:
+    fr:
+    - Objets décomposés en facettes
+    - Plusieurs points de vue à la fois
+    - 'Futurisme : vitesse et mouvement'
+    en:
+    - Objects broken into facets
+    - Several viewpoints at once
+    - 'Futurism: speed and movement'
+  reaction:
+    fr: Dans le prolongement de Cézanne, il abandonne la perspective héritée de la Renaissance ; le futurisme y
+      ajoute le culte de la vitesse.
+    en: Building on Cézanne, it abandons the perspective inherited from the Renaissance; Futurism adds the cult
+      of speed.
+  leaders:
+  - fr: Pablo Picasso
+    en: Pablo Picasso
+  - fr: Georges Braque
+    en: Georges Braque
+  - fr: Umberto Boccioni
+    en: Umberto Boccioni
+  emblem: Q910199
 - id: surrealisme
   name:
     fr: Surréalisme
@@ -208,6 +606,26 @@ movements:
   place:
     fr: Paris
     en: Paris
+  traits:
+    fr:
+    - Images de rêve, précises et illogiques
+    - Rapprochements inattendus d'objets
+    - Inconscient et hasard
+    en:
+    - Dream images, precise yet illogical
+    - Unexpected pairings of objects
+    - The unconscious and chance
+  reaction:
+    fr: Né de Dada après la Première Guerre mondiale et nourri par Freud, il explore l'inconscient contre la raison.
+    en: Born out of Dada after the First World War and fed by Freud, it explores the unconscious against reason.
+  leaders:
+  - fr: Salvador Dalí
+    en: Salvador Dalí
+  - fr: René Magritte
+    en: René Magritte
+  - fr: Max Ernst
+    en: Max Ernst
+  emblem: Q25729
 - id: abstraction
   name:
     fr: Abstraction et expressionnisme abstrait
@@ -218,6 +636,27 @@ movements:
   place:
     fr: Europe puis New York
     en: Europe, then New York
+  traits:
+    fr:
+    - Aucun sujet reconnaissable
+    - Formes, lignes et couleurs pour elles-mêmes
+    - 'Après 1945 : grands formats et geste'
+    en:
+    - No recognisable subject
+    - Shapes, lines and colours for their own sake
+    - 'After 1945: huge formats and gesture'
+  reaction:
+    fr: La peinture renonce à représenter le monde ; après 1945, New York prend le relais de Paris avec l'expressionnisme
+      abstrait.
+    en: Painting gives up representing the world; after 1945, New York takes over from Paris with Abstract Expressionism.
+  leaders:
+  - fr: Vassily Kandinsky
+    en: Wassily Kandinsky
+  - fr: Piet Mondrian
+    en: Piet Mondrian
+  - fr: Jackson Pollock
+    en: Jackson Pollock
+  emblem: Q18710661
 - id: pop-art
   name:
     fr: Pop art
@@ -228,6 +667,27 @@ movements:
   place:
     fr: Londres et New York
     en: London and New York
+  traits:
+    fr:
+    - Images de la publicité et des comics
+    - Couleurs vives en aplats
+    - Répétition et sérigraphie
+    en:
+    - Images from advertising and comics
+    - Bright colours in flat areas
+    - Repetition and silkscreen
+  reaction:
+    fr: Contre le sérieux de l'expressionnisme abstrait, il s'empare de la culture de masse et de la société de
+      consommation.
+    en: Against the seriousness of Abstract Expressionism, it seizes on mass culture and consumer society.
+  leaders:
+  - fr: Andy Warhol
+    en: Andy Warhol
+  - fr: Roy Lichtenstein
+    en: Roy Lichtenstein
+  - fr: Richard Hamilton
+    en: Richard Hamilton
+  emblem: Q573949
 - id: independants
   name:
     fr: Indépendants du XXe siècle
@@ -239,6 +699,201 @@ movements:
     fr: Europe et États-Unis
     en: Europe and the United States
   outside: true
+timeline:
+- trecento
+- premiere-renaissance
+- haute-renaissance
+- manierisme
+- baroque
+- rococo
+- neoclassicisme
+- romantisme
+- realisme
+- impressionnisme
+- postimpressionnisme
+- fauvisme-expressionnisme
+- cubisme-futurisme
+- surrealisme
+- abstraction
+- pop-art
+events:
+- id: de-pictura
+  year: 1435
+  place:
+    fr: Florence
+    en: Florence
+  name:
+    fr: Alberti écrit De la peinture
+    en: Alberti writes On Painting
+  impact:
+    fr: Le premier traité de la Renaissance codifie la perspective linéaire pour les peintres.
+    en: The first Renaissance treatise sets out linear perspective for painters.
+- id: reforme
+  year: 1517
+  place:
+    fr: Wittenberg
+    en: Wittenberg
+  name:
+    fr: Luther lance la Réforme
+    en: Luther launches the Reformation
+  impact:
+    fr: 'Dans les pays protestants, les images religieuses reculent : la peinture se tourne vers des sujets profanes.'
+    en: 'In Protestant lands, religious images decline: painting turns to secular subjects.'
+- id: concile-trente
+  year: 1563
+  place:
+    fr: Trente
+    en: Trent
+  name:
+    fr: Le concile de Trente fixe les règles des images
+    en: The Council of Trent sets rules for images
+  impact:
+    fr: 'La Contre-Réforme veut des images claires et émouvantes : le terrain du baroque.'
+    en: 'The Counter-Reformation wants clear, moving images: the ground for the Baroque.'
+- id: academie
+  year: 1648
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Fondation de l'Académie royale de peinture et de sculpture
+    en: The Royal Academy of Painting and Sculpture is founded
+  impact:
+    fr: Elle impose pendant deux siècles la hiérarchie des genres, avec la peinture d'histoire au sommet.
+    en: For two centuries it imposes the hierarchy of genres, with history painting at the top.
+- id: pompei
+  year: 1748
+  place:
+    fr: Pompéi
+    en: Pompeii
+  name:
+    fr: Début des fouilles de Pompéi
+    en: Excavations begin at Pompeii
+  impact:
+    fr: La redécouverte de l'Antiquité nourrit le néoclassicisme.
+    en: The rediscovery of Antiquity feeds Neoclassicism.
+- id: louvre
+  year: 1793
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Ouverture du musée du Louvre
+    en: The Louvre opens as a museum
+  impact:
+    fr: 'Les collections royales deviennent publiques : les artistes viennent y copier les maîtres.'
+    en: 'The royal collections open to the public: artists come to copy the masters.'
+- id: photographie
+  year: 1839
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Annonce du daguerréotype, la photographie
+    en: The daguerreotype, photography, is announced
+  impact:
+    fr: 'La peinture n''a plus le monopole de la ressemblance : elle va chercher d''autres voies.'
+    en: 'Painting loses its monopoly on likeness: it will look for other paths.'
+- id: tube
+  year: 1841
+  place:
+    fr: Londres
+    en: London
+  name:
+    fr: Invention du tube de peinture en métal
+    en: The metal paint tube is invented
+  impact:
+    fr: 'Les couleurs se transportent facilement : la peinture en plein air devient possible.'
+    en: 'Colours become easy to carry: painting outdoors becomes possible.'
+- id: refuses
+  year: 1863
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Salon des refusés
+    en: The Salon des Refusés
+  impact:
+    fr: 'Les œuvres rejetées par le Salon sont exposées, dont Le Déjeuner sur l''herbe : la modernité fait scandale.'
+    en: 'Works rejected by the Salon go on show, including Luncheon on the Grass: modernity causes a scandal.'
+- id: impressionnistes
+  year: 1874
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Première exposition impressionniste
+    en: First Impressionist exhibition
+  impact:
+    fr: Des artistes exposent hors du Salon, chez le photographe Nadar ; un critique les baptise « impressionnistes
+      ».
+    en: Artists exhibit outside the Salon, at the photographer Nadar's studio; a critic dubs them 'Impressionists'.
+- id: fauves
+  year: 1905
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Salon d'automne et « cage aux fauves »
+    en: The Salon d'Automne and its 'cage of wild beasts'
+  impact:
+    fr: Les couleurs violentes de Matisse et Derain valent au groupe le nom de « fauves ».
+    en: The violent colours of Matisse and Derain earn the group the name 'Fauves' (wild beasts).
+- id: futurisme
+  year: 1909
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Manifeste du futurisme
+    en: The Futurist Manifesto
+  impact:
+    fr: Marinetti publie à la une du Figaro un appel à célébrer la vitesse, la machine et la ville moderne.
+    en: Marinetti publishes on the front page of Le Figaro a call to celebrate speed, machines and the modern city.
+- id: dada
+  year: 1916
+  place:
+    fr: Zurich
+    en: Zurich
+  name:
+    fr: Naissance de Dada au Cabaret Voltaire
+    en: Dada is born at the Cabaret Voltaire
+  impact:
+    fr: 'En pleine guerre, des artistes tournent l''art en dérision : le surréalisme en naîtra.'
+    en: 'In the middle of the war, artists mock art itself: Surrealism will grow out of it.'
+- id: bauhaus
+  year: 1919
+  place:
+    fr: Weimar
+    en: Weimar
+  name:
+    fr: Fondation du Bauhaus
+    en: The Bauhaus is founded
+  impact:
+    fr: L'école allemande réunit art et artisanat ; Kandinsky et Klee y enseigneront.
+    en: The German school unites art and craft; Kandinsky and Klee will teach there.
+- id: surrealisme
+  year: 1924
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Manifeste du surréalisme
+    en: The Surrealist Manifesto
+  impact:
+    fr: 'André Breton définit le surréalisme : laisser parler l''inconscient, sans contrôle de la raison.'
+    en: 'André Breton defines Surrealism: letting the unconscious speak, free from the control of reason.'
+- id: art-degenere
+  year: 1937
+  place:
+    fr: Munich
+    en: Munich
+  name:
+    fr: Exposition nazie « L'Art dégénéré »
+    en: The Nazi 'Degenerate Art' exhibition
+  impact:
+    fr: Les nazis exposent pour les ridiculiser les œuvres modernes ; beaucoup d'artistes fuient vers les États-Unis.
+    en: The Nazis display modern works to ridicule them; many artists flee to the United States.
 key_painters:
   Q7814:
     name: Giotto

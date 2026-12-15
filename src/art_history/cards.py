@@ -1,10 +1,18 @@
 """Cards are generated from the selection and the catalog, never written by hand.
 
-Level 1, step 1.1 (see docs/ROADMAP.md):
+Level 1 (see docs/ROADMAP.md). Step 1.1:
 - `painting-painter`: the work is shown; give its title and painter. Back: date, movement,
   place and the « à retenir ».
 - `painter-movement`: a key painter is named; give their main movement.
 - `movement-period`: a movement is named; give its period and place.
+Step 1.2:
+- `movement-traits`, `trait-movement`: a movement's three visual hallmarks, both ways.
+- `movement-reaction`: what the movement reacts against.
+- `movement-leaders`: its leading figures.
+- `movement-emblem`: one of its emblematic works is shown; name the movement.
+- `timeline-gap`: the main timeline with one movement missing.
+- `work-date`: the work is shown; give its date.
+- `event-year`, `year-event`: the key events that changed painting, both ways.
 """
 
 from __future__ import annotations
@@ -31,6 +39,16 @@ class Card:
     image: str | None  # URL of the image on our image site, see media.py.
     sources: list[str]
     tags: tuple[str, ...] = ()
+
+
+def roman(n: int) -> str:
+    numerals = [(10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    out = ""
+    for value, letters in numerals:
+        while n >= value:
+            out += letters
+            n -= value
+    return out
 
 
 class Writer:
@@ -63,6 +81,20 @@ class Writer:
         date = work.date.replace("-", "–")
         return self.text["circa"].format(date=date) if work.circa else date
 
+    def century(self, year: int) -> str:
+        n = (year - 1) // 100 + 1
+        if self.lang == "fr":
+            label = roman(n) + ("er" if n == 1 else "e")
+        else:
+            suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+            label = f"{n}{suffix}"
+        return self.text["century"].format(n=label)
+
+    def work_answer(self, work: Work) -> str:
+        return self.text["work_answer"].format(
+            title=self.text["title"].format(title=self.title(work)), painter=self.painter(work)
+        )
+
     def lifespan(self, key: str) -> str:
         painter = self.catalog.painters[key]
         if painter.born is not None and painter.died is not None:
@@ -76,82 +108,235 @@ class Writer:
 
 def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Card]:
     w = Writer(catalog, edition, levels)
-    lang = edition.language
-    cards = []
+    cards: list[Card] = []
     for level in levels:
         order = {m.id: i for i, m in enumerate(level.movements)}
         works = sorted(level.works, key=lambda x: (order[x.movement], x.start))
-        for work in works:
-            movement = level.movement(work.movement)
-            facts = catalog.works[work.id]
-            image = media.url(facts.file) if facts.file else None
-            details = [
-                w.date(work),
-                edition.text["movement"].format(value=movement.name[lang]),
-                edition.text["place"].format(value=work.place[lang]),
-                work.note[lang],
-            ]
-            cards.append(
-                Card(
-                    id=f"painting-painter::{work.id}",
-                    level=level.level,
-                    module="works",
-                    kind="painting-painter",
-                    question=edition.text["what_work"],
-                    answer=edition.text["work_answer"].format(
-                        title=edition.text["title"].format(title=w.title(work)),
-                        painter=w.painter(work),
-                    ),
-                    details=details,
-                    image=image,
-                    sources=[WIKIDATA + work.id]
-                    + ([media.page_url(facts.source)] if facts.source else []),
-                    tags=(f"movement::{work.movement}",),
-                )
-            )
         painters = sorted(
             level.key_painters.items(),
             key=lambda item: (order[item[1].movement], catalog.painters[item[0]].born or 0),
         )
-        for key, painter in painters:
-            name = w.name(key)
-            movement = level.movement(painter.movement)
-            titles = [w.title(x) for x in works if key in catalog.works[x.id].painters]
-            life = w.lifespan(key)
-            cards.append(
-                Card(
-                    id=f"painter-movement::{key}",
-                    level=level.level,
-                    module="painters",
-                    kind="painter-movement",
-                    question=edition.text["painter_movement"].format(name=name),
-                    answer=movement.name[lang],
-                    details=([life] if life else []) + w.line("works_list", titles),
-                    image=None,
-                    sources=[WIKIDATA + key],
-                    tags=(f"movement::{painter.movement}",),
+        cards += work_cards(level, works, w)
+        cards += painter_cards(level, works, painters, w)
+        cards += movement_cards(level, works, painters, w)
+        cards += chronology_cards(level, works, w)
+    return cards
+
+
+def card(level: Level, module: str, kind: str, key: str, **fields) -> Card:
+    return Card(id=f"{kind}::{key}", level=level.level, module=module, kind=kind, **fields)
+
+
+def image_of(w: Writer, work: Work) -> tuple[str | None, list[str]]:
+    """The work's image URL, and its sources (Wikidata, then the image's own page)."""
+    facts = w.catalog.works[work.id]
+    image = media.url(facts.file) if facts.file else None
+    sources = [WIKIDATA + work.id] + ([media.page_url(facts.source)] if facts.source else [])
+    return image, sources
+
+
+def work_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
+    cards = []
+    for work in works:
+        movement = level.movement(work.movement)
+        image, sources = image_of(w, work)
+        cards.append(
+            card(
+                level,
+                "works",
+                "painting-painter",
+                work.id,
+                question=w.text["what_work"],
+                answer=w.work_answer(work),
+                details=[
+                    w.date(work),
+                    w.text["movement"].format(value=movement.name[w.lang]),
+                    w.text["place"].format(value=work.place[w.lang]),
+                    work.note[w.lang],
+                ],
+                image=image,
+                sources=sources,
+                tags=(f"movement::{work.movement}",),
+            )
+        )
+    return cards
+
+
+def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[Card]:
+    cards = []
+    for key, painter in painters:
+        titles = [w.title(x) for x in works if key in w.catalog.works[x.id].painters]
+        life = w.lifespan(key)
+        cards.append(
+            card(
+                level,
+                "painters",
+                "painter-movement",
+                key,
+                question=w.text["painter_movement"].format(name=w.name(key)),
+                answer=level.movement(painter.movement).name[w.lang],
+                details=([life] if life else []) + w.line("works_list", titles),
+                image=None,
+                sources=[WIKIDATA + key],
+                tags=(f"movement::{painter.movement}",),
+            )
+        )
+    return cards
+
+
+def movement_cards(level: Level, works: list[Work], painters, w: Writer) -> list[Card]:
+    """Grouped by kind, so that a card and its reverse are never introduced one after the other."""
+    lang = w.lang
+    movements = [m for m in level.movements if not m.outside]
+    by_id = {x.id: x for x in works}
+    kinds: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "movement-period",
+            "movement-traits",
+            "movement-reaction",
+            "movement-leaders",
+            "movement-emblem",
+            "trait-movement",
+        )
+    }
+    for m in movements:
+        name = m.name[lang]
+        tags = (f"movement::{m.id}",)
+        start, end = m.period
+        period = w.text["period"].format(start=start, end=end, place=m.place[lang])
+        key_names = [w.name(key) for key, p in painters if p.movement == m.id]
+        examples = [f"{w.title(x)} ({w.painter(x)})" for x in works if x.movement == m.id][:3]
+        common = dict(level=level, module="movements", key=m.id, image=None, sources=[], tags=tags)
+        kinds["movement-period"].append(
+            card(
+                kind="movement-period",
+                question=w.text["movement_period"].format(name=name),
+                answer=period,
+                details=w.line("painters_list", key_names) + w.line("works_list", examples),
+                **common,
+            )
+        )
+        if m.traits:
+            traits = " · ".join(m.traits[lang])
+            kinds["movement-traits"].append(
+                card(
+                    kind="movement-traits",
+                    question=w.text["movement_traits"].format(name=name),
+                    answer=traits,
+                    details=[period],
+                    **common,
                 )
             )
-        for movement in level.movements:
-            if movement.outside:
-                continue
-            start, end = movement.period
-            leaders = [w.name(key) for key, p in painters if p.movement == movement.id]
-            examples = [
-                f"{w.title(x)} ({w.painter(x)})" for x in works if x.movement == movement.id
-            ][:3]
-            cards.append(
-                Card(
-                    id=f"movement-period::{movement.id}",
-                    level=level.level,
-                    module="movements",
-                    kind="movement-period",
-                    question=edition.text["movement_period"].format(name=movement.name[lang]),
-                    answer=f"{start}–{end} · {movement.place[lang]}",
-                    details=w.line("painters_list", leaders) + w.line("works_list", examples),
-                    image=None,
-                    sources=[],
-                    tags=(f"movement::{movement.id}",),
+            kinds["trait-movement"].append(
+                card(
+                    kind="trait-movement",
+                    question=w.text["trait_movement"].format(traits=traits),
+                    answer=name,
+                    details=[period],
+                    **common,
                 )
             )
+        if m.reaction:
+            kinds["movement-reaction"].append(
+                card(
+                    kind="movement-reaction",
+                    question=w.text["movement_reaction"].format(name=name),
+                    answer=m.reaction[lang],
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.leaders:
+            kinds["movement-leaders"].append(
+                card(
+                    kind="movement-leaders",
+                    question=w.text["movement_leaders"].format(name=name),
+                    answer=", ".join(leader[lang] for leader in m.leaders),
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.emblem:
+            work = by_id[m.emblem]
+            image, sources = image_of(w, work)
+            kinds["movement-emblem"].append(
+                card(
+                    kind="movement-emblem",
+                    question=w.text["movement_emblem"],
+                    answer=name,
+                    details=[w.work_answer(work), w.date(work), period],
+                    **{**common, "image": image, "sources": sources},
+                )
+            )
+    return [c for group in kinds.values() for c in group]
+
+
+def chronology_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
+    lang = w.lang
+    cards = []
+    timeline = [level.movement(key) for key in level.timeline]
+    for before, missing, after in zip(timeline, timeline[1:], timeline[2:], strict=False):
+        start, end = missing.period
+        cards.append(
+            card(
+                level,
+                "chronology",
+                "timeline-gap",
+                missing.id,
+                question=w.text["timeline_gap"].format(
+                    before=before.name[lang], after=after.name[lang]
+                ),
+                answer=missing.name[lang],
+                details=[w.text["period"].format(start=start, end=end, place=missing.place[lang])],
+                image=None,
+                sources=[],
+                tags=(f"movement::{missing.id}",),
+            )
+        )
+    for event in level.events:
+        common = dict(level=level, module="chronology", key=event.id, image=None, sources=[])
+        cards.append(
+            card(
+                kind="event-year",
+                question=w.text["event_year"].format(name=event.name[lang]),
+                answer=str(event.year),
+                details=[event.place[lang], event.impact[lang]],
+                **common,
+            )
+        )
+    for work in works:
+        image, sources = image_of(w, work)
+        cards.append(
+            card(
+                level,
+                "chronology",
+                "work-date",
+                work.id,
+                question=w.text["work_date"],
+                answer=w.date(work),
+                details=[
+                    w.work_answer(work),
+                    w.century(work.start),
+                    w.text["movement"].format(value=level.movement(work.movement).name[lang]),
+                ],
+                image=image,
+                sources=sources,
+                tags=(f"movement::{work.movement}",),
+            )
+        )
+    for event in level.events:
+        cards.append(
+            card(
+                level,
+                "chronology",
+                "year-event",
+                event.id,
+                question=w.text["year_event"].format(place=event.place[lang], year=event.year),
+                answer=event.name[lang],
+                details=[event.impact[lang]],
+                image=None,
+                sources=[],
+            )
+        )
     return cards
