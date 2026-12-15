@@ -1,311 +1,1959 @@
 # Généré par `make fetch` depuis Wikidata le 2026-12-15.
 # Ne pas corriger à la main : le fichier est réécrit à chaque import.
-paintings:
-- id: Q12418
-  title:
-    fr: La Joconde
-    en: Mona Lisa
-  painter: Q762
-  year: 1503
-  movements:
-  - Q1404472
-  collections:
-  - Q3044768
-  image: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
-  fame: 147
-- id: Q45585
-  title:
-    fr: La Nuit étoilée
-    en: The Starry Night
-  painter: Q5582
-  year: 1889
-  movements:
-  - Q166713
-  collections:
-  - Q188740
-  image: Starry Night.webp
-  fame: 77
-- id: Q185372
-  title:
-    fr: La Jeune Fille à la perle
-    en: Girl with a Pearl Earring
-  painter: Q41264
-  year: 1665
-  movements:
-  - Q2352880
-  collections:
-  - Q221092
-  image: 1665 Girl with a Pearl Earring.jpg
-  fame: 72
-- id: Q175036
-  title:
-    fr: Guernica
-    en: Guernica
-  painter: Q5593
-  year: 1937
-  movements:
-  - Q42934
-  collections:
-  - Q460889
-  image: Mural del "Guernica" de Picasso.jpg
-  fame: 71
-- id: Q29530
-  title:
-    fr: La Liberté guidant le peuple
-    en: Liberty Leading the People
-  painter: Q33477
-  year: 1830
-  movements:
-  - Q37068
-  collections:
-  - Q3044768
-  image: La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration
-    2024.jpg
-  fame: 67
-- id: Q219831
-  title:
-    fr: La Ronde de nuit
-    en: The Night Watch
-  painter: Q5598
-  year: 1642
-  movements:
-  - Q2352880
-  collections:
-  - Q1820897
-  - Q190804
-  image: La ronda de noche, por Rembrandt van Rijn.jpg
-  fame: 59
-- id: Q151047
-  title:
-    fr: La Naissance de Vénus
-    en: The Birth of Venus
-  painter: Q5669
-  year: 1485
-  movements:
-  - Q1472236
-  collections:
-  - Q51252
-  image: Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg
-  fame: 57
-- id: Q208758
-  title:
-    fr: Les Ménines
-    en: Las Meninas
-  painter: Q297
-  year: 1656
-  movements:
-  - Q37853
-  collections:
-  - Q160112
-  image: Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg
-  fame: 57
-- id: Q154469
-  title:
-    fr: Les Mangeurs de pommes de terre
-    en: The Potato Eaters
-  painter: Q5582
-  year: 1885
-  movements:
-  - Q166713
-  collections:
-  - Q224124
-  image: De aardappeleters - s0005V1962 - Van Gogh Museum.jpg
-  fame: 54
-- id: Q1752990
-  title:
-    fr: La Mort de Socrate
-    en: The Death of Socrates
-  painter: Q83155
-  year: 1787
-  movements:
-  - Q189458
-  - Q577147
-  collections:
-  - Q160236
-  image: The Death of Socrates MET DP-13139-001.jpg
-  fame: 52
+# Les choix éditoriaux (titres français, dates, mouvements…) sont dans data/level-*.yml.
+works:
+  Q2067212:
+    title:
+      fr: La Déposition de croix
+      en: Lamentation
+    painters:
+    - Q7814
+    image: commons.wikimedia.org/Compianto sul Cristo morto.jpg
+  Q3504778:
+    title:
+      fr: Le Baiser de Judas
+      en: Kiss of Judas
+    painters:
+    - Q7814
+    image: commons.wikimedia.org/Giotto di Bondone - No. 31 Scenes from the Life of Christ - 15. The Arrest
+      of Christ (Kiss of Judas) - WGA09216.jpg
+  Q1569622:
+    title:
+      fr: Maestà di Santa Trinita
+      en: Madonna and Child Enthroned with Angels and Prophets. ˋSanta Trinità Maestà´
+    painters:
+    - Q15790
+    image: commons.wikimedia.org/Cimabue - Maestà di Santa Trinita - Google Art Project.jpg
+  Q667202:
+    title:
+      fr: La Maestà
+      en: Maestà
+    painters:
+    - Q15792
+    image: commons.wikimedia.org/Maest 0 duccio 1308-11 siena duomo.jpg
+  Q979440:
+    title:
+      fr: Annonciation entre les saints Ansan et Marguerite
+      en: Annunciation with Saints Maxima and Ansanus
+    painters:
+    - Q221043
+    - Q504963
+    image: commons.wikimedia.org/Simone Martini — Annunciation with St. Margaret and St. Ansanus.jpg
+  Q2401235:
+    title:
+      fr: Les Effets du bon et du mauvais gouvernement
+      en: The Allegory of Good and Bad Government
+    painters:
+    - Q211562
+    image: commons.wikimedia.org/Sala amb frescos d'Ambrogio Lorenzetti, Palazzo Pubblico de Siena.JPG
+  Q220859:
+    title:
+      fr: Les Époux Arnolfini
+      en: Arnolfini Portrait
+    painters:
+    - Q102272
+    image: commons.wikimedia.org/Van Eyck - Arnolfini Portrait.jpg
+  Q734834:
+    title:
+      fr: L'Agneau mystique
+      en: Ghent Altarpiece
+    painters:
+    - Q102272
+    - Q364350
+    image: commons.wikimedia.org/Ghent Altarpiece Google Art Project.jpg
+  Q1516449:
+    title:
+      fr: La Vierge du chancelier Rolin
+      en: Madonna of Chancellor Rolin
+    painters:
+    - Q102272
+    image: commons.wikimedia.org/The Virgin with Chancellor Rolin by Jan van Eyck (Louvre).webp
+  Q568847:
+    title:
+      fr: La Descente de Croix
+      en: The Descent from the Cross
+    painters:
+    - Q68631
+    image: commons.wikimedia.org/El Descendimiento, by Rogier van der Weyden, from Prado in Google Earth.jpg
+  Q701035:
+    title:
+      fr: Le Jugement dernier
+      en: The Last Judgment
+    painters:
+    - Q106851
+    image: commons.wikimedia.org/Das Jüngste Gericht (Memling).jpg
+  Q18686031:
+    title:
+      fr: Triptyque Portinari
+      en: Portinari Triptych
+    painters:
+    - Q215251
+    image: commons.wikimedia.org/Hugo van der Goes 004.jpg
+  Q321303:
+    title:
+      fr: Le Jardin des délices
+      en: The Garden of Earthly Delights
+    painters:
+    - Q130531
+    image: commons.wikimedia.org/The Garden of Earthly Delights by Bosch High Resolution 2.jpg
+  Q977200:
+    title:
+      fr: Trinité
+      en: Holy Trinity
+    painters:
+    - Q5811
+    image: commons.wikimedia.org/Masaccio - Trinity - Santa Maria Novella.jpg
+  Q1759631:
+    title:
+      fr: Le Paiement du tribut
+      en: The Tribute Money
+    painters:
+    - Q5811
+    image: commons.wikimedia.org/The Tribute Money by Masaccio.jpg
+  Q2378534:
+    title:
+      fr: L'Annonciation du couvent San Marco
+      en: Annunciation
+    painters:
+    - Q5664
+    image: commons.wikimedia.org/Angelico - Annunciation - San Marco north corridor.jpg
+  Q2265370:
+    title:
+      fr: La Bataille de San Romano
+      en: The Battle of San Romano
+    painters:
+    - Q192488
+    image: commons.wikimedia.org/Uccello — the Battle of San Romano.jpg
+  Q1212920:
+    title:
+      fr: La Flagellation du Christ
+      en: Flagellation of Christ
+    painters:
+    - Q5822
+    image: commons.wikimedia.org/Piero della Francesca Flagellazione-gndm-full.jpg
+  Q546297:
+    title:
+      fr: Lamentation sur le Christ mort
+      en: Lamentation of Christ
+    painters:
+    - Q5681
+    image: commons.wikimedia.org/Lamentación sobre Cristo muerto, por Andrea Mantegna.jpg
+  Q549847:
+    title:
+      fr: Le Printemps
+      en: Primavera
+    painters:
+    - Q5669
+    image: commons.wikimedia.org/Sandro Botticelli - La Primavera - Google Art Project.jpg
+  Q151047:
+    title:
+      fr: La Naissance de Vénus
+      en: The Birth of Venus
+    painters:
+    - Q5669
+    image: commons.wikimedia.org/Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg
+  Q11935346:
+    title:
+      fr: La Vierge aux rochers
+      en: Virgin of the Rocks
+    painters:
+    - Q762
+    image: commons.wikimedia.org/Leonardo Da Vinci - Vergine delle Rocce (Louvre).jpg
+  Q474338:
+    title:
+      fr: La Dame à l'hermine
+      en: Lady with an Ermine
+    painters:
+    - Q762
+    image: commons.wikimedia.org/Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg
+  Q128910:
+    title:
+      fr: La Cène
+      en: The Last Supper
+    painters:
+    - Q762
+    image: commons.wikimedia.org/Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg
+  Q12418:
+    title:
+      fr: La Joconde
+      en: Mona Lisa
+    painters:
+    - Q762
+    image: commons.wikimedia.org/Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
+  Q500242:
+    title:
+      fr: La Création d'Adam
+      en: The Creation of Adam
+    painters:
+    - Q5592
+    image: commons.wikimedia.org/The Creation of Adam perspective fix.jpg
+  Q567861:
+    title:
+      fr: Le Jugement dernier
+      en: The Last Judgment
+    painters:
+    - Q5592
+    image: commons.wikimedia.org/Last Judgement (Michelangelo).jpg
+  Q186953:
+    title:
+      fr: L'École d'Athènes
+      en: The School of Athens
+    painters:
+    - Q5597
+    image: commons.wikimedia.org/"The School of Athens" by Raffaello Sanzio da Urbino.jpg
+  Q328079:
+    title:
+      fr: La Madone Sixtine
+      en: Sistine Madonna
+    painters:
+    - Q5597
+    image: commons.wikimedia.org/Raphael - The Sistine Madonna - Google Arts & Culture.jpg
+  Q546977:
+    title:
+      fr: Portrait de Baldassare Castiglione
+      en: Portrait of Baldassare Castiglione
+    painters:
+    - Q5597
+    image: commons.wikimedia.org/Baldassare Castiglione, by Raffaello Sanzio, from C2RMF retouched.jpg
+  Q3947115:
+    title:
+      fr: L'Extase de saint François
+      en: Saint Francis in the Desert
+    painters:
+    - Q17169
+    image: commons.wikimedia.org/Giovanni Bellini - Saint Francis in the Desert - Google Art Project.jpg
+  Q930137:
+    title:
+      fr: La Tempête
+      en: The Tempest
+    painters:
+    - Q8459
+    image: commons.wikimedia.org/Giorgione - Das Gewitter.jpg
+  Q1899740:
+    title:
+      fr: L'Assomption de la Vierge
+      en: Assumption of the Virgin
+    painters:
+    - Q47551
+    image: commons.wikimedia.org/Tizian 041.jpg
+  Q1206860:
+    title:
+      fr: Bacchus et Ariane
+      en: Bacchus and Ariadne
+    painters:
+    - Q47551
+    image: commons.wikimedia.org/Titian Bacchus and Ariadne.jpg
+  Q727875:
+    title:
+      fr: Vénus d'Urbin
+      en: Venus of Urbino
+    painters:
+    - Q47551
+    image: commons.wikimedia.org/Tiziano's Venere di Urbino (from The History BLog).jpg
+  Q185255:
+    title:
+      fr: Les Noces de Cana
+      en: The Wedding at Cana
+    painters:
+    - Q9440
+    image: commons.wikimedia.org/Les Noces de Cana - Paolo Veronese - Musée du Louvre Peintures INV 142
+      ; MR 384.jpg
+  Q2472983:
+    title:
+      fr: La Cène
+      en: Last Supper
+    painters:
+    - Q9319
+    image: commons.wikimedia.org/Jacopo Tintoretto - The Last Supper - WGA22649.jpg
+  Q2546309:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait with Fur-Trimmed Robe
+    painters:
+    - Q5580
+    image: commons.wikimedia.org/Dürer Alte Pinakothek.jpg
+  Q699388:
+    title:
+      fr: Le Lièvre
+      en: Young Hare
+    painters:
+    - Q5580
+    image: commons.wikimedia.org/Albrecht Dürer - Hare, 1502 - Google Art Project.jpg
+  Q591762:
+    title:
+      fr: Retable d'Issenheim
+      en: Isenheim Altarpiece
+    painters:
+    - Q154338
+    - Q1990496
+    image: commons.wikimedia.org/Isenheim Altarpiece - In situ (cropped).jpg
+  Q3605055:
+    title:
+      fr: Adam et Ève
+      en: Adam and Eve
+    painters:
+    - Q191748
+    image: commons.wikimedia.org/Cranach, adamo ed eva, uffizi.jpg
+  Q1212937:
+    title:
+      fr: Les Ambassadeurs
+      en: The Ambassadors
+    painters:
+    - Q48319
+    image: commons.wikimedia.org/Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg
+  Q15293656:
+    title:
+      fr: La Tour de Babel
+      en: The Tower of Babel
+    painters:
+    - Q43270
+    image: commons.wikimedia.org/Pieter Bruegel d. Ä., Kunsthistorisches Museum Wien, Gemäldegalerie -
+      Turmbau zu Babel - GG 1026 - Kunsthistorisches Museum.jpg
+  Q500985:
+    title:
+      fr: Chasseurs dans la neige
+      en: The Hunters in the Snow
+    painters:
+    - Q43270
+    image: commons.wikimedia.org/Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art
+      Project.jpg
+  Q3705703:
+    title:
+      fr: La Déposition
+      en: The Deposition from the Cross
+    painters:
+    - Q207929
+    image: commons.wikimedia.org/Jacopo Pontormo - Kreuzabnahme Christi.jpg
+  Q867403:
+    title:
+      fr: La Vierge au long cou
+      en: Madonna with the Long Neck
+    painters:
+    - Q9348
+    image: commons.wikimedia.org/Parmigianino - Madonna and Child with Angels, known as the Madonna with
+      the Long Neck.jpg
+  Q1430990:
+    title:
+      fr: Allégorie du triomphe de Vénus
+      en: Venus, Cupid, Folly and Time
+    painters:
+    - Q7803
+    image: commons.wikimedia.org/Angelo Bronzino - Venus, Cupid, Folly and Time - National Gallery, London.jpg
+  Q94802:
+    title:
+      fr: L'Enterrement du comte d'Orgaz
+      en: The Burial of the Count of Orgaz
+    painters:
+    - Q301
+    image: commons.wikimedia.org/El Greco - The Burial of the Count of Orgaz.JPG
+  Q883994:
+    title:
+      fr: Vue de Tolède
+      en: View of Toledo
+    painters:
+    - Q301
+    image: commons.wikimedia.org/El Greco View of Toledo.jpg
+  Q16333797:
+    title:
+      fr: Vertumne
+      en: Rudolf II as Vertumnus
+    painters:
+    - Q7751
+    image: commons.wikimedia.org/Vertumnus årstidernas gud målad av Giuseppe Arcimboldo 1591 - Skoklosters
+      slott - 91503.jpg
+  Q542066:
+    title:
+      fr: Gabrielle d'Estrées et une de ses sœurs
+      en: Gabrielle d'Estrées et une de ses sœurs
+    image: commons.wikimedia.org/Gabrielle d'Estrées et une de ses sœurs - Musée du Louvre Peintures RF
+      1937 1.jpg
+  Q969377:
+    title:
+      fr: La Vocation de saint Matthieu
+      en: The Calling of Saint Matthew
+    painters:
+    - Q42207
+    image: commons.wikimedia.org/Caravaggio — The Calling of Saint Matthew.jpg
+  Q2470123:
+    title:
+      fr: Judith décapitant Holopherne
+      en: Judith Beheading Holofernes
+    painters:
+    - Q42207
+    image: commons.wikimedia.org/Judith Beheading Holofernes - Caravaggio.jpg
+  Q597114:
+    title:
+      fr: La Mort de la Vierge
+      en: Death of the Virgin
+    painters:
+    - Q42207
+    image: commons.wikimedia.org/Death of the Virgin-Caravaggio (1606).jpg
+  Q3769169:
+    title:
+      fr: Judith décapitant Holopherne
+      en: Judith Beheading Holofernes
+    painters:
+    - Q212657
+    image: commons.wikimedia.org/Judith Beheading Holofernes.jpg
+  Q2653851:
+    title:
+      fr: L'Érection de la croix
+      en: The Elevation of the Cross
+    painters:
+    - Q5599
+    image: commons.wikimedia.org/Peter Paul Rubens - Raising of the Cross (Cathedral of Antwerp).jpg
+  Q2843410:
+    title:
+      fr: Le Débarquement de la reine à Marseille, le 3 novembre 1600
+      en: The Disembarkation at Marseilles
+    painters:
+    - Q5599
+    image: commons.wikimedia.org/Le Débarquement de la reine à Marseille, le 3 novembre 1600 - Pierre
+      Paul Rubens - Musée du Louvre Peintures INV 1774 ; MR 965.jpg
+  Q1133420:
+    title:
+      fr: La Reddition de Bréda
+      en: The Surrender of Breda
+    painters:
+    - Q297
+    image: commons.wikimedia.org/Velazquez-The Surrender of Breda.jpg
+  Q208758:
+    title:
+      fr: Les Ménines
+      en: Las Meninas
+    painters:
+    - Q297
+    image: commons.wikimedia.org/Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg
+  Q1193312:
+    title:
+      fr: Le Tricheur à l'as de carreau
+      en: The Cheat with the Ace of Diamonds
+    painters:
+    - Q203371
+    image: commons.wikimedia.org/Le Tricheur à l'as de carreau - Georges de La Tour - Musée du Louvre
+      Peintures RF 1972 8.jpg
+  Q965124:
+    title:
+      fr: Le Cavalier riant
+      en: Laughing Cavalier
+    painters:
+    - Q167654
+    image: commons.wikimedia.org/Frans Hals – The Laughing Cavalier.jpg
+  Q661378:
+    title:
+      fr: La Leçon d'anatomie du docteur Tulp
+      en: The Anatomy Lesson of Dr. Nicolaes Tulp
+    painters:
+    - Q5598
+    image: commons.wikimedia.org/Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg
+  Q219831:
+    title:
+      fr: La Ronde de nuit
+      en: The Night Watch
+    painters:
+    - Q5598
+    image: commons.wikimedia.org/La ronda de noche, por Rembrandt van Rijn.jpg
+  Q512755:
+    title:
+      fr: Le Retour du fils prodigue
+      en: Return of the Prodigal Son
+    painters:
+    - Q5598
+    image: commons.wikimedia.org/Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art
+      Project.jpg
+  Q13726073:
+    title:
+      fr: Le Chardonneret
+      en: The Goldfinch
+    painters:
+    - Q352954
+    image: commons.wikimedia.org/Carel Fabritius - The Goldfinch - 605 - Mauritshuis.jpg
+  Q167605:
+    title:
+      fr: La Laitière
+      en: The Milkmaid
+    painters:
+    - Q41264
+    image: commons.wikimedia.org/Johannes Vermeer - Het melkmeisje - Google Art Project.jpg
+  Q523974:
+    title:
+      fr: Vue de Delft
+      en: View of Delft
+    painters:
+    - Q41264
+    image: commons.wikimedia.org/Johannes Vermeer - View of Delft - 92 - Mauritshuis.jpg
+  Q185372:
+    title:
+      fr: La Jeune Fille à la perle
+      en: Girl with a Pearl Earring
+    painters:
+    - Q41264
+    image: commons.wikimedia.org/1665 Girl with a Pearl Earring.jpg
+  Q1140358:
+    title:
+      fr: Les Bergers d'Arcadie
+      en: Et in Arcadia ego
+    painters:
+    - Q41554
+    image: commons.wikimedia.org/Les Bergers d'Arcadie - Nicolas Poussin - Musée du Louvre Peintures INV
+      7300 ; MR 2339.jpg
+  Q24939883:
+    title:
+      fr: Port de mer au soleil couchant
+      en: Sea Port at Sunset
+    painters:
+    - Q214074
+    image: commons.wikimedia.org/Port de mer au soleil couchant - Claude Gellée dit Le Lorrain - Musée
+      du Louvre Peintures INV 4715 ; MR 1740.jpg
+  Q3066077:
+    title:
+      fr: Famille de paysans dans un intérieur
+      en: Peasant Family in an Interior
+    painters:
+    - Q586606
+    - Q736207
+    image: commons.wikimedia.org/Famille de paysans dans un interieur.jpg
+  Q5419125:
+    title:
+      fr: La Mère Catherine-Agnès Arnault et la sœur Catherine de Sainte Suzanne de Champaigne
+      en: Mother Catherine-Agnès Arnault and Sister Catherine de Sainte Suzanne de Champaigne
+    painters:
+    - Q314814
+    image: commons.wikimedia.org/La Mère Catherine-Agnès Arnault et la sœur Catherine de Sainte Suzanne
+      de Champaigne - Philippe de Champaigne - Musée du Louvre Peintures INV 1138.jpg
+  Q3399440:
+    title:
+      fr: Louis XIV, roi de France
+      en: Portrait of Louis XIV
+    painters:
+    - Q49898
+    image: commons.wikimedia.org/Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud)
+      - Louvre Museum.jpg
+  Q531329:
+    title:
+      fr: Le Pèlerinage à l'île de Cythère
+      en: The Embarkation for Cythera
+    painters:
+    - Q183221
+    image: commons.wikimedia.org/L'Embarquement pour Cythère, by Antoine Watteau, from C2RMF retouched.jpg
+  Q3387944:
+    title:
+      fr: Pierrot
+      en: Pierrot
+    painters:
+    - Q183221
+    image: commons.wikimedia.org/Pierrot - Antoine Watteau - Musée du Louvre Peintures MI 1121 - après
+      restauration 2024.jpg
+  Q3212142:
+    title:
+      fr: La Raie
+      en: The Ray
+    painters:
+    - Q207447
+    image: commons.wikimedia.org/La Raie - Jean Baptiste Siméon Chardin - Musée du Louvre Peintures INV
+      3197.jpg
+  Q3556817:
+    title:
+      fr: Diane sortant du bain
+      en: Diana leaving her Bath
+    painters:
+    - Q180932
+    image: commons.wikimedia.org/Diane sortant du bain - François Boucher - Musée du Louvre Peintures
+      INV 2712.jpg
+  Q976734:
+    title:
+      fr: Fresque au plafond de l'escalier de la résidence de Würzburg
+      en: Ceiling fresco in the staircase of the Würzburg Residence
+    painters:
+    - Q186202
+    image: commons.wikimedia.org/Giovanni Battista Tiepolo - Apollo and the Continents - WGA22323.jpg
+  Q2629559:
+    title:
+      fr: Les Hasards Heureux de l'Escarpolette
+      en: The Swing
+    painters:
+    - Q127171
+    image: commons.wikimedia.org/Fragonard, The Swing.jpg
+  Q3228069:
+    title:
+      fr: Le Verrou
+      en: The Lock
+    painters:
+    - Q127171
+    image: commons.wikimedia.org/Le Verrou - Jean-Honoré Fragonard - Musée du Louvre Peintures RF 1974
+      2.jpg
+  Q476458:
+    title:
+      fr: Le Serment des Horaces
+      en: The Oath of the Horatii
+    painters:
+    - Q83155
+    image: commons.wikimedia.org/Le Serment des Horaces - Jacques-Louis David - Musée du Louvre Peintures
+      INV 3692 ; MR 1432.jpg
+  Q1752990:
+    title:
+      fr: La Mort de Socrate
+      en: The Death of Socrates
+    painters:
+    - Q83155
+    image: commons.wikimedia.org/The Death of Socrates MET DP-13139-001.jpg
+  Q636537:
+    title:
+      fr: La Mort de Marat
+      en: The Death of Marat
+    painters:
+    - Q83155
+    image: commons.wikimedia.org/Jacques-Louis David - Marat assassinated - Google Art Project 2.jpg
+  Q1231009:
+    title:
+      fr: Le Sacre de Napoléon
+      en: The Coronation of Napoleon
+    painters:
+    - Q83155
+    image: commons.wikimedia.org/Le Sacre de Napoléon - Jacques-Louis David - Musée du Louvre Peintures
+      INV 3699 ; MR 1437.jpg
+  Q19273424:
+    title:
+      fr: Madame Vigée Le Brun et sa fille
+      en: Self-Portrait with Her Daughter, Julie
+    painters:
+    - Q213163
+    image: commons.wikimedia.org/Self-portrait with Her Daughter by Elisabeth-Louise Vigée Le Brun.jpg
+  Q1978815:
+    title:
+      fr: La Grande Odalisque
+      en: Grande Odalisque
+    painters:
+    - Q23380
+    image: commons.wikimedia.org/La grande odalisque - Jean-Auguste Dominique Ingres - Musée du Louvre
+      Peintures RF 1158.jpg
+  Q2027662:
+    title:
+      fr: Le Bain turc
+      en: The Turkish Bath
+    painters:
+    - Q23380
+    image: commons.wikimedia.org/Le Bain Turc, by Jean Auguste Dominique Ingres, from C2RMFFXD.jpg
+  Q1091086:
+    title:
+      fr: Tres de mayo
+      en: The Third of May 1808
+    painters:
+    - Q5432
+    image: commons.wikimedia.org/Francisco de Goya y Lucientes - Los fusilamientos del tres de mayo -
+      1814.jpg
+  Q1150997:
+    title:
+      fr: Saturne dévorant un de ses enfants
+      en: Saturn Devouring His Son
+    painters:
+    - Q5432
+    image: commons.wikimedia.org/Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg
+  Q311243:
+    title:
+      fr: Le Voyageur contemplant une mer de nuages
+      en: Wanderer above the Sea younes non non non ci je ne le connais plus je t envoie moi
+    painters:
+    - Q104884
+    image: commons.wikimedia.org/Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg
+  Q212616:
+    title:
+      fr: Le Radeau de la Méduse
+      en: The Raft of the Medusa
+    painters:
+    - Q184212
+    image: commons.wikimedia.org/JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre,
+      1818-19).jpg
+  Q2366825:
+    title:
+      fr: La Charrette de foin
+      en: The Hay Wain
+    painters:
+    - Q159297
+    image: commons.wikimedia.org/John Constable - The Hay Wain (1821).jpg
+  Q1133821:
+    title:
+      fr: La Mort de Sardanapale
+      en: Death of Sardanapalus
+    painters:
+    - Q33477
+    image: commons.wikimedia.org/La Mort de Sardanapale - Eugène Delacroix - Musée du Louvre Peintures
+      RF 2346.jpg
+  Q29530:
+    title:
+      fr: La Liberté guidant le peuple
+      en: Liberty Leading the People
+    painters:
+    - Q33477
+    image: commons.wikimedia.org/La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures
+      RF 129 - après restauration 2024.jpg
+  Q257580:
+    title:
+      fr: Le Dernier Voyage du Téméraire
+      en: The Fighting Temeraire
+    painters:
+    - Q159758
+    image: commons.wikimedia.org/Turner, J. M. W. - The Fighting Téméraire tugged to her last Berth to
+      be broken.jpg
+  Q2339059:
+    title:
+      fr: Pluie, Vapeur et Vitesse
+      en: Rain, Steam and Speed – The Great Western Railway
+    painters:
+    - Q159758
+    image: commons.wikimedia.org/J. M. W. Turner - Rain, Steam and Speed – The Great Western Railway.jpg
+  Q14127232:
+    title:
+      fr: Labourage nivernais
+      en: Ploughing in the Nivernais
+    painters:
+    - Q241732
+    image: commons.wikimedia.org/Rosa Bonheur - Ploughing in Nevers - Google Art Project.jpg
+  Q540488:
+    title:
+      fr: Un enterrement à Ornans
+      en: A Burial at Ornans
+    painters:
+    - Q34618
+    image: commons.wikimedia.org/Ein Begräbnis in Ornans.jpg
+  Q1167178:
+    title:
+      fr: L'Atelier du peintre
+      en: The Painter's Studio
+    painters:
+    - Q34618
+    image: commons.wikimedia.org/Courbet LAtelier du peintre.jpg
+  Q1368055:
+    title:
+      fr: Des glaneuses
+      en: The Gleaners
+    painters:
+    - Q148458
+    image: commons.wikimedia.org/Jean-François Millet - Des glaneuses.jpg
+  Q2571560:
+    title:
+      fr: L'Angélus
+      en: The Angelus
+    painters:
+    - Q148458
+    image: commons.wikimedia.org/JEAN-FRANÇOIS MILLET - El Ángelus (Museo de Orsay, 1857-1859. Óleo sobre
+      lienzo, 55.5 x 66 cm).jpg
+  Q152509:
+    title:
+      fr: Le Déjeuner sur l'herbe
+      en: Luncheon on the Grass
+    painters:
+    - Q40599
+    image: commons.wikimedia.org/Edouard Manet - Luncheon on the Grass - Google Art Project.jpg
+  Q737062:
+    title:
+      fr: Olympia
+      en: Olympia
+    painters:
+    - Q40599
+    image: commons.wikimedia.org/Edouard Manet - Olympia - Google Art Project 3.jpg
+  Q175628:
+    title:
+      fr: Les Bateliers de la Volga
+      en: Barge Haulers on the Volga
+    painters:
+    - Q172911
+    image: commons.wikimedia.org/Ilya Repin - Barge Haulers on the Volga - Google Art Project.jpg
+  Q328523:
+    title:
+      fr: Impression, Soleil levant
+      en: Impression, Sunrise
+    painters:
+    - Q296
+    image: commons.wikimedia.org/Monet - Impression, Sunrise.jpg
+  Q3231771:
+    title:
+      fr: Les Coquelicots
+      en: The Poppy Field near Argenteuil
+    painters:
+    - Q296
+    image: commons.wikimedia.org/Claude Monet - Poppy Field - Google Art Project.jpg
+  Q2270028:
+    title:
+      fr: La Gare Saint-Lazare
+      en: La Gare Saint-Lazare
+    painters:
+    - Q296
+    image: commons.wikimedia.org/La Gare Saint-Lazare - Claude Monet.jpg
+  Q1189907:
+    title:
+      fr: Les Nymphéas
+      en: Water Lilies
+    painters:
+    - Q296
+    image: commons.wikimedia.org/Claude Monet Seerosen um 1915 Neue Pinakothek-4.jpg
+  Q5966403:
+    title:
+      fr: Le Berceau
+      en: The Cradle
+    painters:
+    - Q105320
+    image: commons.wikimedia.org/Berthe Morisot - Le berceau.jpg
+  Q3821820:
+    title:
+      fr: La Classe de danse
+      en: The Ballet Class
+    painters:
+    - Q46373
+    image: commons.wikimedia.org/Edgar Degas - The Ballet Class - Google Art Project.jpg
+  Q1239950:
+    title:
+      fr: L'Absinthe
+      en: L'Absinthe
+    painters:
+    - Q46373
+    image: commons.wikimedia.org/Edgar Degas - In a Café - Google Art Project 2.jpg
+  Q1766454:
+    title:
+      fr: Les Raboteurs de parquet
+      en: Les raboteurs de parquet
+    painters:
+    - Q295144
+    image: commons.wikimedia.org/Gustave Caillebotte - The Floor Planers - Google Art Project.jpg
+  Q683274:
+    title:
+      fr: Bal du moulin de la Galette
+      en: Bal du moulin de la Galette
+    painters:
+    - Q39931
+    image: commons.wikimedia.org/Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg
+  Q1167907:
+    title:
+      fr: Le Déjeuner des canotiers
+      en: Luncheon of the Boating Party
+    painters:
+    - Q39931
+    image: commons.wikimedia.org/Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg
+  Q1245354:
+    title:
+      fr: Un bar aux Folies Bergère
+      en: A Bar at the Folies-Bergère
+    painters:
+    - Q40599
+    image: commons.wikimedia.org/Un bar aux Folies-Bergère d'E. Manet (Fondation Vuitton, Paris) (33539037428).jpg
+  Q1044742:
+    title:
+      fr: Un dimanche après-midi à l'Île de la Grande Jatte
+      en: A Sunday Afternoon on the Island of La Grande Jatte
+    painters:
+    - Q34013
+    image: commons.wikimedia.org/A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg
+  Q21948567:
+    title:
+      fr: Les Tournesols
+      en: Sunflowers
+    painters:
+    - Q5582
+    image: commons.wikimedia.org/Vincent Willem van Gogh 127.jpg
+  Q18713070:
+    title:
+      fr: La Chambre à Coucher
+      en: Bedroom in Arles
+    painters:
+    - Q5582
+    image: commons.wikimedia.org/Vincent van Gogh - De slaapkamer - Google Art Project.jpg
+  Q1025704:
+    title:
+      fr: Terrasse du café le soir
+      en: Café Terrace at Night
+    painters:
+    - Q5582
+    image: commons.wikimedia.org/Van Gogh - Terrace of a Café at Night (Place du Forum) 1888.jpg
+  Q45585:
+    title:
+      fr: La Nuit étoilée
+      en: The Starry Night
+    painters:
+    - Q5582
+    image: en.wikipedia.org/VanGogh-starry night ballance1.jpg
+  Q1764395:
+    title:
+      fr: Vision après le sermon
+      en: Vision After the Sermon
+    painters:
+    - Q37693
+    image: commons.wikimedia.org/La vision après le sermon (Paul Gauguin).jpg
+  Q890678:
+    title:
+      fr: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?
+      en: Where Do We Come From? What Are We? Where Are We Going?
+    painters:
+    - Q37693
+    image: commons.wikimedia.org/Gauguin - Where Do We Come From? What Are We? Where Are We Going? (1897-98).jpg
+  Q6903108:
+    title:
+      fr: La Montagne Sainte-Victoire au grand pin
+      en: Mont Sainte-Victoire with Large Pine
+    painters:
+    - Q35548
+    image: commons.wikimedia.org/Mont Sainte-Victoire with Large Pine, by Paul Cézanne.jpg
+  Q1165042:
+    title:
+      fr: Les Joueurs de cartes
+      en: The Card Players
+    painters:
+    - Q35548
+    image: commons.wikimedia.org/Les Joueurs de cartes, par Paul Cézanne.jpg
+  Q2270938:
+    title:
+      fr: Les Grandes Baigneuses
+      en: The Large Bathers
+    painters:
+    - Q35548
+    image: commons.wikimedia.org/Paul Cézanne, French - The Large Bathers - Google Art Project.jpg
+  Q3607521:
+    title:
+      fr: Au Moulin-Rouge
+      en: At the Moulin Rouge
+    painters:
+    - Q82445
+    image: commons.wikimedia.org/Henri de Toulouse-Lautrec - At the Moulin Rouge - 1928.610 - Art Institute
+      of Chicago.jpg
+  Q1065493:
+    title:
+      fr: Ophélie
+      en: Ophelia
+    painters:
+    - Q159606
+    image: commons.wikimedia.org/John Everett Millais - Ophelia - Google Art Project.jpg
+  Q18009717:
+    title:
+      fr: L'Île des morts
+      en: Isle of the Dead
+    painters:
+    - Q123071
+    image: commons.wikimedia.org/Arnold Böcklin - Die Toteninsel I (Basel, Kunstmuseum).jpg
+  Q3236211:
+    title:
+      fr: Les Yeux clos
+      en: Les Yeux clos
+    painters:
+    - Q154349
+    image: commons.wikimedia.org/Odilon Redon - Closed Eyes - Google Art Project.jpg
+  Q471379:
+    title:
+      fr: Le Cri
+      en: The Scream
+    painters:
+    - Q41406
+    image: commons.wikimedia.org/Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard,
+      91 x 73 cm, National Gallery of Norway.jpg
+  Q354396:
+    title:
+      fr: Portrait d'Adele Bloch-Bauer I
+      en: Portrait of Adele Bloch-Bauer I
+    painters:
+    - Q34661
+    image: commons.wikimedia.org/Gustav Klimt, 1907, Adele Bloch-Bauer I, Neue Galerie New York.jpg
+  Q698487:
+    title:
+      fr: Le Baiser
+      en: The Kiss
+    painters:
+    - Q34661
+    image: commons.wikimedia.org/The Kiss - Gustav Klimt - Google Cultural Institute.jpg
+  Q1437492:
+    title:
+      fr: Femme au chapeau
+      en: Woman with a Hat
+    painters:
+    - Q5589
+    image: commons.wikimedia.org/Matisse-Woman-with-a-Hat.jpg
+  Q17495048:
+    title:
+      fr: pont de Charing Cross
+      en: Pont de Charing Cross
+    painters:
+    - Q156272
+    image: commons.wikimedia.org/Pont de Charing Cross, par André Derain.jpg
+  Q921429:
+    title:
+      fr: La Desserte rouge
+      en: 'The Dessert: Harmony in Red (The Red Room)'
+    painters:
+    - Q5589
+    image: commons.wikimedia.org/Henri Matisse - The Dessert, Harmony in Red (The Red Room) 1908.jpg
+  Q164517:
+    title:
+      fr: La Danse
+      en: Dance
+    painters:
+    - Q5589
+    image: commons.wikimedia.org/Henri Matisse - Dance II (Hermitage Museum).jpg
+  Q15461864:
+    title:
+      fr: Les Grands Chevaux bleus
+      en: The Large Blue Horses
+    painters:
+    - Q44054
+    image: commons.wikimedia.org/Franz Marc 005.jpg
+  Q28797693:
+    title:
+      fr: Self-Portrait with Physalis
+      en: Self-Portrait with Physalis
+    painters:
+    - Q44032
+    image: commons.wikimedia.org/Egon Schiele - Self-Portrait with Physalis - Google Art Project.jpg
+  Q19883652:
+    title:
+      fr: La Rue
+      en: Street, Berlin
+    painters:
+    - Q229272
+    image: commons.wikimedia.org/Ernst Ludwig Kirchner, 1913, Street, Berlin, oil on canvas, 120.6 x 91.1
+      cm, MoMA.jpg
+  Q910199:
+    title:
+      fr: Les Demoiselles d'Avignon
+      en: Les Demoiselles d'Avignon
+    painters:
+    - Q5593
+    image: en.wikipedia.org/Les Demoiselles d'Avignon.jpg
+  Q1162671:
+    title:
+      fr: Maisons à l'Estaque
+      en: Houses at l'Estaque
+    painters:
+    - Q153793
+    image: en.wikipedia.org/Georges Braque, 1908, Maisons à l'Estaque (Houses at L'Estaque), oil on canvas,
+      73 x 59.5 cm, Kunst Museum Bern.jpg
+  Q41702235:
+    title:
+      fr: Broc et Violon
+      en: Pitcher and Violin
+    painters:
+    - Q153793
+    image: en.wikipedia.org/Georges Braque, 1909-10, Pitcher and Violin, oil on canvas, 116.8 x 73.2 cm,
+      Kunstmuseum Basel.jpg
+  Q3937459:
+    title:
+      fr: Ambroise Vollard
+      en: Portrait of Ambroise Vollard
+    painters:
+    - Q5593
+    image: en.wikipedia.org/Portrait of Ambroise Vollard by Picasso.jpg
+  Q587514:
+    title:
+      fr: La ville se lève
+      en: The City Rises
+    painters:
+    - Q152797
+    image: commons.wikimedia.org/The City Rises by Umberto Boccioni 1910.jpg
+  Q19018655:
+    title:
+      fr: Champs-de-Mars, La Tour rouge
+      en: Champs de Mars, the Red Tower
+    painters:
+    - Q33978
+    image: commons.wikimedia.org/Delaunay ChampDeMars.jpg
+  Q3399451:
+    title:
+      fr: Portrait de Pablo Picasso
+      en: Portrait of Pablo Picasso
+    painters:
+    - Q151152
+    image: commons.wikimedia.org/Juan Gris - Portrait of Pablo Picasso - Google Art Project.jpg
+  Q421716:
+    title:
+      fr: Nu descendant un escalier
+      en: Nude Descending a Staircase, No. 2
+    painters:
+    - Q5912
+    image: en.wikipedia.org/Duchamp - Nude Descending a Staircase.jpg
+  Q175036:
+    title:
+      fr: Guernica
+      en: Guernica
+    painters:
+    - Q5593
+    image: en.wikipedia.org/PicassoGuernica.jpg
+  Q1154410:
+    title:
+      fr: Chant d'amour
+      en: The Song of Love
+    painters:
+    - Q156622
+    image: commons.wikimedia.org/Giorgio de Chirico - Chant d'amour.jpg
+  Q782079:
+    title:
+      fr: Le Carnaval d'Arlequin
+      en: The Harlequin's Carnival
+    painters:
+    - Q152384
+    image: en.wikipedia.org/The Harlequin's Carnival.jpg
+  Q3230453:
+    title:
+      fr: Les Amants
+      en: The lovers
+    painters:
+    - Q7836
+    image: en.wikipedia.org/René Magritte - The Lovers (Les Amants) 1928.jpg
+  Q1061035:
+    title:
+      fr: La Trahison des images
+      en: The Treachery of Images
+    painters:
+    - Q7836
+    image: commons.wikimedia.org/Magritte treachery.jpg
+  Q25729:
+    title:
+      fr: La Persistance de la mémoire
+      en: The Persistence of Memory
+    painters:
+    - Q5577
+    image: en.wikipedia.org/The Persistence of Memory.jpg
+  Q3232010:
+    title:
+      fr: Les Deux Fridas
+      en: The Two Fridas
+    painters:
+    - Q5588
+    image: en.wikipedia.org/The Two Fridas.jpg
+  Q1052784:
+    title:
+      fr: L'Éléphant de Célèbes
+      en: The Elephant Celebes
+    painters:
+    - Q154842
+    image: en.wikipedia.org/The Elephant Celebes.jpg
+  Q1151384:
+    title:
+      fr: Le Fils de l'homme
+      en: The Son of Man
+    painters:
+    - Q7836
+    image: en.wikipedia.org/Magritte TheSonOfMan.jpg
+  Q2990634:
+    title:
+      fr: Composition VII
+      en: Composition VII
+    painters:
+    - Q61064
+    image: commons.wikimedia.org/Composition VII - Wassily Kandinsky, GAC.jpg
+  Q1170315:
+    title:
+      fr: Carré noir sur fond blanc
+      en: Black Square (1915)
+    painters:
+    - Q130777
+    image: commons.wikimedia.org/Чёрный супрематический квадрат. 1915. ГТГ.png
+  Q18710661:
+    title:
+      fr: Composition avec grand plan rouge, jaune, noir, gris et bleu
+      en: Composition with Large Red Plane, Yellow, Black, Grey and Blue
+    painters:
+    - Q151803
+    image: commons.wikimedia.org/Piet Mondriaan, 1921 - Composition en rouge, jaune, bleu et noir.jpg
+  Q18705525:
+    title:
+      fr: Jaune-rouge-bleu
+      en: Yellow-Red-Blue
+    painters:
+    - Q61064
+    image: commons.wikimedia.org/Kandinsky - Jaune Rouge Bleu.jpg
+  Q2915406:
+    title:
+      fr: Broadway Boogie-Woogie
+      en: Broadway Boogie Woogie
+    painters:
+    - Q151803
+    image: commons.wikimedia.org/Piet Mondrian, 1942 - Broadway Boogie Woogie.jpg
+  Q2873092:
+    title:
+      fr: Autumn Rhythm (Number 30)
+      en: Autumn Rhythm (Number 30)
+    painters:
+    - Q37571
+    image: en.wikipedia.org/Autumn Rhythm.jpg
+  Q3569753:
+    title:
+      fr: Woman I
+      en: Woman I
+    painters:
+    - Q132305
+    image: en.wikipedia.org/Woman I-Willem de Kooning.jpg
+  Q4922407:
+    title:
+      fr: Black on Maroon
+      en: Black on Maroon
+    painters:
+    - Q160149
+    image: en.wikipedia.org/Black on Maroon, painting by Mark Rothko, 1958.jpg
+  Q3190307:
+    title:
+      fr: Just what is it that makes today's homes so different, so appealing?
+      en: Just what is it that makes today's homes so different, so appealing?
+    painters:
+    - Q159465
+    image: en.wikipedia.org/Hamilton-appealing2.jpg
+  Q2697937:
+    title:
+      fr: Campbell's Soup Cans
+      en: Campbell's Soup Cans
+    painters:
+    - Q5603
+    image: commons.wikimedia.org/Campbell's Soup Cans by Andy Warhol.jpg
+  Q573949:
+    title:
+      fr: Diptyque Marilyn
+      en: Marilyn Diptyque
+    painters:
+    - Q5603
+    image: en.wikipedia.org/Marilyndiptych.jpg
+  Q3567592:
+    title:
+      fr: Whaam!
+      en: Whaam!
+    painters:
+    - Q151679
+    image: en.wikipedia.org/Roy Lichtenstein Whaam.jpg
+  Q5308687:
+    title:
+      fr: Drowning Girl
+      en: Drowning Girl
+    painters:
+    - Q151679
+    image: en.wikipedia.org/Roy Lichtenstein Drowning Girl.jpg
+  Q673984:
+    title:
+      fr: A Bigger Splash
+      en: A Bigger Splash
+    painters:
+    - Q159907
+    image: en.wikipedia.org/Hockney, A Bigger Splash.jpg
+  Q2272215:
+    title:
+      fr: Moi et le village
+      en: I and the Village
+    painters:
+    - Q93284
+    image: commons.wikimedia.org/Marc Chagall, I and the Village (50394064557).jpg
+  Q3877556:
+    title:
+      fr: Nu couché
+      en: Nu couché
+    painters:
+    - Q120993
+    image: commons.wikimedia.org/Modigliani - Nu couché.jpg
+  Q464782:
+    title:
+      fr: American Gothic
+      en: American Gothic
+    painters:
+    - Q217434
+    image: commons.wikimedia.org/Grant Wood - American Gothic (1930).jpg
+  Q83872:
+    title:
+      fr: Nighthawks
+      en: Nighthawks
+    painters:
+    - Q203401
+    image: commons.wikimedia.org/Nighthawks by Edward Hopper 1942.jpg
 painters:
+  Q102272:
+    name:
+      fr: Jan van Eyck
+      en: Jan van Eyck
+    born: 1390
+    died: 1441
+  Q104884:
+    name:
+      fr: Caspar David Friedrich
+      en: Caspar David Friedrich
+    born: 1774
+    died: 1840
+  Q105320:
+    name:
+      fr: Berthe Morisot
+      en: Berthe Morisot
+    born: 1841
+    died: 1895
+  Q106851:
+    name:
+      fr: Hans Memling
+      en: Hans Memling
+    born: 1435
+    died: 1494
+  Q120993:
+    name:
+      fr: Amedeo Modigliani
+      en: Amedeo Modigliani
+    born: 1884
+    died: 1920
+  Q123071:
+    name:
+      fr: Arnold Böcklin
+      en: Arnold Böcklin
+    born: 1827
+    died: 1901
+  Q127171:
+    name:
+      fr: Jean-Honoré Fragonard
+      en: Jean-Honoré Fragonard
+    born: 1732
+    died: 1806
+  Q130531:
+    name:
+      fr: Jérôme Bosch
+      en: Hieronymus Bosch
+    born: 1450
+    died: 1516
+  Q130777:
+    name:
+      fr: Kasimir Malevitch
+      en: Kazimir Malevich
+    born: 1879
+    died: 1935
+  Q132305:
+    name:
+      fr: Willem de Kooning
+      en: Willem de Kooning
+    born: 1904
+    died: 1997
+  Q148458:
+    name:
+      fr: Jean-François Millet
+      en: Jean-François Millet
+    born: 1814
+    died: 1875
+  Q151152:
+    name:
+      fr: Juan Gris
+      en: Juan Gris
+    born: 1887
+    died: 1927
+  Q151679:
+    name:
+      fr: Roy Lichtenstein
+      en: Roy Lichtenstein
+    born: 1923
+    died: 1997
+  Q151803:
+    name:
+      fr: Piet Mondrian
+      en: Piet Mondrian
+    born: 1872
+    died: 1944
+  Q152384:
+    name:
+      fr: Joan Miró
+      en: Joan Miró
+    born: 1893
+    died: 1983
+  Q152797:
+    name:
+      fr: Umberto Boccioni
+      en: Umberto Boccioni
+    born: 1882
+    died: 1916
+  Q153793:
+    name:
+      fr: Georges Braque
+      en: Georges Braque
+    born: 1882
+    died: 1963
+  Q154338:
+    name:
+      fr: Matthias Grünewald
+      en: Matthias Grünewald
+    born: 1480
+    died: 1528
+  Q154349:
+    name:
+      fr: Odilon Redon
+      en: Odilon Redon
+    born: 1840
+    died: 1916
+  Q154842:
+    name:
+      fr: Max Ernst
+      en: Max Ernst
+    born: 1891
+    died: 1976
+  Q156272:
+    name:
+      fr: André Derain
+      en: André Derain
+    born: 1880
+    died: 1954
+  Q156622:
+    name:
+      fr: Giorgio De Chirico
+      en: Giorgio de Chirico
+    born: 1888
+    died: 1978
+  Q15790:
+    name:
+      fr: Cimabue
+      en: Cimabue
+    born: 1240
+    died: 1302
+  Q15792:
+    name:
+      fr: Duccio di Buoninsegna
+      en: Duccio di Buoninsegna
+    born: 1255
+    died: 1319
+  Q159297:
+    name:
+      fr: John Constable
+      en: John Constable
+    born: 1776
+    died: 1837
+  Q159465:
+    name:
+      fr: Richard Hamilton
+      en: Richard Hamilton
+    born: 1922
+    died: 2011
+  Q159606:
+    name:
+      fr: John Everett Millais
+      en: John Everett Millais
+    born: 1829
+    died: 1896
+  Q159758:
+    name:
+      fr: William Turner
+      en: J. M. W. Turner
+    born: 1775
+    died: 1851
+  Q159907:
+    name:
+      fr: David Hockney
+      en: David Hockney
+    born: 1937
+    died: 2026
+  Q160149:
+    name:
+      fr: Mark Rothko
+      en: Mark Rothko
+    born: 1903
+    died: 1970
+  Q167654:
+    name:
+      fr: Frans Hals
+      en: Frans Hals
+    born: 1582
+    died: 1666
+  Q17169:
+    name:
+      fr: Giovanni Bellini
+      en: Giovanni Bellini
+    born: 1430
+    died: 1516
+  Q172911:
+    name:
+      fr: Ilia Répine
+      en: Ilya Repin
+    born: 1844
+    died: 1930
+  Q180932:
+    name:
+      fr: François Boucher
+      en: François Boucher
+    born: 1703
+    died: 1770
+  Q183221:
+    name:
+      fr: Antoine Watteau
+      en: Jean-Antoine Watteau
+    born: 1684
+    died: 1721
+  Q184212:
+    name:
+      fr: Théodore Géricault
+      en: Théodore Géricault
+    born: 1791
+    died: 1824
+  Q186202:
+    name:
+      fr: Giambattista Tiepolo
+      en: Giovanni Battista Tiepolo
+    born: 1696
+    died: 1770
+  Q191748:
+    name:
+      fr: Lucas Cranach l'Ancien
+      en: Lucas Cranach the Elder
+    born: 1472
+    died: 1553
+  Q192488:
+    name:
+      fr: Paolo Uccello
+      en: Paolo Uccello
+    born: 1397
+    died: 1475
+  Q1990496:
+    name:
+      fr: Nicolas de Haguenau
+      en: Nikolaus Hagenauer
+    born: 1445
+    died: 1538
+  Q203371:
+    name:
+      fr: Georges de La Tour
+      en: Georges de La Tour
+    born: 1593
+    died: 1652
+  Q203401:
+    name:
+      fr: Edward Hopper
+      en: Edward Hopper
+    born: 1882
+    died: 1967
+  Q207447:
+    name:
+      fr: Jean Siméon Chardin
+      en: Jean-Baptiste-Siméon Chardin
+    born: 1699
+    died: 1779
+  Q207929:
+    name:
+      fr: Pontormo
+      en: Pontormo
+    born: 1494
+    died: 1556
+  Q211562:
+    name:
+      fr: Ambrogio Lorenzetti
+      en: Ambrogio Lorenzetti
+    born: 1290
+    died: 1348
+  Q212657:
+    name:
+      fr: Artemisia Gentileschi
+      en: Artemisia Gentileschi
+    born: 1593
+    died: 1653
+  Q213163:
+    name:
+      fr: Élisabeth Vigée Le Brun
+      en: Élisabeth Louise Vigée Le Brun
+    born: 1755
+    died: 1842
+  Q214074:
+    name:
+      fr: Claude Gellée
+      en: Claude Lorrain
+    born: 1600
+    died: 1682
+  Q215251:
+    name:
+      fr: Hugo van der Goes
+      en: Hugo van der Goes
+    born: 1440
+    died: 1482
+  Q217434:
+    name:
+      fr: Grant Wood
+      en: Grant Wood
+    born: 1891
+    died: 1942
+  Q221043:
+    name:
+      fr: Simone Memmi de Sienne
+      en: Simone Martini
+    born: 1284
+    died: 1344
+  Q229272:
+    name:
+      fr: Ernst Ludwig Kirchner
+      en: Ernst Ludwig Kirchner
+    born: 1880
+    died: 1938
+  Q23380:
+    name:
+      fr: Jean-Auguste-Dominique Ingres
+      en: Jean-Auguste-Dominique Ingres
+    born: 1780
+    died: 1867
+  Q241732:
+    name:
+      fr: Rosa Bonheur
+      en: Rosa Bonheur
+    born: 1822
+    died: 1899
+  Q295144:
+    name:
+      fr: Gustave Caillebotte
+      en: Gustave Caillebotte
+    born: 1848
+    died: 1894
+  Q296:
+    name:
+      fr: Claude Monet
+      en: Claude Monet
+    born: 1840
+    died: 1926
   Q297:
     name:
       fr: Diego Vélasquez
       en: Diego Velázquez
     born: 1599
     died: 1660
-    movements:
-    - Q37853
+  Q301:
+    name:
+      fr: Le Greco
+      en: El Greco
+    born: 1541
+    died: 1614
+  Q314814:
+    name:
+      fr: Philippe de Champaigne
+      en: Philippe de Champaigne
+    born: 1602
+    died: 1674
   Q33477:
     name:
       fr: Eugène Delacroix
       en: Eugène Delacroix
     born: 1798
     died: 1863
-    movements:
-    - Q37068
+  Q33978:
+    name:
+      fr: Robert Delaunay
+      en: Robert Delaunay
+    born: 1885
+    died: 1941
+  Q34013:
+    name:
+      fr: Georges Seurat
+      en: Georges Seurat
+    born: 1859
+    died: 1891
+  Q34618:
+    name:
+      fr: Gustave Courbet
+      en: Gustave Courbet
+    born: 1819
+    died: 1877
+  Q34661:
+    name:
+      fr: Gustav Klimt
+      en: Gustav Klimt
+    born: 1862
+    died: 1918
+  Q352954:
+    name:
+      fr: Carel Fabritius
+      en: Carel Fabritius
+    born: 1622
+    died: 1654
+  Q35548:
+    name:
+      fr: Paul Cézanne
+      en: Paul Cézanne
+    born: 1839
+    died: 1906
+  Q364350:
+    name:
+      fr: Hubert van Eyck
+      en: Hubert van Eyck
+    born: 1366
+    died: 1426
+  Q37571:
+    name:
+      fr: Jackson Pollock
+      en: Jackson Pollock
+    born: 1912
+    died: 1956
+  Q37693:
+    name:
+      fr: Paul Gauguin
+      en: Paul Gauguin
+    born: 1848
+    died: 1903
+  Q39931:
+    name:
+      fr: Auguste Renoir
+      en: Pierre-Auguste Renoir
+    born: 1841
+    died: 1919
+  Q40599:
+    name:
+      fr: Édouard Manet
+      en: Édouard Manet
+    born: 1832
+    died: 1883
   Q41264:
     name:
       fr: Johannes Vermeer
       en: Johannes Vermeer
     born: 1632
     died: 1675
-    movements:
-    - Q2352880
-    - Q808561
+  Q41406:
+    name:
+      fr: Edvard Munch
+      en: Edvard Munch
+    born: 1863
+    died: 1944
+  Q41554:
+    name:
+      fr: Nicolas Poussin
+      en: Nicolas Poussin
+    born: 1594
+    died: 1665
+  Q42207:
+    name:
+      fr: Le Caravage
+      en: Caravaggio
+    born: 1571
+    died: 1610
+  Q43270:
+    name:
+      fr: Pieter Brueghel l'Ancien
+      en: Pieter Bruegel the Elder
+    born: 1525
+    died: 1569
+  Q44032:
+    name:
+      fr: Egon Schiele
+      en: Egon Schiele
+    born: 1890
+    died: 1918
+  Q44054:
+    name:
+      fr: Franz Marc
+      en: Franz Marc
+    born: 1880
+    died: 1916
+  Q46373:
+    name:
+      fr: Edgar Degas
+      en: Edgar Degas
+    born: 1834
+    died: 1917
+  Q47551:
+    name:
+      fr: Titien
+      en: Titian
+    born: 1490
+    died: 1576
+  Q48319:
+    name:
+      fr: Hans Holbein le Jeune
+      en: Hans Holbein the Younger
+    born: 1497
+    died: 1543
+  Q49898:
+    name:
+      fr: Hyacinthe Rigaud
+      en: Hyacinthe Rigaud
+    born: 1659
+    died: 1743
+  Q504963:
+    name:
+      fr: Lippo Memmi
+      en: Lippo Memmi
+    born: 1291
+    died: 1356
+  Q5432:
+    name:
+      fr: Francisco de Goya
+      en: Francisco Goya
+    born: 1746
+    died: 1828
+  Q5577:
+    name:
+      fr: Salvador Dalí
+      en: Salvador Dalí
+    born: 1904
+    died: 1989
+  Q5580:
+    name:
+      fr: Albrecht Dürer
+      en: Albrecht Dürer
+    born: 1471
+    died: 1528
   Q5582:
     name:
       fr: Vincent van Gogh
       en: Vincent van Gogh
     born: 1853
     died: 1890
-    movements:
-    - Q166713
-    - Q80113
+  Q5588:
+    name:
+      fr: Frida Kahlo
+      en: Frida Kahlo
+    born: 1907
+    died: 1954
+  Q5589:
+    name:
+      fr: Henri Matisse
+      en: Henri Matisse
+    born: 1869
+    died: 1954
+  Q5592:
+    name:
+      fr: Michel-Ange Buronarroti
+      en: Michelangelo
+    born: 1475
+    died: 1564
   Q5593:
     name:
       fr: Pablo Picasso
       en: Pablo Picasso
     born: 1881
     died: 1973
-    movements:
-    - Q166713
-    - Q39427
-    - Q42934
+  Q5597:
+    name:
+      fr: Raphaël
+      en: Raphael
+    born: 1483
+    died: 1520
   Q5598:
     name:
       fr: Rembrandt
       en: Rembrandt
     born: 1606
     died: 1669
-    movements:
-    - Q2352880
+  Q5599:
+    name:
+      fr: Pierre Paul Rubens
+      en: Peter Paul Rubens
+    born: 1577
+    died: 1640
+  Q5603:
+    name:
+      fr: Andy Warhol
+      en: Andy Warhol
+    born: 1928
+    died: 1987
+  Q5664:
+    name:
+      fr: Fra Angelico
+      en: Fra Angelico
+    born: 1390
+    died: 1455
   Q5669:
     name:
       fr: Sandro Botticelli
       en: Sandro Botticelli
     born: 1445
     died: 1510
-    movements:
-    - Q1472236
-    - Q3357314
+  Q5681:
+    name:
+      fr: Andrea Mantegna
+      en: Andrea Mantegna
+    born: 1431
+    died: 1506
+  Q5811:
+    name:
+      fr: Masaccio
+      en: Masaccio
+    born: 1401
+    died: 1428
+  Q5822:
+    name:
+      fr: Piero della Francesca
+      en: Piero della Francesca
+    born: 1415
+    died: 1492
+  Q586606:
+    name:
+      fr: Antoine Le Nain
+      en: Antoine Le Nain
+    born: 1588
+    died: 1648
+  Q5912:
+    name:
+      fr: Marcel Duchamp
+      en: Marcel Duchamp
+    born: 1887
+    died: 1968
+  Q61064:
+    name:
+      fr: Vassily Kandinsky
+      en: Wassily Kandinsky
+    born: 1866
+    died: 1944
+  Q68631:
+    name:
+      fr: Rogier van der Weyden
+      en: Rogier van der Weyden
+    born: 1390
+    died: 1464
+  Q736207:
+    name:
+      fr: Louis Le Nain
+      en: Louis Le Nain
+    born: 1593
+    died: 1648
   Q762:
     name:
       fr: Léonard de Vinci
       en: Leonardo da Vinci
     born: 1452
     died: 1519
-    movements:
-    - Q1474884
-    - Q4692
+  Q7751:
+    name:
+      fr: Giuseppe Arcimboldo
+      en: Giuseppe Arcimboldo
+    born: 1527
+    died: 1593
+  Q7803:
+    name:
+      fr: Bronzino
+      en: Bronzino
+    born: 1503
+    died: 1572
+  Q7814:
+    name:
+      fr: Giotto
+      en: Giotto
+    born: 1267
+    died: 1337
+  Q7836:
+    name:
+      fr: René Magritte
+      en: René Magritte
+    born: 1898
+    died: 1967
+  Q82445:
+    name:
+      fr: Henri de Toulouse-Lautrec
+      en: Henri de Toulouse-Lautrec
+    born: 1864
+    died: 1901
   Q83155:
     name:
       fr: Jacques-Louis David
       en: Jacques-Louis David
     born: 1748
     died: 1825
-    movements:
-    - Q14378
-movements:
-  Q1404472:
+  Q8459:
     name:
-      fr: Renaissance italienne
-      en: Italian Renaissance
-  Q14378:
+      fr: Giorgione
+      en: Giorgione
+    born: 1478
+    died: 1510
+  Q9319:
     name:
-      fr: néo-classicisme
-      en: Neoclassicism
-  Q1472236:
+      fr: Le Tintoret
+      en: Jacopo Tintoretto
+    born: 1519
+    died: 1594
+  Q93284:
     name:
-      fr: Première Renaissance
-      en: Early Renaissance
-  Q1474884:
+      fr: Marc Chagall
+      en: Marc Chagall
+    born: 1887
+    died: 1985
+  Q9348:
     name:
-      fr: Haute Renaissance
-      en: High Renaissance
-  Q166713:
+      fr: Parmigianino
+      en: Parmigianino
+    born: 1503
+    died: 1540
+  Q9440:
     name:
-      fr: postimpressionnisme
-      en: Post-impressionism
-  Q189458:
-    name:
-      fr: académisme
-      en: academic art
-  Q2352880:
-    name:
-      fr: âge d'or de la peinture néerlandaise
-      en: Dutch Golden Age painting
-  Q3357314:
-    name:
-      fr: École florentine
-      en: Florentine School
-  Q37068:
-    name:
-      fr: romantisme
-      en: Romanticism
-  Q37853:
-    name:
-      fr: baroque
-      en: Baroque
-  Q39427:
-    name:
-      fr: surréalisme
-      en: surrealism
-  Q42934:
-    name:
-      fr: cubisme
-      en: cubism
-  Q4692:
-    name:
-      fr: Renaissance
-      en: Renaissance
-  Q577147:
-    name:
-      fr: peinture néo-classique
-      en: Neoclassical painting
-  Q80113:
-    name:
-      fr: expressionnisme
-      en: Expressionism
-  Q808561:
-    name:
-      fr: peinture baroque
-      en: Baroque painting
-collections:
-  Q160112:
-    name:
-      fr: musée du Prado
-      en: Museo del Prado
-  Q160236:
-    name:
-      fr: Metropolitan Museum of Art
-      en: Metropolitan Museum of Art
-  Q1820897:
-    name:
-      fr: musée d'Amsterdam
-      en: Amsterdam Museum
-  Q188740:
-    name:
-      fr: Museum of Modern Art
-      en: Museum of Modern Art
-  Q190804:
-    name:
-      fr: Rijksmuseum
-      en: Rijksmuseum
-  Q221092:
-    name:
-      fr: Mauritshuis
-      en: Mauritshuis
-  Q224124:
-    name:
-      fr: musée Van-Gogh
-      en: Van Gogh Museum
-  Q3044768:
-    name:
-      fr: département des peintures du musée du Louvre
-      en: Department of Paintings of the Louvre
-  Q460889:
-    name:
-      fr: musée national centre d'art Reina Sofía
-      en: Museo Nacional Centro de Arte Reina Sofía
-  Q51252:
-    name:
-      fr: galerie des Offices
-      en: Uffizi Gallery
+      fr: Paul Véronèse
+      en: Paolo Veronese
+    born: 1528
+    died: 1588

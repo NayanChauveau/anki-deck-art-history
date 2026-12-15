@@ -1,81 +1,48 @@
-"""The art base: paintings, painters, movements and collections, frozen from Wikidata.
+"""Facts from Wikidata about the works the selection lists, frozen in `data/catalog.yml`.
 
-`data/catalog.yml` is versioned; builds read it and never query Wikidata. Refresh it with
-`make fetch` (the file is rewritten, so lasting corrections must go in Wikidata itself or,
-later, in a separate overrides file).
+`make fetch` rewrites this file; builds only read it. For each work: its English and French
+title, its painter(s) and an image; for each painter: name and dates.
 """
 
 from __future__ import annotations
 
 import datetime
+import re
 import urllib.parse
 from pathlib import Path
-from typing import Annotated
 
 import yaml
-from pydantic import AfterValidator, BaseModel, ConfigDict, model_validator
+from pydantic import model_validator
 
 from art_history import media, wikidata
-from art_history.locales import LANGUAGES
+from art_history.selection import QID, Label, Level, Strict
 
 COMMONS_FILE = "http://commons.wikimedia.org/wiki/Special:FilePath/"
+WIKIPEDIAS = ("en.wikipedia.org", "fr.wikipedia.org")  # English first: it keeps non-free images.
 
 
-class Strict(BaseModel):
-    model_config = ConfigDict(extra="forbid", frozen=True)
-
-
-def check_languages(label: dict[str, str]) -> dict[str, str]:
-    if set(label) != set(LANGUAGES) or not all(v.strip() for v in label.values()):
-        raise ValueError(f"a label needs exactly {LANGUAGES}: {label}")
-    return label
-
-
-Label = Annotated[dict[str, str], AfterValidator(check_languages)]
-
-
-class Painting(Strict):
-    id: str
+class WorkFacts(Strict):
     title: Label
-    painter: str
-    year: int | None = None
-    movements: list[str] = []
-    collections: list[str] = []
-    image: str
-    fame: int
+    painters: list[QID] = []
+    image: str | None = None  # "<wiki host>/<file name>", see media.py.
 
 
 class Painter(Strict):
     name: Label
     born: int | None = None
     died: int | None = None
-    movements: list[str] = []
-
-
-class Named(Strict):
-    name: Label
 
 
 class Catalog(Strict):
-    paintings: list[Painting]
-    painters: dict[str, Painter]
-    movements: dict[str, Named]
-    collections: dict[str, Named]
+    works: dict[QID, WorkFacts]
+    painters: dict[QID, Painter]
 
     @model_validator(mode="after")
-    def references_resolve(self):
-        for painting in self.paintings:
-            if painting.painter not in self.painters:
-                raise ValueError(f"{painting.id}: unknown painter {painting.painter}")
-            for key in painting.collections:
-                if key not in self.collections:
-                    raise ValueError(f"{painting.id}: unknown collection {key}")
-        movements = [m for p in self.paintings for m in p.movements] + [
-            m for p in self.painters.values() for m in p.movements
-        ]
-        missing = sorted(set(movements) - self.movements.keys())
-        if missing:
-            raise ValueError(f"unknown movements: {missing}")
+    def painters_resolve(self):
+        for key, work in self.works.items():
+            missing = set(work.painters) - self.painters.keys()
+            if missing:
+                raise ValueError(f"{key}: unknown painters {sorted(missing)}")
         return self
 
 
@@ -92,53 +59,80 @@ def first_year(values: list[str]) -> int | None:
     return min(years) if years else None
 
 
-def fetch(limit: int, cache: Path) -> Catalog:
-    """The `limit` most famous paintings with exactly one painter and an image."""
-    ranked = wikidata.most_famous_paintings(limit * 3)
-    claims = wikidata.claims([q for q, _ in ranked], wikidata.PAINTING_PROPERTIES)
-    chosen = []
-    for key, fame in ranked:
-        props = claims.get(key, {})
-        if len(props.get("creator", [])) == 1 and props.get("image"):
-            chosen.append((key, fame, props))
-        if len(chosen) == limit:
-            break
-    painter_ids = sorted({props["creator"][0] for _, _, props in chosen})
-    painter_claims = wikidata.claims(painter_ids, wikidata.PAINTER_PROPERTIES)
-    movement_ids = {m for _, _, p in chosen for m in p.get("movement", [])} | {
-        m for p in painter_claims.values() for m in p.get("movement", [])
+def batches(items: list[str], size: int = 200):
+    for i in range(0, len(items), size):
+        yield items[i : i + size]
+
+
+def articles(qids: list[str]) -> dict[str, dict[str, str]]:
+    """`{qid: {wiki host: article title}}` for the English and French Wikipedias."""
+    found: dict[str, dict[str, str]] = {}
+    for chunk in batches(qids):
+        rows = wikidata.query(
+            f"""PREFIX schema: <http://schema.org/>
+SELECT ?item ?site ?title WHERE {{
+  VALUES ?item {{ {wikidata.values(chunk)} }}
+  ?article schema:about ?item ; schema:isPartOf ?site ; schema:name ?title .
+  FILTER(?site IN (<https://en.wikipedia.org/>, <https://fr.wikipedia.org/>))
+}}"""
+        )
+        for row in rows:
+            host = row["site"].removeprefix("https://").rstrip("/")
+            found.setdefault(wikidata.qid(row["item"]), {})[host] = row["title"]
+    return {
+        key: {host: by_host[host] for host in WIKIPEDIAS if host in by_host}
+        for key, by_host in found.items()
     }
-    collection_ids = {c for _, _, p in chosen for c in p.get("collection", [])}
-    names = wikidata.labels(
-        [k for k, _, _ in chosen] + painter_ids + sorted(movement_ids) + sorted(collection_ids)
-    )
+
+
+def fetch(levels: list[Level], cache: Path, report=print) -> Catalog:
+    works = [w for level in levels for w in level.works]
+    ids = [w.id for w in works]
+    claims: dict[str, dict[str, list[str]]] = {}
+    for chunk in batches(ids):
+        claims |= wikidata.claims(chunk, {"P170": "creator", "P18": "image"})
+    creators = {
+        c for key in ids for c in claims.get(key, {}).get("creator", []) if re.fullmatch(r"Q\d+", c)
+    }
+    painter_ids = sorted(creators | {key for level in levels for key in level.key_painters})
+    painter_claims: dict[str, dict[str, list[str]]] = {}
+    for chunk in batches(painter_ids):
+        painter_claims |= wikidata.claims(chunk, {"P569": "birth", "P570": "death"})
+    names: dict[str, dict[str, str]] = {}
+    for chunk in batches(ids + painter_ids):
+        names |= wikidata.labels(chunk)
+    links = articles(ids)
+
+    facts = {}
+    for work in works:
+        props = claims.get(work.id, {})
+        commons = props.get("image", [None])[0]
+        if commons:
+            commons = urllib.parse.unquote(commons.removeprefix(COMMONS_FILE))
+        if work.image:
+            media.download(work.image, cache)
+            image = work.image
+        else:
+            image = media.usable_image(commons, links.get(work.id, {}), cache)
+        if not image:
+            report(f"no image: {work.id} {work.title['fr']}")
+        elif not image.startswith(media.COMMONS):
+            report(f"image from Wikipedia: {work.id} {work.title['fr']} → {image}")
+        facts[work.id] = WorkFacts(
+            title=names[work.id],
+            painters=[c for c in props.get("creator", []) if re.fullmatch(r"Q\d+", c)],
+            image=image,
+        )
     return Catalog(
-        paintings=[
-            Painting(
-                id=key,
-                title=names[key],
-                painter=props["creator"][0],
-                year=first_year(props.get("date", [])),
-                movements=props.get("movement", []),
-                collections=props.get("collection", []),
-                image=media.usable_image(
-                    urllib.parse.unquote(props["image"][0].removeprefix(COMMONS_FILE)), key, cache
-                ),
-                fame=fame,
-            )
-            for key, fame, props in chosen
-        ],
+        works=facts,
         painters={
             key: Painter(
                 name=names[key],
                 born=first_year(painter_claims.get(key, {}).get("birth", [])),
                 died=first_year(painter_claims.get(key, {}).get("death", [])),
-                movements=painter_claims.get(key, {}).get("movement", []),
             )
             for key in painter_ids
         },
-        movements={key: Named(name=names[key]) for key in sorted(movement_ids)},
-        collections={key: Named(name=names[key]) for key in sorted(collection_ids)},
     )
 
 
@@ -146,6 +140,7 @@ def save(catalog: Catalog, path: Path) -> None:
     header = (
         f"# Généré par `make fetch` depuis Wikidata le {datetime.date.today().isoformat()}.\n"
         "# Ne pas corriger à la main : le fichier est réécrit à chaque import.\n"
+        "# Les choix éditoriaux (titres français, dates, mouvements…) sont dans data/level-*.yml.\n"
     )
     body = yaml.safe_dump(
         catalog.model_dump(exclude_defaults=True), allow_unicode=True, sort_keys=False, width=100

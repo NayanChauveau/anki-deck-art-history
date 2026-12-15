@@ -1,12 +1,13 @@
-"""Read paintings, painters and movements from Wikidata, and freeze them in `data/catalog.yml`.
+"""Small helpers to query Wikidata through QLever, a fast Wikidata mirror.
 
-Queries run on QLever (a fast Wikidata mirror): the official endpoint times out when ranking
-every painting by fame. Fame = number of Wikipedia articles (sitelinks) about the painting.
+The official endpoint times out on the larger queries; QLever answers them in seconds.
 """
 
 from __future__ import annotations
 
 import json
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -21,15 +22,6 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 ENTITY = "http://www.wikidata.org/entity/"
 # Label language order for each edition; "mul" is the language-neutral label.
 FALLBACKS = {"fr": ("fr", "en", "mul"), "en": ("en", "mul", "fr")}
-PAINTING = "Q3305213"
-PAINTING_PROPERTIES = {
-    "P170": "creator",
-    "P571": "date",
-    "P18": "image",
-    "P135": "movement",
-    "P195": "collection",
-}
-PAINTER_PROPERTIES = {"P135": "movement", "P569": "birth", "P570": "death"}
 
 
 def query(sparql: str) -> list[dict[str, str]]:
@@ -39,8 +31,15 @@ def query(sparql: str) -> list[dict[str, str]]:
         data,
         headers={"Accept": "application/sparql-results+json", "User-Agent": USER_AGENT},
     )
-    with urllib.request.urlopen(request, timeout=120) as response:
-        bindings = json.load(response)["results"]["bindings"]
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                bindings = json.load(response)["results"]["bindings"]
+            break
+        except urllib.error.HTTPError as error:
+            if error.code != 429 or attempt == 5:
+                raise
+            time.sleep(15 * 2**attempt)  # QLever rate limit: wait 15 s, 30 s, 60 s…
     rows = []
     for row in bindings:
         flat = {key: value["value"] for key, value in row.items()}
@@ -55,15 +54,6 @@ def qid(value: str) -> str:
 
 def values(qids) -> str:
     return " ".join(f"wd:{q}" for q in sorted(set(qids)))
-
-
-def most_famous_paintings(limit: int) -> list[tuple[str, int]]:
-    rows = query(
-        f"""SELECT ?item ?sitelinks WHERE {{
-  ?item wdt:P31 wd:{PAINTING} ; wikibase:sitelinks ?sitelinks .
-}} ORDER BY DESC(?sitelinks) LIMIT {int(limit)}"""
-    )
-    return [(qid(row["item"]), int(row["sitelinks"])) for row in rows]
 
 
 def claims(qids, properties: dict[str, str]) -> dict[str, dict[str, list[str]]]:

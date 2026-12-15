@@ -6,6 +6,7 @@ from pathlib import Path
 from art_history import catalog, deck, media
 from art_history.cards import generate
 from art_history.locales import EDITIONS
+from art_history.selection import load_levels
 
 CATALOG = Path("data/catalog.yml")
 
@@ -14,17 +15,20 @@ def main():
     parser = argparse.ArgumentParser(description="Histoire de l'art — decks Anki et Engrami")
     parser.add_argument("command", choices=["fetch", "validate", "build", "check"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--limit", type=int, default=10, help="fetch: number of paintings")
     args = parser.parse_args()
     root = args.root.resolve()
     try:
+        levels = load_levels(root)
         if args.command == "fetch":
-            base = catalog.fetch(args.limit, root / "build/cache")
+            base = catalog.fetch(levels, root / "build/cache")
             catalog.save(base, root / CATALOG)
-            print(f"{len(base.paintings)} tableaux, {len(base.painters)} peintres → {CATALOG}")
+            print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return
         base = catalog.load(root / CATALOG)
-        editions = {lang: generate(base, edition) for lang, edition in EDITIONS.items()}
+        missing = {w.id for level in levels for w in level.works} - base.works.keys()
+        if missing:
+            raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")
+        editions = {lang: generate(levels, base, edition) for lang, edition in EDITIONS.items()}
         for cards in editions.values():
             ids = [card.id for card in cards]
             if len(ids) != len(set(ids)):
