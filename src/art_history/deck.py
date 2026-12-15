@@ -1,12 +1,12 @@
 """Build each edition as an Anki package and in the Engrami format (`engrami/1`).
 
+Images are links to our GitHub Pages image site (see media.py): the decks carry no image file.
 Both share the note GUIDs and the notetype id, so a learner who imported the `.apkg` keeps
 their cards and review history when Engrami takes the deck over.
 """
 
 from __future__ import annotations
 
-import hashlib
 import html
 import json
 import os
@@ -35,11 +35,12 @@ def links(urls: list[str]) -> str:
     )
 
 
-def fields(card: Card, files: dict[str, Path]) -> list[str]:
+def fields(card: Card) -> list[str]:
+    """The note's fields. Images are links to our image site: the decks carry no image file."""
     image = ""
     if card.image:
         alt = html.escape(card.question, quote=True)
-        image = f'<img src="{files[card.image].name}" alt="{alt}">'
+        image = f'<img src="{html.escape(card.image, quote=True)}" alt="{alt}">'
     return [
         card.id,
         html.escape(card.question),
@@ -82,9 +83,7 @@ def subdeck_name(key: str, edition: Edition) -> str:
     return f"{edition.text['level_' + level]}::{edition.text[module]}"
 
 
-def build_apkg(
-    cards: list[Card], files: dict[str, Path], root: Path, out: Path, edition: Edition
-) -> Path:
+def build_apkg(cards: list[Card], root: Path, out: Path, edition: Edition) -> Path:
     model = genanki.Model(
         edition.model_id,
         edition.text["model_name"],
@@ -110,29 +109,23 @@ def build_apkg(
                 model=model,
                 guid=guid(card, edition),
                 due=position,
-                fields=fields(card, files),
+                fields=fields(card),
                 tags=tags(card, edition),
             )
         )
     package = genanki.Package(list(decks.values()))
-    package.media_files = sorted(str(f) for f in files.values())
     out.mkdir(parents=True, exist_ok=True)
     path = out / edition.filename
     package.write_to_file(str(path))
     return path
 
 
-def build_engrami(
-    cards: list[Card], files: dict[str, Path], root: Path, out: Path, edition: Edition
-) -> Path:
-    """`<out>/<language>/deck.json` and its `media/`, versioned by ENGRAMI_VERSION (set by CI)."""
+def build_engrami(cards: list[Card], root: Path, out: Path, edition: Edition) -> Path:
+    """`<out>/<language>/deck.json`, versioned by ENGRAMI_VERSION (set by CI). No media files."""
     folder = out / edition.language
     if folder.exists():
         shutil.rmtree(folder)
-    (folder / "media").mkdir(parents=True)
-    media = sorted(files.values())
-    for f in media:
-        shutil.copyfile(f, folder / "media" / f.name)
+    folder.mkdir(parents=True)
     deck = {
         "format": "engrami/1",
         "deck": {
@@ -169,33 +162,23 @@ def build_engrami(
                 "guid": guid(card, edition),
                 "notetype": "artwork",
                 "deck": subdeck_name(deck_key(card), edition),
-                "fields": dict(zip(FIELDS, fields(card, files), strict=True)),
+                "fields": dict(zip(FIELDS, fields(card), strict=True)),
                 "tags": tags(card, edition),
             }
             for card in cards
         ],
-        "media": [
-            {
-                "filename": f.name,
-                "sha256": hashlib.sha256(f.read_bytes()).hexdigest(),
-                "size": f.stat().st_size,
-            }
-            for f in media
-        ],
+        "media": [],
     }
     path = folder / "deck.json"
     path.write_text(json.dumps(deck, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return path
 
 
-def build_preview(
-    cards: list[Card], files: dict[str, Path], root: Path, out: Path, edition: Edition
-) -> Path:
+def build_preview(cards: list[Card], root: Path, out: Path, edition: Edition) -> Path:
     """`<out>/<language>/index.html`: every card (front then back), to check it in a browser."""
     articles = []
     for card in cards:
-        values = dict(zip(FIELDS, fields(card, files), strict=True))
-        values["Image"] = values["Image"].replace('src="', 'src="../../media/')
+        values = dict(zip(FIELDS, fields(card), strict=True))
         sides = []
         for side in ("front", "back"):
             text = template(root, side, edition)

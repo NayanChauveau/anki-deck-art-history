@@ -28,7 +28,7 @@ class Card:
     question: str
     answer: str
     details: list[str]
-    image: str | None  # See media.py.
+    image: str | None  # URL of the image on our image site, see media.py.
     sources: list[str]
     tags: tuple[str, ...] = ()
 
@@ -83,7 +83,8 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
         works = sorted(level.works, key=lambda x: (order[x.movement], x.start))
         for work in works:
             movement = level.movement(work.movement)
-            image = catalog.works[work.id].image
+            facts = catalog.works[work.id]
+            image = media.url(facts.file) if facts.file else None
             details = [
                 w.date(work),
                 edition.text["movement"].format(value=movement.name[lang]),
@@ -103,7 +104,8 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
                     ),
                     details=details,
                     image=image,
-                    sources=[WIKIDATA + work.id] + ([media.page_url(image)] if image else []),
+                    sources=[WIKIDATA + work.id]
+                    + ([media.page_url(facts.source)] if facts.source else []),
                     tags=(f"movement::{work.movement}",),
                 )
             )

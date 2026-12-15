@@ -1,31 +1,47 @@
-"""Painting images: downloaded at build time, never versioned.
+"""Painting images: found on the wikis, reduced, then hosted on our own GitHub Pages site.
 
-An image is named `<wiki host>/<file name>`: usually `commons.wikimedia.org/…` (Wikidata's
+A *source* is named `<wiki host>/<file name>`: usually `commons.wikimedia.org/…` (Wikidata's
 image), else the lead image of the painting's English or French Wikipedia article, which may
-be a file kept on that wiki only (non-free works). Downloads are cached in `build/cache/`; the
-files bundled in the decks are content-addressed (`art-<sha256>.<ext>`).
+be a file kept on that wiki only (protected works). Sources are downloaded once into
+`build/cache/`.
+
+`make fetch` reduces each source (at most SIZE pixels per side, JPEG) and writes it into the
+image repository (`../anki-deck-art-history-media`, or $ART_HISTORY_MEDIA) under a name taken
+from its content, `art-<sha256>.jpg`: a published file never changes, a changed image gets a
+new name. `make publish-media` pushes that repository; GitHub Pages serves it at HOST_URL.
+The cards only hold links: the decks carry no image files.
 """
 
 from __future__ import annotations
 
 import hashlib
+import io
 import json
-import shutil
+import os
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from PIL import Image
+
 from art_history.wikidata import USER_AGENT
 
-WIDTH = 1200
+HOST_URL = "https://nayanchauveau.github.io/anki-deck-art-history-media/"
+SIZE = 1000  # Longest side, in pixels.
+QUALITY = 82
+DOWNLOAD_WIDTH = 1200  # Source width requested from the wiki, before reduction.
 COMMONS = "commons.wikimedia.org"
 FILE_PATH = "https://{host}/wiki/Special:FilePath/{file}?width={width}"
 
 
 class UnusableImage(Exception):
     """The wiki cannot serve this file (for instance an original too large to thumbnail)."""
+
+
+def media_dir(root: Path) -> Path:
+    return Path(os.environ.get("ART_HISTORY_MEDIA") or root.parent / "anki-deck-art-history-media")
 
 
 def fetch_url(url: str) -> bytes:
@@ -43,8 +59,8 @@ def fetch_url(url: str) -> bytes:
     raise AssertionError("unreachable")
 
 
-def split(image: str) -> tuple[str, str]:
-    host, file = image.split("/", 1)
+def split(source: str) -> tuple[str, str]:
+    host, file = source.split("/", 1)
     return host, file
 
 
@@ -53,8 +69,7 @@ def wikipedia_image(articles: dict[str, str]) -> str | None:
     for host, title in articles.items():
         url = (
             f"https://{host}/w/api.php?action=query&prop=pageimages&piprop=name&pilicense=any"
-            "&format=json"
-            f"&titles={urllib.parse.quote(title)}"
+            f"&format=json&titles={urllib.parse.quote(title)}"
         )
         pages = json.loads(fetch_url(url))["query"]["pages"]
         for page in pages.values():
@@ -63,13 +78,14 @@ def wikipedia_image(articles: dict[str, str]) -> str | None:
     return None
 
 
-def download(image: str, cache: Path) -> Path:
-    key = hashlib.sha256(f"{image}@{WIDTH}".encode()).hexdigest()[:20]
+def download(source: str, cache: Path) -> Path:
+    key = hashlib.sha256(f"{source}@{DOWNLOAD_WIDTH}".encode()).hexdigest()[:20]
     path = cache / key
     if path.exists():
         return path
-    host, file = split(image)
-    data = fetch_url(FILE_PATH.format(host=host, file=urllib.parse.quote(file), width=WIDTH))
+    host, file = split(source)
+    url = FILE_PATH.format(host=host, file=urllib.parse.quote(file), width=DOWNLOAD_WIDTH)
+    data = fetch_url(url)
     cache.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     return path
@@ -89,34 +105,48 @@ def usable_image(commons_file: str | None, articles: dict[str, str], cache: Path
     return fallback
 
 
-def extension(data: bytes) -> str:
-    """File extension from the image bytes (wikis may serve JPEG, PNG or WebP)."""
-    if data.startswith(b"\xff\xd8"):
-        return ".jpg"
-    if data.startswith(b"\x89PNG"):
-        return ".png"
-    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
-        return ".webp"
-    raise ValueError(f"unknown image format: {data[:12]!r}")
+def reduce(data: bytes) -> bytes:
+    """At most SIZE pixels per side, as a progressive JPEG."""
+    image = Image.open(io.BytesIO(data))
+    image = image.convert("RGB")
+    image.thumbnail((SIZE, SIZE), Image.Resampling.LANCZOS)
+    out = io.BytesIO()
+    image.save(out, "JPEG", quality=QUALITY, optimize=True, progressive=True)
+    return out.getvalue()
 
 
-def bundle(images: set[str], root: Path) -> dict[str, Path]:
-    """`{image: content-addressed file in build/media}`."""
-    media = root / "build/media"
-    media.mkdir(parents=True, exist_ok=True)
-    result = {}
-    for image in sorted(images):
-        source = download(image, root / "build/cache")
-        data = source.read_bytes()
-        digest = hashlib.sha256(data).hexdigest()[:20]
-        target = media / f"art-{digest}{extension(data)}"
-        if not target.exists():
-            shutil.copyfile(source, target)
-        result[image] = target
-    return result
+def host_file(source: str, cache: Path, target: Path) -> str:
+    """Reduce the source and write it into the image repository; return its hosted file name."""
+    data = reduce(download(source, cache).read_bytes())
+    name = f"art-{hashlib.sha256(data).hexdigest()[:20]}.jpg"
+    path = target / name
+    if not path.exists():
+        target.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    return name
 
 
-def page_url(image: str) -> str:
-    """The image's description page, for the Sources field."""
-    host, file = split(image)
+def url(file: str) -> str:
+    return HOST_URL + file
+
+
+def page_url(source: str) -> str:
+    """The source's description page on its wiki, for the Sources field."""
+    host, file = split(source)
     return f"https://{host}/wiki/File:{urllib.parse.quote(file.replace(' ', '_'))}"
+
+
+def missing_online(files: list[str]) -> list[str]:
+    """Hosted files that GitHub Pages does not serve (yet)."""
+    missing = []
+    for file in files:
+        request = urllib.request.Request(
+            url(file), method="HEAD", headers={"User-Agent": USER_AGENT}
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                if response.status != 200:
+                    missing.append(file)
+        except urllib.error.URLError:
+            missing.append(file)
+    return missing

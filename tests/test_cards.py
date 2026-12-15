@@ -4,9 +4,9 @@ import pytest
 
 from art_history.cards import generate
 from art_history.catalog import Catalog, load, year
-from art_history.deck import guid, subdeck_name
+from art_history.deck import fields, guid, subdeck_name
 from art_history.locales import EDITIONS
-from art_history.media import extension
+from art_history.media import reduce
 from art_history.selection import Level, load_levels
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,7 +37,8 @@ CATALOG = {
         "Q1": {
             "title": {"fr": "Le Tableau", "en": "Painting"},
             "painters": ["Q2"],
-            "image": "commons.wikimedia.org/Painting.jpg",
+            "source": "commons.wikimedia.org/Painting.jpg",
+            "file": "art-abc.jpg",
         }
     },
     "painters": {"Q2": {"name": {"fr": "Peintre", "en": "Painter"}, "born": 1450}},
@@ -71,7 +72,8 @@ def test_work_card_uses_editorial_title_and_wikidata_painter():
         "Conservé à : Musée, Paris",
         "À retenir.",
     ]
-    assert card.image == "commons.wikimedia.org/Painting.jpg"
+    assert card.image == "https://nayanchauveau.github.io/anki-deck-art-history-media/art-abc.jpg"
+    assert card.sources[-1] == "https://commons.wikimedia.org/wiki/File:Painting.jpg"
     assert "movement::renaissance" in card.tags
 
 
@@ -154,7 +156,20 @@ def test_year(value, expected):
     assert year(value) == expected
 
 
-def test_image_extension_from_bytes():
-    assert extension(b"\xff\xd8\xff\xe0") == ".jpg"
-    assert extension(b"\x89PNG\r\n") == ".png"
-    assert extension(b"RIFF\x00\x00\x00\x00WEBPVP8") == ".webp"
+def test_card_links_to_hosted_image():
+    image = fields(cards()["painting-painter::Q1"])[2]
+    assert image.startswith(
+        '<img src="https://nayanchauveau.github.io/anki-deck-art-history-media/'
+    )
+
+
+def test_reduce_fits_size_and_returns_jpeg():
+    import io
+
+    from PIL import Image
+
+    source = io.BytesIO()
+    Image.new("RGBA", (3000, 1500), (200, 100, 50, 255)).save(source, "PNG")
+    out = Image.open(io.BytesIO(reduce(source.getvalue())))
+    assert out.format == "JPEG"
+    assert max(out.size) == 1000
