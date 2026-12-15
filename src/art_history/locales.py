@@ -10,7 +10,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-MODULES = ("works", "painters", "movements", "chronology", "style")  # Subdeck order inside a level.
+MODULES = (
+    "works",
+    "painters",
+    "movements",
+    "chronology",
+    "style",
+    "reading",
+)  # Subdeck order inside a level.
 
 
 @dataclass(frozen=True)
@@ -35,6 +42,7 @@ EDITIONS = {
             "1/movements": 1384297336,
             "1/chronology": 1886021421,
             "1/style": 2109157909,
+            "1/reading": 1587902612,
         },
         text={
             "root_deck": "Histoire de l'art",
@@ -44,6 +52,7 @@ EDITIONS = {
             "movements": "Mouvements",
             "chronology": "Chronologie",
             "style": "Style",
+            "reading": "Lire un tableau",
             "heading": "Histoire de l'art",
             "sources": "Sources",
             "model_name": "Histoire de l'art",
@@ -81,6 +90,14 @@ EDITIONS = {
             "painter_anecdote": "Quel peintre ? {text}",
             "painter_works": "{name} : quelles œuvres phares ?",
             "self_portrait": "Qui s'est représenté dans cet autoportrait ?",
+            "scene_image": "Quelle scène est représentée ?",
+            "scene_clues": "{name} : comment reconnaître la scène ?",
+            "saint_attribute": "{name} : à quel attribut le reconnaît-on ?",
+            "attribute_saint": "Quel saint ? {attribute}",
+            "genre_image": "À quel genre appartient ce tableau ?",
+            "genre_definition": "Quel genre ? {definition}",
+            "genre_hierarchy": "La hiérarchie des genres, du plus noble au moins noble ?",
+            "symbol_meaning": "Que symbolise « {symbol} » dans un tableau ?",
             "style_pair": "{a} ou {b} : qui a peint chacune ?",
             "left_right": "À gauche : {left} · À droite : {right}",
         },
@@ -96,6 +113,7 @@ EDITIONS = {
             "1/movements": 1880265579,
             "1/chronology": 1988963459,
             "1/style": 1315106283,
+            "1/reading": 1449957337,
         },
         text={
             "root_deck": "Art history",
@@ -105,6 +123,7 @@ EDITIONS = {
             "movements": "Movements",
             "chronology": "Chronology",
             "style": "Style",
+            "reading": "Reading a painting",
             "heading": "Art history",
             "sources": "Sources",
             "model_name": "Art history",
@@ -142,6 +161,14 @@ EDITIONS = {
             "painter_anecdote": "Which painter? {text}",
             "painter_works": "{name}: which major works?",
             "self_portrait": "Who painted this self-portrait?",
+            "scene_image": "Which scene is depicted?",
+            "scene_clues": "{name}: how do you recognise the scene?",
+            "saint_attribute": "{name}: which attribute identifies them?",
+            "attribute_saint": "Which saint? {attribute}",
+            "genre_image": "Which genre does this painting belong to?",
+            "genre_definition": "Which genre? {definition}",
+            "genre_hierarchy": "The hierarchy of genres, from noblest to least noble?",
+            "symbol_meaning": "What does {symbol} symbolise in a painting?",
             "style_pair": "{a} or {b}: who painted each?",
             "left_right": "Left: {left} · Right: {right}",
         },

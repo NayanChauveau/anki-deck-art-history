@@ -4,10 +4,10 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étapes 1.1 à 1.4** — 174 chefs-d'œuvre, 55 grands peintres et
-27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés et 112 œuvres
-d'entraînement au style, soit 1 064 cartes par édition, en français et en anglais
-(installables côte à côte).
+Aujourd'hui : **niveau 1, étapes 1.1 à 1.5** — 174 chefs-d'œuvre, 55 grands peintres et
+27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés, 112 œuvres
+d'entraînement au style, 25 scènes, 17 saints, les genres et 15 symboles, soit 1 174 cartes
+par édition, en français et en anglais (installables côte à côte).
 
 ## Les cartes
 
@@ -31,6 +31,10 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
 | Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
 | Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
+| Lire un tableau | une œuvre : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
+| Lire un tableau | « Saint Pierre : à quel attribut le reconnaît-on ? », et l'inverse | l'attribut ou le saint |
+| Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
+| Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |
 | Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
 | Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 

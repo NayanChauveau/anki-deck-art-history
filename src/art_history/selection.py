@@ -125,6 +125,37 @@ class Pair(Strict):
     clue: Label  # How to tell them apart.
 
 
+class Scene(Strict):
+    """A biblical or mythological scene, shown through a work of the level (step 1.5)."""
+
+    id: str
+    kind: str  # "bible" or "myth".
+    name: Label
+    work: QID
+    clues: Label  # How to recognise it.
+
+
+class Saint(Strict):
+    id: str
+    name: Label
+    attribute: Label
+
+
+class Genre(Strict):
+    """A genre of painting, in the order of the academic hierarchy (step 1.5)."""
+
+    id: str
+    name: Label
+    definition: Label
+    example: QID
+
+
+class Symbol(Strict):
+    id: str
+    symbol: Label
+    meaning: Label
+
+
 class Level(Strict):
     level: int
     movements: list[Movement]
@@ -134,6 +165,11 @@ class Level(Strict):
     painter_names: dict[QID, Label] = {}  # Corrections of Wikidata's painter names.
     relations: list[Relation] = []
     styles: dict[QID, Label] = {}  # Hints that give away each trained painter's style.
+    scenes: list[Scene] = []
+    saints: list[Saint] = []
+    genres: list[Genre] = []  # From the noblest.
+    genre_hierarchy: Label | None = None  # Why the genres are ranked this way.
+    symbols: list[Symbol] = []
     works: list[Work]
     training: list[TrainingWork] = []
     self_portraits: list[SelfPortrait] = []
@@ -190,6 +226,18 @@ class Level(Strict):
                 raise ValueError(f"{portrait.id}: self-portraits are of key painters")
         if len({r.id for r in self.relations}) != len(self.relations):
             raise ValueError("duplicate relation ids")
+        shown = works.keys() | training.keys()
+        for scene in self.scenes:
+            if scene.work not in shown:
+                raise ValueError(f"{scene.id}: scene work {scene.work} is not in the level")
+            if scene.kind not in ("bible", "myth"):
+                raise ValueError(f"{scene.id}: kind is bible or myth")
+        for genre in self.genres:
+            if genre.example not in shown:
+                raise ValueError(f"{genre.id}: example {genre.example} is not in the level")
+        for items in (self.scenes, self.saints, self.genres, self.symbols):
+            if len({x.id for x in items}) != len(items):
+                raise ValueError("duplicate ids in scenes, saints, genres or symbols")
         years = [e.year for e in self.events]
         if len(set(years)) != len(years) or len({e.id for e in self.events}) != len(years):
             raise ValueError("events need distinct ids and years")
