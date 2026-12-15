@@ -30,8 +30,24 @@ jobs:
         with:
           command: check
           path: dist/engrami
+      # The connection from GitHub's runners to engrami.app sometimes times out. Retry once after a
+      # minute: publishing the same version with the same files again is answered already_published.
       - name: Publish to engrami.app
+        id: publish
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.HAS_ENGRAMI_TOKEN == 'true'
+        continue-on-error: true
+        uses: NayanChauveau/engrami/action@v0
+        env:
+          ENGRAMI_TOKEN: ${{ secrets.ENGRAMI_TOKEN }}
+        with:
+          command: publish
+          path: dist/engrami
+          hub-url: https://engrami.app
+      - name: Wait before retrying the publication
+        if: steps.publish.outcome == 'failure'
+        run: sleep 60
+      - name: Publish to engrami.app (retry)
+        if: steps.publish.outcome == 'failure'
         uses: NayanChauveau/engrami/action@v0
         env:
           ENGRAMI_TOKEN: ${{ secrets.ENGRAMI_TOKEN }}
