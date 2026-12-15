@@ -25,7 +25,7 @@ def main():
             print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return
         base = catalog.load(root / CATALOG)
-        listed = {w.id for level in levels for w in [*level.works, *level.training]}
+        listed = {w.id for level in levels for w in level.all_works}
         missing = listed - base.works.keys()
         if missing:
             raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")

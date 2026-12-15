@@ -5,7 +5,9 @@
 #                emblématique (emblem : id d'une œuvre du mouvement).
 # timeline     : la grande frise, du Trecento au pop art (les écoles parallèles n'y sont pas).
 # events       : les événements clés qui ont changé la peinture (une année chacun).
-# key_painters : les grands peintres qui ont leurs propres cartes, avec leur mouvement principal.
+# key_painters : les grands peintres qui ont leurs propres cartes, avec leur mouvement principal,
+#                leur pays et une anecdote (étape 1.4).
+# relations    : maîtres, élèves et rivaux, en question et réponse (étape 1.4).
 # painter_names: corrections des noms de peintres venus de Wikidata.
 # styles       : les indices qui trahissent le style de chaque peintre entraîné (étape 1.3).
 # works        : les œuvres (id = élément Wikidata, permanent). Titre français, date, mouvement,
@@ -13,6 +15,7 @@
 #                le peintre et l'image viennent de Wikidata (make fetch), sauf painter_name ou image.
 # training     : œuvres d'entraînement (étape 1.3), moins connues, pour reconnaître un style ;
 #                peintre et mouvement donnés ici, image importée par make fetch.
+# self_portraits: autoportraits des grands peintres (étape 1.4), image importée par make fetch.
 # pairs        : paires de peintres qu'on confond, chacune montrée avec une œuvre de chacun.
 level: 1
 movements:
@@ -902,168 +905,508 @@ key_painters:
   Q7814:
     name: Giotto
     movement: trecento
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Selon Vasari, il prouva son talent au pape en traçant à main levée un cercle parfait.
+      en: According to Vasari, he proved his skill to the Pope by drawing a perfect circle freehand.
   Q102272:
     name: Jan van Eyck
     movement: primitifs-flamands
+    country:
+      fr: Flandre (Belgique actuelle)
+      en: Flanders (now Belgium)
+    anecdote:
+      fr: Il inscrivait sur ses cadres sa devise « Als Ich Can », « comme je peux ».
+      en: He inscribed his motto 'Als Ich Can', 'as I can', on his frames.
   Q130531:
     name: Jérôme Bosch
     movement: primitifs-flamands
+    country:
+      fr: Pays-Bas
+      en: Netherlands
+    anecdote:
+      fr: Il signait d'après le nom de sa ville natale, Bois-le-Duc ('s-Hertogenbosch).
+      en: He signed with a name taken from his home town, 's-Hertogenbosch.
   Q5811:
     name: Masaccio
     movement: premiere-renaissance
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Mort vers 27 ans, il a pourtant révolutionné la peinture en quelques années.
+      en: Dead at about 27, he still revolutionised painting in just a few years.
   Q5669:
     name: Sandro Botticelli
     movement: premiere-renaissance
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Sous l'influence du prédicateur Savonarole, il aurait brûlé certaines de ses œuvres profanes.
+      en: Under the influence of the preacher Savonarola, he is said to have burned some of his secular works.
   Q762:
     name: Léonard de Vinci
     movement: haute-renaissance
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Gaucher, il écrivait ses carnets à l'envers, lisibles dans un miroir.
+      en: Left-handed, he wrote his notebooks in mirror writing.
   Q5592:
     name: Michel-Ange
     movement: haute-renaissance
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Il se disait sculpteur avant tout, mais peignit seul le plafond de la chapelle Sixtine en quatre ans.
+      en: He saw himself as a sculptor first, yet painted the Sistine Chapel ceiling alone in four years.
   Q5597:
     name: Raphaël
     movement: haute-renaissance
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Mort le jour de ses 37 ans, il fut enterré au Panthéon de Rome.
+      en: He died on his 37th birthday and was buried in the Pantheon in Rome.
   Q47551:
     name: Titien
     movement: renaissance-venitienne
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Selon la légende, l'empereur Charles Quint ramassa lui-même un pinceau qu'il avait laissé tomber.
+      en: Legend has it that Emperor Charles V himself picked up a brush he had dropped.
   Q5580:
     name: Albrecht Dürer
     movement: renaissance-nordique
+    country:
+      fr: Allemagne
+      en: Germany
+    anecdote:
+      fr: Il grava en 1515 un rhinocéros qu'il n'avait jamais vu, d'après une simple description ; l'image fit référence
+        pendant des siècles.
+      en: In 1515 he made a woodcut of a rhinoceros he had never seen, from a mere description; it remained the
+        standard image for centuries.
   Q43270:
     name: Pieter Bruegel l'Ancien
     movement: renaissance-nordique
+    country:
+      fr: Flandre (Belgique actuelle)
+      en: Flanders (now Belgium)
+    anecdote:
+      fr: Surnommé « Bruegel le Paysan », il se serait déguisé pour se mêler aux noces villageoises.
+      en: Nicknamed 'Peasant Bruegel', he is said to have dressed up to join village weddings.
   Q48319:
     name: Hans Holbein le Jeune
     movement: renaissance-nordique
+    country:
+      fr: Allemagne, puis Angleterre
+      en: Germany, then England
+    anecdote:
+      fr: Peintre d'Henri VIII, son portrait flatteur d'Anne de Clèves aurait décidé le roi à l'épouser, avant de
+        la répudier.
+      en: Painter to Henry VIII, his flattering portrait of Anne of Cleves is said to have made the king marry her,
+        before he cast her aside.
   Q301:
     name: Le Greco
     movement: manierisme
+    country:
+      fr: Grèce (Crète), puis Espagne
+      en: Greece (Crete), then Spain
+    anecdote:
+      fr: 'Son surnom veut simplement dire « le Grec » : il était né en Crète.'
+      en: 'His nickname simply means ''the Greek'': he was born in Crete.'
   Q42207:
     name: Le Caravage
     movement: baroque
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Il dut fuir Rome en 1606 après avoir tué un homme lors d'une rixe.
+      en: He had to flee Rome in 1606 after killing a man in a brawl.
   Q212657:
     name: Artemisia Gentileschi
     movement: baroque
+    country:
+      fr: Italie
+      en: Italy
+    anecdote:
+      fr: Elle fut en 1616 la première femme admise à l'Académie du dessin de Florence.
+      en: In 1616 she became the first woman admitted to Florence's Academy of Drawing.
   Q5599:
     name: Pierre Paul Rubens
     movement: baroque
+    country:
+      fr: Flandre (Belgique actuelle)
+      en: Flanders (now Belgium)
+    anecdote:
+      fr: Peintre et diplomate, il négocia la paix entre l'Espagne et l'Angleterre et fut anobli par les deux rois.
+      en: Painter and diplomat, he negotiated peace between Spain and England and was knighted by both kings.
   Q297:
     name: Diego Vélasquez
     movement: baroque
+    country:
+      fr: Espagne
+      en: Spain
+    anecdote:
+      fr: La croix de l'ordre de Santiago qu'il porte dans Les Ménines y fut ajoutée après qu'il eut été fait chevalier.
+      en: The cross of the Order of Santiago he wears in Las Meninas was added after he was knighted.
   Q5598:
     name: Rembrandt
     movement: age-or-hollandais
+    country:
+      fr: Pays-Bas
+      en: Netherlands
+    anecdote:
+      fr: 'Il se représenta près de 80 fois (peintures, gravures, dessins) : un journal de sa vie, de la gloire
+        à la ruine.'
+      en: 'He portrayed himself nearly 80 times (paintings, etchings, drawings): a diary of his life, from fame
+        to bankruptcy.'
   Q41264:
     name: Johannes Vermeer
     movement: age-or-hollandais
+    country:
+      fr: Pays-Bas
+      en: Netherlands
+    anecdote:
+      fr: On ne lui attribue qu'environ 35 tableaux, et il mourut criblé de dettes.
+      en: Only about 35 paintings are attributed to him, and he died deep in debt.
   Q167654:
     name: Frans Hals
     movement: age-or-hollandais
+    country:
+      fr: Pays-Bas
+      en: Netherlands
+    anecdote:
+      fr: Il peignait vite, sans dessin préparatoire, à grands coups de pinceau visibles.
+      en: He painted fast, without preparatory drawing, in broad visible brushstrokes.
   Q41554:
     name: Nicolas Poussin
     movement: classicisme
+    country:
+      fr: France (actif à Rome)
+      en: France (active in Rome)
+    anecdote:
+      fr: Normand, il fit presque toute sa carrière à Rome, d'où Louis XIII ne parvint à le faire revenir que deux
+        ans.
+      en: A Norman, he spent almost his whole career in Rome; Louis XIII managed to bring him back for only two
+        years.
   Q183221:
     name: Antoine Watteau
     movement: rococo
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Mort de la tuberculose à 36 ans, il aurait peint L'Enseigne de Gersaint en huit jours.
+      en: He died of tuberculosis at 36; he is said to have painted Gersaint's Shopsign in eight days.
   Q127171:
     name: Jean-Honoré Fragonard
     movement: rococo
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Passé de mode avec la Révolution, il finit membre de la commission du nouveau musée du Louvre.
+      en: Out of fashion after the Revolution, he ended up on the committee of the new Louvre museum.
   Q83155:
     name: Jacques-Louis David
     movement: neoclassicisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Député, il vota la mort de Louis XVI, puis devint le premier peintre de Napoléon.
+      en: As a deputy, he voted for the death of Louis XVI, then became Napoleon's first painter.
   Q23380:
     name: Jean-Auguste-Dominique Ingres
     movement: neoclassicisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: 'Il jouait du violon : d''où l''expression « violon d''Ingres », une passion à côté de son métier.'
+      en: 'He played the violin: hence the French phrase ''Ingres''s violin'' for a passion beside one''s job.'
   Q213163:
     name: Élisabeth Vigée Le Brun
     movement: neoclassicisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Portraitiste de Marie-Antoinette, elle s'exila en Europe pendant douze ans à la Révolution.
+      en: Marie Antoinette's portraitist, she lived in exile across Europe for twelve years during the Revolution.
   Q5432:
     name: Francisco de Goya
     movement: romantisme
+    country:
+      fr: Espagne
+      en: Spain
+    anecdote:
+      fr: Devenu sourd après une maladie en 1793, il peignit plus tard les « peintures noires » sur les murs de
+        sa maison.
+      en: Left deaf by an illness in 1793, he later painted the 'Black Paintings' on the walls of his house.
   Q104884:
     name: Caspar David Friedrich
     movement: romantisme
+    country:
+      fr: Allemagne
+      en: Germany
+    anecdote:
+      fr: Il peignait souvent des personnages de dos face à la nature, qu'on appelle Rückenfigur.
+      en: He often painted figures seen from behind facing nature, known as the Rückenfigur.
   Q184212:
     name: Théodore Géricault
     movement: romantisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Pour Le Radeau de la Méduse, il interrogea des survivants et étudia des cadavres à l'hôpital.
+      en: For The Raft of the Medusa, he interviewed survivors and studied corpses in a hospital.
   Q33477:
     name: Eugène Delacroix
     movement: romantisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Son voyage au Maroc en 1832 lui inspira des scènes orientales jusqu'à la fin de sa vie.
+      en: His 1832 journey to Morocco inspired Oriental scenes for the rest of his life.
   Q159758:
     name: William Turner
     movement: romantisme
+    country:
+      fr: Angleterre
+      en: England
+    anecdote:
+      fr: Il disait s'être fait attacher au mât d'un navire pour observer une tempête de neige.
+      en: He claimed to have had himself lashed to a ship's mast to watch a snowstorm.
   Q34618:
     name: Gustave Courbet
     movement: realisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Accusé d'avoir fait abattre la colonne Vendôme pendant la Commune, il dut s'exiler en Suisse.
+      en: Blamed for the toppling of the Vendôme Column during the Commune, he had to go into exile in Switzerland.
   Q148458:
     name: Jean-François Millet
     movement: realisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Fils de paysans normands, il s'installa à Barbizon pour peindre la vie des champs.
+      en: The son of Norman peasants, he settled in Barbizon to paint rural life.
   Q40599:
     name: Édouard Manet
     movement: realisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Admiré des impressionnistes, il refusa pourtant toujours d'exposer avec eux.
+      en: Admired by the Impressionists, he nevertheless always refused to exhibit with them.
   Q296:
     name: Claude Monet
     movement: impressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Il fit creuser un bassin et planter des nymphéas dans son jardin de Giverny pour les peindre.
+      en: He had a pond dug and water lilies planted in his Giverny garden in order to paint them.
   Q46373:
     name: Edgar Degas
     movement: impressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Sa vue baissant, il travailla de plus en plus au pastel et modela des danseuses en cire.
+      en: As his eyesight failed, he worked more and more in pastel and modelled dancers in wax.
   Q39931:
     name: Auguste Renoir
     movement: impressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Déformé par l'arthrite à la fin de sa vie, il peignait avec le pinceau calé entre ses doigts.
+      en: Crippled by arthritis late in life, he painted with the brush wedged between his fingers.
   Q105320:
     name: Berthe Morisot
     movement: impressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Elle épousa Eugène Manet, le frère d'Édouard, et participa à presque toutes les expositions impressionnistes.
+      en: She married Eugène Manet, Édouard's brother, and took part in almost every Impressionist exhibition.
   Q34013:
     name: Georges Seurat
     movement: postimpressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Il passa deux ans sur La Grande Jatte et mourut à 31 ans.
+      en: He spent two years on La Grande Jatte and died at 31.
   Q5582:
     name: Vincent van Gogh
     movement: postimpressionnisme
+    country:
+      fr: Pays-Bas (actif en France)
+      en: Netherlands (active in France)
+    anecdote:
+      fr: Il ne vendit presque aucun tableau de son vivant ; son frère Théo l'aida à vivre.
+      en: He sold almost no paintings in his lifetime; his brother Theo supported him.
   Q37693:
     name: Paul Gauguin
     movement: postimpressionnisme
+    country:
+      fr: France (puis Tahiti)
+      en: France (then Tahiti)
+    anecdote:
+      fr: Agent de change à Paris, il quitta tout pour peindre, puis partit pour Tahiti en 1891.
+      en: A stockbroker in Paris, he gave everything up to paint, then left for Tahiti in 1891.
   Q35548:
     name: Paul Cézanne
     movement: postimpressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Ami d'enfance d'Émile Zola, il se brouilla avec lui en se reconnaissant dans le peintre raté de L'Œuvre.
+      en: A childhood friend of Émile Zola, he fell out with him after recognising himself in the failed painter
+        of The Masterpiece.
   Q82445:
     name: Henri de Toulouse-Lautrec
     movement: postimpressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Issu d'une famille aristocratique, il resta de petite taille après deux fractures des jambes dans sa jeunesse.
+      en: Born into an aristocratic family, he remained short after breaking both legs as a teenager.
   Q34661:
     name: Gustav Klimt
     movement: symbolisme
+    country:
+      fr: Autriche
+      en: Austria
+    anecdote:
+      fr: Il fut le premier président de la Sécession viennoise, fondée en 1897.
+      en: He was the first president of the Vienna Secession, founded in 1897.
   Q41406:
     name: Edvard Munch
     movement: symbolisme
+    country:
+      fr: Norvège
+      en: Norway
+    anecdote:
+      fr: Il réalisa plusieurs versions du Cri, en peinture, au pastel et en lithographie.
+      en: He made several versions of The Scream, in paint, pastel and lithography.
   Q5589:
     name: Henri Matisse
     movement: fauvisme-expressionnisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Alité à la fin de sa vie, il composa ses œuvres en « papiers découpés » aux ciseaux.
+      en: Bedridden late in life, he made his works from paper cut-outs, with scissors.
   Q5593:
     name: Pablo Picasso
     movement: cubisme-futurisme
+    country:
+      fr: Espagne (actif en France)
+      en: Spain (active in France)
+    anecdote:
+      fr: Sa « période bleue » commence après le suicide de son ami Casagemas, en 1901.
+      en: His 'Blue Period' begins after the suicide of his friend Casagemas, in 1901.
   Q153793:
     name: Georges Braque
     movement: cubisme-futurisme
+    country:
+      fr: France
+      en: France
+    anecdote:
+      fr: Il fut en 1961 le premier peintre exposé de son vivant au Louvre.
+      en: In 1961 he became the first painter to be exhibited at the Louvre in his lifetime.
   Q5577:
     name: Salvador Dalí
     movement: surrealisme
+    country:
+      fr: Espagne
+      en: Spain
+    anecdote:
+      fr: 'Il cultivait son personnage : moustache en crocs et ocelot tenu en laisse.'
+      en: 'He cultivated his persona: an upturned moustache and an ocelot on a leash.'
   Q7836:
     name: René Magritte
     movement: surrealisme
+    country:
+      fr: Belgique
+      en: Belgium
+    anecdote:
+      fr: Il travailla longtemps dans la publicité, dessinant affiches et papiers peints.
+      en: He long worked in advertising, designing posters and wallpaper.
   Q61064:
     name: Vassily Kandinsky
     movement: abstraction
+    country:
+      fr: Russie (actif en Allemagne et en France)
+      en: Russia (active in Germany and France)
+    anecdote:
+      fr: Il associait chaque couleur à un son et parlait de peinture comme de musique.
+      en: He linked each colour to a sound and spoke of painting as music.
   Q151803:
     name: Piet Mondrian
     movement: abstraction
+    country:
+      fr: Pays-Bas
+      en: Netherlands
+    anecdote:
+      fr: Il peignit d'abord des paysages et des arbres avant d'arriver à l'abstraction pure.
+      en: He first painted landscapes and trees before reaching pure abstraction.
   Q37571:
     name: Jackson Pollock
     movement: abstraction
+    country:
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Surnommé « Jack the Dripper », il peignait toile posée au sol.
+      en: Nicknamed 'Jack the Dripper', he painted with the canvas laid on the floor.
   Q5603:
     name: Andy Warhol
     movement: pop-art
+    country:
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Son atelier new-yorkais, tapissé de papier aluminium, s'appelait la Factory.
+      en: His New York studio, lined with silver foil, was called the Factory.
   Q151679:
     name: Roy Lichtenstein
     movement: pop-art
+    country:
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Il dit avoir trouvé son style en peignant pour ses fils un Mickey tiré d'un emballage de chewing-gum.
+      en: He said he found his style painting a Mickey Mouse from a bubble-gum wrapper for his sons.
 painter_names:
   Q5592:
     fr: Michel-Ange
@@ -1074,6 +1417,137 @@ painter_names:
   Q214074:
     fr: Claude Lorrain
     en: Claude Lorrain
+relations:
+- id: perugin-raphael
+  question:
+    fr: Qui fut le maître de Raphaël ?
+    en: Who was Raphael's master?
+  answer:
+    fr: Le Pérugin
+    en: Perugino
+  detail:
+    fr: Raphaël se forma dans son atelier en Ombrie et l'imita si bien qu'on confond leurs premières œuvres.
+    en: Raphael trained in his Umbrian workshop and imitated him so well that their early works are confused.
+- id: verrocchio-leonard
+  question:
+    fr: Dans l'atelier de qui Léonard de Vinci s'est-il formé ?
+    en: In whose workshop did Leonardo da Vinci train?
+  answer:
+    fr: Andrea del Verrocchio
+    en: Andrea del Verrocchio
+  detail:
+    fr: Il aurait peint un ange du Baptême du Christ de son maître, à Florence.
+    en: He is said to have painted an angel in his master's Baptism of Christ, in Florence.
+- id: leonard-michel-ange
+  question:
+    fr: Quel rival Léonard de Vinci affronte-t-il en 1504 pour décorer le Palazzo Vecchio de Florence ?
+    en: Which rival does Leonardo face in 1504 to decorate Florence's Palazzo Vecchio?
+  answer:
+    fr: Michel-Ange
+    en: Michelangelo
+  detail:
+    fr: Chacun doit peindre une bataille face à l'autre ; aucune des deux fresques ne sera achevée.
+    en: Each was to paint a battle facing the other's; neither fresco was ever finished.
+- id: bellini-titien
+  question:
+    fr: Chez qui Titien s'est-il formé à Venise ?
+    en: With whom did Titian train in Venice?
+  answer:
+    fr: Giovanni Bellini, puis Giorgione
+    en: Giovanni Bellini, then Giorgione
+  detail:
+    fr: Il acheva même certaines toiles de Giorgione après la mort de celui-ci.
+    en: He even completed some of Giorgione's canvases after his death.
+- id: titien-greco
+  question:
+    fr: Dans l'atelier de quel maître vénitien Le Greco serait-il passé avant de gagner l'Espagne ?
+    en: In which Venetian master's workshop is El Greco said to have worked before going to Spain?
+  answer:
+    fr: Titien
+    en: Titian
+  detail:
+    fr: Il retient de Venise la couleur et la touche libre.
+    en: From Venice he kept colour and free brushwork.
+- id: orazio-artemisia
+  question:
+    fr: Qui fut le premier maître d'Artemisia Gentileschi ?
+    en: Who was Artemisia Gentileschi's first teacher?
+  answer:
+    fr: Son père, Orazio Gentileschi
+    en: Her father, Orazio Gentileschi
+  detail:
+    fr: Peintre caravagesque, il lui transmit le goût du clair-obscur.
+    en: A Caravaggesque painter, he passed on to her his taste for chiaroscuro.
+- id: boucher-fragonard
+  question:
+    fr: Qui fut le maître de Fragonard ?
+    en: Who was Fragonard's master?
+  answer:
+    fr: François Boucher
+    en: François Boucher
+  detail:
+    fr: Boucher l'envoya parfaire sa formation à l'Académie avant qu'il remporte le prix de Rome.
+    en: Boucher sent him to complete his training at the Academy before he won the Prix de Rome.
+- id: david-ingres
+  question:
+    fr: Qui fut le maître d'Ingres ?
+    en: Who was Ingres's master?
+  answer:
+    fr: Jacques-Louis David
+    en: Jacques-Louis David
+  detail:
+    fr: Ingres poussa plus loin que lui la pureté de la ligne.
+    en: Ingres took purity of line further than his master.
+- id: ingres-delacroix
+  question:
+    fr: Face à Ingres, champion de la ligne, quel peintre incarne la couleur au XIXe siècle ?
+    en: Against Ingres, the champion of line, which painter stands for colour in the 19th century?
+  answer:
+    fr: Eugène Delacroix
+    en: Eugène Delacroix
+  detail:
+    fr: Leur querelle prolonge le vieux débat du dessin contre la couleur.
+    en: Their quarrel carries on the old debate of drawing against colour.
+- id: gleyre-impressionnistes
+  question:
+    fr: Dans quel atelier parisien Monet, Renoir, Sisley et Bazille se rencontrent-ils ?
+    en: In which Paris studio do Monet, Renoir, Sisley and Bazille meet?
+  answer:
+    fr: L'atelier de Charles Gleyre
+    en: Charles Gleyre's studio
+  detail:
+    fr: Ils s'y lient au début des années 1860 avant de partir peindre en plein air.
+    en: They became friends there in the early 1860s before going off to paint outdoors.
+- id: pissarro-cezanne
+  question:
+    fr: Quel peintre initie Cézanne à la peinture en plein air, à Pontoise ?
+    en: Which painter introduces Cézanne to painting outdoors, at Pontoise?
+  answer:
+    fr: Camille Pissarro
+    en: Camille Pissarro
+  detail:
+    fr: 'Cézanne dira plus tard de lui : « Il fut pour moi comme un père. »'
+    en: 'Cézanne later said of him: ''He was like a father to me.'''
+- id: van-gogh-gauguin
+  question:
+    fr: Avec quel peintre Van Gogh partage-t-il la Maison jaune d'Arles en 1888 ?
+    en: Which painter shares Van Gogh's Yellow House in Arles in 1888?
+  answer:
+    fr: Paul Gauguin
+    en: Paul Gauguin
+  detail:
+    fr: La cohabitation dure deux mois et finit, en décembre, par la crise où Van Gogh se mutile l'oreille.
+    en: They lived together for two months; it ended in December with the crisis in which Van Gogh cut his ear.
+- id: picasso-braque
+  question:
+    fr: Avec quel peintre Picasso invente-t-il le cubisme ?
+    en: With which painter does Picasso invent Cubism?
+  answer:
+    fr: Georges Braque
+    en: Georges Braque
+  detail:
+    fr: « Nous étions comme deux alpinistes encordés », disait Braque.
+    en: '''We were like two mountaineers roped together,'' said Braque.'
 styles:
   Q130531:
     fr: Créatures hybrides et monstres, foules minuscules, paysages fantastiques et moralisateurs.
@@ -4010,6 +4484,142 @@ training:
   title:
     fr: Saint Luc dessinant la Vierge
     en: Saint Luke Drawing the Virgin
+self_portraits:
+- id: Q993743
+  painter: Q762
+  title:
+    fr: Autoportrait à la sanguine
+    en: Self-Portrait in Red Chalk
+- id: Q555821
+  painter: Q5597
+  title:
+    fr: Autoportrait
+    en: Self-Portrait
+- id: Q7447991
+  painter: Q47551
+  title:
+    fr: Autoportrait
+    en: Self-Portrait
+- id: Q2388965
+  painter: Q5580
+  title:
+    fr: Autoportrait à 26 ans
+    en: Self-Portrait at 26
+- id: Q2293936
+  painter: Q42207
+  title:
+    fr: Le Petit Bacchus malade
+    en: Young Sick Bacchus
+- id: Q3630745
+  painter: Q212657
+  title:
+    fr: Autoportrait en allégorie de la Peinture
+    en: Self-Portrait as the Allegory of Painting
+- id: Q3630731
+  painter: Q5599
+  title:
+    fr: Autoportrait
+    en: Self-Portrait
+- id: Q2872725
+  painter: Q5598
+  title:
+    fr: Autoportrait aux deux cercles
+    en: Self-Portrait with Two Circles
+- id: Q16690724
+  painter: Q41554
+  title:
+    fr: Portrait de l'artiste
+    en: Self-Portrait
+- id: Q2872714
+  painter: Q83155
+  title:
+    fr: Autoportrait
+    en: Self-Portrait
+- id: Q15844756
+  painter: Q23380
+  title:
+    fr: Autoportrait à vingt-quatre ans
+    en: Self-Portrait at Twenty-Four
+- id: Q18719540
+  painter: Q213163
+  title:
+    fr: Autoportrait au chapeau de paille
+    en: Self-Portrait in a Straw Hat
+- id: Q3825991
+  painter: Q5432
+  title:
+    fr: Autoportrait dans l'atelier
+    en: Self-Portrait in the Studio
+- id: Q11907350
+  painter: Q33477
+  title:
+    fr: Autoportrait au gilet vert
+    en: Self-Portrait in a Green Vest
+- id: Q28540717
+  painter: Q159758
+  title:
+    fr: Autoportrait
+    en: Self-Portrait
+- id: Q3222585
+  painter: Q34618
+  title:
+    fr: Le Désespéré
+    en: The Desperate Man
+- id: Q661803
+  painter: Q40599
+  title:
+    fr: Autoportrait à la palette
+    en: Self-Portrait with Palette
+- id: Q48977623
+  painter: Q296
+  title:
+    fr: Autoportrait coiffé d'un béret
+    en: Self-Portrait with a Beret
+- id: Q3630723
+  painter: Q46373
+  title:
+    fr: Portrait de l'artiste
+    en: Self-Portrait
+- id: Q2872718
+  painter: Q39931
+  title:
+    fr: Autoportrait au chapeau blanc
+    en: Self-Portrait with a White Hat
+- id: Q19363211
+  painter: Q5582
+  title:
+    fr: Autoportrait à l'oreille bandée
+    en: Self-Portrait with Bandaged Ear
+- id: Q9162690
+  painter: Q37693
+  title:
+    fr: Portrait de l'artiste au Christ jaune
+    en: Self-Portrait with the Yellow Christ
+- id: Q3630752
+  painter: Q35548
+  title:
+    fr: Autoportrait au chapeau
+    en: Self-Portrait with a Hat
+- id: Q3630732
+  painter: Q82445
+  title:
+    fr: Autoportrait devant un miroir
+    en: Self-Portrait in Front of a Mirror
+- id: Q18890834
+  painter: Q41406
+  title:
+    fr: Autoportrait. Entre l'horloge et le lit
+    en: 'Self-Portrait: Between the Clock and the Bed'
+- id: Q7447987
+  painter: Q5589
+  title:
+    fr: Autoportrait au tricot rayé
+    en: Self-Portrait in a Striped T-shirt
+- id: Q23022070
+  painter: Q5593
+  title:
+    fr: Yo, Picasso
+    en: Yo, Picasso
 pairs:
 - id: monet-manet
   works:

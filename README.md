@@ -4,9 +4,10 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **niveau 1, étapes 1.1 à 1.3** — 174 chefs-d'œuvre, 55 grands peintres,
-22 mouvements, la frise, 16 événements clés et 112 œuvres d'entraînement au style, soit 873
-cartes par édition, en français et en anglais (installables côte à côte).
+Aujourd'hui : **niveau 1, étapes 1.1 à 1.4** — 174 chefs-d'œuvre, 55 grands peintres et
+27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés et 112 œuvres
+d'entraînement au style, soit 1 064 cartes par édition, en français et en anglais
+(installables côte à côte).
 
 ## Les cartes
 
@@ -18,6 +19,11 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Chefs-d'œuvre | l'image : « Qui a peint cette œuvre ? » | le peintre, puis le titre, la date et le mouvement |
 | Chefs-d'œuvre | l'image : « Quel est le titre de cette œuvre ? » | le titre, puis le peintre, le lieu de conservation et un « à retenir » |
 | Peintres | « À quel mouvement rattache-t-on Vermeer ? » | le mouvement principal, les dates, ses œuvres du deck |
+| Peintres | « Van Gogh : de quel pays, et quand ? » | le pays et les dates |
+| Peintres | « Quel peintre ? Il jouait du violon… » | le peintre |
+| Peintres | « Monet : quelles œuvres phares ? » | trois titres, et deux œuvres en images |
+| Peintres | un autoportrait : « Qui s'est représenté ici ? » | le peintre |
+| Peintres | « Qui fut le maître de Raphaël ? » | le maître, l'élève ou le rival |
 | Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
 | Mouvements | « Impressionnisme : quels traits visuels ? », et l'inverse | trois traits qui le reconnaissent |
 | Mouvements | « Réalisme : en réaction à quoi ? » · « … : quels chefs de file ? » | ce contre quoi il réagit · ses chefs de file |

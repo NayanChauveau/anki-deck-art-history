@@ -46,12 +46,19 @@ def fields(card: Card) -> list[str]:
     image = "".join(pictures)
     if len(pictures) == 2:
         image = f'<div class="two">{image}</div>'
+    details = "<br>".join(html.escape(line) for line in card.details)
+    if card.back_images:
+        # Details only show on the back: images placed here stay hidden on the front.
+        back = "".join(
+            f'<img src="{html.escape(url, quote=True)}" alt="">' for url in card.back_images
+        )
+        details = f'<div class="artwork"><div class="two">{back}</div></div>' + details
     return [
         card.id,
         html.escape(card.question),
         image,
         html.escape(card.answer),
-        "<br>".join(html.escape(line) for line in card.details),
+        details,
         links(card.sources),
     ]
 

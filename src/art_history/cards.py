@@ -13,6 +13,12 @@ Step 1.2:
 - `timeline-gap`: the main timeline with one movement missing.
 - `work-date`: the work is shown; give its date.
 - `event-year`, `year-event`: the key events that changed painting, both ways.
+Step 1.4:
+- `painter-origin`: a key painter's country and dates.
+- `painter-anecdote`: a memorable fact; name the painter.
+- `painter-relation`: masters, pupils and rivals.
+- `painter-works`: name a key painter's major works (shown on the back).
+- `painter-self-portrait`: a self-portrait is shown; name the painter.
 Step 1.3:
 - `style-painter`: a less famous work is shown; name its painter. Back: style hints.
 - `style-pair`: two works by painters one confuses; say who painted each.
@@ -43,6 +49,7 @@ class Card:
     sources: list[str]
     tags: tuple[str, ...] = ()
     second_image: str | None = None  # Shown to the right of `image` (confusable pairs).
+    back_images: tuple[str, ...] = ()  # Shown on the back only (a painter's major works).
 
 
 def roman(n: int) -> str:
@@ -79,7 +86,10 @@ class Writer:
 
     def line(self, key: str, values: list[str]) -> list[str]:
         """`[« Œuvres : a, b »]`, or nothing when there are no values."""
-        return [self.text[key].format(value=", ".join(values))] if values else []
+        return [self.text[key].format(value=" · ".join(values))] if values else []
+
+    def quoted(self, title: str) -> str:
+        return self.text["title"].format(title=title)
 
     def date(self, work: Work) -> str:
         date = work.date.replace("-", "–")
@@ -185,25 +195,102 @@ def work_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
 
 
 def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[Card]:
-    cards = []
+    """Grouped by kind: movement, then origin, anecdote, relations, major works, self-portrait."""
+    lang = w.lang
+    kinds: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "painter-movement",
+            "painter-origin",
+            "painter-anecdote",
+            "painter-relation",
+            "painter-works",
+            "painter-self-portrait",
+        )
+    }
+    portraits = {p.painter: p for p in level.self_portraits}
     for key, painter in painters:
-        titles = [w.title(x) for x in works if key in w.catalog.works[x.id].painters]
+        name = w.name(key)
+        own = [x for x in works if key in w.catalog.works[x.id].painters]
+        titles = [w.title(x) for x in own]
         life = w.lifespan(key)
-        cards.append(
+        movement = level.movement(painter.movement).name[lang]
+        common = dict(
+            level=level,
+            module="painters",
+            key=key,
+            image=None,
+            sources=[WIKIDATA + key],
+            tags=(f"movement::{painter.movement}", f"painter::{key}"),
+        )
+        kinds["painter-movement"].append(
+            card(
+                kind="painter-movement",
+                question=w.text["painter_movement"].format(name=name),
+                answer=movement,
+                details=([life] if life else []) + w.line("works_list", titles),
+                **common,
+            )
+        )
+        if painter.country:
+            kinds["painter-origin"].append(
+                card(
+                    kind="painter-origin",
+                    question=w.text["painter_origin"].format(name=name),
+                    answer=" · ".join(x for x in (painter.country[lang], life) if x),
+                    details=[movement],
+                    **common,
+                )
+            )
+        if painter.anecdote:
+            kinds["painter-anecdote"].append(
+                card(
+                    kind="painter-anecdote",
+                    question=w.text["painter_anecdote"].format(text=painter.anecdote[lang]),
+                    answer=name,
+                    details=[movement],
+                    **common,
+                )
+            )
+        if len(own) >= 2:
+            first, second = (image_of(w, x) for x in own[:2])
+            kinds["painter-works"].append(
+                card(
+                    kind="painter-works",
+                    question=w.text["painter_works"].format(name=name),
+                    answer=" · ".join(w.quoted(t) for t in titles[:3]),
+                    details=[movement],
+                    back_images=(first[0], second[0]),
+                    **{**common, "sources": first[1] + second[1]},
+                )
+            )
+        if key in portraits:
+            portrait = portraits[key]
+            image, sources = image_of(w, portrait)
+            kinds["painter-self-portrait"].append(
+                card(
+                    kind="painter-self-portrait",
+                    question=w.text["self_portrait"],
+                    answer=name,
+                    details=[w.text["title"].format(title=portrait.title[lang]), movement],
+                    **{**common, "image": image, "sources": sources},
+                )
+            )
+    for relation in level.relations:
+        kinds["painter-relation"].append(
             card(
                 level,
                 "painters",
-                "painter-movement",
-                key,
-                question=w.text["painter_movement"].format(name=w.name(key)),
-                answer=level.movement(painter.movement).name[w.lang],
-                details=([life] if life else []) + w.line("works_list", titles),
+                "painter-relation",
+                relation.id,
+                question=relation.question[lang],
+                answer=relation.answer[lang],
+                details=[relation.detail[lang]],
                 image=None,
-                sources=[WIKIDATA + key],
-                tags=(f"movement::{painter.movement}",),
+                sources=[],
             )
         )
-    return cards
+    return [c for group in kinds.values() for c in group]
 
 
 def movement_cards(level: Level, works: list[Work], painters, w: Writer) -> list[Card]:
