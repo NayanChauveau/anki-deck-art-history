@@ -43,6 +43,10 @@ def query(sparql: str) -> list[dict[str, str]]:
             if error.code not in (429, 502, 503, 504) or attempt == 5:
                 raise
             time.sleep(15 * 2**attempt)  # Rate limit or overloaded server: wait 15 s, 30 s, 60 s…
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 5:
+                raise
+            time.sleep(15 * 2**attempt)  # Network timeout: same waits.
     rows = []
     for row in bindings:
         flat = {key: value["value"] for key, value in row.items()}

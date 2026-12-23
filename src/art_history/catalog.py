@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import datetime
 import re
+import urllib.error
 import urllib.parse
 from pathlib import Path
 
@@ -120,16 +121,29 @@ def fetch(
     links = articles(ids) if ids else {}
 
     facts = {}
+    postponed = []
     for work in works:
+        if postponed:
+            # The wikis are refusing us: keep the rest for the next `make fetch`.
+            postponed.append(work.id)
+            continue
         props = claims.get(work.id, {})
         commons = props.get("image", [None])[0]
         if commons:
             commons = urllib.parse.unquote(commons.removeprefix(COMMONS_FILE))
-        if work.image:
-            media.download(work.image, cache)
-            image = work.image
-        else:
-            image = media.usable_image(commons, links.get(work.id, {}), cache)
+        try:
+            if work.image:
+                media.download(work.image, cache)
+                image = work.image
+            else:
+                image = media.usable_image(commons, links.get(work.id, {}), cache)
+            file = media.host_file(image, cache, target) if image else None
+        except (media.UnusableImage, urllib.error.URLError, TimeoutError) as error:
+            # Rate limit or network failure (an editorial image is known to exist): the work
+            # stays out of the catalog, and the next `make fetch` tries it again.
+            report(f"postponed: {work.id} {work.title['fr']} ({error})")
+            postponed.append(work.id)
+            continue
         if not image:
             report(f"no image: {work.id} {work.title['fr']}")
         elif not image.startswith(media.COMMONS):
@@ -138,8 +152,10 @@ def fetch(
             title=names[work.id],
             painters=[c for c in props.get("creator", []) if re.fullmatch(r"Q\d+", c)],
             source=image,
-            file=media.host_file(image, cache, target) if image else None,
+            file=file,
         )
+    if postponed:
+        report(f"{len(postponed)} works postponed: run make fetch again later")
     listed = {w.id for w in every}
     kept = {k: v for k, v in old_works.items() if k in listed and k not in facts}
     new_painters = {

@@ -31,9 +31,10 @@ from art_history.wikidata import USER_AGENT
 HOST_URL = "https://nayanchauveau.github.io/anki-deck-art-history-media/"
 SIZE = 1000  # Longest side, in pixels.
 QUALITY = 82
-DOWNLOAD_WIDTH = 1200  # Source width requested from the wiki, before reduction.
+DOWNLOAD_WIDTH = 1280  # Source width requested from the wiki, before reduction: one of the
+# standard thumbnail sizes, since Wikimedia rate-limits the others (https://w.wiki/GHai).
+PAUSE = 1.0  # Seconds between two downloads, to stay under that rate limit.
 COMMONS = "commons.wikimedia.org"
-FILE_PATH = "https://{host}/wiki/Special:FilePath/{file}?width={width}"
 
 
 class UnusableImage(Exception):
@@ -56,6 +57,10 @@ def fetch_url(url: str) -> bytes:
                 raise UnusableImage(url) from error
             if error.code != 429 or attempt == 4:
                 raise
+            time.sleep(2**attempt * 15)
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 4:
+                raise
             time.sleep(2**attempt * 5)
     raise AssertionError("unreachable")
 
@@ -70,7 +75,7 @@ def wikipedia_image(articles: dict[str, str]) -> str | None:
     for host, title in articles.items():
         url = (
             f"https://{host}/w/api.php?action=query&prop=pageimages&piprop=name&pilicense=any"
-            f"&format=json&titles={urllib.parse.quote(title)}"
+            f"&redirects=1&format=json&titles={urllib.parse.quote(title)}"
         )
         pages = json.loads(fetch_url(url))["query"]["pages"]
         for page in pages.values():
@@ -79,14 +84,47 @@ def wikipedia_image(articles: dict[str, str]) -> str | None:
     return None
 
 
+def thumbnail_url(host: str, file: str) -> str:
+    """Direct address of the file's DOWNLOAD_WIDTH thumbnail (the original when it is smaller).
+
+    Asked from the wiki's API: Special:FilePath redirects there too, but its redirect chain is
+    rate-limited much harder."""
+    query = urllib.parse.urlencode(
+        {
+            "action": "query",
+            "titles": f"File:{file}",
+            "prop": "imageinfo",
+            "iiprop": "url",
+            "iiurlwidth": DOWNLOAD_WIDTH,
+            "redirects": 1,
+            "format": "json",
+            "formatversion": 2,
+        }
+    )
+    pages = json.loads(fetch_url(f"https://{host}/w/api.php?{query}"))["query"]["pages"]
+    info = pages[0].get("imageinfo")
+    if not info:
+        raise UnusableImage(f"{host}/{file}")
+    thumb = info[0].get("thumburl", "")
+    if "/thumb/" in thumb:
+        return thumb
+    # Original smaller than the width: the API gives the original, which is rate-limited
+    # hard; the standard thumbnail path serves the same picture without that limit.
+    original = info[0]["url"].split("?")[0]
+    base, name = original.rsplit("/", 1)
+    head, tail = base.split("/wikipedia/", 1)
+    repo, hashed = tail.split("/", 1)
+    return f"{head}/wikipedia/{repo}/thumb/{hashed}/{name}/{DOWNLOAD_WIDTH}px-{name}"
+
+
 def download(source: str, cache: Path) -> Path:
     key = hashlib.sha256(f"{source}@{DOWNLOAD_WIDTH}".encode()).hexdigest()[:20]
     path = cache / key
     if path.exists():
         return path
     host, file = split(source)
-    url = FILE_PATH.format(host=host, file=urllib.parse.quote(file), width=DOWNLOAD_WIDTH)
-    data = fetch_url(url)
+    time.sleep(PAUSE)
+    data = fetch_url(thumbnail_url(host, file))
     cache.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     return path

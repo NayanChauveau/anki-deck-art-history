@@ -14,6 +14,11 @@ Aujourd'hui, en français et en anglais (installables côte à côte) :
   mouvements (gothique international, caravagisme européen, nabis, Blaue Reiter, De Stijl…),
   82 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
   25 scènes, 12 saints, 12 symboles, 30 termes, 14 événements et 9 musées de plus.
+- **Niveau 3 · Amateur éclairé** ([liste](docs/niveau-3.md)) — 674 œuvres de plus, 20 nouveaux
+  mouvements (école du Danube, nazaréens, Hudson River School, Ambulants, macchiaioli, Color
+  Field…), 86 nouveaux grands peintres et 15 autoportraits, 101 œuvres d'entraînement et
+  10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et 12 musées de plus :
+  3 211 cartes, 6 670 au total par édition.
 
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
 n'importe quel niveau, et le tag `museum::…` réunit toutes les œuvres d'un musée, quel que soit

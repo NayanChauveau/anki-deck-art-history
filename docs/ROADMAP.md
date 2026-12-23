@@ -199,7 +199,16 @@ caravagisme d'Utrecht, nabis, école de Barbizon, préraphaélites…), ≈ 600 
 peintres, davantage d'œuvres d'entraînement et de confusions, l'iconographie courante au
 complet, ≈ 15 musées.
 
-### Niveau 3 — L'amateur éclairé
+### Niveau 3 — L'amateur éclairé ✅
+
+Fait : 674 œuvres de plus (≈ 1 240 au total), 62 mouvements dont 20 nouveaux (écoles
+régionales : Ferrare, Danube, Bologne, Naples ; nazaréens, Biedermeier, Hudson River School,
+Ambulants, macchiaioli, Skagen ; rayonnisme, précisionnisme, Harlem Renaissance, abstraction
+lyrique, Color Field, néo-expressionnisme), 86 nouveaux grands peintres, 101 œuvres
+d'entraînement et 10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et
+12 musées de plus. Écartés faute de pouvoir les nourrir : CoBrA, op art, hyperréalisme.
+
+Le plan d'origine :
 
 Écoles régionales et peintres secondaires, ≈ 60 mouvements et plus, iconographie rare,
 vocabulaire technique complet.
