@@ -10,7 +10,7 @@ Aujourd'hui, en français et en anglais (installables côte à côte) :
   peintres et 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés,
   112 œuvres d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes
   et 8 grands musées : 1 331 cartes par édition.
-- **Niveau 2 · Amateur** ([liste](docs/niveau-2.md)) — 389 œuvres de plus, 20 nouveaux
+- **Niveau 2 · Amateur** ([liste](docs/niveau-2.md)) — 388 œuvres de plus, 20 nouveaux
   mouvements (gothique international, caravagisme européen, nabis, Blaue Reiter, De Stijl…),
   82 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
   25 scènes, 12 saints, 12 symboles, 30 termes, 14 événements et 9 musées de plus.

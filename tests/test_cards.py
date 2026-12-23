@@ -598,3 +598,11 @@ def test_a_later_level_uses_earlier_movements_and_museums(tmp_path):
     (tmp_path / "data/level-2.yml").write_text(yaml.safe_dump(clash, allow_unicode=True))
     with pytest.raises(ValueError, match="earlier level"):
         load(tmp_path)
+
+
+@pytest.mark.parametrize("language", EDITIONS)
+def test_no_retired_card_id_comes_back(language):
+    from art_history.cli import retired_ids
+
+    built = generate(load_levels(ROOT), load(ROOT / "data/catalog.yml"), EDITIONS[language])
+    assert not {c.id for c in built} & retired_ids(ROOT)

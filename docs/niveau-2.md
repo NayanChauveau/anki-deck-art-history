@@ -2,7 +2,7 @@
 
 Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-2.yml). Lieu = où l'œuvre est conservée aujourd'hui ; ★ = grand peintre du niveau 2 ; (nouveau) = mouvement introduit au niveau 2.
 
-389 œuvres réparties entre 43 mouvements, dont 20 nouveaux ; 253 peintres dont 82 grands peintres ; 75 œuvres d'entraînement, 15 autoportraits.
+388 œuvres réparties entre 43 mouvements, dont 20 nouveaux ; 253 peintres dont 82 grands peintres ; 75 œuvres d'entraînement, 15 autoportraits.
 
 ## Pré-Renaissance italienne — 1280-1400, Florence et Sienne
 
@@ -359,7 +359,6 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | --- | --- | --- | --- |
 | La Maison du pendu | Paul Cézanne | 1873 | Musée d'Orsay, Paris |
 | Le Pont de Maincy | Paul Cézanne | 1879–1880 | Musée d'Orsay, Paris |
-| Les Mangeurs de pommes de terre | Vincent van Gogh | 1885 | Musée Van Gogh, Amsterdam |
 | Au cirque Fernando, l'écuyère | Henri de Toulouse-Lautrec | 1887–1888 | Art Institute, Chicago |
 | La Nuit étoilée sur le Rhône | Vincent van Gogh | 1888 | Musée d'Orsay, Paris |
 | Madeleine au Bois d'Amour | Émile Bernard | 1888 | Musée d'Orsay, Paris |

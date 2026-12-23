@@ -11,6 +11,15 @@ from art_history.selection import load_levels
 CATALOG = Path("data/catalog.yml")
 
 
+def retired_ids(root: Path) -> set[str]:
+    """Card ids published then removed (data/retired-cards.txt)."""
+    path = root / "data/retired-cards.txt"
+    if not path.exists():
+        return set()
+    lines = (line.strip() for line in path.read_text(encoding="utf-8").splitlines())
+    return {line for line in lines if line and not line.startswith("#")}
+
+
 def main():
     parser = argparse.ArgumentParser(description="Histoire de l'art — decks Anki et Engrami")
     parser.add_argument("command", choices=["fetch", "validate", "build", "check", "verify-media"])
@@ -36,10 +45,13 @@ def main():
         if missing:
             raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")
         editions = {lang: generate(levels, base, edition) for lang, edition in EDITIONS.items()}
+        retired = retired_ids(root)
         for cards in editions.values():
             ids = [card.id for card in cards]
             if len(ids) != len(set(ids)):
                 raise ValueError("duplicate card ids")
+            if reused := sorted(set(ids) & retired):
+                raise ValueError(f"retired card ids must not come back: {reused}")
         summary = ", ".join(f"{len(cards)} ({lang})" for lang, cards in editions.items())
         if args.command == "validate":
             print(f"Cartes valides : {summary}.")
