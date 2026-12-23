@@ -1,4 +1,4 @@
-# Généré par `make fetch` depuis Wikidata le 2026-12-15.
+# Généré par `make fetch` depuis Wikidata le 2026-12-23.
 # Ne pas corriger à la main : le fichier est réécrit à chaque import.
 # Les choix éditoriaux (titres français, dates, mouvements…) sont dans data/level-*.yml.
 works:
@@ -2561,6 +2561,3920 @@ works:
     - Q5593
     source: en.wikipedia.org/Yo, Picasso.jpg
     file: art-cadaf5e1e7fe2aeb1a43.jpg
+  Q1608116:
+    title:
+      fr: La Vierge et l'Enfant en majesté entourés de six anges
+      en: The Madonna and Child in Majesty Surrounded by Angels
+    painters:
+    - Q15790
+    source: commons.wikimedia.org/La Vierge et l'Enfant en majesté entourés de six anges - Cimabue - Musée
+      du Louvre Peintures INV 254 ; MR 159.jpg
+    file: art-610cf08d159c97a1ebe9.jpg
+  Q948745:
+    title:
+      fr: Madone Rucellai
+      en: Rucellai Madonna
+    painters:
+    - Q15792
+    source: commons.wikimedia.org/Duccio - Maestà - Google Art Project.jpg
+    file: art-64afbf55cb5857d47764.jpg
+  Q6728394:
+    title:
+      fr: Vierge à l'Enfant
+      en: Madonna and Child
+    painters:
+    - Q15792
+    source: commons.wikimedia.org/Duccio Di Buoninsegna - Madonna col Bambino.jpg
+    file: art-d40bcfaf5a045b798c66.jpg
+  Q2016193:
+    title:
+      fr: Vierge d'Ognissanti
+      en: Ognissanti Madonna
+    painters:
+    - Q7814
+    source: commons.wikimedia.org/Madonna di Ognissanti by Giotto.jpg
+    file: art-c87fae504b42b1c9558f.jpg
+  Q23904:
+    title:
+      fr: Saint François d'Assise recevant les stigmates
+      en: St. Francis of Assisi Receiving the Stigmata
+    painters:
+    - Q7814
+    source: commons.wikimedia.org/Saint François d'Assise recevant les stigmates - Giotto - Musée du Louvre
+      Peintures INV 309 ; MR 253 - detoure fond blanc.jpg
+    file: art-cac40ec0fb638f15ac09.jpg
+  Q3276413:
+    title:
+      fr: Maestà
+      en: Maestà
+    painters:
+    - Q221043
+    source: commons.wikimedia.org/Maestà di simone martini, siena palazzo pubblico 1315-1321.jpg
+    file: art-f2f241b14ec34023758d.jpg
+  Q3947520:
+    title:
+      fr: Saint Louis de Toulouse couronne Robert d'Anjou
+      en: Saint Louis of Toulouse crowns Robert of Anjou
+    painters:
+    - Q221043
+    source: commons.wikimedia.org/Simone Martini 013.jpg
+    file: art-174d249ae6b92338906a.jpg
+  Q3873247:
+    title:
+      fr: Naissance de la Vierge
+      en: Nativity of the Virgin
+    painters:
+    - Q309635
+    source: commons.wikimedia.org/Nativity of the Virgin (1335-42) by Pietro Lorenzetti.jpg
+    file: art-b8fb83f619e25c0be546.jpg
+  Q3618171:
+    title:
+      fr: Annonciation
+      en: Annunciation
+    painters:
+    - Q211562
+    source: commons.wikimedia.org/Ambrogio Lorenzetti Annunciation.jpg
+    file: art-d0ef8c6731a3c70d4477.jpg
+  Q1055117:
+    title:
+      fr: Adoration des mages
+      en: Adoration of the Magi
+    painters:
+    - Q312393
+    source: commons.wikimedia.org/Gentile da Fabriano - Adorazione dei Magi - Google Art Project.jpg
+    file: art-d7b0ad6679388aceac49.jpg
+  Q733017:
+    title:
+      fr: Saint Georges et la princesse
+      en: Saint George and the Princess
+    painters:
+    - Q311082
+    source: commons.wikimedia.org/Saint George and the princess by Pisanello - Pellegrini Chapel - Sant'Anastasia
+      - Verona 2016 (2).jpg
+    file: art-25e28cb278ec0d77d80b.jpg
+  Q2478403:
+    title:
+      fr: Portrait d'une jeune princesse
+      en: Portrait of a Princess
+    painters:
+    - Q311082
+    source: commons.wikimedia.org/Portrait d'une princesse de la Maison d'Este - Pisanello - Musée du
+      Louvre Peintures RF 766.jpg
+    file: art-9e471d91a6fbe9269a2e.jpg
+  Q3797775:
+    title:
+      fr: Le Couronnement de la Vierge
+      en: Coronation of the Virgin
+    painters:
+    - Q155376
+    source: commons.wikimedia.org/Lorenzo Monaco - Incoronazione della Vergine - Google Art Project.jpg
+    file: art-8e5fac7551f003c3ab6c.jpg
+  Q1813497:
+    title:
+      fr: Diptyque de Wilton
+      en: Wilton Diptych
+    source: commons.wikimedia.org/Wilton Diptych.jpg
+    file: art-6c9b2e824075224e8cb6.jpg
+  Q19321101:
+    title:
+      fr: Grande Pietà ronde
+      en: Large Round Pietà
+    painters:
+    - Q703287
+    source: commons.wikimedia.org/La Grande Pietà ronde - attribué à Jean Malouel - Musée du Louvre Peintures
+      MI 692.jpg
+    file: art-0a6bf6c3875d17a1da6a.jpg
+  Q320328:
+    title:
+      fr: La Vierge au buisson de roses
+      en: Madonna of the Rose Bower
+    painters:
+    - Q290812
+    source: commons.wikimedia.org/Stefan Lochner Madonna im Rosenhag.jpg
+    file: art-b4a3e8268ceb0f259bb5.jpg
+  Q2392901:
+    title:
+      fr: Portrait d'un homme (autoportrait?)
+      en: Portrait of a Man (Self      Portrait?)
+    painters:
+    - Q102272
+    source: commons.wikimedia.org/Jan van Eyck - Portrait of a Man (Self Portrait?) 1433.jpg
+    file: art-5ad7017ee540ff0a732d.jpg
+  Q3399452:
+    title:
+      fr: Portrait de Margareta van Eyck
+      en: Portrait of Margareta van Eyck
+    painters:
+    - Q102272
+    source: commons.wikimedia.org/Jan van Eyck - Portrait of Margaret van Eyck (1439).jpg
+    file: art-ca9e53da057c2ad71c1c.jpg
+  Q285392:
+    title:
+      fr: Triptyque de Mérode
+      en: Mérode Altarpiece
+    source: commons.wikimedia.org/Robert Campin - Triptych with the Annunciation, known as the "Merode
+      Altarpiece" - Google Art Project.jpg
+    file: art-117e2f454a95aa538883.jpg
+  Q2439462:
+    title:
+      fr: Portrait d'une dame
+      en: Portrait of a Lady
+    painters:
+    - Q68631
+    source: commons.wikimedia.org/Rogier van der Weyden - Portrait of a Lady - Google Art Project.jpg
+    file: art-2a788a2255b0f3ec58f9.jpg
+  Q2408910:
+    title:
+      fr: Un orfèvre dans son atelier, peut-être saint Éloi
+      en: A Goldsmith in His Shop
+    painters:
+    - Q312616
+    source: commons.wikimedia.org/A Goldsmith in his Shop MET DT711.jpg
+    file: art-a56070be5182fb1c0a20.jpg
+  Q2409245:
+    title:
+      fr: Portrait d'une jeune fille
+      en: Portrait of a Young Girl
+    painters:
+    - Q312616
+    source: commons.wikimedia.org/Petrus Christus (um 1410-20 - um 1475) - Portrait of a Young Lady -
+      532 - Gemäldegalerie.jpg
+    file: art-9b60d8770a6328600bd8.jpg
+  Q318944:
+    title:
+      fr: Polyptyque du Saint-Sacrement
+      en: 'Triptych: The Last Supper'
+    painters:
+    - Q313561
+    source: commons.wikimedia.org/Dieric Bouts - Altaarstuk van het Heilig Sacrament.jpg
+    file: art-995fa42766de1d487e21.jpg
+  Q2628587:
+    title:
+      fr: Châsse de sainte Ursule
+      en: St. Ursula Shrine
+    painters:
+    - Q106851
+    source: commons.wikimedia.org/Ursulaschrijn Sint-Janshospitaal (Brugge) 16-08-2019 11-47-32.jpg
+    file: art-53cd3829bc08f66ab476.jpg
+  Q2711706:
+    title:
+      fr: Diptyque de Maarten van Nieuwenhove
+      en: Diptych of Maarten van Nieuwenhove
+    painters:
+    - Q106851
+    source: commons.wikimedia.org/Hans Memling - Diptych of Maarten Nieuwenhove - WGA14955.jpg
+    file: art-7cab41b2640f74f862df.jpg
+  Q655657:
+    title:
+      fr: La Mort de la Vierge
+      en: Death of the Virgin
+    painters:
+    - Q215251
+    source: commons.wikimedia.org/Hugo van der Goes - Death of the Virgin (c. 1475-1482).jpg
+    file: art-0961876f0b8fa5c30331.jpg
+  Q4445300:
+    title:
+      fr: Le Jugement de Cambyse
+      en: Judgement of Cambyses
+    painters:
+    - Q333380
+    source: commons.wikimedia.org/Gerard David - Judgement of Cambyses (1498).jpg
+    file: art-a549f17b98a25bedc77b.jpg
+  Q2213811:
+    title:
+      fr: Le Chariot de foin
+      en: The Haywain Triptych
+    painters:
+    - Q130531
+    source: commons.wikimedia.org/The Haywain Triptych, 干草车.jpg
+    file: art-91526776f90b2dbc77c2.jpg
+  Q2736379:
+    title:
+      fr: L'Expulsion du jardin d'Eden
+      en: Expulsion from the Garden of Eden
+    painters:
+    - Q5811
+    source: commons.wikimedia.org/03 2015 Basilica di Santa Maria del Carmine (Firenze)-Cappella Brancacci-Adamo
+      Eva Cacciata Paradiso terrestre-Masaccio- Photo Paolo Villa FOTO9202bis.JPG
+    file: art-7f0e75e4c339d50c3fd5.jpg
+  Q1215717:
+    title:
+      fr: Le Couronnement de la Vierge
+      en: Coronation of the Virgin
+    painters:
+    - Q5664
+    source: commons.wikimedia.org/Le Couronnement de la Vierge - Fra Angelico - Musée du Louvre Peintures
+      INV 314 ; MR 220.jpg
+    file: art-4d5b09a0064af269856c.jpg
+  Q131579632:
+    title:
+      fr: Madonna and Child with two angels
+      en: Madonna and Child with two angels
+    painters:
+    - Q205148
+    source: commons.wikimedia.org/Fra Filippo Lippi - Lippina.jpg
+    file: art-f1cf2c1aa11243617302.jpg
+  Q2632688:
+    title:
+      fr: Le Baptême du Christ
+      en: The Baptism of Christ
+    painters:
+    - Q5822
+    source: commons.wikimedia.org/Piero della Francesca - Battesimo di Cristo (National Gallery, London).jpg
+    file: art-ffec8635a01ab3b5d113.jpg
+  Q1227359:
+    title:
+      fr: Le Triomphe de la chasteté
+      en: Diptych of Federico da Montefeltro and Battista Sforza
+    painters:
+    - Q5822
+    source: commons.wikimedia.org/Piero della Francesca - Ritratti dei Duchi di Urbino Federico da Montefeltro
+      e Battista Sforza - detail -03.jpg
+    file: art-bbb08825d684328160be.jpg
+  Q430293:
+    title:
+      fr: La Résurrection
+      en: The Resurrection
+    painters:
+    - Q5822
+    source: commons.wikimedia.org/Resurrection.JPG
+    file: art-8050a38a23727c333606.jpg
+  Q18891273:
+    title:
+      fr: Saint Georges terrassant le dragon
+      en: Saint George and the Dragon
+    painters:
+    - Q192488
+    source: commons.wikimedia.org/Uccello - Saint Georges terrassant le dragon, 1430-35.jpg
+    file: art-1445bfc50ee539931212.jpg
+  Q18565594:
+    title:
+      fr: Saint Sébastien
+      en: St. Sebastian
+    painters:
+    - Q5681
+    source: commons.wikimedia.org/Andrea Mantegna 088.jpg
+    file: art-620cfc33848f032b547c.jpg
+  Q23915:
+    title:
+      fr: Portrait d'un vieillard et d'un jeune garçon
+      en: An Old Man and his Grandson
+    painters:
+    - Q191423
+    source: commons.wikimedia.org/Ghirlandaio, Domenico - An Old Man and His Grandson - Louvre - Google
+      Art Project.jpg
+    file: art-240e00476e5ec07f9b63.jpg
+  Q2715353:
+    title:
+      fr: Saint Jérôme dans son étude
+      en: Saint Jerome in His Study
+    painters:
+    - Q5594
+    source: commons.wikimedia.org/Antonello da Messina - St Jerome in his study - National Gallery London.jpg
+    file: art-3df23d695dcd5d8778a5.jpg
+  Q15935001:
+    title:
+      fr: Portrait d'homme, dit le condottiere
+      en: Portrait of a Man, called condottiere
+    painters:
+    - Q5594
+    source: commons.wikimedia.org/Antonello da Messina - Portrait of a Man (Il Condottiere) cleaned version.jpg
+    file: art-00929f0561e21773f7b3.jpg
+  Q1217187:
+    title:
+      fr: La Calomnie d'Apelle
+      en: Calumny of Apelles
+    painters:
+    - Q5669
+    source: commons.wikimedia.org/Sandro Botticelli La calumnia de Apeles.jpg
+    file: art-e28632052674c67d737a.jpg
+  Q1059211:
+    title:
+      fr: Le Baptême du Christ
+      en: The Baptism of Christ
+    painters:
+    - Q183458
+    - Q762
+    source: commons.wikimedia.org/Verrocchio and Leonardo, Baptism of Christ, c1470-75, Uffizi.jpg
+    file: art-0ba185079a8e5d459d85.jpg
+  Q563727:
+    title:
+      fr: La Vierge, l'Enfant Jésus et sainte Anne
+      en: The Virgin and Child with Saint Anne
+    painters:
+    - Q762
+    source: commons.wikimedia.org/Sainte Anne Leonard.jpg
+    file: art-90e73e02f149ffb11587.jpg
+  Q783215:
+    title:
+      fr: Saint Jean-Baptiste
+      en: Saint John the Baptist
+    painters:
+    - Q762
+    source: commons.wikimedia.org/Leonardo da Vinci - Saint John the Baptist C2RMF retouched.jpg
+    file: art-051abd8b8701c9aad268.jpg
+  Q1267893:
+    title:
+      fr: Portrait de Ginevra de' Benci
+      en: Ginevra de' Benci
+    painters:
+    - Q762
+    source: commons.wikimedia.org/Ginevra de' Benci - National Gallery of Art.jpg
+    file: art-44347c19677dc9fe7bb9.jpg
+  Q1473546:
+    title:
+      fr: Tondo Doni
+      en: Doni Tondo
+    painters:
+    - Q5592
+    source: commons.wikimedia.org/Tondo Doni 2015.png
+    file: art-a75f9ca2452ba94c18bb.jpg
+  Q3482971:
+    title:
+      fr: La Sibylle de Delphes
+      en: Delphic Sibyl
+    painters:
+    - Q5592
+    source: commons.wikimedia.org/Michelangelo - Delphic Sibyl.jpg
+    file: art-746b3a44a9005b45396c.jpg
+  Q2343778:
+    title:
+      fr: La Belle Jardinière
+      en: La Belle Jardinière
+    painters:
+    - Q5597
+    source: commons.wikimedia.org/La Vierge à l'Enfant avec le petit saint Jean Baptiste - Raphaël - Musée
+      du Louvre Peintures INV 602 ; MR 433.jpg
+    file: art-fcbae977d1750de37114.jpg
+  Q2719737:
+    title:
+      fr: La Délivrance de saint Pierre
+      en: Liberation of Saint Peter
+    painters:
+    - Q5597
+    source: commons.wikimedia.org/Deliveranceofstpeter.jpg
+    file: art-51143e0c921b8b35f2fb.jpg
+  Q2344437:
+    title:
+      fr: La Transfiguration
+      en: Transfiguration
+    painters:
+    - Q5597
+    source: commons.wikimedia.org/Transfigurazione (Raffaello) September 2015-1a.jpg
+    file: art-83503c4ff515177767a1.jpg
+  Q1235695:
+    title:
+      fr: La Madone des Harpies
+      en: Madonna of the Harpies
+    painters:
+    - Q5571
+    source: commons.wikimedia.org/Andrea del Sarto - Virgin and Child between St Francis of Assisi and
+      St John the Evangelist ('Madonna of the Harpies'), 1517, 1890 no.1577.jpg
+    file: art-de879ffe3062bf6f02be.jpg
+  Q3933578:
+    title:
+      fr: Résurrection de Lazare
+      en: The Raising of Lazarus
+    painters:
+    - Q285423
+    source: commons.wikimedia.org/Sebastiano del Piombo, The Raising of Lazarus.jpg
+    file: art-373a40d4345c53dda4c9.jpg
+  Q700834:
+    title:
+      fr: Jupiter et Io
+      en: Jupiter and Io
+    painters:
+    - Q8457
+    source: commons.wikimedia.org/Antonio Allegri, called Correggio - Jupiter and Io - Google Art Project.jpg
+    file: art-0f54daf173c9b7e41acd.jpg
+  Q1527541:
+    title:
+      fr: L'Adoration des bergers
+      en: Nativity
+    painters:
+    - Q8457
+    source: commons.wikimedia.org/Correggio Die Heilige Nacht 1522-1530.jpg
+    file: art-3794739eac6d98e4a145.jpg
+  Q1759759:
+    title:
+      fr: portrait du doge Leonardo Loredan
+      en: Portrait of Doge Leonardo Loredan
+    painters:
+    - Q17169
+    source: commons.wikimedia.org/Giovanni Bellini, portrait of Doge Leonardo Loredan.jpg
+    file: art-1a9b835f6ef823800c69.jpg
+  Q2269343:
+    title:
+      fr: Retable de San Zaccaria
+      en: San Zaccaria Altarpiece
+    painters:
+    - Q17169
+    source: commons.wikimedia.org/Pala di San Zaccaria (Venezia).jpg
+    file: art-2f2d84ca6d3f5b658913.jpg
+  Q877191:
+    title:
+      fr: Les Trois Philosophes
+      en: The Three Philosophers
+    painters:
+    - Q8459
+    source: commons.wikimedia.org/Giorgione - Three Philosophers - Google Art Project.jpg
+    file: art-afaf443b0b668c915c6e.jpg
+  Q500812:
+    title:
+      fr: Vénus endormie
+      en: Sleeping Venus
+    painters:
+    - Q47551
+    - Q8459
+    source: commons.wikimedia.org/Giorgione - Sleeping Venus - Google Art Project 2.jpg
+    file: art-d78e277d3f7752a6a96c.jpg
+  Q1848811:
+    title:
+      fr: L'Homme au gant
+      en: Man with a Glove
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Tizian 079.jpg
+    file: art-3fbbff6b2edb20237806.jpg
+  Q572697:
+    title:
+      fr: Madonna di Ca' Pesaro
+      en: Pesaro Madonna
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Frari (Venice) nave left - Altar of Madona di Ca'Pesaro.jpg
+    file: art-6dfa96ee5acdb8018138.jpg
+  Q2665840:
+    title:
+      fr: Pietà
+      en: Pietà
+    painters:
+    - Q47551
+    - Q651795
+    source: commons.wikimedia.org/Accademia - Pietà by Titian.jpg
+    file: art-e00535cb54600b5a908f.jpg
+  Q951105:
+    title:
+      fr: Le Repas chez Levi
+      en: The Feast in the House of Levi
+    painters:
+    - Q9440
+    source: commons.wikimedia.org/The Feast in the House of Levi by Paolo Veronese (edited 2).jpg
+    file: art-fc49e87de99623140fe7.jpg
+  Q2273890:
+    title:
+      fr: Miracle de l'esclave
+      en: Miracle of the Slave
+    painters:
+    - Q9319
+    source: commons.wikimedia.org/Tintoretto - Miracle of the Slave.jpg
+    file: art-62b74c69dbda9027149d.jpg
+  Q18573260:
+    title:
+      fr: Suzanne au bain
+      en: Susannah Bathing
+    painters:
+    - Q9319
+    source: commons.wikimedia.org/Suzanne au bain - Le Tintoret - Musée du Louvre Peintures INV 568 ;
+      MR 498.jpg
+    file: art-a946f5df4b2a97fc31cd.jpg
+  Q1197591:
+    title:
+      fr: Le Rêve de sainte Ursule
+      en: The Dream of St. Ursula
+    painters:
+    - Q5581
+    source: commons.wikimedia.org/Accademia - Sogno di sant'Orsola - Vittore Carpaccio.jpg
+    file: art-a44530733d08af27d887.jpg
+  Q3937463:
+    title:
+      fr: Portrait d'Andrea Odoni
+      en: Portrait of Andrea Odoni
+    painters:
+    - Q310973
+    source: commons.wikimedia.org/Lorenzo Lotto - Andrea Odoni (1488-1545) - Google Art Project.jpg
+    file: art-5ffb1a3e57eb2f515214.jpg
+  Q829270:
+    title:
+      fr: Les Quatre Apôtres
+      en: The Four Apostles
+    painters:
+    - Q5580
+    source: commons.wikimedia.org/Albrecht Dürer - The Four Apostles, Saints John, Peter, Mark and Paul.jpg
+    file: art-4027e2961b2c2297cfe4.jpg
+  Q4310527:
+    title:
+      fr: Le Christ mort
+      en: The Body of the Dead Christ in the Tomb
+    painters:
+    - Q48319
+    source: commons.wikimedia.org/Holbein — Dead Christ.jpg
+    file: art-bb94f7028777bdf95880.jpg
+  Q6106746:
+    title:
+      fr: Portrait d'Anne de Clèves
+      en: Betrothal portrait of Anne of Cleves
+    painters:
+    - Q48319
+    source: commons.wikimedia.org/Anne de Clèves - Hans Holbein le Jeune - Musée du Louvre Peintures INV
+      1348 ; MR 756 - version 2.jpg
+    file: art-8042bbbf903ebb803702.jpg
+  Q20828882:
+    title:
+      fr: Fontaine de jouvence
+      en: The Fountain of Youth
+    painters:
+    - Q191748
+    source: commons.wikimedia.org/Lucas Cranach (der Ältere) (1472-1553) - The Fountain of Youth - 593
+      - Gemäldegalerie.jpg
+    file: art-6f7a72cdfc1a3d9dcd36.jpg
+  Q5948994:
+    title:
+      fr: Repos pendant la fuite en Égypte
+      en: Rest on the Flight to Egypt
+    painters:
+    - Q191748
+    source: commons.wikimedia.org/Ruhe auf der Flucht nach Ägypten - Gemäldegalerie Berlin - 5013464.jpg
+    file: art-74804a2105067fa980cb.jpg
+  Q241455:
+    title:
+      fr: La Bataille d'Alexandre
+      en: The Battle of Alexander at Issus
+    painters:
+    - Q153746
+    source: commons.wikimedia.org/Albrecht Altdorfer - Schlacht bei Issus (Alte Pinakothek, München) -
+      Google Art Project.jpg
+    file: art-2a75231e2ba14d1b3f81.jpg
+  Q1807195:
+    title:
+      fr: Saint Georges et le Dragon en forêt
+      en: Countryside of Wood With Saint George Fighting the Dragon
+    painters:
+    - Q153746
+    source: commons.wikimedia.org/Albrecht Altdorfer Laubwald mit dem Heiligen Georg 1510.jpg
+    file: art-facfeaa73dfc95869d03.jpg
+  Q4462828:
+    title:
+      fr: Les Trois Âges de la Femme et la Mort
+      en: The Ages and Death
+    painters:
+    - Q164696
+    source: commons.wikimedia.org/Hans Baldung 009.jpg
+    file: art-4074daf370a293301483.jpg
+  Q603751:
+    title:
+      fr: Le Repas de noce
+      en: The Peasant Wedding
+    painters:
+    - Q43270
+    source: commons.wikimedia.org/Pieter Bruegel the Elder - Peasant Wedding - Google Art Project.jpg
+    file: art-d4d98490177bca992c32.jpg
+  Q1192570:
+    title:
+      fr: La Parabole des aveugles
+      en: The Blind Leading the Blind
+    painters:
+    - Q43270
+    source: commons.wikimedia.org/Bruegel, Pieter (I) - Blind leading the blind Google Art Project.jpeg
+    file: art-167030935e126179603f.jpg
+  Q2892964:
+    title:
+      fr: Le Prêteur et sa femme
+      en: The Moneylender and his Wife
+    painters:
+    - Q314275
+    source: commons.wikimedia.org/Le prêteur et sa femme - Quentin Metsys - Musée du Louvre Peintures
+      INV 1444 ; MR 821.jpg
+    file: art-0883c6f5da4cb5cd1526.jpg
+  Q3897210:
+    title:
+      fr: Traversée du monde souterrain
+      en: Landscape with Charon Crossing the Styx
+    painters:
+    - Q442491
+    source: commons.wikimedia.org/Crossing the River Styx.jpg
+    file: art-1d5ab0927872499cba24.jpg
+  Q3705718:
+    title:
+      fr: Déposition de la Croix
+      en: Descent from the Cross
+    painters:
+    - Q312617
+    source: commons.wikimedia.org/Rosso Fiorentino, Deposizione di Volterra, Pinacoteca e Museo Civico
+      di Volterra, 1521.jpg
+    file: art-e5de5bf4f9c45f1a41b6.jpg
+  Q4014807:
+    title:
+      fr: Visitation
+      en: Visitation
+    painters:
+    - Q207929
+    source: commons.wikimedia.org/Pontormo, visitazione dell'annunziata, 1514-16, 01.jpg
+    file: art-31d5bc1c48e622181cc7.jpg
+  Q699319:
+    title:
+      fr: Autoportrait dans un miroir convexe
+      en: Self-portrait in a Convex Mirror
+    painters:
+    - Q9348
+    source: commons.wikimedia.org/Parmigianino Selfportrait.jpg
+    file: art-e3f4972ce2ce5f7bb6da.jpg
+  Q1328065:
+    title:
+      fr: Portrait d'Éléonore de Tolède et son fils Giovanni de' Medici
+      en: Portrait of Eleanor of Toledo and her son Giovanni de' Medici
+    painters:
+    - Q7803
+    source: commons.wikimedia.org/Eleanor of Toledo with her son Giovanni de' Medici by Agnolo Bronzino.jpg
+    file: art-7105546bd3c57d17b8e6.jpg
+  Q1990128:
+    title:
+      fr: Portrait de Lucrezia Panciatichi
+      en: Portrait of Lucrezia Panciatichi
+    painters:
+    - Q7803
+    source: commons.wikimedia.org/Agnolo di Cosimo Tori detto Bronzino (Firenze, 1503-1572) - Ritratto
+      di Lucrezia Panciatichi - 736 - Uffizi Gallery.jpg
+    file: art-92b99a9f009976054c8b.jpg
+  Q23008305:
+    title:
+      fr: Partie d'échecs
+      en: Portrait of the Artist's Sisters Playing Chess
+    painters:
+    - Q236038
+    source: commons.wikimedia.org/The Chess Game (Sofonisba Anguissola) 1555 (4096x3236px).jpg
+    file: art-e46a5a0dc5d72b5227c2.jpg
+  Q27978844:
+    title:
+      fr: Summer
+      en: Summer
+    painters:
+    - Q7751
+    source: commons.wikimedia.org/Giuseppe Arcimboldo - Summer - Google Art Project.jpg
+    file: art-c7af02904db9986a9fc2.jpg
+  Q6553555:
+    title:
+      fr: La Trinité
+      en: The Holy Trinity
+    painters:
+    - Q301
+    source: commons.wikimedia.org/La Trinidad (El Greco, 1577-1579).jpg
+    file: art-cd069dbf1e8ddb810072.jpg
+  Q1114913:
+    title:
+      fr: L'Adoration des bergers
+      en: Adoration of the Shepherds
+    painters:
+    - Q301
+    source: commons.wikimedia.org/La adoración de los pastores (El Greco).jpg
+    file: art-2dc572d8f0ff62b49baa.jpg
+  Q69495936:
+    title:
+      fr: Portrait d'Antonietta Gonsalvus
+      en: Portrait of Tognina Gonsalvus
+    painters:
+    - Q236050
+    source: commons.wikimedia.org/Lavinia Fontana - Portrait of Antonietta Gonzalez - WGA07981.jpg
+    file: art-725767a2808de59f602b.jpg
+  Q3904400:
+    title:
+      fr: Le Christ mort
+      en: Pietà
+    painters:
+    - Q312617
+    source: commons.wikimedia.org/Pietà du Château d'Ecouen.jpg
+    file: art-00a24d53b45cf0b6b3e9.jpg
+  Q3061277:
+    title:
+      fr: Eva Prima Pandora
+      en: Eva Prima Pandora
+    painters:
+    - Q2610648
+    source: commons.wikimedia.org/Eva Prima Pandora - Jean Cousin l'Ancien - Musée du Louvre Peintures
+      RF 2373.jpg
+    file: art-a3466cbd78798ead88dc.jpg
+  Q8703020:
+    title:
+      fr: Dame au bain
+      en: A Lady in Her Bath
+    painters:
+    - Q336747
+    source: commons.wikimedia.org/François Clouet - A Lady in Her Bath - Google Art Project.jpg
+    file: art-4ced6d5918a254dd2c79.jpg
+  Q46612920:
+    title:
+      fr: portrait équestre de François Ier
+      en: François I of France
+    painters:
+    - Q336747
+    - Q378800
+    source: commons.wikimedia.org/FrancoisI-de-France.jpg
+    file: art-1f1f9a3eba33cf1239a1.jpg
+  Q18761379:
+    title:
+      fr: Diane chasseresse
+      en: Diana the Huntress
+    painters:
+    - Q137916571
+    source: commons.wikimedia.org/Diana the Huntress - School of Fontainebleau, attributed to Luca Penni.jpg
+    file: art-8b274cd2906d3c0b526c.jpg
+  Q1232131:
+    title:
+      fr: Le Mangeur de haricots
+      en: The Bean Eater
+    painters:
+    - Q7824
+    source: commons.wikimedia.org/Carracci - Der Bohnenesser.jpeg
+    file: art-00985b68dc2cf0254449.jpg
+  Q2448678:
+    title:
+      fr: Le Massacre des Innocents
+      en: Massacre of the Innocents
+    painters:
+    - Q109061
+    source: commons.wikimedia.org/Guido Reni - Massacre of the Innocents - Pinacoteca Nazionale Bologna.jpg
+    file: art-8035c565065f9da349f7.jpg
+  Q16327457:
+    title:
+      fr: Atalante et Hippomène
+      en: Hippomenes and Atalanta
+    painters:
+    - Q109061
+    source: commons.wikimedia.org/Hipómenes y Atalanta (Reni).jpg
+    file: art-b4de2d2fe91bd30ffe9c.jpg
+  Q4731387:
+    title:
+      fr: Triomphe de la Divine Providence
+      en: Allegory of Divine Providence and Barberini Power
+    painters:
+    - Q333323
+    source: commons.wikimedia.org/Ceiling of Palazzo Barberini.jpg
+    file: art-e74ea4ce1745c6ccf33f.jpg
+  Q3788158:
+    title:
+      fr: Hélène Fourment sortant du bain
+      en: Helena Fourment in a Fur Robe
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens 019.jpg
+    file: art-eee90b1ccf7a8b52b261.jpg
+  Q3687201:
+    title:
+      fr: Les Conséquences de la guerre
+      en: Consequences of War
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Los horrores de la guerra.jpg
+    file: art-e5be1af970a609c13a77.jpg
+  Q3937485:
+    title:
+      fr: Charles Ier à la chasse
+      en: Charles I at the Hunt
+    painters:
+    - Q150679
+    source: commons.wikimedia.org/Portrait de Charles 1er, roi d'Angleterre, à la chasse - Antoon van
+      Dyck - Musée du Louvre Peintures INV 1236 ; MR 666.jpg
+    file: art-1d77fe95bb5db75cbb95.jpg
+  Q20506275:
+    title:
+      fr: Marchesa Elena Grimaldi-Cattaneo
+      en: Marchesa Elena Grimaldi-Cattaneo
+    painters:
+    - Q150679
+    source: commons.wikimedia.org/Sir Anthony van Dyck - Marchesa Elena Grimaldi-Cattaneo - 1929.6.155
+      - Smithsonian American Art Museum.jpg
+    file: art-407a5871da5f4a784a53.jpg
+  Q5826453:
+    title:
+      fr: Le roi boit
+      en: The King Drinks
+    painters:
+    - Q270658
+    source: commons.wikimedia.org/Koningdrinkt.jpg
+    file: art-5cfb2b27281ff2fb439a.jpg
+  Q97378816:
+    title:
+      fr: The Apotheosis of St. Ignatius
+      en: The Apotheosis of St. Ignatius
+    painters:
+    - Q380103
+    source: commons.wikimedia.org/Sant'Ignazio - affresco soffitto -antmoose.jpg
+    file: art-416ffebeeeb72f206785.jpg
+  Q259012:
+    title:
+      fr: Et in Arcadia ego
+      en: Et in Arcadia ego
+    painters:
+    - Q334262
+    source: commons.wikimedia.org/Et-in-Arcadia-ego.jpg
+    file: art-02941d00fff28985c8c6.jpg
+  Q11690349:
+    title:
+      fr: Le Christ devant le grand prêtre
+      en: Christ before the High Priest
+    painters:
+    - Q314548
+    source: commons.wikimedia.org/Gerard van Honthorst - Christ before the High Priest - WGA11650.jpg
+    file: art-4f510bd2137f35841a2c.jpg
+  Q17319890:
+    title:
+      fr: The Merry Fiddler
+      en: The Merry Fiddler
+    painters:
+    - Q314548
+    source: commons.wikimedia.org/Een vrolijke vioolspeler Rijksmuseum SK-A-180.jpeg
+    file: art-fc52f25e79e023191ae7.jpg
+  Q24063600:
+    title:
+      fr: Calling of Saint Matthew
+      en: Calling of Saint Matthew
+    painters:
+    - Q437233
+    source: commons.wikimedia.org/Brugghen, Hendrick ter - The Calling of St. Matthew - 1621.jpg
+    file: art-3d0ff0d4115e8473fa2e.jpg
+  Q20539079:
+    title:
+      fr: The Procuress
+      en: The Procuress
+    painters:
+    - Q380708
+    source: commons.wikimedia.org/Dirck van Baburen - The Procuress - Google Art Project.jpg
+    file: art-f62e2945f947a2f6d2b5.jpg
+  Q4231873:
+    title:
+      fr: Le Concert au bas-relief
+      en: Concert with a Bas-relief
+    painters:
+    - Q1337275
+    source: commons.wikimedia.org/Le Concert au bas-relief, par Valentin de Boulogne.jpg
+    file: art-b22a03233c68fe0b437c.jpg
+  Q67203478:
+    title:
+      fr: Apollon et Marsyas
+      en: Apollo flaying Marsyas
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/Apollo flaying Marsyas by Ribera (Naples, Capodimonte) Petit Palais.jpg
+    file: art-4bcbbccbd98000047dc3.jpg
+  Q29033098:
+    title:
+      fr: L'Annonciation
+      en: Annunciation
+    painters:
+    - Q367360
+    source: commons.wikimedia.org/Annunciazione (1623 circa) - Orazio Gentileschi.jpg
+    file: art-229113f280bdde251a7c.jpg
+  Q3464088:
+    title:
+      fr: Saint Sérapion
+      en: Saint Serapion
+    painters:
+    - Q209615
+    source: commons.wikimedia.org/San Serapio, por Francisco de Zurbarán.jpg
+    file: art-57e83f603f9d8e4152de.jpg
+  Q7617092:
+    title:
+      fr: Nature morte avec citrons, oranges et rose
+      en: Still Life with Lemons, Oranges and a Rose
+    painters:
+    - Q209615
+    source: commons.wikimedia.org/Francisco de Zurbarán - Still-life with Lemons, Oranges and Rose - WGA26062.jpg
+    file: art-eedd434dfd4ddf5a8c7b.jpg
+  Q5659824:
+    title:
+      fr: Le Jeune Mendiant
+      en: The Young Beggar
+    painters:
+    - Q192062
+    source: commons.wikimedia.org/Bartolomé Esteban Murillo - Joven mendigo (1645-50).jpg
+    file: art-a9dc5b61c58e1295053d.jpg
+  Q2456003:
+    title:
+      fr: L'Immaculée Conception
+      en: The Immaculate Conception of Los Venerables
+    painters:
+    - Q192062
+    source: commons.wikimedia.org/Murillo immaculate conception.jpg
+    file: art-3eb51b6a933a11c044f5.jpg
+  Q275349:
+    title:
+      fr: Vénus à son miroir
+      en: Rokeby Venus
+    painters:
+    - Q297
+    source: commons.wikimedia.org/Diego Velázquez - Rokeby Venus.jpg
+    file: art-81540fb4004f4804fdc4.jpg
+  Q1240092:
+    title:
+      fr: Innocent X
+      en: Portrait of Innocent X
+    painters:
+    - Q297
+    source: commons.wikimedia.org/Diego Velázquez, Portrait du pape Innocent X, 1650, huile sur toile,
+      140 × 120 cm, Rome, Galleria Doria Pamphilj (inv. 237).jpg
+    file: art-8947f9e19a13dbfee9fc.jpg
+  Q90563978:
+    title:
+      fr: Quince, Cabbage, Melon, and Cucumber
+      en: Quince, Cabbage, Melon, and Cucumber
+    painters:
+    - Q919806
+    source: commons.wikimedia.org/Sánchez Cotán (Bodegón con membrillo, repollo, melón y pepino).jpg
+    file: art-3858c957004fcee9623c.jpg
+  Q28220571:
+    title:
+      fr: In Ictu Oculi
+      en: In Ictu Oculi
+    painters:
+    - Q518898
+    source: commons.wikimedia.org/Valdes Leal - In Ictu Oculi.jpg
+    file: art-f6eb6ccf63d230890a43.jpg
+  Q24118:
+    title:
+      fr: Le Pied-bot
+      en: The Clubfoot
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/El patizambo, por José de Ribera.jpg
+    file: art-3fec4ee3535e2b313d26.jpg
+  Q32496:
+    title:
+      fr: Bethsabée au bain tenant la lettre de David
+      en: Bathsheba at Her Bath
+    painters:
+    - Q5598
+    source: commons.wikimedia.org/Bethsabée au bain tenant la lettre du roi David - Rembrandt - Musée
+      du Louvre Peintures MI 957.jpg
+    file: art-75b235d48f87c4e64e59.jpg
+  Q3646498:
+    title:
+      fr: Le Bœuf écorché
+      en: A Slaughtered Ox
+    painters:
+    - Q5598
+    source: commons.wikimedia.org/Le Bœuf écorché - Rembrandt - Musée du Louvre Peintures MI 169.jpg
+    file: art-32724a9fa53dd47cfd10.jpg
+  Q586035:
+    title:
+      fr: La Ruelle
+      en: The Little Street
+    painters:
+    - Q41264
+    source: commons.wikimedia.org/Johannes Vermeer - Gezicht op huizen in Delft, bekend als 'Het straatje'
+      - Google Art Project.jpg
+    file: art-51040d6f9e5b8a07c5d5.jpg
+  Q1216387:
+    title:
+      fr: La Dentellière
+      en: The Lacemaker
+    painters:
+    - Q41264
+    source: commons.wikimedia.org/Johannes Vermeer - The lacemaker (c.1669-1671).jpg
+    file: art-ae64fdc25527c041e52a.jpg
+  Q5971284:
+    title:
+      fr: Portrait de groupe des régentes de l'hospice des vieillards
+      en: Regentesses of the Old Men's Alms House
+    painters:
+    - Q167654
+    source: commons.wikimedia.org/Regentesses of the Old Men’s Alms House, by Frans Hals.jpg
+    file: art-07272f1777fed2dfe330.jpg
+  Q2881603:
+    title:
+      fr: Le Moulin près de Wijk bij Duurstede
+      en: The Windmill at Wijk bij Duurstede
+    painters:
+    - Q213612
+    source: commons.wikimedia.org/De molen bij Wijk bij Duurstede Rijksmuseum SK-C-211.jpeg
+    file: art-b63eef098270e2936d63.jpg
+  Q5824293:
+    title:
+      fr: Le Cimetière juif
+      en: The Jewish Cemetery
+    painters:
+    - Q213612
+    source: commons.wikimedia.org/Jacob Isaackszoon van Ruisdael - The Jewish Cemetery (1654 or 1655).jpg
+    file: art-adb03769ac714ddf5c6a.jpg
+  Q9210889:
+    title:
+      fr: L'Allée de Middelharnis
+      en: The Avenue at Middelharnis
+    painters:
+    - Q336908
+    source: commons.wikimedia.org/Meindert Hobbema 001.jpg
+    file: art-c9cd0663ee479eef3cff.jpg
+  Q7727872:
+    title:
+      fr: La Cour d'une maison à Delft
+      en: The Courtyard of a House in Delft
+    painters:
+    - Q314889
+    source: commons.wikimedia.org/Pieter de Hooch - The Courtyard of a House in Delft.jpg
+    file: art-6dcdac467cd1a7147fb0.jpg
+  Q764831:
+    title:
+      fr: La Fête de la Saint-Nicolas
+      en: The Feast of Saint Nicholas
+    painters:
+    - Q205863
+    source: commons.wikimedia.org/Jan Havicksz. Steen – Het Sint-Nicolaasfeest – Google Art Project.jpg
+    file: art-f5cb341f84d089f8a924.jpg
+  Q18888002:
+    title:
+      fr: Autoportrait
+      en: Self-portrait by Judith Leyster
+    painters:
+    - Q232423
+    source: commons.wikimedia.org/Self-portrait by Judith Leyster.jpg
+    file: art-ba32588a2b596551854b.jpg
+  Q2917717:
+    title:
+      fr: Le Taureau
+      en: The Bull
+    painters:
+    - Q355406
+    source: commons.wikimedia.org/Paulus Potter - The Bull - 136 - Mauritshuis.jpg
+    file: art-4883be11f3a4adde10bb.jpg
+  Q17342294:
+    title:
+      fr: Le Coup de canon
+      en: The Cannon Shot
+    painters:
+    - Q432266
+    source: commons.wikimedia.org/Het kanonschot Rijksmuseum SK-C-244.jpeg
+    file: art-8594db72627ffdc08038.jpg
+  Q19911410:
+    title:
+      fr: L'Enlèvement des Sabines
+      en: The Abduction of the Sabine Women
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Nicolas Poussin - L'Enlèvement des Sabines (1634-5).jpg
+    file: art-f7f88a687611feefcfa9.jpg
+  Q25445132:
+    title:
+      fr: L'Hiver
+      en: Winter
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Poussin, Nicolas - L'Hiver ou Le Déluge - 1660-1664.jpg
+    file: art-784f936a5eec4d9da106.jpg
+  Q7731855:
+    title:
+      fr: L'Embarquement de la reine de Saba
+      en: The Embarkation of the Queen of Sheba
+    painters:
+    - Q214074
+    source: commons.wikimedia.org/Claude Lorrain 008.jpg
+    file: art-eb2c8280a6e5ff1896ee.jpg
+  Q4803790:
+    title:
+      fr: Paysage avec Ascagne abattant le cerf de Silvia
+      en: Ascanius Shooting the Stag of Sylvia
+    painters:
+    - Q214074
+    source: commons.wikimedia.org/Ascanius Shooting the Stag of Sylvia 1682 Claude Lorrain.jpg
+    file: art-54ac71a94d902fc9f5c9.jpg
+  Q15934368:
+    title:
+      fr: Allégorie de la richesse
+      en: Allegory of Wealth
+    painters:
+    - Q317920
+    source: commons.wikimedia.org/Simon Vouet 001.jpg
+    file: art-cc3994ce29b4cab6e443.jpg
+  Q19931273:
+    title:
+      fr: Clio, Euterpe et Thalie
+      en: Clio, Euterpe and Thalia
+    painters:
+    - Q1378723
+    source: commons.wikimedia.org/Eustache Le Sueur - The Muses Clio, Euterpe and Thalia.jpg
+    file: art-a278a6c36e00bef57326.jpg
+  Q3220986:
+    title:
+      fr: Le Chancelier Séguier
+      en: The Chancelor Séguier
+    painters:
+    - Q271676
+    source: commons.wikimedia.org/Le chancelier Séguier - Charles Le Brun - Musée du Louvre Peintures
+      RF 1942 3.jpg
+    file: art-4f376606891766cd8231.jpg
+  Q18683143:
+    title:
+      fr: Les Reines de Perse aux pieds d'Alexandre
+      en: The Queens of Persia at the feet of Alexander, also called The Tent of Darius
+    painters:
+    - Q271676
+    source: commons.wikimedia.org/Charles Le Brun - Les reines de Perse aux pieds d'Alexandre dit aussi
+      la tente de Darius - Google Art Project.jpg
+    file: art-0bb2150939945d0f8f63.jpg
+  Q15707397:
+    title:
+      fr: Portrait du cardinal de Richelieu
+      en: Portrait of Cardinal Richelieu
+    painters:
+    - Q314814
+    source: commons.wikimedia.org/Philippe de Champaigne - Portrait de Cardinal Richelieu (Louvre).jpg
+    file: art-1bd6b50bd529afb59fbb.jpg
+  Q766011:
+    title:
+      fr: L'Enseigne de Gersaint
+      en: The Shop Sign of Gersaint
+    painters:
+    - Q183221
+    source: commons.wikimedia.org/Gersaint.jpg
+    file: art-7ca91093b4de0321cb4d.jpg
+  Q17635065:
+    title:
+      fr: Mezzetin
+      en: Mezzetin
+    painters:
+    - Q183221
+    source: commons.wikimedia.org/Jean-Antoine Watteau - Mezzetin.JPG
+    file: art-a7d3548f3b944adfa263.jpg
+  Q15973625:
+    title:
+      fr: Le Bénédicité
+      en: Saying Grace
+    painters:
+    - Q207447
+    source: commons.wikimedia.org/Le Bénédicité de Jean Siméon Chardin.jpg
+    file: art-a6c3fa1d37add6d8f702.jpg
+  Q111578201:
+    title:
+      fr: Le Panier de fraises
+      en: Le Panier de fraises des bois
+    painters:
+    - Q207447
+    source: commons.wikimedia.org/Jean Siméon Chardin - Le Panier de fraises des bois (1761).jpg
+    file: art-5351063c08d8e2bde3fa.jpg
+  Q18552705:
+    title:
+      fr: Madame de Pompadour
+      en: Madame de Pompadour
+    painters:
+    - Q180932
+    source: commons.wikimedia.org/Madame de Pompadour 1759 - François Boucher.jpg
+    file: art-bc5854f040a95ccb1880.jpg
+  Q11092366:
+    title:
+      fr: Le Déjeuner
+      en: Morning Coffee
+    painters:
+    - Q180932
+    source: commons.wikimedia.org/François Boucher 002.jpg
+    file: art-1bba07b16dbbf2a92b5f.jpg
+  Q19966728:
+    title:
+      fr: Le grand prêtre Corésus se sacrifie pour sauver Callirhoé
+      en: Coresus Sacrificing Himself to Save Callirhoe
+    painters:
+    - Q127171
+    source: commons.wikimedia.org/Fragonard coresus sacrificing himselt to save callirhoe.jpg
+    file: art-a3b1ab283b6b52f28d87.jpg
+  Q3201415:
+    title:
+      fr: L'Accordée de village
+      en: The Village Bride
+    painters:
+    - Q347139
+    source: commons.wikimedia.org/Jean-Baptiste Greuze - The Village Agreement.jpg
+    file: art-7c296360308598390d63.jpg
+  Q4388208:
+    title:
+      fr: La Cruche cassée
+      en: The broken pitcher
+    painters:
+    - Q347139
+    source: commons.wikimedia.org/Jean-Baptiste Greuze 001.jpg
+    file: art-8eecbb94154df13b52ce.jpg
+  Q19606306:
+    title:
+      fr: La Bastille dans les premiers jours de sa démolition
+      en: The Bastille in the Early Days of Its Demolition
+    painters:
+    - Q548205
+    source: commons.wikimedia.org/The Bastille in the first days of its demolition, by Hubert Robert.jpg
+    file: art-90e5e22ad51afe8367ae.jpg
+  Q19904842:
+    title:
+      fr: Autoportrait avec deux élèves
+      en: Self-Portrait with Two Pupils
+    painters:
+    - Q235647
+    source: commons.wikimedia.org/Adélaïde Labille-Guiard - Self-Portrait with Two Pupils - The Metropolitan
+      Museum of Art.jpg
+    file: art-e7dc88016876c0b0b81b.jpg
+  Q2943415:
+    title:
+      fr: La Cour du tailleur de pierre
+      en: The Stonemason's Yard
+    painters:
+    - Q182664
+    source: commons.wikimedia.org/Canaletto - The Stonemason's Yard.jpg
+    file: art-44b010fccb864f6d6b0f.jpg
+  Q11945113:
+    title:
+      fr: Régate sur le Grand Canal
+      en: 'Venice: A Regatta on the Grand Canal'
+    painters:
+    - Q182664
+    source: commons.wikimedia.org/Canaletto (Venice 1697-Venice 1768) - A Regatta on the Grand Canal -
+      RCIN 404416 - Royal Collection.jpg
+    file: art-d429ccd69bb6987147e6.jpg
+  Q23908:
+    title:
+      fr: Le Doge de Venise sur le Bucentaure près du Riva di Sant'Elena
+      en: The Doge Alvise IV. Mocenigo on the Bucentaur near the Riva di Sant'Elena
+    painters:
+    - Q318769
+    source: commons.wikimedia.org/Guardi - Le Départ du Bucentaure vers le Lido de Venise, le jour de
+      l'Ascension, vers 1770 - 1780, INV 20009.jpg
+    file: art-3b335ca299efefc559ec.jpg
+  Q114196467:
+    title:
+      fr: Incendie dans le quartier de San Marcuola
+      en: Fire in the Oil Depot at San Marcuola
+    painters:
+    - Q318769
+    source: commons.wikimedia.org/Francesco Guardi - Fire in the Oil Depot at San Marcuola - WGA10884.jpg
+    file: art-d2340756e1aeadf1ad42.jpg
+  Q1258467:
+    title:
+      fr: Vue de Dresde depuis la rive droite de l'Elbe avec le pont Auguste
+      en: Dresden From the Right Bank of the Elbe Below the Augustus Bridge
+    painters:
+    - Q164688
+    source: commons.wikimedia.org/Canaletto - Dresden seen from the Right Bank of the Elbe, beneath the
+      Augusts Bridge - Google Art Project.jpg
+    file: art-897f0f56ed3c27a0237b.jpg
+  Q19681622:
+    title:
+      fr: Le Château impérial de Schönbrunn, cour d'honneur
+      en: Das kaiserliche Lustschloß Schönbrunn, Ehrenhofseite
+    painters:
+    - Q164688
+    source: commons.wikimedia.org/Canaletto (I) 059.jpg
+    file: art-658788d6c253afe89c37.jpg
+  Q18167078:
+    title:
+      fr: Le Banquet de Cléopâtre
+      en: The Banquet of Cleopatra
+    painters:
+    - Q186202
+    source: commons.wikimedia.org/Giambattista Tiepolo - The Banquet of Cleopatra - Google Art Project.jpg
+    file: art-8de6c9d36f0ef377b9d7.jpg
+  Q5916308:
+    title:
+      fr: L'Immaculée Conception
+      en: The Immaculate Conception
+    painters:
+    - Q186202
+    source: commons.wikimedia.org/The Immaculate Conception, by Giovanni Battista Tiepolo, from Prado
+      in Google Earth.jpg
+    file: art-5919247142ff2be751f1.jpg
+  Q4164272:
+    title:
+      fr: La Marchande de crevettes
+      en: The Shrimp Girl
+    painters:
+    - Q171344
+    source: commons.wikimedia.org/William Hogarth - The Shrimp Girl - WGA11467.jpg
+    file: art-90c06eb524c84ba25d37.jpg
+  Q5712840:
+    title:
+      fr: Le Peintre et son carlin
+      en: The Painter and his Pug (Self-portrait)
+    painters:
+    - Q171344
+    source: commons.wikimedia.org/The Painter and His Pug by William Hogarth.jpg
+    file: art-6dfb2158212f40feeb80.jpg
+  Q18162181:
+    title:
+      fr: Sarah Siddons as the Tragic Muse
+      en: Sarah Siddons as the Tragic Muse
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/Mrs Siddons by Joshua Reynolds.jpg
+    file: art-0b7d0d3fd997f503fd8f.jpg
+  Q7712851:
+    title:
+      fr: L'Âge de l'innocence
+      en: The Age of Innocence
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/The Age of Innocence - Reynolds.jpg
+    file: art-99e652e50a25387bfd90.jpg
+  Q1619527:
+    title:
+      fr: Les Époux Andrews
+      en: Mr and Mrs Andrews
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/Thomas Gainsborough - Mr. und Mrs. Andrews (c. 1750).jpg
+    file: art-5f7442ca09658dd49ee4.jpg
+  Q604761:
+    title:
+      fr: L'Enfant bleu
+      en: The Blue Boy
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/Thomas Gainsborough - The Blue Boy (c. 1770).jpg
+    file: art-eeba88f5c8522d21d824.jpg
+  Q3012259:
+    title:
+      fr: Whistlejacket
+      en: Whistlejacket
+    painters:
+    - Q381728
+    source: commons.wikimedia.org/Whistlejacket by George Stubbs.jpg
+    file: art-c59da091e28692f462db.jpg
+  Q1167796:
+    title:
+      fr: Une Expérience sur un oiseau dans une pompe à air
+      en: An Experiment on a Bird in the Air Pump
+    painters:
+    - Q214062
+    source: commons.wikimedia.org/An Experiment on a Bird in an Air Pump by Joseph Wright of Derby, 1768.jpg
+    file: art-301584bf94126941cb3f.jpg
+  Q7196196:
+    title:
+      fr: Pinkie
+      en: Pinkie
+    painters:
+    - Q312096
+    source: commons.wikimedia.org/Thomas Lawrence - Sarah Goodin Barrett Moulton, Pinkie (1794).jpg
+    file: art-d9525cde1a8f4dec644c.jpg
+  Q59201:
+    title:
+      fr: Bonaparte franchissant le Grand-Saint-Bernard
+      en: Napoleon Crossing the Alps
+    painters:
+    - Q83155
+    source: commons.wikimedia.org/David - Napoleon crossing the Alps - Malmaison2.jpg
+    file: art-88e14ea787dbc5fb3258.jpg
+  Q2533791:
+    title:
+      fr: Les licteurs rapportant à Brutus les corps de ses fils
+      en: The Lictors Bring to Brutus the Bodies of His Sons
+    painters:
+    - Q83155
+    source: commons.wikimedia.org/David Brutus.jpg
+    file: art-f31c4cc2d4bc0c98a8bd.jpg
+  Q5818528:
+    title:
+      fr: Œdipe explique l'énigme du sphinx
+      en: Oedipus and the Sphinx
+    painters:
+    - Q23380
+    source: commons.wikimedia.org/Œdipe explique l'énigme du sphinx - Jean-Auguste Dominique Ingres -
+      Musée du Louvre Peintures RF 218.jpg
+    file: art-f20ab7e12a2576d2f67b.jpg
+  Q941416:
+    title:
+      fr: Jupiter et Thétis
+      en: Jupiter and Thetis
+    painters:
+    - Q23380
+    source: commons.wikimedia.org/Júpiter y Tetis, por Dominique Ingres.jpg
+    file: art-f4c15488a1d854de2978.jpg
+  Q2985455:
+    title:
+      fr: Louis-François Bertin
+      en: Portrait of Monsieur Bertin
+    painters:
+    - Q23380
+    source: commons.wikimedia.org/Louis-Francois Bertin.jpg
+    file: art-1af911f45cf902333727.jpg
+  Q2909916:
+    title:
+      fr: Bonaparte visitant les pestiférés de Jaffa
+      en: Bonaparte Visiting the Plague Victims of Jaffa
+    painters:
+    - Q216999
+    source: commons.wikimedia.org/Antoine-Jean Gros - Bonaparte Visiting the Plague Victims of Jaffa.jpeg
+    file: art-ed45b51cc0a1234807a8.jpg
+  Q9401827:
+    title:
+      fr: Atala au tombeau
+      en: The Entombment of Atala
+    painters:
+    - Q433434
+    source: commons.wikimedia.org/Atala au tombeau - Anne-Louis Girodet - Musée du Louvre Peintures INV
+      4958, louvre 1.jpg
+    file: art-ba76a045432f4262ab4b.jpg
+  Q8777422:
+    title:
+      fr: Psyché et l'Amour
+      en: Cupid and Psyche
+    painters:
+    - Q163543
+    source: commons.wikimedia.org/Psyché et l'Amour - François Gérard - Musée du Louvre Peintures INV
+      4739 ; L 3778.jpg
+    file: art-049fb3f709e8684b641d.jpg
+  Q3937621:
+    title:
+      fr: Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants
+      en: Marie Antoinette and Her Children
+    painters:
+    - Q213163
+    source: commons.wikimedia.org/Louise Elisabeth Vigée-Lebrun - Marie-Antoinette de Lorraine-Habsbourg,
+      reine de France et ses enfants - Google Art Project.jpg
+    file: art-cb2b86f2748e63a97638.jpg
+  Q1923320:
+    title:
+      fr: Portrait présumé de Madeleine
+      en: Portrait of Madeleine
+    painters:
+    - Q118810
+    source: commons.wikimedia.org/Portrait d'une femme noire - Marie-Guillemine Benoist Musée du Louvre
+      Peintures INV 2508.jpg
+    file: art-568004b6b491005f41c7.jpg
+  Q860936:
+    title:
+      fr: Portrait de Johanne Joachim Winckelmann
+      en: Portrait of Winckelmann
+    painters:
+    - Q123098
+    source: commons.wikimedia.org/Angelika Kauffmann - Bildnis Johann Joachim Winckelmann - 98 - Kunsthaus
+      Zürich.jpg
+    file: art-e4592f3a6532e3ff34d4.jpg
+  Q152867:
+    title:
+      fr: La Maja nue
+      en: La maja desnuda
+    painters:
+    - Q5432
+    source: commons.wikimedia.org/Maja desnuda (museo del Prado).jpg
+    file: art-7e5849186a5c84943d23.jpg
+  Q920030:
+    title:
+      fr: La Famille de Charles IV
+      en: Charles IV of Spain and His Family
+    painters:
+    - Q5432
+    source: commons.wikimedia.org/La familia de Carlos IV, por Francisco de Goya.jpg
+    file: art-5426fab5d82f77e7c1f3.jpg
+  Q2983399:
+    title:
+      fr: Dos de Mayo
+      en: The Second of May 1808
+    painters:
+    - Q5432
+    source: commons.wikimedia.org/El dos de mayo de 1808 en Madrid.jpg
+    file: art-f95c54e03ef393786c58.jpg
+  Q693746:
+    title:
+      fr: Le Moine au bord de la mer
+      en: The Monk by the Sea
+    painters:
+    - Q104884
+    source: commons.wikimedia.org/Friedrich, Caspar David - Mönch am Meer - Alte Nationalgalerie in Berlin.jpg
+    file: art-ab2dbc6fefb5e12b384b.jpg
+  Q194137:
+    title:
+      fr: La Mer de glace
+      en: The Sea of Ice
+    painters:
+    - Q104884
+    source: commons.wikimedia.org/1823 Friedrich Das Eismeer anagoria.JPG
+    file: art-327bb69bb8fd3ccef247.jpg
+  Q3349704:
+    title:
+      fr: Officier de chasseurs à cheval de la garde impériale chargeant
+      en: The Charging Chasseur
+    painters:
+    - Q184212
+    source: commons.wikimedia.org/An Officer of the Imperial Horse Guards Charging - Géricault (Louvre
+      INV 4885).jpg
+    file: art-cf86d0985c79bec8de85.jpg
+  Q398973:
+    title:
+      fr: La Cathédrale de Salisbury vues des jardins de l'évêque
+      en: Salisbury Cathedral from the Bishop's Grounds
+    painters:
+    - Q159297
+    source: commons.wikimedia.org/John Constable - Salisbury Cathedral from the Bishop's Grounds.jpg
+    file: art-57aea156dc36dd48f584.jpg
+  Q19857203:
+    title:
+      fr: Le Cheval blanc
+      en: The White Horse
+    painters:
+    - Q159297
+    source: commons.wikimedia.org/The White Horse by John Constable.jpg
+    file: art-66e68bc76d9b92114d4e.jpg
+  Q3055367:
+    title:
+      fr: Prise de Constantinople par les croisés (12 avril 1204)
+      en: Entry of the Crusaders in Constantinople
+    painters:
+    - Q33477
+    source: commons.wikimedia.org/Prise de Constantinople par les croisés (12 avril 1204) - Eugène Delacroix
+      - Musée du Louvre Peintures INV 3821 ; LP 4674 - après restauration 2026.jpg
+    file: art-d18bddc6311f7d6cf8e7.jpg
+  Q2317837:
+    title:
+      fr: Le Cauchemar
+      en: The Nightmare
+    painters:
+    - Q122382
+    source: commons.wikimedia.org/John Henry Fuseli - The Nightmare.JPG
+    file: art-1a08d0950c303b642d53.jpg
+  Q1195035:
+    title:
+      fr: Le Baiser
+      en: The Kiss
+    painters:
+    - Q223725
+    source: commons.wikimedia.org/El Beso (Pinacoteca de Brera, Milán, 1859).jpg
+    file: art-e584f791e2aee72f1a1e.jpg
+  Q1213453:
+    title:
+      fr: Le Supplice de Jane Grey
+      en: The Execution of Lady Jane Grey
+    painters:
+    - Q322582
+    source: commons.wikimedia.org/The Execution of Lady Jane Grey by Paul Delaroche.jpg
+    file: art-004093f300ebdd34b5e1.jpg
+  Q1070896:
+    title:
+      fr: La Neuvième Vague
+      en: The Ninth Wave
+    painters:
+    - Q181568
+    source: commons.wikimedia.org/Hovhannes Aivazovsky - The Ninth Wave - Google Art Project.jpg
+    file: art-fcf27efc0247b9322814.jpg
+  Q7571529:
+    title:
+      fr: Souvenir de Mortefontaine
+      en: Recollection of Mortefontaine
+    painters:
+    - Q148475
+    source: commons.wikimedia.org/Souvenir de Mortefontaine - Jean-Baptiste Camille Corot - Musée du Louvre
+      Peintures MI 692 bis - photo 2.jpg
+    file: art-965c5b73f7c373a937be.jpg
+  Q24283:
+    title:
+      fr: Le Pont de Narni
+      en: The Bridge at Narni
+    painters:
+    - Q148475
+    source: commons.wikimedia.org/Le pont de Narni - Jean-Baptiste Camille Corot - Musée du Louvre Peintures
+      RF 1613 - photo 2.jpg
+    file: art-c8b5a4f3a530af984e01.jpg
+  Q7931023:
+    title:
+      fr: Ville-d'Avray
+      en: Ville d'Avray
+    painters:
+    - Q148475
+    source: commons.wikimedia.org/Corot.villedavray.750pix.jpg
+    file: art-c3c140479e6974a607d8.jpg
+  Q88588366:
+    title:
+      fr: 'La Forêt de Fontainebleau : matin'
+      en: 'The Forest of Fontainebleau: Morning'
+    painters:
+    - Q310025
+    source: commons.wikimedia.org/Théodore Rousseau (1812-1867) - The Forest of Fontainebleau, Morning
+      - P283 - The Wallace Collection.jpg
+    file: art-fabab87dc04bc94ef286.jpg
+  Q19912312:
+    title:
+      fr: La Forêt en hiver au coucher du soleil
+      en: The Forest in Winter at Sunset
+    painters:
+    - Q310025
+    source: commons.wikimedia.org/The Forest in Winter at Sunset MET DP247630.jpg
+    file: art-6d7f493977c63458f019.jpg
+  Q13107489:
+    title:
+      fr: Moisson
+      en: The Harvest
+    painters:
+    - Q252357
+    source: commons.wikimedia.org/Charles-François Daubigny - Harvest - Google Art Project.jpg
+    file: art-13c0057ec6ef43ee4842.jpg
+  Q19911975:
+    title:
+      fr: Vaches traversant un gué
+      en: Cows Crossing a Ford
+    painters:
+    - Q959212
+    source: commons.wikimedia.org/Jules Dupré - Vaches traversant un gué (1836).jpg
+    file: art-1e498e18507525348045.jpg
+  Q3642171:
+    title:
+      fr: La Rencontre, ou Bonjour Monsieur Courbet
+      en: The Meeting, or Bonjour, Monsieur Courbet!
+    painters:
+    - Q34618
+    source: commons.wikimedia.org/Gustave Courbet - Bonjour Monsieur Courbet - Musée Fabre.jpg
+    file: art-000d058afded8049d990.jpg
+  Q334138:
+    title:
+      fr: L'Origine du monde
+      en: L'Origine du monde
+    painters:
+    - Q34618
+    source: commons.wikimedia.org/Origin-of-the-World.jpg
+    file: art-3feb7b85dab40fafd1fc.jpg
+  Q20540661:
+    title:
+      fr: le Semeur
+      en: The Sower
+    painters:
+    - Q148458
+    source: commons.wikimedia.org/Jean-François Millet - The Sower - Google Art Project.jpg
+    file: art-ff8b1dc62f01b596bbf9.jpg
+  Q3228340:
+    title:
+      fr: Le Wagon de troisième classe
+      en: The Third-Class Carriage
+    painters:
+    - Q187506
+    source: commons.wikimedia.org/Honoré Daumier (French, Marseilles 1808–1879 Valmondois) - The Third-Class
+      Carriage - Google Art Project.jpg
+    file: art-6d018a441bf3e36f8163.jpg
+  Q5220825:
+    title:
+      fr: La Blanchisseuse
+      en: The Laundress
+    painters:
+    - Q187506
+    source: commons.wikimedia.org/Honoré Daumier 016.jpg
+    file: art-8b1e151ad48a2ff53c87.jpg
+  Q8187529:
+    title:
+      fr: Un atelier aux Batignolles
+      en: A Studio at Les Batignolles
+    painters:
+    - Q310715
+    source: commons.wikimedia.org/Henri Fantin-Latour - A Studio at Les Batignolles - Google Art Project.jpg
+    file: art-ee6434d8de1a53f34822.jpg
+  Q1626128:
+    title:
+      fr: Hommage à Delacroix
+      en: Homage to Delacroix
+    painters:
+    - Q310715
+    source: commons.wikimedia.org/Hommage à Delacroix - Henri Fantin-Latour.jpg
+    file: art-7a6d1cc921195497198f.jpg
+  Q40432:
+    title:
+      fr: Le Marché aux chevaux
+      en: The Horse Fair
+    painters:
+    - Q241732
+    source: commons.wikimedia.org/Rosa Bonheur, The Horse Fair, 1852–55.jpg
+    file: art-babc3e419a35c4724302.jpg
+  Q4195595:
+    title:
+      fr: Ivan le Terrible tue son fils
+      en: Ivan the Terrible and his son Ivan on November 16, 1581
+    painters:
+    - Q172911
+    source: commons.wikimedia.org/Iván el Terrible y su hijo, por Iliá Repin.jpg
+    file: art-2273aa84938d4c803af5.jpg
+  Q478271:
+    title:
+      fr: Les Cosaques zaporogues écrivant une lettre au sultan de Turquie
+      en: Reply of the Zaporozhian Cossacks
+    painters:
+    - Q172911
+    source: commons.wikimedia.org/Ilja Jefimowitsch Repin - Reply of the Zaporozhian Cossacks - Yorck.jpg
+    file: art-acf8527895d3560ba58f.jpg
+  Q1217003:
+    title:
+      fr: L'Inconnue
+      en: Portrait of an Unknown Woman
+    painters:
+    - Q207758
+    source: commons.wikimedia.org/Kramskoy Portrait of a Woman.jpg
+    file: art-610be6f3d638eb314ed5.jpg
+  Q18683026:
+    title:
+      fr: La Forge (Cyclopes modernes)
+      en: The Iron Rolling Mill (Modern Cyclopes)
+    painters:
+    - Q164961
+    source: commons.wikimedia.org/Adolph Menzel - Eisenwalzwerk - Google Art Project.jpg
+    file: art-61b82b57cea09a79d5df.jpg
+  Q1212861:
+    title:
+      fr: La Naissance de Vénus
+      en: The Birth of Venus
+    painters:
+    - Q310437
+    source: commons.wikimedia.org/Alexandre Cabanel - The Birth of Venus - Google Art Project 2.jpg
+    file: art-ccdd215417f4a821a096.jpg
+  Q1283024:
+    title:
+      fr: La Naissance de Vénus
+      en: The Birth of Venus
+    painters:
+    - Q483992
+    source: commons.wikimedia.org/William-Adolphe Bouguereau (1825-1905) - The Birth of Venus (1879).jpg
+    file: art-a00950eba2558c690d5f.jpg
+  Q3555076:
+    title:
+      fr: Nymphes et Satyre
+      en: Nymphs and Satyr
+    painters:
+    - Q483992
+    source: commons.wikimedia.org/William-Adolphe Bouguereau (1825-1905) - Nymphs and Satyr (1873) HQ.jpg
+    file: art-cf2bf4860b87cb5e9b44.jpg
+  Q636001:
+    title:
+      fr: Les Romains de la décadence
+      en: The Romans of the Decadence
+    painters:
+    - Q326434
+    source: commons.wikimedia.org/Thomas Couture - Les Romains de la décadence - Musée d'Orsay.jpg
+    file: art-9b947990ee7cfbe89bcf.jpg
+  Q1237863:
+    title:
+      fr: Pollice verso
+      en: Pollice Verso
+    painters:
+    - Q212499
+    source: commons.wikimedia.org/Jean-Leon Gerome Pollice Verso.jpg
+    file: art-edab66f5b721b335cb9c.jpg
+  Q6543739:
+    title:
+      fr: Phryné devant l'Aréopage
+      en: Phryne before the Areopagus
+    painters:
+    - Q212499
+    source: commons.wikimedia.org/Jean-Léon Gérôme, Phryne revealed before the Areopagus (1861) - 01.jpg
+    file: art-b93ad335f8deb5fe2bd6.jpg
+  Q14900433:
+    title:
+      fr: 1814, La Campagne de France
+      en: 1814, La Campagne de France
+    painters:
+    - Q354786
+    source: commons.wikimedia.org/Jean-Louis-Ernest Meissonier-Campagne de France.jpg
+    file: art-2f253fbf9cf81620d1e0.jpg
+  Q276174:
+    title:
+      fr: Les Roses d'Héliogabale
+      en: The Roses of Heliogabalus
+    painters:
+    - Q240526
+    source: commons.wikimedia.org/The Roses of Heliogabalus.jpg
+    file: art-d6ff5f150e324aeb104a.jpg
+  Q2425901:
+    title:
+      fr: Ecce Ancilla Domini
+      en: Ecce Ancilla Domini
+    painters:
+    - Q186748
+    source: commons.wikimedia.org/Dante Gabriel Rossetti - Ecce Ancilla Domini! - Google Art Project.jpg
+    file: art-b3af7345ba16e08adb3d.jpg
+  Q2712679:
+    title:
+      fr: Beata Beatrix
+      en: Beata Beatrix
+    painters:
+    - Q186748
+    source: commons.wikimedia.org/Dante Gabriel Rossetti - Beata Beatrix - Google Art Project.jpg
+    file: art-1ba59b23deffc9836035.jpg
+  Q960157:
+    title:
+      fr: Le Christ dans la maison de ses parents
+      en: Christ in the House of His Parents
+    painters:
+    - Q159606
+    source: commons.wikimedia.org/John Everett Millais - Christ in the House of His Parents (`The Carpenter's
+      Shop') - Google Art Project.jpg
+    file: art-029d7aeff56c5801676a.jpg
+  Q1757920:
+    title:
+      fr: La Lumière du monde
+      en: The Light of the World
+    painters:
+    - Q211763
+    source: commons.wikimedia.org/Hunt, William Homan - The Light of the World - 1853-54.jpg
+    file: art-b0e44fd4b40bb753f02e.jpg
+  Q3402890:
+    title:
+      fr: Le Bouc émissaire
+      en: The Scapegoat
+    painters:
+    - Q211763
+    source: commons.wikimedia.org/William Holman Hunt - The Scapegoat.jpg
+    file: art-073d6f2690853651f18b.jpg
+  Q6411359:
+    title:
+      fr: Le Roi Cophetua et la Jeune Mendiante
+      en: King Cophetua and the Beggar Maid
+    painters:
+    - Q216406
+    source: commons.wikimedia.org/Burne-jones cophetua.jpg
+    file: art-1d9b6ec29e9249b60d53.jpg
+  Q2445726:
+    title:
+      fr: The Lady of Shalott
+      en: The Lady of Shalott
+    painters:
+    - Q212754
+    source: commons.wikimedia.org/John William Waterhouse - The Lady of Shalott - Google Art Project (derivative
+      work - AutoContrast edit in LCH space).jpg
+    file: art-b6f0d38752d7ce5e41d6.jpg
+  Q2734892:
+    title:
+      fr: Femmes au jardin
+      en: Women in the Garden
+    painters:
+    - Q296
+    source: commons.wikimedia.org/Claude Monet 024.jpg
+    file: art-e7d2e75e4278d3ee0b75.jpg
+  Q1167912:
+    title:
+      fr: Le Déjeuner sur l'herbe
+      en: Luncheon on the Grass
+    painters:
+    - Q296
+    source: commons.wikimedia.org/Monet dejeunersurlherbe.jpg
+    file: art-132a540bf8094ee1a60f.jpg
+  Q1114718:
+    title:
+      fr: Danse à la campagne
+      en: Dance in the Country
+    painters:
+    - Q39931
+    source: commons.wikimedia.org/Pierre Auguste Renoir - Country Dance - Google Art Project.jpg
+    file: art-dcc9f4b88eaa2117eba3.jpg
+  Q3794660:
+    title:
+      fr: Le Bureau de coton à La Nouvelle-Orléans
+      en: A Cotton Office in New Orleans
+    painters:
+    - Q46373
+    source: commons.wikimedia.org/Edgar Germain Hilaire Degas 016.jpg
+    file: art-48c82a715bd1a6d1c0c4.jpg
+  Q1452762:
+    title:
+      fr: Rue de Paris, temps de pluie
+      en: Paris Street; Rainy Day
+    painters:
+    - Q295144
+    source: commons.wikimedia.org/Gustave Caillebotte - Paris Street, Rainy Day - 1964.336 - Art Institute
+      of Chicago.jpg
+    file: art-718c45b0a7475edc4a52.jpg
+  Q8058274:
+    title:
+      fr: Jeune Homme à sa fenêtre
+      en: Young Man at His Window
+    painters:
+    - Q295144
+    source: commons.wikimedia.org/Gustave Caillebotte - Jeune homme à sa fenêtre (B 32).jpg
+    file: art-e2aa3d6f1ed8b5c3444a.jpg
+  Q3204212:
+    title:
+      fr: L'Inondation à Port-Marly
+      en: Flooding at Port-Marly
+    painters:
+    - Q175130
+    source: commons.wikimedia.org/La inundación en Port Marly, por Alfred Sisley.jpg
+    file: art-a6724ff3a5b26a04249e.jpg
+  Q3875097:
+    title:
+      fr: La Neige à Louveciennes
+      en: La neige à Louveciennes
+    painters:
+    - Q175130
+    source: commons.wikimedia.org/Alfred Sisley, La Neige à Louveciennes (cropped).jpg
+    file: art-f124ed357744f08191fb.jpg
+  Q3643151:
+    title:
+      fr: Boulevard Montmartre de nuit
+      en: The Boulevard Montmartre at Night
+    painters:
+    - Q134741
+    source: commons.wikimedia.org/Camille Pissarro - Boulevard Montmartre at Night - c 1897 - National
+      Gallery UK.jpg
+    file: art-ee182aac34af4b234250.jpg
+  Q7728560:
+    title:
+      fr: Côte des Bœufs à L'Hermitage, Pontoise
+      en: The Côte des Bœufs, Pontoise
+    painters:
+    - Q134741
+    source: commons.wikimedia.org/Camille Pissarro - The Côte des Bœufs at L'Hermitage - National Gallery
+      London.jpg
+    file: art-7de4c0fa7d209db06659.jpg
+  Q15877622:
+    title:
+      fr: L'Atelier de la rue de la Condamine
+      en: Bazille's Studio
+    painters:
+    - Q207298
+    source: commons.wikimedia.org/Frédéric Bazille - Bazille's Studio - Google Art Project.jpg
+    file: art-a351b1bad1fee6a9e97a.jpg
+  Q325981:
+    title:
+      fr: Réunion de famille
+      en: The Family Reunion
+    painters:
+    - Q207298
+    source: commons.wikimedia.org/Frédéric Bazille - Réunion de famille.jpg
+    file: art-e45c8d02e468dd570c64.jpg
+  Q3640080:
+    title:
+      fr: Petite fille dans un fauteuil bleu
+      en: Little Girl in a Blue Armchair
+    painters:
+    - Q173223
+    source: commons.wikimedia.org/Cassat - Blue Armchair NGA.jpg
+    file: art-a8380fee5e2dc35edc7b.jpg
+  Q3172226:
+    title:
+      fr: Le Bain
+      en: The Child's Bath
+    painters:
+    - Q173223
+    source: commons.wikimedia.org/Mary Cassatt - The Child's Bath - Google Art Project.jpg
+    file: art-dafa3aaa30afdf0d270f.jpg
+  Q3225805:
+    title:
+      fr: Vue du petit port de Lorient
+      en: The Port at Lorient
+    painters:
+    - Q105320
+    source: commons.wikimedia.org/Berthe Morisot, The Harbor at Lorient, 1869, NGA 52192.jpg
+    file: art-645d0c1755f102538f39.jpg
+  Q1090837:
+    title:
+      fr: Une baignade à Asnières
+      en: Bathers at Asnières
+    painters:
+    - Q34013
+    source: commons.wikimedia.org/Baigneurs a Asnieres.jpg
+    file: art-756d72efc7846e6ee8c0.jpg
+  Q3234845:
+    title:
+      fr: Les Poseuses
+      en: The Models
+    painters:
+    - Q34013
+    source: commons.wikimedia.org/Georges Seurat - Models (Poseuses) - BF811 - Barnes Foundation.jpg
+    file: art-6903c4cdc01df1bf706f.jpg
+  Q19883434:
+    title:
+      fr: Opus sur l'émail d'un fond rythmique de mesures et d'angles, de tons et de teintes, portrait
+        de M. Félix Fénéon en 1890
+      en: Opus 217. Against the Enamel of a Background Rhythmic with Beats and Angles, Tones, and Tints,
+        Portrait of M. Félix Fénéon in 1890
+    painters:
+    - Q151573
+    source: commons.wikimedia.org/Signac - Portrait de Félix Fénéon.jpg
+    file: art-a9ee825fcffae560813f.jpg
+  Q17491488:
+    title:
+      fr: Femmes au puits
+      en: Women by the Well
+    painters:
+    - Q151573
+    source: commons.wikimedia.org/Paul Signac Femmes au puits 1892.jpg
+    file: art-2475a8cb3a29aa803aef.jpg
+  Q17492552:
+    title:
+      fr: L'Air du soir
+      en: L'air du soir
+    painters:
+    - Q555224
+    source: commons.wikimedia.org/Henri-Edmond Cross - The Evening Air - Google Art Project.jpg
+    file: art-3cefedf635b320b23988.jpg
+  Q21012032:
+    title:
+      fr: La Lecture par Émile Verhaeren
+      en: A reading by Emile Verhaeren
+    painters:
+    - Q671883
+    source: commons.wikimedia.org/Théo van Rysselberghe - A reading by Emile Verhaeren.jpg
+    file: art-b8c57548dca815a6ba21.jpg
+  Q17496038:
+    title:
+      fr: Une rue de Paris en mai 1871
+      en: A street in Paris, May 1871
+    painters:
+    - Q545293
+    source: commons.wikimedia.org/Maximilien Luce - A Street in Paris in May 1871 - Google Art Project.jpg
+    file: art-cbbc08bbe062dd62d8d2.jpg
+  Q154469:
+    title:
+      fr: Les Mangeurs de pommes de terre
+      en: The Potato Eaters
+    painters:
+    - Q5582
+    source: commons.wikimedia.org/De aardappeleters - s0005V1962 - Van Gogh Museum.jpg
+    file: art-1e2b58922ae92e7fa6bf.jpg
+  Q843044:
+    title:
+      fr: Portrait du Dr Gachet avec branche de digitale
+      en: Portrait of Dr. Gachet
+    painters:
+    - Q5582
+    source: commons.wikimedia.org/Vincent van Gogh - Dr Paul Gachet - Google Art Project.jpg
+    file: art-a3b53f85a6e693f36cae.jpg
+  Q1432536:
+    title:
+      fr: Amandier en fleurs
+      en: Almond Blossom
+    painters:
+    - Q5582
+    source: commons.wikimedia.org/Amandelbloesem - s0176V1962 - Van Gogh Museum.jpg
+    file: art-d49ac5100de8530d35ef.jpg
+  Q1464531:
+    title:
+      fr: La Nuit étoilée
+      en: Starry Night Over the Rhône
+    painters:
+    - Q5582
+    source: commons.wikimedia.org/Vincent van Gogh - Starry Night - Google Art Project.jpg
+    file: art-ee9bb6214ae94db1212c.jpg
+  Q609572:
+    title:
+      fr: L'esprit des morts veille
+      en: Manaò tupapaú
+    painters:
+    - Q37693
+    source: commons.wikimedia.org/Paul Gauguin - Manaò tupapaú (Spirit of the Dead Watching) - 1965-1
+      - Albright–Knox Art Gallery.tiff
+    file: art-21df31f000456551eaed.jpg
+  Q3622074:
+    title:
+      fr: Arearea
+      en: Arearea
+    painters:
+    - Q37693
+    source: commons.wikimedia.org/Paul Gauguin - Arearea - Google Art Project.jpg
+    file: art-a8d585e5b16d62f4ca5c.jpg
+  Q4896868:
+    title:
+      fr: La Belle Angèle
+      en: La Belle Angèle
+    painters:
+    - Q37693
+    source: commons.wikimedia.org/Gauguin - La Belle Angèle (1889).jpg
+    file: art-2c1a19e0d3aa17186cdb.jpg
+  Q3821663:
+    title:
+      fr: La Maison du pendu
+      en: The Hanged Man's House
+    painters:
+    - Q35548
+    source: commons.wikimedia.org/La Maison du pendu, Auvers-sur-Oise, par Paul Cézanne, FWN 81.jpg
+    file: art-486a62b6a424b09038f5.jpg
+  Q3795192:
+    title:
+      fr: Le Pont de Maincy
+      en: Pont de Maincy
+    painters:
+    - Q35548
+    source: commons.wikimedia.org/Pont de Maincy, par Paul Cézanne.jpg
+    file: art-1c42664b2b0a639f1473.jpg
+  Q3607539:
+    title:
+      fr: Au Salon de la rue des Moulins
+      en: In the Salon at the Rue des Moulins
+    painters:
+    - Q82445
+    source: commons.wikimedia.org/(Albi) Au Salon de la rue des Moulins - Henri de Toulouse-Lautrec 1894
+      MTL.inv180 (small).jpg
+    file: art-5ff854727e55b4963636.jpg
+  Q3607561:
+    title:
+      fr: Au cirque Fernando, l'écuyère
+      en: Equestrienne (At the Cirque Fernando)
+    painters:
+    - Q82445
+    source: commons.wikimedia.org/Henri de Toulouse-Lautrec - Equestrienne (At the Cirque Fernando) -
+      1925.523 - Art Institute of Chicago.jpg
+    file: art-72de5f7bc0d2cf165b47.jpg
+  Q12015473:
+    title:
+      fr: Le Lit
+      en: Le Lit
+    painters:
+    - Q82445
+    source: commons.wikimedia.org/Lautrec in bed 1893.jpg
+    file: art-3056a8e837aa4d3051f2.jpg
+  Q17494068:
+    title:
+      fr: Madeleine au Bois d'Amour
+      en: Madeleine in the Bois d'Amour
+    painters:
+    - Q264193
+    source: commons.wikimedia.org/Émile Bernard - Madeleine au Bois d'Amour (1888).jpg
+    file: art-e96eebaff0c94784123c.jpg
+  Q3227509:
+    title:
+      fr: Le Talisman
+      en: Le Talisman, l'Aven au Bois d'Amour
+    painters:
+    - Q326606
+    source: commons.wikimedia.org/Serusier - the talisman.JPG
+    file: art-65af48082a8be2d1769e.jpg
+  Q17492795:
+    title:
+      fr: Le Chat blanc
+      en: Le Chat blanc
+    painters:
+    - Q26408
+    source: commons.wikimedia.org/Le Chat blanc.jpg
+    file: art-03412b4c797dfc9dfc4f.jpg
+  Q20190523:
+    title:
+      fr: Le Corsage rayé
+      en: Woman in a Striped Dress
+    painters:
+    - Q239394
+    source: commons.wikimedia.org/Edouard Vuillard - Woman in a Striped Dress - Google Art Project.jpg
+    file: art-a4665e19144ac526e6a7.jpg
+  Q27970244:
+    title:
+      fr: Madame Vuillard devant la cheminée
+      en: Madame Vuillard by the Fireplace
+    painters:
+    - Q239394
+    source: commons.wikimedia.org/'Madame Vuillard by the Fireplace' by Édouard Vuillard, c. 1895, Hermitage.JPG
+    file: art-dc6f4811443d615ccd14.jpg
+  Q3139726:
+    title:
+      fr: Hommage à Cézanne
+      en: Homage to Cézanne
+    painters:
+    - Q440369
+    source: commons.wikimedia.org/Maurice Denis Homage to Cezanne 1900.jpg
+    file: art-7460c6ad327e77b5f44b.jpg
+  Q17492718:
+    title:
+      fr: Le Ballon
+      en: The Ball
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/Félix Vallotton - The Ball - Google Art Project.jpg
+    file: art-b7453a29ba522c7bf7f2.jpg
+  Q17492918:
+    title:
+      fr: Le Dîner, effet de lampe
+      en: Dinner, lighting effect
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/Félix vallotton, la cena, effetto di lampada, 1899.JPG
+    file: art-cca0970d2cee51d88f97.jpg
+  Q3356655:
+    title:
+      fr: Orphée
+      en: Orphés
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/Gustave Moreau - Orpheus - Google Art Project.jpg
+    file: art-134a332d45530d0e1f2c.jpg
+  Q6314660:
+    title:
+      fr: Jupiter et Sémélé
+      en: Jupiter and Semele
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/Jupiter and Semele by Gustave Moreau.jpg
+    file: art-4ebc1d1afa5e6ad5f486.jpg
+  Q9171012:
+    title:
+      fr: Le Pauvre Pêcheur
+      en: The Poor Fisherman
+    painters:
+    - Q216873
+    source: commons.wikimedia.org/Pierre Puvis de Chavannes - The Poor Fisherman - Google Art Project.jpg
+    file: art-578647e1fb008ff5b31a.jpg
+  Q94153200:
+    title:
+      fr: Le Bois sacré cher aux arts et aux Muses
+      en: Le Bois sacré cher aux arts et aux Muses
+    painters:
+    - Q216873
+    source: commons.wikimedia.org/Lyon 1er - Palais Saint-Pierre - Escalier Puvis de Chavannes - Tableau
+      Le Bois sacré cher aux arts et aux muses (Pierre Puvis de Chavannes).jpg
+    file: art-698899cec42705b27310.jpg
+  Q3793426:
+    title:
+      fr: Le Cyclope
+      en: The Cyclops
+    painters:
+    - Q154349
+    source: commons.wikimedia.org/Odilon Redon - The Cyclops, c. 1914.jpg
+    file: art-b2f0b3aa8a91961524f7.jpg
+  Q6058798:
+    title:
+      fr: Pallas Athéna
+      en: Pallas Athena
+    painters:
+    - Q34661
+    source: commons.wikimedia.org/Gustav Klimt 045.jpg
+    file: art-323d06d7d85f5127f151.jpg
+  Q1989780:
+    title:
+      fr: La Madone
+      en: Madonna
+    painters:
+    - Q41406
+    source: commons.wikimedia.org/Edvard Munch - Madonna (1894-1895).jpg
+    file: art-b8b726e7d984bbfdf4b9.jpg
+  Q3208135:
+    title:
+      fr: La Danse de la vie
+      en: Dance of Life
+    painters:
+    - Q41406
+    source: commons.wikimedia.org/Edvard Munch - The Dance of Life - NG.M.00941 - National Museum of Art,
+      Architecture and Design.jpg
+    file: art-f4b9166b38e9bea33e8c.jpg
+  Q30880783:
+    title:
+      fr: Des caresses
+      en: The Sphinx, or, The Caresses
+    painters:
+    - Q559559
+    source: commons.wikimedia.org/Fernand Khnopff - Caresses - Google Art Project.jpg
+    file: art-da7d2624b80466db204f.jpg
+  Q13234294:
+    title:
+      fr: Je ferme ma porte sur moi-même
+      en: I lock my door upon myself
+    painters:
+    - Q559559
+    source: commons.wikimedia.org/I lock my door upon myself Fernand Khnopff 1891.jpg
+    file: art-bfb7c10bd03f068f6b1e.jpg
+  Q1523789:
+    title:
+      fr: Autoportrait avec la Mort jouant du violon
+      en: Self-Portrait with Death Playing the Fiddle
+    painters:
+    - Q123071
+    source: commons.wikimedia.org/Arnold Boecklin-fiedelnder Tod.jpg
+    file: art-eef03de9cdc6560ce210.jpg
+  Q749201:
+    title:
+      fr: Les Mauvaises Mères
+      en: The Evil Mothers
+    painters:
+    - Q379300
+    source: commons.wikimedia.org/Giovanni Segantini - Die bösen Mütter - 485 - Österreichische Galerie
+      Belvedere.jpg
+    file: art-413ef5824a358bc0ef47.jpg
+  Q3268045:
+    title:
+      fr: Luxe, calme et volupté
+      en: Luxe, Calme et Volupté
+    painters:
+    - Q5589
+    source: commons.wikimedia.org/Luxe, calme et volupté, par Henri Matisse.jpg
+    file: art-29617270154053e0d332.jpg
+  Q3745698:
+    title:
+      fr: Fenêtre ouverte, Collioure
+      en: The Open Window
+    painters:
+    - Q5589
+    source: commons.wikimedia.org/Fenêtre ouverte, Collioure, par Henri Matisse.jpg
+    file: art-89c8608ed2518dd581c1.jpg
+  Q1999166:
+    title:
+      fr: La Musique
+      en: Music
+    painters:
+    - Q5589
+    source: commons.wikimedia.org/La Musique, par Henri Matisse (1910).jpg
+    file: art-e0b2a7003af2bf0ee931.jpg
+  Q6925696:
+    title:
+      fr: Montagnes à Collioure
+      en: Mountains at Collioure
+    painters:
+    - Q156272
+    source: commons.wikimedia.org/Montagnes à Collioure, par André Derain.jpg
+    file: art-ede1b060992e850c0a18.jpg
+  Q61387866:
+    title:
+      fr: Les Affiches à Trouville
+      en: Les Affiches à Trouville
+    painters:
+    - Q45205
+    source: commons.wikimedia.org/Les Affiches à Trouville.jpg
+    file: art-9af7f2304fe8f29f86c9.jpg
+  Q18920504:
+    title:
+      fr: Potsdamer Platz
+      en: Potsdamer Platz
+    painters:
+    - Q229272
+    source: commons.wikimedia.org/Ernst Ludwig Kirchner - Potsdamer Platz (1914).jpg
+    file: art-76f786f218f46109c394.jpg
+  Q24953623:
+    title:
+      fr: Autoportrait en soldat
+      en: Self-portrait as a Soldier
+    painters:
+    - Q229272
+    source: commons.wikimedia.org/Kirchner - Self Portrait as a Soldier (1915).jpg
+    file: art-741df8b512914844c623.jpg
+  Q20268352:
+    title:
+      fr: The Last Supper
+      en: The Last Supper
+    painters:
+    - Q152788
+    source: en.wikipedia.org/Nolde - The Last Supper (1909).jpg
+    file: art-753aa68cedec90ecf985.jpg
+  Q2438357:
+    title:
+      fr: La Mort et la jeune fille
+      en: Death and the Maiden
+    painters:
+    - Q44032
+    source: commons.wikimedia.org/Egon Schiele - Tod und Mädchen - 3171 - Österreichische Galerie Belvedere.jpg
+    file: art-d730f4ec04e52f1d5cee.jpg
+  Q1555137:
+    title:
+      fr: Portrait de Walburga Neuzil
+      en: Portrait of Wally
+    painters:
+    - Q44032
+    source: commons.wikimedia.org/Egon Schiele - Portrait of Wally Neuzil - Google Art Project.jpg
+    file: art-1c6f09fbc61932aaa370.jpg
+  Q7720035:
+    title:
+      fr: La fiancée du vent
+      en: The Bride of the Wind
+    painters:
+    - Q154260
+    source: en.wikipedia.org/'Bride of the Wind', oil on canvas painting by Oskar Kokoschka, a self-portrait
+      expressing his unrequited love for Alma Mahler (widow of composer Gustav Mahler), 1913.jpg
+    file: art-98046cd21b74bdf17a64.jpg
+  Q22570122:
+    title:
+      fr: Autoportrait au 6e anniversaire de mariage
+      en: Selfportrait at 6th wedding anniversary
+    painters:
+    - Q234370
+    source: commons.wikimedia.org/Paula Moderson-Becker - Selbstbildnis am 6 Hochzeitstag (1906).jpg
+    file: art-8d47b76f7f4a12c079d9.jpg
+  Q7735459:
+    title:
+      fr: The Funeral
+      en: The Funeral
+    painters:
+    - Q107194
+    source: en.wikipedia.org/Grosz Widmung an Oskar Panizza.jpg
+    file: art-2d3f767b262f708b0588.jpg
+  Q16543389:
+    title:
+      fr: Composition VI
+      en: Composition VI
+    painters:
+    - Q61064
+    source: commons.wikimedia.org/Vassily Kandinsky, 1913 - Composition 6.jpg
+    file: art-10b27eb5b4aed58e7496.jpg
+  Q2432407:
+    title:
+      fr: Destins d'animaux
+      en: The fate of the animals
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Franz Marc-The fate of the animals-1913.jpg
+    file: art-f10ec8aecb07bf3dd858.jpg
+  Q1218349:
+    title:
+      fr: La Vache jaune
+      en: Yellow Cow
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Franz Marc-The Yellow Cow-1911.jpg
+    file: art-deae2d77c642c6b3f807.jpg
+  Q2592400:
+    title:
+      fr: Cheval bleu I
+      en: Blue Horse I
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Franz Marc Blaues Pferd 1911.jpg
+    file: art-4f8ad0d92b4a693069c3.jpg
+  Q54902221:
+    title:
+      fr: Dame à la veste verte
+      en: Woman in Green Jacket
+    painters:
+    - Q33981
+    source: commons.wikimedia.org/Dame in grüner Jacke - August Macke - Museum Ludwig-7004 (cropped).jpg
+    file: art-2345bba37812359af50e.jpg
+  Q54901959:
+    title:
+      fr: Promenade
+      en: Promenade
+    painters:
+    - Q33981
+    source: commons.wikimedia.org/August Macke - Promenade - G 13328 - Lenbachhaus.jpg
+    file: art-ad4d706a9d99de0a867f.jpg
+  Q25392609:
+    title:
+      fr: Tête de femme
+      en: Tête de femme
+    painters:
+    - Q156426
+    source: commons.wikimedia.org/Alexej von Jawlensky Frauenkopf 1912.jpg
+    file: art-88e559145bfae6e67ae4.jpg
+  Q7232244:
+    title:
+      fr: Portrait de Daniel Henry Kahnweiler
+      en: Portrait de Daniel Henry Kahnweiler
+    painters:
+    - Q5593
+    source: en.wikipedia.org/Picasso Portrait of Daniel-Henry Kahnweiler 1910.jpg
+    file: art-6f56470da05ec0c7f536.jpg
+  Q20891268:
+    title:
+      fr: Le Viaduc à l'Estaque
+      en: The Viaduct at L'Estaque
+    painters:
+    - Q153793
+    source: en.wikipedia.org/Georges Braque, 1907-08, The Viaduct at L'Estaque (Viaduc de l'Estaque),
+      oil on canvas, 65.1 x 80.6 cm, Minneapolis Institute of Arts.jpg
+    file: art-d6e822c292ae5e59c718.jpg
+  Q20189849:
+    title:
+      fr: Nature morte à la nappe à carreaux
+      en: Still Life with Checked Tablecloth
+    painters:
+    - Q151152
+    source: commons.wikimedia.org/Juan Gris - Nature morte à la nappe à carreaux.jpg
+    file: art-d945047cf647deec753f.jpg
+  Q24021018:
+    title:
+      fr: Nus dans la forêt
+      en: Nudes in the forest
+    painters:
+    - Q157183
+    source: commons.wikimedia.org/Fernand Léger, 1910, Nudes in the forest (Nus dans la forêt), oil on
+      canvas, 120 x 170 cm, Kröller-Müller Museum.jpg
+    file: art-7cd1ba15be824db7e01c.jpg
+  Q20816594:
+    title:
+      fr: La Ville
+      en: The City
+    painters:
+    - Q157183
+    source: commons.wikimedia.org/Fernand Léger, 1919, The City (La Ville), oil on canvas, 231.1 x 298.4
+      cm, Philadelphia Museum of Art.jpg
+    file: art-d75c32f8e8f0133f2f65.jpg
+  Q18927476:
+    title:
+      fr: La Ville de Paris
+      en: The city of Paris
+    painters:
+    - Q33978
+    source: commons.wikimedia.org/Robert Delaunay, 1912, La Ville de Paris, oil on canvas, 267 × 406 cm,
+      Musée National d'Art Moderne.jpg
+    file: art-65103823773daec6cc88.jpg
+  Q19861802:
+    title:
+      fr: Hommage à Blériot
+      en: Hommage to Blériot
+    painters:
+    - Q33978
+    source: commons.wikimedia.org/Robert Delaunay, Hommage à Blériot, 1914.jpg
+    file: art-b8acd90f1ccc078f3f42.jpg
+  Q21712125:
+    title:
+      fr: Contrastes simultanés
+      en: Simultaneous Contrasts
+    painters:
+    - Q232972
+    source: en.wikipedia.org/Sonia Delaunay, Simultaneous Contrasts, 1913 (Museo Thyssen-Bornemisza, Spain).jpg
+    file: art-c7f7e2812fbe50c9ab4a.jpg
+  Q3230384:
+    title:
+      fr: Les Adieux
+      en: 'States of Mind I: The Farewells'
+    painters:
+    - Q152797
+    source: commons.wikimedia.org/States of Mind- The Farewells by Umberto Boccioni, 1911.jpeg
+    file: art-80a7fd78924714c9c8e3.jpg
+  Q2902629:
+    title:
+      fr: Dynamisme d'un chien en laisse
+      en: Dynamism of a Dog on a Leash
+    painters:
+    - Q368254
+    source: en.wikipedia.org/Giacomo Balla, 1912, Dynamism of a Dog on a Leash, oil on canvas, 89.8 x
+      109.8 cm, Albright-Knox Art Gallery.jpg
+    file: art-26858e20d735e2fc9521.jpg
+  Q1982400:
+    title:
+      fr: Les Funérailles de Galli l'anarchiste
+      en: The Funeral of the Anarchist Galli
+    painters:
+    - Q168496
+    source: en.wikipedia.org/Funeraloftheanarchistgalli.jpg
+    file: art-8ef701b04bd56948f458.jpg
+  Q6508028:
+    title:
+      fr: Le Goûter
+      en: Le goûter
+    painters:
+    - Q313096
+    source: en.wikipedia.org/Jean Metzinger, Le goûter, Tea Time, 1911, 75.9 x 70.2 cm, Philadelphia Museum
+      of Art.jpg
+    file: art-1731433b79b9f38fe72a.jpg
+  Q5676845:
+    title:
+      fr: Le Dépiquage des Moissons
+      en: Harvest Threshing
+    painters:
+    - Q711903
+    source: commons.wikimedia.org/Albert Gleizes, 1912, Le Dépiquage des Moissons, Harvest Threshing,
+      oil on canvas, 269 x 353 cm, National Museum of Western Art, Tokyo, Japan.jpg
+    file: art-168f4bc2a2c2ebbf3dc6.jpg
+  Q3937645:
+    title:
+      fr: Paul Guillaume, Novo Pilota
+      en: Portrait of Paul Guillaume
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Modigliani, Amedeo - Paul Guillaume. Nova Pilota.jpg
+    file: art-fadeddbd5eb9c811a932.jpg
+  Q3806044:
+    title:
+      fr: Jacques et Berthe Lipchitz
+      en: Jacques and Berthe Lipchitz
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani - Jacques and Berthe Lipchitz - Google Art Project.jpg
+    file: art-a708c0fa3d88a72e78b2.jpg
+  Q3793584:
+    title:
+      fr: Le Petit Paysan
+      en: The Little Peasant
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani - The little peasant.jpg
+    file: art-727811fc7e7b0d0f8bf9.jpg
+  Q3685142:
+    title:
+      fr: L'Anniversaire
+      en: Birthday
+    painters:
+    - Q93284
+    source: commons.wikimedia.org/Marc Chagall The Birthday 1915.png
+    file: art-51091bef14078a71bee7.jpg
+  Q19882479:
+    title:
+      fr: Paris par la fenêtre
+      en: Paris Through the Window
+    painters:
+    - Q93284
+    source: commons.wikimedia.org/Aerrapc Guggenheim art photo (70).png
+    file: art-bee4e818d838ec79726c.jpg
+  Q56883666:
+    title:
+      fr: Le Bœuf écorché
+      en: Carcass of Beef
+    painters:
+    - Q160141
+    source: commons.wikimedia.org/Chaïm Soutine - Le Bœuf écorché.jpg
+    file: art-1226b7994ab5e70e96bb.jpg
+  Q19901889:
+    title:
+      fr: Tamara en Bugatti verte
+      en: Autoportrait
+    painters:
+    - Q229351
+    source: en.wikipedia.org/Tamara de Lempicka, Autoportrait (Tamara in a Green Bugatti).jpeg
+    file: art-8d8575c462bbf7202bfc.jpg
+  Q4097113:
+    title:
+      fr: La Poupée Délaissée
+      en: The Abandoned Doll
+    painters:
+    - Q156889
+    source: commons.wikimedia.org/La Poupée abandonnée, par Suzanne Valadon.jpg
+    file: art-7bb24b825183aa42b5b7.jpg
+  Q2915336:
+    title:
+      fr: Le Grand Verre
+      en: The Bride Stripped Bare By Her Bachelors, Even
+    painters:
+    - Q5912
+    source: en.wikipedia.org/Duchamp LargeGlass.jpg
+    file: art-e77ac4cfe1c5b94e08e4.jpg
+  Q44848921:
+    title:
+      fr: L'Œil cacodylate
+      en: L'Œil cacodylate
+    painters:
+    - Q157321
+    source: commons.wikimedia.org/Francis Picabia, 1921, L'oeil cacodylate, oil and collage on canvas,
+      148.6 x 117.4 cm, Musée National d'Art Moderne.jpg
+    file: art-7d637e5ac881c6f2f4f0.jpg
+  Q4034252:
+    title:
+      fr: Aquis Submersus
+      en: Aquis Submersus
+    painters:
+    - Q154842
+    source: en.wikipedia.org/Aquis Submersus.jpg
+    file: art-0eae1530896239f30017.jpg
+  Q1194502:
+    title:
+      fr: C'est le chapeau qui fait l'Homme
+      en: The Hat Makes the Man
+    painters:
+    - Q154842
+    source: en.wikipedia.org/The Hat Makes the Man.jpg
+    file: art-988a0b3b7b070e07f4a2.jpg
+  Q108730270:
+    title:
+      fr: Daum Marries Her Pedantic Automaton "George" in May 1920
+      en: Daum Marries Her Pedantic Automaton "George" in May 1920
+    painters:
+    - Q107194
+    source: en.wikipedia.org/George Grosz, Daum marries her pedantic automaton George in May 1920, John
+      Heartfield is very glad of it, Berlinische Galerie.jpg
+    file: art-e01740899c2b3a369fde.jpg
+  Q22570016:
+    title:
+      fr: Dada-Rundschau
+      en: Dada-Review
+    painters:
+    - Q463411
+    source: en.wikipedia.org/Dada-Review.jpeg
+    file: art-7bb48b28f4d2720aef4b.jpg
+  Q63844:
+    title:
+      fr: Construction molle aux haricots bouillis
+      en: Soft Construction with Boiled Beans
+    painters:
+    - Q5577
+    source: en.wikipedia.org/SalvadorDali-SoftConstructionWithBeans.jpg
+    file: art-734e81787f6f4c912f7d.jpg
+  Q172354:
+    title:
+      fr: Rêve causé par le vol d'une abeille autour d'une grenade, une seconde avant l'éveil
+      en: Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening
+    painters:
+    - Q5577
+    source: en.wikipedia.org/Dream Caused by the Flight of a Bumblebee around a Pomegranate a Second Before
+      Awakening.jpg
+    file: art-6e8eea3dfe1083df30be.jpg
+  Q2464824:
+    title:
+      fr: Métamorphose de Narcisse
+      en: Metamorphosis of Narcissus
+    painters:
+    - Q5577
+    source: en.wikipedia.org/Metamorphosis of Narcissus.jpg
+    file: art-34ff0a937e31c9a1174a.jpg
+  Q3818801:
+    title:
+      fr: L'Assassin menacé
+      en: The Menaced Assassin
+    painters:
+    - Q7836
+    source: en.wikipedia.org/The Menaced Assassin.jpg
+    file: art-4bdee5e7d8375397d61f.jpg
+  Q7805163:
+    title:
+      fr: La Durée poignardée
+      en: Time Transfixed
+    painters:
+    - Q7836
+    source: en.wikipedia.org/Time transfixed.jpg
+    file: art-2f3f5eb818889200393d.jpg
+  Q7193118:
+    title:
+      fr: Pietà ou La révolution la nuit
+      en: Pietà or Revolution by Night
+    painters:
+    - Q154842
+    source: en.wikipedia.org/PietaorRevolutionbyNight.jpg
+    file: art-3c9aed2d8101ddc4a345.jpg
+  Q1192436:
+    title:
+      fr: La Ferme
+      en: The Farm
+    painters:
+    - Q152384
+    source: en.wikipedia.org/TheFarmMiro21to22.jpg
+    file: art-681855f08ace5b62e712.jpg
+  Q11924520:
+    title:
+      fr: Chien aboyant à la lune
+      en: Dog Barking at the Moon
+    painters:
+    - Q152384
+    source: en.wikipedia.org/Dog Barking at the Moon (Miró).jpg
+    file: art-3e0405f72532ece25a9e.jpg
+  Q19883963:
+    title:
+      fr: Maman, papa est blessé !
+      en: Mama, Papa Is Wounded!
+    painters:
+    - Q164720
+    source: commons.wikimedia.org/Mama, Papa is Wounded!.jpg
+    file: art-73bccdff3ce43598a87d.jpg
+  Q28549263:
+    title:
+      fr: La Vénus endormie
+      en: Sleeping Venus
+    painters:
+    - Q164712
+    source: en.wikipedia.org/Sleeping Venus (Tate) by Paul Delvaux.jpg
+    file: art-f65c2a8ed1ec32073844.jpg
+  Q19917972:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait
+    painters:
+    - Q233207
+    source: en.wikipedia.org/Self-Portrait (Inn of the Dawn Horse).jpg
+    file: art-7958731d7005f1dfc467.jpg
+  Q21056477:
+    title:
+      fr: La Colonne brisée
+      en: The Broken Column
+    painters:
+    - Q5588
+    source: en.wikipedia.org/The Broken Column.jpg
+    file: art-1ddd55dfd27b9b08ef2d.jpg
+  Q5880026:
+    title:
+      fr: Autoportrait au collier d'épines et colibri
+      en: Self-Portrait with Thorn Necklace and Hummingbird
+    painters:
+    - Q5588
+    source: en.wikipedia.org/Frida Kahlo (self portrait).jpg
+    file: art-403d81b28363c591967f.jpg
+  Q3399478:
+    title:
+      fr: Portrait de la journaliste Sylvia von Harden
+      en: Portrait of the Journalist Sylvia von Harden
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix Sy von Harden.jpg
+    file: art-dfc9711a757da6ad6c12.jpg
+  Q1549584:
+    title:
+      fr: Grande Ville
+      en: Metropolis
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix - Metropolis (1927-28).jpg
+    file: art-cdde26ae7daa00effa8f.jpg
+  Q3233437:
+    title:
+      fr: Les Joueurs de skat
+      en: The Skat Players
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix - The Skat Players (Die Skatspieler) 1920.jpg
+    file: art-05087d625ae00a1a9751.jpg
+  Q19883950:
+    title:
+      fr: Poet Max Herrmann-Neisse
+      en: Poet Max Herrmann-Neisse
+    painters:
+    - Q107194
+    source: en.wikipedia.org/The Poet Max Herrmann-Neisse.jpg
+    file: art-00421b4772a4a5dcd58c.jpg
+  Q7754055:
+    title:
+      fr: La Nuit
+      en: The Night
+    painters:
+    - Q164683
+    source: commons.wikimedia.org/1918 Beckmann Nacht anagoria.jpg
+    file: art-def9c5067f03a36b2c41.jpg
+  Q2267583:
+    title:
+      fr: Autoportrait en smoking
+      en: Self-Portrait in Tuxedo
+    painters:
+    - Q164683
+    source: commons.wikimedia.org/Self-Portrait in Tuxedo.jpg
+    file: art-ddc887532c8e9be31214.jpg
+  Q3222561:
+    title:
+      fr: Le Départ
+      en: Departure
+    painters:
+    - Q164683
+    source: commons.wikimedia.org/Beckmann - Tiedemann, 0412.jpg
+    file: art-43c550458a5e6dfe2b16.jpg
+  Q579455:
+    title:
+      fr: Carré blanc sur fond blanc
+      en: 'Suprematist Composition: White on White'
+    painters:
+    - Q130777
+    source: commons.wikimedia.org/White on White (Malevich, 1918).png
+    file: art-ddc96ef3bee20d4f5230.jpg
+  Q18170345:
+    title:
+      fr: Croix noire
+      en: Black Cross
+    painters:
+    - Q130777
+    source: commons.wikimedia.org/Крест. 1915.png
+    file: art-a27f178aef434a7a4ca8.jpg
+  Q18112999:
+    title:
+      fr: Le Rémouleur
+      en: The Knife Grinder
+    painters:
+    - Q130777
+    source: commons.wikimedia.org/The Knife Grinder Principle of Glittering by Kazimir Malevich.jpeg
+    file: art-80a511c29b6af3054609.jpg
+  Q26996072:
+    title:
+      fr: Le Cycliste
+      en: Cyclist
+    painters:
+    - Q232391
+    source: commons.wikimedia.org/Cyclist (Goncharova, 1913).jpg
+    file: art-ec4e5acd01e2f8c0dae2.jpg
+  Q19609196:
+    title:
+      fr: Composition 10 en noir et blanc
+      en: Composition 10 in Black and White
+    painters:
+    - Q151803
+    source: commons.wikimedia.org/Mondrian - Composition 10 in Black and White (1915).jpg
+    file: art-acccf6e7a1b6e8356382.jpg
+  Q3685295:
+    title:
+      fr: Composition A
+      en: 'Composition A: Composition with Black, Red, Gray, Yellow, and Blue'
+    painters:
+    - Q151803
+    source: commons.wikimedia.org/Composition A by Piet Mondrian Galleria Nazionale d'Arte Moderna e Contemporanea.jpg
+    file: art-0a60682e05fb37695d16.jpg
+  Q24050829:
+    title:
+      fr: Composition with yellow lines
+      en: Composition with yellow lines
+    painters:
+    - Q151803
+    source: commons.wikimedia.org/Piet mondrian, composizione a losanga con linee gialle, 1933.jpg
+    file: art-3a7a05e33c314c3be962.jpg
+  Q60174207:
+    title:
+      fr: Composition en rouge, bleu et blanc II
+      en: Composition in red, blue and white II
+    painters:
+    - Q151803
+    source: commons.wikimedia.org/Piet mondrian, compoisizione in rosso, blu e bianco II, 1937, 01.JPG
+    file: art-322fc5c3ac4ad72331e9.jpg
+  Q1924920:
+    title:
+      fr: Counter-Composition of Dissonances XVI
+      en: Counter-Composition of Dissonances XVI
+    painters:
+    - Q160422
+    source: commons.wikimedia.org/Theo van Doesburg Contra-Composition XVI.jpg
+    file: art-7719a3a82dca2784e0a0.jpg
+  Q19609199:
+    title:
+      fr: Composition VIII
+      en: Composition VIII
+    painters:
+    - Q61064
+    source: commons.wikimedia.org/Kandinsky - Composition 8, July 1923.jpg
+    file: art-c3b83c23a5809d5bb456.jpg
+  Q16487556:
+    title:
+      fr: Ad Parnassum
+      en: Ad Parnassum
+    painters:
+    - Q44007
+    source: commons.wikimedia.org/Ad Parnassum (originaler, gefasster Holzrahmen), Paul Klee (1932).jpg
+    file: art-d80ed82323aba28c25f3.jpg
+  Q60497141:
+    title:
+      fr: Senecio
+      en: Senecio
+    painters:
+    - Q44007
+    source: commons.wikimedia.org/Paul Klee, 1922, Senecio, oil on gauze, 40.3 × 37.4 cm, Kunstmuseum
+      Basel.jpg
+    file: art-54bb2b3e584cdbb788ac.jpg
+  Q2907210:
+    title:
+      fr: Blue Poles
+      en: Blue Poles
+    painters:
+    - Q37571
+    source: en.wikipedia.org/Blue Poles (Jackson Pollock painting).jpg
+    file: art-8391d5e76a9b785a7be1.jpg
+  Q4540018:
+    title:
+      fr: No. 61
+      en: No. 61
+    painters:
+    - Q160149
+    source: en.wikipedia.org/No 61 Mark Rothko.jpg
+    file: art-ace37f19557ae21eac4e.jpg
+  Q22951281:
+    title:
+      fr: Interchange
+      en: Interchange
+    painters:
+    - Q132305
+    source: en.wikipedia.org/Photo of Interchanged by Willem de Kooning.jpg
+    file: art-9b461da87798a53f5735.jpg
+  Q20267534:
+    title:
+      fr: City Landscape
+      en: City Landscape
+    painters:
+    - Q469934
+    source: en.wikipedia.org/City Landscape Mitchell 1955.jpg
+    file: art-bf2626a5318522e0a2e3.jpg
+  Q3547037:
+    title:
+      fr: Tôt un dimanche matin
+      en: Early Sunday Morning
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/Early Sunday Morning, by Edward Hopper.jpg
+    file: art-6c144fcd0f3f271faf57.jpg
+  Q4808020:
+    title:
+      fr: Automat
+      en: Automat
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/Automat-edward-hopper-1927.jpg
+    file: art-b7b363424dd5ec781aea.jpg
+  Q15734146:
+    title:
+      fr: Maison au bord de la voie ferrée
+      en: House by the Railroad
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/The House by the Railroad by Edward Hopper 1925.jpg
+    file: art-cac92f1db0d403b99eee.jpg
+  Q19920734:
+    title:
+      fr: La Chevauchée nocturne de Paul Revere
+      en: The Midnight Ride of Paul Revere
+    painters:
+    - Q217434
+    source: commons.wikimedia.org/Grant Wood, The Midnight Ride of Paul Revere, 1931 (34571304085).jpg
+    file: art-78f3b51051ef06e90b85.jpg
+  Q2905377:
+    title:
+      fr: Iris noir
+      en: Black Iris
+    painters:
+    - Q46408
+    source: commons.wikimedia.org/Georgia O'Keeffe - Black Iris 1926 MET.jpg
+    file: art-e8fbb09544c6c5bfe962.jpg
+  Q5179376:
+    title:
+      fr: 'Crâne de bovidé : rouge, blanc et bleu'
+      en: 'Cow''s Skull: Red, White, and Blue'
+    painters:
+    - Q46408
+    source: en.wikipedia.org/Cows Skull Red White and Blue.jpg
+    file: art-5be010f8aa0efbe38366.jpg
+  Q30097048:
+    title:
+      fr: Persephone
+      en: Persephone
+    painters:
+    - Q471764
+    source: en.wikipedia.org/Thomas Hart Benton - Persephone (1938-1939).jpg
+    file: art-1fdc78163971df70188d.jpg
+  Q2465911:
+    title:
+      fr: Christina's World
+      en: Christina's World
+    painters:
+    - Q316325
+    source: en.wikipedia.org/Christinasworld.jpg
+    file: art-ebba802de2b04bda7548.jpg
+  Q6135245:
+    title:
+      fr: Sueño de una Tarde Dominical en la Alameda Central
+      en: Sueño de una Tarde Dominical en la Alameda Central
+    painters:
+    - Q171128
+    source: commons.wikimedia.org/The Kid - Diego Rivera.jpg
+    file: art-cc113c9688ae885107d8.jpg
+  Q105530002:
+    title:
+      fr: Man, Controller of the Universe
+      en: Man, Controller of the Universe
+    painters:
+    - Q171128
+    source: commons.wikimedia.org/Mural. El hombre en el cruce de caminos. Diego rivera (1934).JPG
+    file: art-308bb028eec7e21b2147.jpg
+  Q5265945:
+    title:
+      fr: Detroit Industry Murals
+      en: Detroit Industry Murals
+    painters:
+    - Q171128
+    source: commons.wikimedia.org/Detroit Institute of Arts 2025b.jpg
+    file: art-2db8208917e6e449d903.jpg
+  Q94705922:
+    title:
+      fr: Prometheus
+      en: Prometheus
+    painters:
+    - Q332041
+    source: commons.wikimedia.org/Prometheus (1930) de José Clemente Orozco en Pomona College.jpg
+    file: art-5a45556acfa7e32131dc.jpg
+  Q19887611:
+    title:
+      fr: Gold Marilyn Monroe
+      en: Gold Marilyn Monroe
+    painters:
+    - Q5603
+    source: en.wikipedia.org/Warhol - Gold Marilyn Monroe (1962).jpg
+    file: art-3a54ad20a453e17f2650.jpg
+  Q15284184:
+    title:
+      fr: Silver Car Crash (Double Disaster)
+      en: Silver Car Crash (Double Disaster)
+    painters:
+    - Q5603
+    source: en.wikipedia.org/Silver Car Crash by Andy Warhol (1963).jpg
+    file: art-7b6550d0d9421b807c4b.jpg
+  Q4307180:
+    title:
+      fr: Look Mickey
+      en: Look Mickey
+    painters:
+    - Q151679
+    source: en.wikipedia.org/Look Mickey.jpg
+    file: art-aa6d350620264493eb9d.jpg
+  Q1316254:
+    title:
+      fr: Jeune fille au ballon
+      en: Girl with Ball
+    painters:
+    - Q151679
+    source: en.wikipedia.org/Girl with Ball.jpg
+    file: art-56ba3c5e87cb3b168d87.jpg
+  Q16162353:
+    title:
+      fr: Mr and Mrs Clark and Percy
+      en: Mr and Mrs Clark and Percy
+    painters:
+    - Q159907
+    source: en.wikipedia.org/Hockney.clark-percy.jpg
+    file: art-6810146faa215e1cf2b9.jpg
+  Q58791744:
+    title:
+      fr: Portrait of an Artist (Pool with Two Figures)
+      en: Portrait of an Artist (Pool with Two Figures)
+    painters:
+    - Q159907
+    source: en.wikipedia.org/Hockney Pool Figures.jpg
+    file: art-268eceda6e8c7eb3999d.jpg
+  Q5456612:
+    title:
+      fr: Flag
+      en: Flag
+    painters:
+    - Q155057
+    source: en.wikipedia.org/Jasper Johns's 'Flag', Encaustic, oil and collage on fabric mounted on plywood,1954-55.jpg
+    file: art-56f2f1f61805864a3264.jpg
+  Q3525935:
+    title:
+      fr: Three Flags
+      en: Three Flags
+    painters:
+    - Q155057
+    source: commons.wikimedia.org/Flag of the United States (1912-1959; Three Flags by Jasper Johns).svg
+    file: art-44a85fc891f9d879c84c.jpg
+  Q119315451:
+    title:
+      fr: IKB 79
+      en: IKB 79
+    painters:
+    - Q154335
+    source: fr.wikipedia.org/Untitled blue monochrome2.png
+    file: art-2f1c2b97e5d329da69e2.jpg
+  Q987711:
+    title:
+      fr: Trois études de figures au pied d'une crucifixion
+      en: Three Studies for Figures at the Base of a Crucifixion
+    painters:
+    - Q154340
+    source: en.wikipedia.org/Three Studies for Figures at the Base of a Crucifixion.jpg
+    file: art-0f1c61291d39c43f68cd.jpg
+  Q3976302:
+    title:
+      fr: Étude d'après le portrait du pape Innocent X par Velázquez
+      en: Study after Velázquez's Portrait of Pope Innocent X
+    painters:
+    - Q154340
+    source: en.wikipedia.org/Study after Velazquez's Portrait of Pope Innocent X.jpg
+    file: art-1846cebd8c5af80a56c0.jpg
+  Q817095:
+    title:
+      fr: Benefits Supervisor Sleeping
+      en: Benefits Supervisor Sleeping
+    painters:
+    - Q154594
+    source: en.wikipedia.org/Benefits Supervisor Sleeping.jpg
+    file: art-b6b29a90f3a82083ac6f.jpg
+  Q4310524:
+    title:
+      fr: Taches de poussière dansant dans les rayons de soleil
+      en: Dust Motes Dancing in Sunbeams
+    painters:
+    - Q380706
+    source: commons.wikimedia.org/Hammershoi sunlight.jpg
+    file: art-2caaacd94e6731020b3c.jpg
+  Q19660427:
+    title:
+      fr: L'Entrée du Grand Canal, Venise
+      en: The Entrance to the Grand Canal, Venice
+    painters:
+    - Q182664
+    source: commons.wikimedia.org/Canaletto - The Entrance to the Grand Canal, Venice - Google Art Project.jpg
+    file: art-17cc4208d6ba34163d6e.jpg
+  Q19660689:
+    title:
+      fr: Les Old Horse Guards depuis St James's Park
+      en: 'London: the Old Horse Guards from St James''s Park'
+    painters:
+    - Q182664
+    source: commons.wikimedia.org/Canaletto - London, The Old Horse Guards from St James Park L02305.jpg
+    file: art-36fc99120967dd7a05c1.jpg
+  Q19660561:
+    title:
+      fr: Le Bucentaure retournant au Môle le jour de l'Ascension
+      en: The Bucintore Returning to the Molo on Ascension Day
+    painters:
+    - Q182664
+    source: commons.wikimedia.org/Canaletto - Bucentaur's return to the pier by the Palazzo Ducale - Google
+      Art Project.jpg
+    file: art-7738d6f14090d4ee2e02.jpg
+  Q19681639:
+    title:
+      fr: Le Grand Canal devant Santa Croce
+      en: 'Venice: The Grand Canal facing Santa Croce'
+    painters:
+    - Q164688
+    source: commons.wikimedia.org/Bellotto - Venice- The Grand Canal facing Santa Croce.jpg
+    file: art-d70de9a643ed44e5f06f.jpg
+  Q9365659:
+    title:
+      fr: Vue de la rue Miodowa à Varsovie.
+      en: Miodowa Street in Warsaw
+    painters:
+    - Q164688
+    source: commons.wikimedia.org/Bellotto Miodowa Street in Warsaw 01.jpg
+    file: art-5bb7ec4870ccccb7fc0c.jpg
+  Q19681607:
+    title:
+      fr: Les Ruines de l'église Sainte-Croix à Dresde
+      en: The Ruins of the old Kreuzkirche, Dresden
+    painters:
+    - Q164688
+    source: commons.wikimedia.org/Bernardo Bellotto - Rovine della Kreuzkirche di Dresda - KS 70 - Kunsthaus
+      Zürich.jpg
+    file: art-62994db903e6a66acf5b.jpg
+  Q3220784:
+    title:
+      fr: Le Canal Saint-Martin
+      en: Le Canal Saint-Martin
+    painters:
+    - Q175130
+    source: commons.wikimedia.org/Alfred Sisley 035.jpg
+    file: art-7a2b90dc7616f9e1c9ba.jpg
+  Q3492138:
+    title:
+      fr: Sous le pont de Hampton Court
+      en: Under the Bridge of Hampton Court
+    painters:
+    - Q175130
+    source: commons.wikimedia.org/Alfred Sisley 066.jpg
+    file: art-79a84a02812253d12401.jpg
+  Q2838937:
+    title:
+      fr: Allée de peupliers aux environs de Moret-sur-Loing
+      en: Avenue of Poplars near Moret-sur-Loing
+    painters:
+    - Q175130
+    source: commons.wikimedia.org/Alfred Sisley - Avenue of Poplars near Moret-sur-Loing (1890, Musée
+      d'Orsay, Paris).jpg
+    file: art-e7014adc03a49aec9f79.jpg
+  Q278722:
+    title:
+      fr: Le Pont Boieldieu à Rouen, temps mouillé
+      en: Pont Boieldieu in Rouen, Rainy Weather
+    painters:
+    - Q134741
+    source: commons.wikimedia.org/Pissarro - Pont Boieldieu in Rouen, Rainy Weather.jpg
+    file: art-601a000db1ff48f998a2.jpg
+  Q5407253:
+    title:
+      fr: Fenaison à Éragny
+      en: Hay Harvest at Éragny
+    painters:
+    - Q134741
+    source: commons.wikimedia.org/Hay Harvest at Éragny, 1901, Camille Pissarro.jpg
+    file: art-3c856d9fd50006b37330.jpg
+  Q19911912:
+    title:
+      fr: Le Jardin des Tuileries un après-midi d'hiver
+      en: The Garden of the Tuileries on a Winter Afternoon
+    painters:
+    - Q134741
+    source: commons.wikimedia.org/Camille Pissarro, The Garden of the Tuileries on a Winter Afternoon,
+      1899.jpg
+    file: art-d9d4dc590a5b427dc2c1.jpg
+  Q18685517:
+    title:
+      fr: Le Rêve
+      en: The Dream
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Marc - Der Traum 1912.JPG
+    file: art-add1fb7b51095f2bd065.jpg
+  Q4016290:
+    title:
+      fr: Le Renard bleu-noir
+      en: Fox
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Marc-blue-black fox.jpg
+    file: art-c0550acb90797916f04a.jpg
+  Q22570092:
+    title:
+      fr: Cheval bleu
+      en: Blue horse
+    painters:
+    - Q44054
+    source: commons.wikimedia.org/Franz Marc - Il cavallino blu (1912).jpg
+    file: art-a5c02179a277f7293f62.jpg
+  Q54366255:
+    title:
+      fr: Grande Vitrine brillante
+      en: Large Bright Showcase
+    painters:
+    - Q33981
+    source: commons.wikimedia.org/Macke August Großes Helles Schaufenster Sprengel Museum 01.JPG
+    file: art-b307122d6ebff48102e8.jpg
+  Q13365716:
+    title:
+      fr: Portrait aux pommes
+      en: 'Porträt mit Äpfeln: Frau des Künstlers'
+    painters:
+    - Q33981
+    source: commons.wikimedia.org/August Macke - Porträt mit Äpfeln - G 13326 - Lenbachhaus.jpg
+    file: art-d197f7b64d24b27fda54.jpg
+  Q55663592:
+    title:
+      fr: Indiens à cheval
+      en: Native Americans on Horses
+    painters:
+    - Q33981
+    source: commons.wikimedia.org/August Macke - Indianer auf Pferden - G 13327 - Lenbachhaus.jpg
+    file: art-c5ec45b3dde22181dddd.jpg
+  Q4233234:
+    title:
+      fr: Cornard Wood, près de Sudbury, Suffolk
+      en: Cornard Wood
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/Cornard Wood.png
+    file: art-4f4afa194fac718a6b3f.jpg
+  Q26492701:
+    title:
+      fr: Les Filles du peintre poursuivant un papillon
+      en: The Painter's Daughters chasing a Butterfly
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/File-Gainsborough - The Painters Daughters Chasing a ButterflyHD.jpg
+    file: art-cb24996d869afb206ba4.jpg
+  Q6929863:
+    title:
+      fr: Madame Richard Brinsley Sheridan
+      en: Mrs. Richard Brinsley Sheridan
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/Thomas Gainsborough - Mrs. Richard Brinsley Sheridan .jpg
+    file: art-8ec5bb11744bfee1ff6d.jpg
+  Q5036652:
+    title:
+      fr: Capitaine George K. H. Coussmaker
+      en: Captain George K. H. Coussmaker
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/Captain George K. H. Coussmaker (1759–1801) MET DP169215.jpg
+    file: art-50e970087372da27be29.jpg
+  Q6470018:
+    title:
+      fr: Lady Caroline Howard
+      en: Lady Caroline Howard
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/Reynolds Sir Joshua-Lady Caroline Howard.jpg
+    file: art-fa493f35706adb2bc511.jpg
+  Q24657567:
+    title:
+      fr: The Ladies Waldegrave
+      en: The Ladies Waldegrave
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/Sir Joshua Reynolds - The Ladies Waldegrave - Google Art Project.jpg
+    file: art-3a12c958e9b8d19f7c3d.jpg
+  Q2361683:
+    title:
+      fr: Saint Hugues au réfectoire des Chartreux
+      en: Saint Hugh in the Carthusian Refectory
+    painters:
+    - Q209615
+    source: commons.wikimedia.org/San Hugo en el Refectorio.jpg
+    file: art-7139c52bcb23366042f2.jpg
+  Q4693305:
+    title:
+      fr: Agnus Dei
+      en: Agnus Dei
+    painters:
+    - Q209615
+    source: commons.wikimedia.org/Francisco de Zurbarán 006.jpg
+    file: art-7c0306c58811a84b2a91.jpg
+  Q21711372:
+    title:
+      fr: Sainte Casilda
+      en: Saint Casilda
+    painters:
+    - Q209615
+    source: commons.wikimedia.org/Francisco de Zurbarán - Santa Casilda.jpg
+    file: art-75309e22c1e98eb92dcf.jpg
+  Q728027:
+    title:
+      fr: Le Martyre de saint Philippe
+      en: The Martyrdom of Saint Philip
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/José de Ribera 054.jpg
+    file: art-b13ef6cb5013f914aa20.jpg
+  Q3842290:
+    title:
+      fr: Maddalena Venturaet son mari, dite « La Femme à barbe »
+      en: Magdalena Ventura with Her Husband and Son
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/Mujer barbuda ribera.jpg
+    file: art-ee01d6f924f48d72522d.jpg
+  Q2052008:
+    title:
+      fr: Le Songe de Jacob
+      en: Jacob’s Dream
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/El sueño de Jacob, by José de Ribera, from Prado in Google Earth.jpg
+    file: art-7996aac3a8d696ce482b.jpg
+  Q19883442:
+    title:
+      fr: Intérieur, mère et sœur de l'artiste
+      en: Interior Mother and Sister of the Artist
+    painters:
+    - Q239394
+    source: commons.wikimedia.org/Intérieur, mère et sœur de l'artiste, par Édouard Vuillard.jpg
+    file: art-760ac0b9b6fd43f4bfba.jpg
+  Q17493347:
+    title:
+      fr: Le Salon aux trois lampes, rue Saint-Florentin
+      en: The living room with three lamps, rue saint-florentin
+    painters:
+    - Q239394
+    source: commons.wikimedia.org/Le Salon aux trois lampes, rue Saint-Florentin, par Édouard Vuillard.jpg
+    file: art-ba6f62489f08d31b63fe.jpg
+  Q3223549:
+    title:
+      fr: Le Jardin de Vaucresson
+      en: Garden at Vaucresson
+    painters:
+    - Q239394
+    source: commons.wikimedia.org/Garden at Vaucresson MET DT2555.jpg
+    file: art-d9694d3ce5e23827f755.jpg
+  Q18331571:
+    title:
+      fr: La Blanche et la Noire
+      en: The White and the Black
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/La Blanche et la Noire - Félix Vallotton - 1913.jpg
+    file: art-0e8d89f812df07f37354.jpg
+  Q62274515:
+    title:
+      fr: Le Bain au soir d'été
+      en: Bathing on a Summer Evening
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/Vallotton Das Bad Sommerabend 1892.jpg
+    file: art-19df4f0494d53ff571a8.jpg
+  Q47517342:
+    title:
+      fr: La chambre rouge
+      en: The Red Room
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/Vallotton - La chambre rouge, 1898, Inv. 1983-067.jpg
+    file: art-88ccfc9eb9dde1625861.jpg
+  Q100308317:
+    title:
+      fr: Portrait of the Dancer Anita Berber
+      en: Portrait of the Dancer Anita Berber
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix - Portrait of the Dancer Anita Berber (1925).jpg
+    file: art-2cbf2415e489e9e9bf2a.jpg
+  Q3401216:
+    title:
+      fr: Pragerstrasse
+      en: Prague Street
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix - Prague Street (Pragerstraße) 1920.jpg
+    file: art-c134b436283337d443e9.jpg
+  Q111939895:
+    title:
+      fr: The Match Seller
+      en: The Match Seller
+    painters:
+    - Q153104
+    source: en.wikipedia.org/Otto Dix - The Match Seller (Streichholzhändler) 1920.jpg
+    file: art-6e158dbe0a5d827b8823.jpg
+  Q21711769:
+    title:
+      fr: Metropolis
+      en: Metropolis
+    painters:
+    - Q107194
+    source: en.wikipedia.org/George Grosz - Metropolis (1916-17).jpg
+    file: art-12d2a6b4209c9a332738.jpg
+  Q48775220:
+    title:
+      fr: Le Malade d'amour
+      en: Lovesickness
+    painters:
+    - Q107194
+    source: en.wikipedia.org/Der Liebeskranke.jpg
+    file: art-e7d0ca334a10684b0348.jpg
+  Q108517416:
+    title:
+      fr: Eclipse of the Sun
+      en: Eclipse of the Sun
+    painters:
+    - Q107194
+    source: en.wikipedia.org/Eclipse of the Sun (Grosz).webp
+    file: art-910a13b6a33d405f9df2.jpg
+  Q41696660:
+    title:
+      fr: Villa R
+      en: Villa R
+    painters:
+    - Q44007
+    source: commons.wikimedia.org/Villa R, 1919 - Paul Klee.jpg
+    file: art-b3fd22319d71c5dd255a.jpg
+  Q1589802:
+    title:
+      fr: Chemin principal et chemins latéraux
+      en: Highway and Byways
+    painters:
+    - Q44007
+    source: commons.wikimedia.org/Hauptweg und Nebenwege - Paul Klee - Museum Ludwig-7026 (cropped).jpg
+    file: art-b4a5f1c3b5c9ef42243a.jpg
+  Q85769566:
+    title:
+      fr: Insula dulcamara
+      en: Insula dulcamara
+    painters:
+    - Q44007
+    source: commons.wikimedia.org/Paul Klee, Insula dulcamara.jpg
+    file: art-b1374c7cf20895f8ecf2.jpg
+  Q19882802:
+    title:
+      fr: La Terre labourée
+      en: The Tilled Field
+    painters:
+    - Q152384
+    source: en.wikipedia.org/The Tilled Field.jpg
+    file: art-37690f885b0ca1608b37.jpg
+  Q1781689:
+    title:
+      fr: Nature morte au vieux soulier
+      en: Still Life with Old Shoe
+    painters:
+    - Q152384
+    source: en.wikipedia.org/Miro Still Life with Old Shoe.jpg
+    file: art-07b3a3d970a559ca583e.jpg
+  Q674682:
+    title:
+      fr: Portrait de Vicenç Nubiola
+      en: Portrait of Vincent Nubiola
+    painters:
+    - Q152384
+    source: commons.wikimedia.org/1 visitor scaning QRPedia codes at Fundació Joan Miró (8).JPG
+    file: art-2f881ce9c5f03963a5d7.jpg
+  Q29222763:
+    title:
+      fr: Au temps d'harmonie
+      en: Au temps d'harmonie
+    painters:
+    - Q151573
+    source: commons.wikimedia.org/Paul Signac, 1893-95, Au temps d’harmonie, oil on canvas, 310 x 410
+      cm.jpg
+    file: art-f37c4234a3567c60dc7a.jpg
+  Q5748612:
+    title:
+      fr: Capo di Noli, près de Gênes
+      en: Capo di Noli, near Genoa
+    painters:
+    - Q151573
+    source: commons.wikimedia.org/Capo di Noli - Paul Signac - Wallraf-Richartz-Museum & Fondation Corboud-6004
+      (without frame).jpg
+    file: art-4adf7742245c728b5b28.jpg
+  Q57285436:
+    title:
+      fr: Le Sentier des douanes
+      en: Le Sentier des Douanes
+    painters:
+    - Q151573
+    source: commons.wikimedia.org/Paul Signac - Le Sentier de douane.jpg
+    file: art-59109eddcb49612ec033.jpg
+  Q3937476:
+    title:
+      fr: Portrait de Blaise Cendrars
+      en: Portrait of Blaise Cendrars
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani 035.jpg
+    file: art-c0224f0ae6d24fe17c71.jpg
+  Q3937635:
+    title:
+      fr: Portrait de Moïse Kisling
+      en: Portrait of Moise Kiesling
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani (1884-1920) - Ritratto del pittore Moisè Kisling (1915)
+      - Pinacoteca di Brera - Milano.jpg
+    file: art-02682faaef7b26b7e73f.jpg
+  Q3937469:
+    title:
+      fr: Beatrice Hastings devant une porte
+      en: Portrait of Beatrice Hastings before a door
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani 021.jpg
+    file: art-d8ccc1b23500cd008024.jpg
+  Q3698207:
+    title:
+      fr: La Crucifixion blanche
+      en: White Crucifixion
+    painters:
+    - Q93284
+    source: commons.wikimedia.org/Crocifissione Bianca.jpg
+    file: art-8e41e392a843990b1b74.jpg
+  Q3796270:
+    title:
+      fr: Le Violoniste vert
+      en: Green Violinist
+    painters:
+    - Q93284
+    source: en.wikipedia.org/Marc Chagall - Green Violinist (1923-24).jpg
+    file: art-93fd9bafb3d7d1b08c2b.jpg
+  Q3637719:
+    title:
+      fr: Bella au col blanc
+      en: Bella with White Collar
+    painters:
+    - Q93284
+    source: en.wikipedia.org/Chagall Bella.jpg
+    file: art-39ee3be30f5d6235f38f.jpg
+  Q2445555:
+    title:
+      fr: Ville morte III
+      en: Dead City III
+    painters:
+    - Q44032
+    source: commons.wikimedia.org/Egon Schiele - Dead City III (City on the Blue River III) - Google Art
+      Project.jpg
+    file: art-4cf50be4f768bf1282d4.jpg
+  Q28002609:
+    title:
+      fr: La Famille
+      en: The Family
+    painters:
+    - Q44032
+    source: commons.wikimedia.org/Egon Schiele - Kauerndes Menschenpaar (Die Familie) - 4277 - Österreichische
+      Galerie Belvedere.jpg
+    file: art-95586782166bef051087.jpg
+  Q24050831:
+    title:
+      fr: Portrait of Edith (the artist's wife)
+      en: Portrait of Edith (the artist's wife)
+    painters:
+    - Q44032
+    source: commons.wikimedia.org/Egon Schiele - Portrait of Edith (the artist's wife) - Google Art Project.jpg
+    file: art-be18afdb0240261e17c6.jpg
+  Q5104805:
+    title:
+      fr: Chop Suey
+      en: Chop Suey
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/Edward hopper chop suey.jpg
+    file: art-1af0efedcab143843633.jpg
+  Q7079154:
+    title:
+      fr: Bureau de nuit
+      en: Office at Night
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/Office-at-night-edward-hopper-1940.jpg
+    file: art-698d90d1aa4d28d9121f.jpg
+  Q21655444:
+    title:
+      fr: Essence
+      en: Gas
+    painters:
+    - Q203401
+    source: commons.wikimedia.org/Hopper-Gas-1940.png
+    file: art-17c44d81e88f38df3462.jpg
+  Q15709566:
+    title:
+      fr: La Partie de cartes
+      en: La Partie de cartes
+    painters:
+    - Q157183
+    source: commons.wikimedia.org/La-partie-de-cartes-fernand-leger-kroller-muller-museum.jpg
+    file: art-677e66f0d48f17a0e6a9.jpg
+  Q124618410:
+    title:
+      fr: Le Mécanicien
+      en: The Mechanic
+    painters:
+    - Q157183
+    source: commons.wikimedia.org/Le Mécanicien - Fernand Léger.jpg
+    file: art-a05cebf8ee488a55e0f8.jpg
+  Q56883566:
+    title:
+      fr: Le Remorqueur
+      en: The Tug
+    painters:
+    - Q157183
+    source: commons.wikimedia.org/Fernand Léger - Le Remorqueur.jpg
+    file: art-0d899c350b317b05969c.jpg
+  Q2805058:
+    title:
+      fr: Vénus avec Cupidon le voleur de miel
+      en: Cupid Complaining to Venus
+    painters:
+    - Q191748
+    source: commons.wikimedia.org/Lucas Cranach (I) - Venus and Cupid (National Gallery, London).jpg
+    file: art-8f9559189f4e233cedfa.jpg
+  Q56648748:
+    title:
+      fr: La Mélancolie
+      en: Melancholia
+    painters:
+    - Q191748
+    source: commons.wikimedia.org/Cranach, Lucas d. Ä. - Die Melancholie - 1532.jpg
+    file: art-3c778164656ff73dac9c.jpg
+  Q19911452:
+    title:
+      fr: Le Jugement de Pâris
+      en: The Judgment of Paris
+    painters:
+    - Q191748
+    source: commons.wikimedia.org/Lucas Cranach d.Ä. - Das Urteil des Paris.jpg
+    file: art-da638b88674de1a4ae4a.jpg
+  Q5640196:
+    title:
+      fr: L'Enfant au toton
+      en: Boy with a Spinning-Top
+    painters:
+    - Q207447
+    source: commons.wikimedia.org/L'Enfant au toton - Jean Baptiste Siméon Chardin - Musée du Louvre Peintures
+      RF 1705.jpg
+    file: art-32eb0d89fe2034f40ffc.jpg
+  Q15973749:
+    title:
+      fr: La Blanchisseuse
+      en: The Laundress
+    painters:
+    - Q207447
+    source: commons.wikimedia.org/Jean Siméon Chardin - The Laundress - WGA04761.jpg
+    file: art-cc75cc56ae5438ab41f4.jpg
+  Q3220656:
+    title:
+      fr: Le Buffet
+      en: Le Buffet
+    painters:
+    - Q207447
+    source: commons.wikimedia.org/Le Buffet - Jean Baptiste Siméon Chardin - Musée du Louvre Peintures
+      INV 3198.jpg
+    file: art-c36d783861df4fd057a4.jpg
+  Q17633117:
+    title:
+      fr: Les Licornes
+      en: The Unicorns
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/Gustave Moreau Les Licornes.jpg
+    file: art-9a70a15def202e8e5223.jpg
+  Q19369314:
+    title:
+      fr: Fleur mystique
+      en: Mystic Flower
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/The Mystic Flower by Gustave Moreau.jpg
+    file: art-9a5d5825a8f8790f094b.jpg
+  Q19387846:
+    title:
+      fr: La Parque et l'Ange de la Mort
+      en: The Parca and the Angel of Death
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/The-Parca-and-the-Angel-of-Death-1890.jpg
+    file: art-76042f441edfd47008b4.jpg
+  Q28047676:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q192720
+    source: commons.wikimedia.org/Thomas Gainsborough by Thomas Gainsborough.jpg
+    file: art-0b6bbf8a851f13ea0248.jpg
+  Q3630756:
+    title:
+      fr: Autoportrait au tournesol
+      en: Self-portrait with a Sunflower
+    painters:
+    - Q150679
+    source: commons.wikimedia.org/Anthony van Dyck - Self-portrait with a Sunflower.jpg
+    file: art-48847d51d2f40be4ba05.jpg
+  Q9162667:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q192062
+    source: commons.wikimedia.org/Bartolomé Esteban Murillo - Autorretrato.jpg
+    file: art-2c997fea28e213c02d4c.jpg
+  Q18573258:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait
+    painters:
+    - Q9319
+    source: commons.wikimedia.org/Tintoretto-selfport.jpg
+    file: art-bc9d6d6be000a41f12ad.jpg
+  Q21727777:
+    title:
+      fr: Autoportrait
+      en: Self-portrait at the Easel
+    painters:
+    - Q7824
+    source: commons.wikimedia.org/Annibale Carracci - Self-Portrait - WGA4448.jpg
+    file: art-a31b7c669e3b873713db.jpg
+  Q119011999:
+    title:
+      fr: Autoportrait
+      en: Self-Portrait
+    painters:
+    - Q194402
+    source: commons.wikimedia.org/Joshua Reynolds – Self-portrait of Sir Joshua Reynolds, PRA – Google
+      Art Project.jpg
+    file: art-44c89020451190a91316.jpg
+  Q2872719:
+    title:
+      fr: Autoportrait au foulard rouge
+      en: Self-Portrait with Red Scarf
+    painters:
+    - Q164683
+    source: commons.wikimedia.org/Beckmann - Self-portrait with Red Scarf (1917).jpg
+    file: art-9b31346e2f88785d52f5.jpg
+  Q97164416:
+    title:
+      fr: Autoportrait dédié à Léon Trotski
+      en: Self-Portrait Dedicated to Leon Trotsky
+    painters:
+    - Q5588
+    source: commons.wikimedia.org/Frida Kahlo - Autoportrait dédié à Léon Trotsky.png
+    file: art-858f1ec72756412dffa3.jpg
+  Q3630728:
+    title:
+      fr: Autoportrait
+      en: Self-portrait
+    painters:
+    - Q120993
+    source: commons.wikimedia.org/Amedeo Modigliani 053.jpg
+    file: art-3e4148bc7b2821417624.jpg
+  Q47520926:
+    title:
+      fr: Autoportrait à l'âge de vingt ans
+      en: Self-portrait at 20
+    painters:
+    - Q123740
+    source: commons.wikimedia.org/Vallotton Mon portrait 1885.jpg
+    file: art-7600bbda71cf4ffb0cdf.jpg
+  Q3630757:
+    title:
+      fr: Autoportrait aux sept doigts
+      en: Self-Portrait with Seven Fingers
+    painters:
+    - Q93284
+    source: commons.wikimedia.org/Self Portrait with Seven Fingers.jpg
+    file: art-d26e9d091916c9bb5be3.jpg
+  Q15973382:
+    title:
+      fr: Autoportrait au chevalet
+      en: Autoportrait au chevalet
+    painters:
+    - Q295144
+    source: commons.wikimedia.org/G.Caillebotte - Autoportrait au chevalet.jpg
+    file: art-3aa6efbd1a543f29af7e.jpg
+  Q20272269:
+    title:
+      fr: Autoportrait à la palette
+      en: Self-Portrait
+    painters:
+    - Q207298
+    source: commons.wikimedia.org/Frédéric Bazille - Self-Portrait - 1962.336 - Art Institute of Chicago.jpg
+    file: art-b861bd023dbc9ee16920.jpg
+  Q28914341:
+    title:
+      fr: Autoportrait de Malevitch de 1933
+      en: Self-portrait
+    painters:
+    - Q130777
+    source: commons.wikimedia.org/Kazimir Malevich - Self-Portrait.jpg
+    file: art-5f218f1a27841bbe3e26.jpg
+  Q106540743:
+    title:
+      fr: Autoportrait
+      en: Self-portrait.
+    painters:
+    - Q310715
+    source: commons.wikimedia.org/Henri Fantin-Latour autoportrait.jpg
+    file: art-7cd1a39c022896266481.jpg
 painters:
   Q102272:
     name:
@@ -2586,18 +6500,54 @@ painters:
       en: Hans Memling
     born: 1435
     died: 1494
+  Q107194:
+    name:
+      fr: George Grosz
+      en: George Grosz
+    born: 1893
+    died: 1959
+  Q109061:
+    name:
+      fr: Guido Reni
+      en: Guido Reni
+    born: 1575
+    died: 1642
+  Q118810:
+    name:
+      fr: Marie-Guillemine Benoist
+      en: Marie-Guillemine Benoist
+    born: 1768
+    died: 1826
   Q120993:
     name:
       fr: Amedeo Modigliani
       en: Amedeo Modigliani
     born: 1884
     died: 1920
+  Q122382:
+    name:
+      fr: Johann Heinrich Füssli
+      en: Henry Fuseli
+    born: 1741
+    died: 1825
   Q123071:
     name:
       fr: Arnold Böcklin
       en: Arnold Böcklin
     born: 1827
     died: 1901
+  Q123098:
+    name:
+      fr: Angelica Kauffmann
+      en: Angelica Kauffmann
+    born: 1741
+    died: 1807
+  Q123740:
+    name:
+      fr: Félix Vallotton
+      en: Félix Vallotton
+    born: 1865
+    died: 1925
   Q127171:
     name:
       fr: Jean-Honoré Fragonard
@@ -2622,24 +6572,66 @@ painters:
       en: Willem de Kooning
     born: 1904
     died: 1997
+  Q1337275:
+    name:
+      fr: Valentin de Boulogne
+      en: Valentin de Boulogne
+    born: 1591
+    died: 1632
+  Q134741:
+    name:
+      fr: Camille Pissarro
+      en: Camille Pissarro
+    born: 1830
+    died: 1903
   Q1375268:
     name:
       fr: Jan Wildens
       en: Jan Wildens
     born: 1584
     died: 1653
+  Q1378723:
+    name:
+      fr: Eustache Le Sueur
+      en: Eustache Le Sueur
+    born: 1616
+    died: 1655
+  Q137916571:
+    name:
+      fr: Charles Carmoy
+      en: Charles Carmoy
+    born: 1500
+    died: 1550
   Q148458:
     name:
       fr: Jean-François Millet
       en: Jean-François Millet
     born: 1814
     died: 1875
+  Q148475:
+    name:
+      fr: Camille Corot
+      en: Jean-Baptiste Camille Corot
+    born: 1796
+    died: 1875
+  Q150679:
+    name:
+      fr: Antoine van Dyck
+      en: Anthony van Dyck
+    born: 1599
+    died: 1641
   Q151152:
     name:
       fr: Juan Gris
       en: Juan Gris
     born: 1887
     died: 1927
+  Q151573:
+    name:
+      fr: Paul Signac
+      en: Paul Signac
+    born: 1863
+    died: 1935
   Q151679:
     name:
       fr: Roy Lichtenstein
@@ -2658,48 +6650,125 @@ painters:
       en: Joan Miró
     born: 1893
     died: 1983
+  Q152788:
+    name:
+      fr: Emil Nolde
+      en: Emil Nolde
+    born: 1867
+    died: 1956
   Q152797:
     name:
       fr: Umberto Boccioni
       en: Umberto Boccioni
     born: 1882
     died: 1916
+  Q153104:
+    name:
+      fr: Otto Dix
+      en: Otto Dix
+    born: 1891
+    died: 1969
+  Q153746:
+    name:
+      fr: Albrecht Altdorfer
+      en: Albrecht Altdorfer
+    born: 1480
+    died: 1538
   Q153793:
     name:
       fr: Georges Braque
       en: Georges Braque
     born: 1882
     died: 1963
+  Q154260:
+    name:
+      fr: Oskar Kokoschka
+      en: Oskar Kokoschka
+    born: 1886
+    died: 1980
+  Q154335:
+    name:
+      fr: Yves Klein
+      en: Yves Klein
+    born: 1928
+    died: 1962
   Q154338:
     name:
       fr: Matthias Grünewald
       en: Matthias Grünewald
     born: 1480
     died: 1528
+  Q154340:
+    name:
+      fr: Francis Bacon
+      en: Francis Bacon
+    born: 1909
+    died: 1992
   Q154349:
     name:
       fr: Odilon Redon
       en: Odilon Redon
     born: 1840
     died: 1916
+  Q154594:
+    name:
+      fr: Lucian Freud
+      en: Lucian Freud
+    born: 1922
+    died: 2011
   Q154842:
     name:
       fr: Max Ernst
       en: Max Ernst
     born: 1891
     died: 1976
+  Q155057:
+    name:
+      fr: Jasper Johns
+      en: Jasper Johns
+    born: 1930
+  Q155376:
+    name:
+      fr: Lorenzo Monaco
+      en: Lorenzo Monaco
+    born: 1370
+    died: 1425
   Q156272:
     name:
       fr: André Derain
       en: André Derain
     born: 1880
     died: 1954
+  Q156426:
+    name:
+      fr: Alexej von Jawlensky
+      en: Alexej von Jawlensky
+    born: 1864
+    died: 1941
   Q156622:
     name:
       fr: Giorgio De Chirico
       en: Giorgio de Chirico
     born: 1888
     died: 1978
+  Q156889:
+    name:
+      fr: Suzanne Valadon
+      en: Suzanne Valadon
+    born: 1865
+    died: 1938
+  Q157183:
+    name:
+      fr: Fernand Léger
+      en: Fernand Léger
+    born: 1881
+    died: 1955
+  Q157321:
+    name:
+      fr: Francis Picabia
+      en: Francis Picabia
+    born: 1879
+    died: 1953
   Q15790:
     name:
       fr: Cimabue
@@ -2742,18 +6811,90 @@ painters:
       en: David Hockney
     born: 1937
     died: 2026
+  Q160141:
+    name:
+      fr: Chaïm Soutine
+      en: Chaïm Soutine
+    born: 1893
+    died: 1943
   Q160149:
     name:
       fr: Mark Rothko
       en: Mark Rothko
     born: 1903
     died: 1970
+  Q160422:
+    name:
+      fr: Theo van Doesburg
+      en: Theo van Doesburg
+    born: 1883
+    died: 1931
+  Q163543:
+    name:
+      fr: François Gérard
+      en: François Gérard
+    born: 1770
+    died: 1837
+  Q164683:
+    name:
+      fr: Max Beckmann
+      en: Max Beckmann
+    born: 1884
+    died: 1950
+  Q164688:
+    name:
+      fr: Bernardo Bellotto
+      en: Bernardo Bellotto
+    born: 1722
+    died: 1780
+  Q164696:
+    name:
+      fr: Hans Baldung
+      en: Hans Baldung Grien
+    born: 1480
+    died: 1545
+  Q164712:
+    name:
+      fr: Paul Delvaux
+      en: Paul Delvaux
+    born: 1897
+    died: 1994
+  Q164720:
+    name:
+      fr: Yves Tanguy
+      en: Yves Tanguy
+    born: 1900
+    died: 1955
+  Q164961:
+    name:
+      fr: Adolph von Menzel
+      en: Adolph von Menzel
+    born: 1815
+    died: 1905
   Q167654:
     name:
       fr: Frans Hals
       en: Frans Hals
     born: 1582
     died: 1666
+  Q168496:
+    name:
+      fr: Carlo Carrà
+      en: Carlo Carrà
+    born: 1881
+    died: 1966
+  Q171128:
+    name:
+      fr: Diego Rivera
+      en: Diego Rivera
+    born: 1886
+    died: 1957
+  Q171344:
+    name:
+      fr: William Hogarth
+      en: William Hogarth
+    born: 1697
+    died: 1764
   Q17169:
     name:
       fr: Giovanni Bellini
@@ -2766,18 +6907,48 @@ painters:
       en: Ilya Repin
     born: 1844
     died: 1930
+  Q173223:
+    name:
+      fr: Mary Cassatt
+      en: Mary Cassatt
+    born: 1844
+    died: 1926
+  Q175130:
+    name:
+      fr: Alfred Sisley
+      en: Alfred Sisley
+    born: 1839
+    died: 1899
   Q180932:
     name:
       fr: François Boucher
       en: François Boucher
     born: 1703
     died: 1770
+  Q181568:
+    name:
+      fr: Ivan Aïvazovski
+      en: Ivan Aivazovsky
+    born: 1817
+    died: 1900
+  Q182664:
+    name:
+      fr: Canaletto
+      en: Giovanni Antonio Canal
+    born: 1697
+    died: 1768
   Q183221:
     name:
       fr: Antoine Watteau
       en: Jean-Antoine Watteau
     born: 1684
     died: 1721
+  Q183458:
+    name:
+      fr: Andrea del Verrocchio
+      en: Andrea del Verrocchio
+    born: 1435
+    died: 1488
   Q184212:
     name:
       fr: Théodore Géricault
@@ -2790,18 +6961,54 @@ painters:
       en: Giovanni Battista Tiepolo
     born: 1696
     died: 1770
+  Q186748:
+    name:
+      fr: Dante Gabriel Rossetti
+      en: Dante Gabriel Rossetti
+    born: 1828
+    died: 1882
+  Q187506:
+    name:
+      fr: Honoré Daumier
+      en: Honoré Daumier
+    born: 1808
+    died: 1879
+  Q191423:
+    name:
+      fr: Domenico Ghirlandaio
+      en: Domenico Ghirlandaio
+    born: 1448
+    died: 1494
   Q191748:
     name:
       fr: Lucas Cranach l'Ancien
       en: Lucas Cranach the Elder
     born: 1472
     died: 1553
+  Q192062:
+    name:
+      fr: Bartolomé Esteban Murillo
+      en: Bartolomé Esteban Murillo
+    born: 1617
+    died: 1682
   Q192488:
     name:
       fr: Paolo Uccello
       en: Paolo Uccello
     born: 1397
     died: 1475
+  Q192720:
+    name:
+      fr: Thomas Gainsborough
+      en: Thomas Gainsborough
+    born: 1727
+    died: 1788
+  Q194402:
+    name:
+      fr: Joshua Reynolds
+      en: Joshua Reynolds
+    born: 1723
+    died: 1792
   Q1990496:
     name:
       fr: Nicolas de Haguenau
@@ -2820,36 +7027,102 @@ painters:
       en: Edward Hopper
     born: 1882
     died: 1967
+  Q203828:
+    name:
+      fr: Gustave Moreau
+      en: Gustave Moreau
+    born: 1826
+    died: 1898
+  Q205148:
+    name:
+      fr: Fra Filippo Lippi
+      en: Filippo Lippi
+    born: 1406
+    died: 1469
+  Q205863:
+    name:
+      fr: Jan Steen
+      en: Jan Steen
+    born: 1626
+    died: 1679
+  Q207298:
+    name:
+      fr: Frédéric Bazille
+      en: Frédéric Bazille
+    born: 1841
+    died: 1870
   Q207447:
     name:
       fr: Jean Siméon Chardin
       en: Jean-Baptiste-Siméon Chardin
     born: 1699
     died: 1779
+  Q207758:
+    name:
+      fr: Ivan Kramskoï
+      en: Ivan Kramskoi
+    born: 1837
+    died: 1887
   Q207929:
     name:
       fr: Pontormo
       en: Pontormo
     born: 1494
     died: 1556
+  Q209615:
+    name:
+      fr: Francisco de Zurbarán
+      en: Francisco de Zurbarán
+    born: 1598
+    died: 1664
   Q211562:
     name:
       fr: Ambrogio Lorenzetti
       en: Ambrogio Lorenzetti
     born: 1290
     died: 1348
+  Q211763:
+    name:
+      fr: William Holman Hunt
+      en: William Holman Hunt
+    born: 1827
+    died: 1910
+  Q212499:
+    name:
+      fr: Jean-Léon Gérôme
+      en: Jean-Léon Gérôme
+    born: 1824
+    died: 1904
   Q212657:
     name:
       fr: Artemisia Gentileschi
       en: Artemisia Gentileschi
     born: 1593
     died: 1653
+  Q212754:
+    name:
+      fr: John William Waterhouse
+      en: John William Waterhouse
+    born: 1849
+    died: 1917
   Q213163:
     name:
       fr: Élisabeth Vigée Le Brun
       en: Élisabeth Louise Vigée Le Brun
     born: 1755
     died: 1842
+  Q213612:
+    name:
+      fr: Jacob van Ruisdael
+      en: Jacob van Ruisdael
+    born: 1628
+    died: 1682
+  Q214062:
+    name:
+      fr: Joseph Wright of Derby
+      en: Joseph Wright of Derby
+    born: 1734
+    died: 1797
   Q214074:
     name:
       fr: Claude Gellée
@@ -2862,6 +7135,24 @@ painters:
       en: Hugo van der Goes
     born: 1440
     died: 1482
+  Q216406:
+    name:
+      fr: Edward Burne-Jones
+      en: Edward Burne-Jones
+    born: 1833
+    died: 1898
+  Q216873:
+    name:
+      fr: Pierre Puvis de Chavannes
+      en: Pierre Puvis de Chavannes
+    born: 1824
+    died: 1898
+  Q216999:
+    name:
+      fr: Antoine-Jean Gros
+      en: Antoine-Jean Gros
+    born: 1771
+    died: 1835
   Q217434:
     name:
       fr: Grant Wood
@@ -2874,36 +7165,156 @@ painters:
       en: Simone Martini
     born: 1284
     died: 1344
+  Q223725:
+    name:
+      fr: Francesco Hayez
+      en: Francesco Hayez
+    born: 1791
+    died: 1882
   Q229272:
     name:
       fr: Ernst Ludwig Kirchner
       en: Ernst Ludwig Kirchner
     born: 1880
     died: 1938
+  Q229351:
+    name:
+      fr: Tamara de Lempicka
+      en: Tamara de Lempicka
+    born: 1898
+    died: 1980
+  Q232391:
+    name:
+      fr: Nathalie Gontcharova
+      en: Natalia Goncharova
+    born: 1881
+    died: 1962
+  Q232423:
+    name:
+      fr: Judith Leyster
+      en: Judith Leyster
+    born: 1609
+    died: 1660
+  Q232972:
+    name:
+      fr: Sonia Delaunay
+      en: Sonia Delaunay
+    born: 1885
+    died: 1979
+  Q233207:
+    name:
+      fr: Leonora Carrington
+      en: Leonora Carrington
+    born: 1917
+    died: 2011
   Q23380:
     name:
       fr: Jean-Auguste-Dominique Ingres
       en: Jean-Auguste-Dominique Ingres
     born: 1780
     died: 1867
+  Q234370:
+    name:
+      fr: Paula Modersohn-Becker
+      en: Paula Modersohn-Becker
+    born: 1876
+    died: 1907
+  Q235647:
+    name:
+      fr: Adélaïde Labille-Guiard
+      en: Adélaïde Labille-Guiard
+    born: 1749
+    died: 1803
+  Q236038:
+    name:
+      fr: Sofonisba Anguissola
+      en: Sofonisba Anguissola
+    born: 1532
+    died: 1625
+  Q236050:
+    name:
+      fr: Lavinia Fontana
+      en: Lavinia Fontana
+    born: 1552
+    died: 1614
+  Q239394:
+    name:
+      fr: Édouard Vuillard
+      en: Édouard Vuillard
+    born: 1868
+    died: 1940
+  Q240526:
+    name:
+      fr: Lawrence Alma-Tadema
+      en: Lawrence Alma-Tadema
+    born: 1836
+    died: 1912
   Q241732:
     name:
       fr: Rosa Bonheur
       en: Rosa Bonheur
     born: 1822
     died: 1899
+  Q252357:
+    name:
+      fr: Charles-François Daubigny
+      en: Charles-François Daubigny
+    born: 1817
+    died: 1878
+  Q2610648:
+    name:
+      fr: Jean Cousin l'Ancien
+      en: Jean Cousin
+    born: 1490
+    died: 1560
+  Q26408:
+    name:
+      fr: Pierre Bonnard
+      en: Pierre Bonnard
+    born: 1867
+    died: 1947
+  Q264193:
+    name:
+      fr: Émile Bernard
+      en: Émile Bernard
+    born: 1868
+    died: 1941
+  Q270658:
+    name:
+      fr: Jacob Jordaens
+      en: Jacob Jordaens
+    born: 1593
+    died: 1678
   Q271484:
     name:
       fr: Marguerite Gérard
       en: Marguerite Gérard
     born: 1761
     died: 1837
+  Q271676:
+    name:
+      fr: Charles Le Brun
+      en: Charles Le Brun
+    born: 1619
+    died: 1690
   Q2833597:
     name:
       fr: Alexandre Desgoffe
       en: Alexandre Desgoffe
     born: 1805
     died: 1882
+  Q285423:
+    name:
+      fr: Sebastiano del Piombo
+      en: Sebastiano del Piombo
+    born: 1485
+    died: 1547
+  Q290812:
+    name:
+      fr: Stefan Lochner
+      en: Stefan Lochner
+    born: 1410
+    died: 1451
   Q295144:
     name:
       fr: Gustave Caillebotte
@@ -2922,24 +7333,192 @@ painters:
       en: Diego Velázquez
     born: 1599
     died: 1660
+  Q297838:
+    name:
+      fr: José de Ribera
+      en: Jusepe de Ribera
+    born: 1591
+    died: 1652
   Q301:
     name:
       fr: Le Greco
       en: El Greco
     born: 1541
     died: 1614
+  Q309635:
+    name:
+      fr: Pietro Lorenzetti
+      en: Pietro Lorenzetti
+    born: 1280
+    died: 1348
+  Q310025:
+    name:
+      fr: Théodore Rousseau
+      en: Théodore Rousseau
+    born: 1812
+    died: 1867
+  Q310437:
+    name:
+      fr: Alexandre Cabanel
+      en: Alexandre Cabanel
+    born: 1823
+    died: 1889
+  Q310715:
+    name:
+      fr: Henri Fantin-Latour
+      en: Henri Fantin-Latour
+    born: 1836
+    died: 1904
+  Q310973:
+    name:
+      fr: Lorenzo Lotto
+      en: Lorenzo Lotto
+    born: 1480
+    died: 1556
+  Q311082:
+    name:
+      fr: Pisanello
+      en: Pisanello
+    born: 1395
+    died: 1455
+  Q312096:
+    name:
+      fr: Thomas Lawrence
+      en: Thomas Lawrence
+    born: 1769
+    died: 1830
+  Q312393:
+    name:
+      fr: Gentile da Fabriano
+      en: Gentile da Fabriano
+    born: 1370
+    died: 1427
+  Q312616:
+    name:
+      fr: Petrus Christus
+      en: Petrus Christus
+    born: 1410
+    died: 1475
+  Q312617:
+    name:
+      fr: Rosso Fiorentino
+      en: Rosso Fiorentino
+    born: 1494
+    died: 1540
+  Q313096:
+    name:
+      fr: Jean Metzinger
+      en: Jean Metzinger
+    born: 1883
+    died: 1956
+  Q313561:
+    name:
+      fr: Dirk Bouts
+      en: Dieric Bouts
+    born: 1410
+    died: 1475
+  Q314275:
+    name:
+      fr: Quentin Metsys
+      en: Quinten Massijs
+    born: 1456
+    died: 1530
+  Q314548:
+    name:
+      fr: Gerrit van Honthorst
+      en: Gerard van Honthorst
+    born: 1592
+    died: 1656
   Q314814:
     name:
       fr: Philippe de Champaigne
       en: Philippe de Champaigne
     born: 1602
     died: 1674
+  Q314889:
+    name:
+      fr: Pieter de Hooch
+      en: Pieter de Hooch
+    born: 1629
+    died: 1683
+  Q316325:
+    name:
+      fr: Andrew Wyeth
+      en: Andrew Wyeth
+    born: 1917
+    died: 2009
+  Q317920:
+    name:
+      fr: Simon Vouet
+      en: Simon Vouet
+    born: 1590
+    died: 1649
+  Q318769:
+    name:
+      fr: Francesco Guardi
+      en: Francesco Guardi
+    born: 1712
+    died: 1793
+  Q322582:
+    name:
+      fr: Paul Delaroche
+      en: Paul Delaroche
+    born: 1797
+    died: 1856
+  Q326434:
+    name:
+      fr: Thomas Couture
+      en: Thomas Couture
+    born: 1815
+    died: 1879
+  Q326606:
+    name:
+      fr: Paul Sérusier
+      en: Paul Sérusier
+    born: 1863
+    died: 1927
+  Q332041:
+    name:
+      fr: José Clemente Orozco
+      en: José Clemente Orozco
+    born: 1883
+    died: 1949
+  Q333323:
+    name:
+      fr: Pierre de Cortone
+      en: Pietro da Cortona
+    born: 1596
+    died: 1669
+  Q333380:
+    name:
+      fr: Gérard David
+      en: Gerard David
+    born: 1460
+    died: 1523
+  Q334262:
+    name:
+      fr: Le Guerchin
+      en: Guercino
+    born: 1591
+    died: 1666
   Q33477:
     name:
       fr: Eugène Delacroix
       en: Eugène Delacroix
     born: 1798
     died: 1863
+  Q336747:
+    name:
+      fr: François Clouet
+      en: François Clouet
+    born: 1510
+    died: 1572
+  Q336908:
+    name:
+      fr: Meindert Hobbema
+      en: Meindert Hobbema
+    born: 1638
+    died: 1709
   Q3370554:
     name:
       fr: Paul Balze
@@ -2952,6 +7531,12 @@ painters:
       en: Robert Delaunay
     born: 1885
     died: 1941
+  Q33981:
+    name:
+      fr: August Macke
+      en: August Macke
+    born: 1887
+    died: 1914
   Q34013:
     name:
       fr: Georges Seurat
@@ -2970,11 +7555,29 @@ painters:
       en: Gustav Klimt
     born: 1862
     died: 1918
+  Q347139:
+    name:
+      fr: Jean-Baptiste Greuze
+      en: Jean-Baptiste Greuze
+    born: 1725
+    died: 1805
   Q352954:
     name:
       fr: Carel Fabritius
       en: Carel Fabritius
     born: 1622
+    died: 1654
+  Q354786:
+    name:
+      fr: Ernest Meissonier
+      en: Jean-Louis-Ernest Meissonier
+    born: 1815
+    died: 1891
+  Q355406:
+    name:
+      fr: Paulus Potter
+      en: Paulus Potter
+    born: 1625
     died: 1654
   Q35548:
     name:
@@ -2988,6 +7591,18 @@ painters:
       en: Hubert van Eyck
     born: 1366
     died: 1426
+  Q367360:
+    name:
+      fr: Orazio Gentileschi
+      en: Orazio Gentileschi
+    born: 1563
+    died: 1639
+  Q368254:
+    name:
+      fr: Giacomo Balla
+      en: Giacomo Balla
+    born: 1871
+    died: 1958
   Q37571:
     name:
       fr: Jackson Pollock
@@ -3000,6 +7615,42 @@ painters:
       en: Paul Gauguin
     born: 1848
     died: 1903
+  Q378800:
+    name:
+      fr: Jean Clouet
+      en: Jean Clouet
+    born: 1480
+    died: 1541
+  Q379300:
+    name:
+      fr: Giovanni Segantini
+      en: Giovanni Segantini
+    born: 1858
+    died: 1899
+  Q380103:
+    name:
+      fr: Andrea Pozzo
+      en: Andrea Pozzo
+    born: 1642
+    died: 1709
+  Q380706:
+    name:
+      fr: Vilhelm Hammershøi
+      en: Vilhelm Hammershøi
+    born: 1864
+    died: 1916
+  Q380708:
+    name:
+      fr: Dirck van Baburen
+      en: Dirck van Baburen
+    born: 1595
+    died: 1624
+  Q381728:
+    name:
+      fr: George Stubbs
+      en: George Stubbs
+    born: 1724
+    died: 1806
   Q39931:
     name:
       fr: Auguste Renoir
@@ -3036,30 +7687,101 @@ painters:
       en: Caravaggio
     born: 1571
     died: 1610
+  Q432266:
+    name:
+      fr: Willem Van de Velde le Jeune
+      en: Willem van de Velde the Younger
+    born: 1633
+    died: 1707
   Q43270:
     name:
       fr: Pieter Brueghel l'Ancien
       en: Pieter Bruegel the Elder
     born: 1525
     died: 1569
+  Q433434:
+    name:
+      fr: Anne-Louis Girodet
+      en: Anne-Louis Girodet
+    born: 1767
+    died: 1824
+  Q437233:
+    name:
+      fr: Hendrick ter Brugghen
+      en: Hendrick ter Brugghen
+    born: 1588
+    died: 1629
+  Q44007:
+    name:
+      fr: Paul Klee
+      en: Paul Klee
+    born: 1879
+    died: 1940
   Q44032:
     name:
       fr: Egon Schiele
       en: Egon Schiele
     born: 1890
     died: 1918
+  Q440369:
+    name:
+      fr: Maurice Denis
+      en: Maurice Denis
+    born: 1870
+    died: 1943
   Q44054:
     name:
       fr: Franz Marc
       en: Franz Marc
     born: 1880
     died: 1916
+  Q442491:
+    name:
+      fr: Joachim Patinier
+      en: Joachim Patinir
+    born: 1475
+    died: 1524
+  Q45205:
+    name:
+      fr: Raoul Dufy
+      en: Raoul Dufy
+    born: 1877
+    died: 1953
+  Q463411:
+    name:
+      fr: Hannah Höch
+      en: Hannah Höch
+    born: 1889
+    died: 1978
   Q46373:
     name:
       fr: Edgar Degas
       en: Edgar Degas
     born: 1834
     died: 1917
+  Q46408:
+    name:
+      fr: Georgia O'Keeffe
+      en: Georgia O'Keeffe
+    born: 1887
+    died: 1986
+  Q469934:
+    name:
+      fr: Joan Mitchell
+      en: Joan Mitchell
+    born: 1925
+    died: 1992
+  Q471764:
+    name:
+      fr: Thomas Hart Benton
+      en: Thomas Hart Benton
+    born: 1889
+    died: 1975
+  Q475098:
+    name:
+      fr: Martial Raysse
+      en: Martial Raysse
+    born: 1936
   Q47551:
     name:
       fr: Titien
@@ -3072,6 +7794,12 @@ painters:
       en: Hans Holbein the Younger
     born: 1497
     died: 1543
+  Q483992:
+    name:
+      fr: William Bouguereau
+      en: William-Adolphe Bouguereau
+    born: 1825
+    died: 1905
   Q49898:
     name:
       fr: Hyacinthe Rigaud
@@ -3084,12 +7812,42 @@ painters:
       en: Lippo Memmi
     born: 1291
     died: 1356
+  Q518898:
+    name:
+      fr: Juan de Valdés Leal
+      en: Juan de Valdés Leal
+    born: 1622
+    died: 1690
   Q5432:
     name:
       fr: Francisco de Goya
       en: Francisco Goya
     born: 1746
     died: 1828
+  Q545293:
+    name:
+      fr: Maximilien Luce
+      en: Maximilien Luce
+    born: 1858
+    died: 1941
+  Q548205:
+    name:
+      fr: Hubert Robert
+      en: Hubert Robert
+    born: 1733
+    died: 1808
+  Q555224:
+    name:
+      fr: Henri-Edmond Cross
+      en: Henri-Edmond Cross
+    born: 1856
+    died: 1910
+  Q5571:
+    name:
+      fr: Andrea del Sarto
+      en: Andrea del Sarto
+    born: 1486
+    died: 1530
   Q5577:
     name:
       fr: Salvador Dalí
@@ -3102,6 +7860,12 @@ painters:
       en: Albrecht Dürer
     born: 1471
     died: 1528
+  Q5581:
+    name:
+      fr: Vittore Carpaccio
+      en: Vittore Carpaccio
+    born: 1465
+    died: 1520
   Q5582:
     name:
       fr: Vincent van Gogh
@@ -3132,6 +7896,18 @@ painters:
       en: Pablo Picasso
     born: 1881
     died: 1973
+  Q5594:
+    name:
+      fr: Antonello de Messine
+      en: Antonello da Messina
+    born: 1430
+    died: 1479
+  Q559559:
+    name:
+      fr: Fernand Khnopff
+      en: Fernand Khnopff
+    born: 1858
+    died: 1921
   Q5597:
     name:
       fr: Raphaël
@@ -3204,12 +7980,36 @@ painters:
       en: Wassily Kandinsky
     born: 1866
     died: 1944
+  Q651795:
+    name:
+      fr: Palma le Jeune
+      en: Palma il Giovane
+    born: 1550
+    died: 1628
+  Q671883:
+    name:
+      fr: Théo Van Rysselberghe
+      en: Théo van Rysselberghe
+    born: 1862
+    died: 1926
   Q68631:
     name:
       fr: Rogier van der Weyden
       en: Rogier van der Weyden
     born: 1390
     died: 1464
+  Q703287:
+    name:
+      fr: Jean Malouel
+      en: Jean Malouel
+    born: 1370
+    died: 1415
+  Q711903:
+    name:
+      fr: Albert Gleizes
+      en: Albert Gleizes
+    born: 1881
+    died: 1953
   Q736207:
     name:
       fr: Louis Le Nain
@@ -3240,6 +8040,12 @@ painters:
       en: Giotto
     born: 1267
     died: 1337
+  Q7824:
+    name:
+      fr: Annibale Carracci
+      en: Annibale Carracci
+    born: 1560
+    died: 1609
   Q7836:
     name:
       fr: René Magritte
@@ -3258,12 +8064,24 @@ painters:
       en: Jacques-Louis David
     born: 1748
     died: 1825
+  Q8457:
+    name:
+      fr: Le Corrège
+      en: Antonio da Correggio
+    born: 1489
+    died: 1534
   Q8459:
     name:
       fr: Giorgione
       en: Giorgione
     born: 1478
     died: 1510
+  Q919806:
+    name:
+      fr: Juan Sánchez Cotán
+      en: Juan Sánchez Cotán
+    born: 1560
+    died: 1627
   Q9319:
     name:
       fr: Le Tintoret
@@ -3288,3 +8106,9 @@ painters:
       en: Paolo Veronese
     born: 1528
     died: 1588
+  Q959212:
+    name:
+      fr: Jules Dupré
+      en: Jules Dupré
+    born: 1811
+    died: 1889

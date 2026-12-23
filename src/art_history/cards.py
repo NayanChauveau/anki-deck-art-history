@@ -139,11 +139,14 @@ def generate(levels: list[Level], catalog: Catalog, edition: Edition) -> list[Ca
     w = Writer(catalog, edition, levels)
     cards: list[Card] = []
     for level in levels:
-        order = {m.id: i for i, m in enumerate(level.movements)}
-        works = sorted(level.works, key=lambda x: (order[x.movement], x.start))
+        # Chronological: by the period of the movement (whatever level defines it), then by date.
+        def era(movement: str, level: Level = level) -> int:
+            return level.rank(movement)
+
+        works = sorted(level.works, key=lambda x: (era(x.movement), x.start))
         painters = sorted(
             level.key_painters.items(),
-            key=lambda item: (order[item[1].movement], catalog.painters[item[0]].born or 0),
+            key=lambda item: (era(item[1].movement), catalog.painters[item[0]].born or 0),
         )
         cards += work_cards(level, works, w)
         cards += painter_cards(level, works, painters, w)
@@ -404,7 +407,10 @@ def chronology_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
     lang = w.lang
     cards = []
     timeline = [level.movement(key) for key in level.timeline]
+    own = {m.id for m in level.movements}
     for before, missing, after in zip(timeline, timeline[1:], timeline[2:], strict=False):
+        if missing.id not in own:
+            continue  # An earlier level already asks for it, under the same card id.
         start, end = missing.period
         cards.append(
             card(
@@ -493,7 +499,7 @@ def style_cards(level: Level, w: Writer) -> list[Card]:
                 details=[
                     w.text["title"].format(title=t.title[lang]),
                     w.text["movement"].format(value=level.movement(t.movement).name[lang]),
-                    level.styles[t.painter][lang],
+                    level.style(t.painter)[lang],
                 ],
                 image=image,
                 sources=sources,
@@ -735,8 +741,8 @@ def museum_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
         )
     for work in works:
         museum = level.museum_of(work)
-        if museum is None:
-            continue
+        if museum is None or museum not in level.known_museums():
+            continue  # A museum introduced by a later level does not reach back.
         image, sources = image_of(w, work)
         held.append(
             card(

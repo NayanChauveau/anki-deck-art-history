@@ -4,10 +4,20 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 deck se suit par niveaux, comme un cursus ; la vision complète est dans
 [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui : **le niveau 1 complet** — 174 chefs-d'œuvre, 55 grands peintres et 27 de
-leurs autoportraits, 22 mouvements, la frise, 16 événements clés, 112 œuvres d'entraînement
-au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes de vocabulaire et 8 grands
-musées, soit 1 331 cartes par édition, en français et en anglais (installables côte à côte).
+Aujourd'hui, en français et en anglais (installables côte à côte) :
+
+- **Niveau 1 · Incontournables** ([liste](docs/niveau-1.md)) — 174 chefs-d'œuvre, 55 grands
+  peintres et 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés,
+  112 œuvres d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes
+  et 8 grands musées : 1 331 cartes par édition.
+- **Niveau 2 · Amateur** ([liste](docs/niveau-2.md)) — 389 œuvres de plus, 20 nouveaux
+  mouvements (gothique international, caravagisme européen, nabis, Blaue Reiter, De Stijl…),
+  82 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
+  25 scènes, 12 saints, 12 symboles, 30 termes, 14 événements et 9 musées de plus.
+
+Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
+n'importe quel niveau, et le tag `museum::…` réunit toutes les œuvres d'un musée, quel que soit
+leur niveau.
 
 ## Les cartes
 
@@ -63,7 +73,7 @@ data/level-1.yml ─────────────────────
   peintres et leur mouvement principal, et pour chaque œuvre son identifiant Wikidata, son
   titre français, sa date, son mouvement, son lieu de conservation et son « à retenir », en
   français et en anglais. C'est là qu'on corrige ou qu'on ajoute.
-- **`make fetch`** complète ces œuvres depuis Wikidata, via [QLever](https://qlever.dev) :
+- **`make fetch`** complète les œuvres **nouvelles** depuis Wikidata, via [QLever](https://qlever.dev) :
   peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de Wikimedia
   Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir, c'est
   l'image de l'article Wikipédia anglais, puis français (`image:` dans la sélection pour en
@@ -84,7 +94,7 @@ Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale)
 
 ```sh
 uv sync --frozen --extra dev
-make fetch           # après avoir modifié data/level-*.yml
+make fetch           # après avoir modifié data/level-*.yml (--refresh : tout réimporter)
 make publish-media   # avant de pousser le deck : la CI refuse les images absentes
 make build
 make check

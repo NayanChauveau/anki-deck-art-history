@@ -185,7 +185,14 @@ l'ordre de leur utilité, et chaque étape est publiée seule, dans les deux lan
 À la fin du niveau 1, on reconnaît les grands tableaux, on situe un tableau inconnu dans l'un
 des 20 grands mouvements, et on sait raconter l'histoire de la peinture dans ses grandes lignes.
 
-### Niveau 2 — L'amateur
+### Niveau 2 — L'amateur ✅
+
+Fait : 389 œuvres de plus (≈ 560 au total), 43 mouvements dont 20 nouveaux, 82 nouveaux grands
+peintres, 75 œuvres d'entraînement et 8 paires, 25 scènes, 12 saints, 12 symboles, 30 termes,
+14 événements et 9 musées de plus. Pas de frise à trous au niveau 2 : la plupart des nouveaux
+mouvements sont parallèles à ceux du niveau 1, une frise linéaire serait trompeuse.
+
+Le plan d'origine :
 
 Les mêmes étapes, élargies : ≈ 40 mouvements (les écoles se divisent : école de Fontainebleau,
 caravagisme d'Utrecht, nabis, école de Barbizon, préraphaélites…), ≈ 600 œuvres, ≈ 150

@@ -51,7 +51,8 @@ def fetch_url(url: str) -> bytes:
             with urllib.request.urlopen(request, timeout=60) as response:
                 return response.read()
         except urllib.error.HTTPError as error:
-            if error.code == 422:
+            if error.code in (301, 302, 303, 307, 308, 404, 422):
+                # Too large to thumbnail, missing, or a redirect loop on the wiki's side.
                 raise UnusableImage(url) from error
             if error.code != 429 or attempt == 4:
                 raise
@@ -101,7 +102,10 @@ def usable_image(commons_file: str | None, articles: dict[str, str], cache: Path
             pass
     fallback = wikipedia_image(articles)
     if fallback:
-        download(fallback, cache)
+        try:
+            download(fallback, cache)
+        except UnusableImage:
+            return None
     return fallback
 
 

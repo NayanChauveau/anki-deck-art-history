@@ -12,7 +12,14 @@ from pathlib import Path
 from typing import Annotated
 
 import yaml
-from pydantic import AfterValidator, BaseModel, ConfigDict, model_validator
+from pydantic import (
+    AfterValidator,
+    BaseModel,
+    ConfigDict,
+    PrivateAttr,
+    ValidationInfo,
+    model_validator,
+)
 
 from art_history.locales import LANGUAGES
 
@@ -196,11 +203,21 @@ class Level(Strict):
     self_portraits: list[SelfPortrait] = []
     pairs: list[Pair] = []
 
+    # Set by load_levels: every level's movements and museums, so a level can refer to those of
+    # the levels before it (a level-2 work can belong to a level-1 movement, hang in the Louvre).
+    _movements: dict[str, Movement] = PrivateAttr(default_factory=dict)
+    _museums: list[Museum] = PrivateAttr(default_factory=list)
+
     @model_validator(mode="after")
-    def references_resolve(self):
-        movements = {m.id for m in self.movements}
-        if len(movements) != len(self.movements):
+    def references_resolve(self, info: ValidationInfo):
+        earlier = (info.context or {}) if info else {}
+        own = {m.id for m in self.movements}
+        if len(own) != len(self.movements):
             raise ValueError("duplicate movement ids")
+        if clash := own & earlier.get("movements", set()):
+            raise ValueError(f"movements already defined by an earlier level: {sorted(clash)}")
+        movements = own | earlier.get("movements", set())
+        styles = self.styles.keys() | earlier.get("styles", set())
         for work in self.works:
             if work.movement not in movements:
                 raise ValueError(f"{work.id}: unknown movement {work.movement}")
@@ -230,7 +247,7 @@ class Level(Strict):
         for t in self.training:
             if t.movement not in movements:
                 raise ValueError(f"{t.id}: unknown movement {t.movement}")
-            if t.painter not in self.styles:
+            if t.painter not in styles:
                 raise ValueError(f"{t.id}: no style hint for painter {t.painter}")
         for pair in self.pairs:
             if not all(w in training for w in pair.works):
@@ -279,16 +296,70 @@ class Level(Strict):
         return [*self.works, *self.training, *self.self_portraits]
 
     def museum_of(self, work: Work) -> Museum | None:
-        return next((m for m in self.museums if m.place == work.place["fr"]), None)
+        museums = self._museums or self.museums
+        return next((m for m in museums if m.place == work.place["fr"]), None)
 
     def movement(self, key: str) -> Movement:
+        if self._movements:
+            return self._movements[key]
         return next(m for m in self.movements if m.id == key)
+
+    def style(self, painter: str) -> Label:
+        return self.styles.get(painter) or self._styles[painter]
+
+    _styles: dict[str, Label] = PrivateAttr(default_factory=dict)
+    _ranks: dict[str, int] = PrivateAttr(default_factory=dict)
+    _known_museums: list[Museum] = PrivateAttr(default_factory=list)
+
+    def known_museums(self) -> list[Museum]:
+        """The museums of this level and of the levels before it."""
+        return self._known_museums or self.museums
+
+    def rank(self, movement: str) -> int:
+        """The movement's place in the chronological order of all levels."""
+        if self._ranks:
+            return self._ranks[movement]
+        return [m.id for m in self.movements].index(movement)
 
 
 def load_levels(root: Path) -> list[Level]:
-    paths = sorted((root / "data").glob("level-*.yml"))
-    levels = [Level.model_validate(yaml.safe_load(p.read_text(encoding="utf-8"))) for p in paths]
+    """Every level, in order; each is validated against the movements and styles before it."""
+    paths = sorted((root / "data").glob("level-*.yml"), key=lambda p: int(p.stem.split("-")[1]))
+    levels: list[Level] = []
+    context: dict[str, set[str]] = {"movements": set(), "styles": set()}
+    for path in paths:
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
+        level = Level.model_validate(data, context={k: set(v) for k, v in context.items()})
+        context["movements"] |= {m.id for m in level.movements}
+        context["styles"] |= level.styles.keys()
+        levels.append(level)
+    movements = {m.id: m for level in levels for m in level.movements}
+    # One order for all movements: the editorial order of the first level, with each later
+    # movement inserted after the last one that starts no later than it does.
+    order: list[Movement] = list(levels[0].movements) if levels else []
+    for level in levels[1:]:
+        for m in level.movements:
+            at = max(
+                (
+                    i + 1
+                    for i, o in enumerate(order)
+                    if o.period[0] <= m.period[0] and not o.outside
+                ),
+                default=0,
+            )
+            order.insert(at, m)
+    ranks = {m.id: i for i, m in enumerate(order)}
+    museums = [m for level in levels for m in level.museums]
+    styles = {k: v for level in levels for k, v in level.styles.items()}
+    for i, level in enumerate(levels):
+        level._known_museums = [m for earlier in levels[: i + 1] for m in earlier.museums]
+        level._movements = movements
+        level._museums = museums
+        level._styles = styles
+        level._ranks = ranks
     works = [w.id for level in levels for w in level.all_works]
     if len(works) != len(set(works)):
         raise ValueError("a work appears in two levels")
+    if len({m.id for m in museums}) != len(museums):
+        raise ValueError("a museum appears in two levels")
     return levels

@@ -87,9 +87,20 @@ SELECT ?item ?site ?title WHERE {{
     }
 
 
-def fetch(levels: list[Level], cache: Path, target: Path, report=print) -> Catalog:
-    """Facts for every work of the levels; new reduced images are written into `target`."""
-    works = [w for level in levels for w in level.all_works]
+def fetch(
+    levels: list[Level], cache: Path, target: Path, previous: Catalog | None = None, report=print
+) -> Catalog:
+    """Facts for every work of the levels; new reduced images are written into `target`.
+
+    Works and painters already in `previous` are kept as they are: published cards must not
+    change because Wikidata did (an image replaced, a label vandalised). Only new ones are fetched.
+    A work whose editorial `image` changed is fetched again."""
+    old_works = previous.works if previous else {}
+    old_painters = previous.painters if previous else {}
+    every = [w for level in levels for w in level.all_works]
+    works = [
+        w for w in every if w.id not in old_works or (w.image and old_works[w.id].source != w.image)
+    ]
     ids = [w.id for w in works]
     claims: dict[str, dict[str, list[str]]] = {}
     for chunk in batches(ids):
@@ -97,14 +108,16 @@ def fetch(levels: list[Level], cache: Path, target: Path, report=print) -> Catal
     creators = {
         c for key in ids for c in claims.get(key, {}).get("creator", []) if re.fullmatch(r"Q\d+", c)
     }
-    painter_ids = sorted(creators | {key for level in levels for key in level.key_painters})
+    painter_ids = sorted(
+        (creators | {key for level in levels for key in level.key_painters}) - old_painters.keys()
+    )
     painter_claims: dict[str, dict[str, list[str]]] = {}
     for chunk in batches(painter_ids):
         painter_claims |= wikidata.claims(chunk, {"P569": "birth", "P570": "death"})
     names: dict[str, dict[str, str]] = {}
     for chunk in batches(ids + painter_ids):
         names |= wikidata.labels(chunk)
-    links = articles(ids)
+    links = articles(ids) if ids else {}
 
     facts = {}
     for work in works:
@@ -127,17 +140,22 @@ def fetch(levels: list[Level], cache: Path, target: Path, report=print) -> Catal
             source=image,
             file=media.host_file(image, cache, target) if image else None,
         )
-    return Catalog(
-        works=facts,
-        painters={
-            key: Painter(
-                name=names[key],
-                born=first_year(painter_claims.get(key, {}).get("birth", [])),
-                died=first_year(painter_claims.get(key, {}).get("death", [])),
-            )
-            for key in painter_ids
-        },
-    )
+    listed = {w.id for w in every}
+    kept = {k: v for k, v in old_works.items() if k in listed and k not in facts}
+    new_painters = {
+        key: Painter(
+            name=names[key],
+            born=first_year(painter_claims.get(key, {}).get("birth", [])),
+            died=first_year(painter_claims.get(key, {}).get("death", [])),
+        )
+        for key in painter_ids
+    }
+    all_works = {**kept, **facts}
+    needed = {p for w in all_works.values() for p in w.painters} | {
+        key for level in levels for key in level.key_painters
+    }
+    painters = {k: v for k, v in {**old_painters, **new_painters}.items() if k in needed}
+    return Catalog(works=all_works, painters=painters)
 
 
 def save(catalog: Catalog, path: Path) -> None:

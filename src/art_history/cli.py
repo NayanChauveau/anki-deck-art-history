@@ -15,12 +15,18 @@ def main():
     parser = argparse.ArgumentParser(description="Histoire de l'art — decks Anki et Engrami")
     parser.add_argument("command", choices=["fetch", "validate", "build", "check", "verify-media"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument(
+        "--refresh", action="store_true", help="fetch: refetch every work, not only new ones"
+    )
     args = parser.parse_args()
     root = args.root.resolve()
     try:
         levels = load_levels(root)
         if args.command == "fetch":
-            base = catalog.fetch(levels, root / "build/cache", media.media_dir(root))
+            previous = None
+            if (root / CATALOG).exists() and not args.refresh:
+                previous = catalog.load(root / CATALOG)
+            base = catalog.fetch(levels, root / "build/cache", media.media_dir(root), previous)
             catalog.save(base, root / CATALOG)
             print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return

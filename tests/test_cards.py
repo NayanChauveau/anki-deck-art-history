@@ -559,3 +559,42 @@ def test_museum_highlights_must_be_held_there():
     broken = {**MUSEUM_LEVEL, "museums": [{**MUSEUM_LEVEL["museums"][0], "highlights": ["Q5"]}]}
     with pytest.raises(ValueError, match="held there"):
         Level.model_validate(broken)
+
+
+def test_a_later_level_uses_earlier_movements_and_museums(tmp_path):
+    import yaml
+
+    from art_history.selection import load_levels as load
+
+    (tmp_path / "data").mkdir()
+    level_1 = {**LEVEL, "museums": [{**MUSEUM_LEVEL["museums"][0]}]}
+    new_movement = {
+        **MOVEMENT,
+        "id": "baroque",
+        "name": {"fr": "Baroque", "en": "Baroque"},
+        "period": [1600, 1700],
+    }
+    level_2 = {
+        "level": 2,
+        "movements": [new_movement],
+        "key_painters": {},
+        "works": [
+            {**WORK, "id": "Q7", "movement": "renaissance"},
+            {
+                **WORK,
+                "id": "Q8",
+                "movement": "baroque",
+                "place": {"fr": "Ailleurs", "en": "Elsewhere"},
+            },
+        ],
+    }
+    (tmp_path / "data/level-1.yml").write_text(yaml.safe_dump(level_1, allow_unicode=True))
+    (tmp_path / "data/level-2.yml").write_text(yaml.safe_dump(level_2, allow_unicode=True))
+    first, second = load(tmp_path)
+    assert second.movement("renaissance").name["fr"] == "Renaissance"
+    assert second.museum_of(second.works[0]).id == "musee"
+    assert second.rank("baroque") > second.rank("renaissance")
+    clash = {**level_2, "movements": [MOVEMENT]}
+    (tmp_path / "data/level-2.yml").write_text(yaml.safe_dump(clash, allow_unicode=True))
+    with pytest.raises(ValueError, match="earlier level"):
+        load(tmp_path)
