@@ -679,3 +679,26 @@ def test_no_retired_card_id_comes_back(language):
 
     built = generate(load_levels(ROOT), load(ROOT / "data/catalog.yml"), EDITIONS[language])
     assert not {c.id for c in built} & retired_ids(ROOT)
+
+
+def test_painter_dates_can_be_corrected_in_the_selection():
+    painter = {
+        "name": "Peintre",
+        "movement": "renaissance",
+        "country": {"fr": "Italie", "en": "Italy"},
+    }
+    corrected = {**painter, "born": 1399, "circa_born": True, "died": 1464}
+    built = cards(level={**LEVEL, "key_painters": {"Q2": corrected}})
+    assert built["painter-origin::Q2"].answer == "Italie · v. 1399–1464"
+    assert (
+        cards("en", level={**LEVEL, "key_painters": {"Q2": corrected}})["painter-origin::Q2"].answer
+        == "Italy · c. 1399–1464"
+    )
+    dead = {**CATALOG, "painters": {"Q2": {**CATALOG["painters"]["Q2"], "died": 2026}}}
+    living = {**painter, "living": True, "feminine": True}
+    built = cards(level={**LEVEL, "key_painters": {"Q2": living}}, catalog=dead)
+    assert built["painter-origin::Q2"].answer == "Italie · née en 1450"
+    built = cards("en", level={**LEVEL, "key_painters": {"Q2": living}}, catalog=dead)
+    assert built["painter-origin::Q2"].answer == "Italy · born 1450"
+    with pytest.raises(ValueError, match="living"):
+        Level.model_validate({**LEVEL, "key_painters": {"Q2": {**living, "died": 2000}}})

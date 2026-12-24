@@ -115,7 +115,8 @@ def fetch(
     )
     painter_claims: dict[str, dict[str, list[str]]] = {}
     for chunk in batches(painter_ids):
-        painter_claims |= wikidata.claims(chunk, {"P569": "birth", "P570": "death"})
+        # Several dates: the preferred-rank one (a painter's dates can be disputed).
+        painter_claims |= wikidata.best_claims(chunk, {"P569": "birth", "P570": "death"})
     names: dict[str, dict[str, str]] = {}
     for chunk in batches(ids + painter_ids):
         names |= wikidata.labels(chunk)

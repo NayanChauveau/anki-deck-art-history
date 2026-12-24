@@ -73,7 +73,24 @@ class Event(Strict):
     impact: Label  # What it changes for painting.
 
 
-class KeyPainter(Strict):
+class Person(Strict):
+    """Editorial corrections of a painter's or photographer's facts from Wikidata."""
+
+    born: int | None = None  # Overrides the catalog's birth year.
+    died: int | None = None  # Overrides the catalog's death year.
+    circa_born: bool = False  # Shown « v. 1465 » / "c. 1465".
+    circa_died: bool = False
+    living: bool = False  # Drops the catalog's death year: « né en 1937 ».
+    feminine: bool = False  # « née en 1954 ».
+
+    @model_validator(mode="after")
+    def living_has_no_death(self):
+        if self.living and self.died is not None:
+            raise ValueError("a living person has no died year")
+        return self
+
+
+class KeyPainter(Person):
     name: str  # Editorial reminder only; the displayed name comes from Wikidata.
     movement: str
     country: Label | None = None  # Where they worked (step 1.4).

@@ -16,7 +16,17 @@ from pydantic import ValidationInfo, model_validator
 from art_history.cards import WIKIDATA, Card, Writer, image_of
 from art_history.catalog import Catalog
 from art_history.locales import Edition
-from art_history.selection import QID, Event, Label, Labels, Level, Pair, Strict, TrainingWork
+from art_history.selection import (
+    QID,
+    Event,
+    Label,
+    Labels,
+    Level,
+    Pair,
+    Person,
+    Strict,
+    TrainingWork,
+)
 
 
 class PhotoMovement(Strict):
@@ -30,7 +40,7 @@ class PhotoMovement(Strict):
     painting: str | None = None  # The painting movement it echoes.
 
 
-class Photographer(Strict):
+class Photographer(Person):
     name: str  # Editorial reminder only; the displayed name comes from Wikidata.
     movement: str
     country: Label | None = None
@@ -167,6 +177,7 @@ def photo_cards(
     """The cards of the branch, module by module; a card and its reverse are never neighbours."""
     w = Writer(catalog, edition, painting_levels)
     w.names = {**w.names, **branch.creator_names}
+    w.people = {**w.people, **branch.photographers}
     return [
         *photos_cards(branch, w),
         *photographers_cards(branch, w),

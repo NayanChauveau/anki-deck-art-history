@@ -83,6 +83,39 @@ def claims(qids, properties: dict[str, str]) -> dict[str, dict[str, list[str]]]:
     }
 
 
+PREFERRED = "http://wikiba.se/ontology#PreferredRank"
+DEPRECATED = "http://wikiba.se/ontology#DeprecatedRank"
+
+
+def best_claims(qids, properties: dict[str, str]) -> dict[str, dict[str, list[str]]]:
+    """Like `claims`, but per property only the preferred-rank values when there are any,
+    else the normal-rank ones; deprecated values never count."""
+    branches = " UNION ".join(
+        f"{{ ?item p:{pid} ?statement . ?statement ps:{pid} ?value ; wikibase:rank ?rank . "
+        f'BIND("{name}" AS ?property) }}'
+        for pid, name in properties.items()
+    )
+    rows = query(
+        "PREFIX p: <http://www.wikidata.org/prop/>\n"
+        "PREFIX ps: <http://www.wikidata.org/prop/statement/>\n"
+        f"SELECT ?item ?property ?value ?rank WHERE {{ VALUES ?item {{ {values(qids)} }} "
+        f"{branches} }}"
+    )
+    ranked: dict[str, dict[str, dict[bool, list[str]]]] = defaultdict(
+        lambda: defaultdict(lambda: {True: [], False: []})
+    )
+    for row in rows:
+        if row["rank"] == DEPRECATED:
+            continue
+        found = ranked[qid(row["item"])][row["property"]][row["rank"] == PREFERRED]
+        if row["value"] not in found:
+            found.append(row["value"])
+    return {
+        key: {name: sorted(by[True] or by[False]) for name, by in props.items()}
+        for key, props in ranked.items()
+    }
+
+
 def labels(qids) -> dict[str, dict[str, str]]:
     """`{qid: {language: label}}` for each language in FALLBACKS, falling back in order."""
     rows = query(

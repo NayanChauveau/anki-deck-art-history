@@ -462,6 +462,7 @@ def test_fetch_keeps_photos_and_existing_entries(monkeypatch, tmp_path):
         return {"Q1": {"creator": ["Q10"]}}
 
     monkeypatch.setattr(catalog_module.wikidata, "claims", claims)
+    monkeypatch.setattr(catalog_module.wikidata, "best_claims", lambda ids, props: {})
     monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
     monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
     monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
@@ -517,6 +518,7 @@ def test_fetch_reads_the_photographer_property(monkeypatch, tmp_path):
         return {"Q1": {"creator": ["Q10"]}} if "P18" in props else {}
 
     monkeypatch.setattr(catalog_module.wikidata, "claims", claims)
+    monkeypatch.setattr(catalog_module.wikidata, "best_claims", lambda ids, props: {})
     monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
     monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
     monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
@@ -543,3 +545,49 @@ def test_photo_selection_is_balanced():
     assert len(complete) >= 10
     assert len(photo.events) >= 12
     assert all(p.start >= 1826 for p in photo.photos)
+
+
+def test_photographer_dates_and_gender_come_from_the_selection():
+    data = copy.deepcopy(PHOTO_BRANCH)
+    data["photographers"]["Q10"].update(
+        country=L("France"), feminine=True, living=True, born=1913, circa_born=True
+    )
+    built = {c.id: c for c in photo_cards(validate(data), CATALOG, EDITIONS["fr"], [SURREALISM])}
+    assert built["photographer-origin::Q10"].answer.startswith("France · née en v. 1913")
+
+
+def test_dates_prefer_the_preferred_rank(monkeypatch):
+    from art_history import wikidata
+
+    rows = [
+        {
+            "item": wikidata.ENTITY + "Q1",
+            "property": "birth",
+            "value": "1390-01-01T00:00:00Z",
+            "rank": "http://wikiba.se/ontology#NormalRank",
+        },
+        {
+            "item": wikidata.ENTITY + "Q1",
+            "property": "birth",
+            "value": "1399-01-01T00:00:00Z",
+            "rank": "http://wikiba.se/ontology#PreferredRank",
+        },
+        {
+            "item": wikidata.ENTITY + "Q2",
+            "property": "birth",
+            "value": "1500-01-01T00:00:00Z",
+            "rank": "http://wikiba.se/ontology#NormalRank",
+        },
+        {
+            "item": wikidata.ENTITY + "Q2",
+            "property": "birth",
+            "value": "1480-01-01T00:00:00Z",
+            "rank": "http://wikiba.se/ontology#DeprecatedRank",
+        },
+    ]
+    monkeypatch.setattr(wikidata, "query", lambda sparql: rows)
+    found = wikidata.best_claims(["Q1", "Q2"], {"P569": "birth"})
+    assert found == {
+        "Q1": {"birth": ["1399-01-01T00:00:00Z"]},
+        "Q2": {"birth": ["1500-01-01T00:00:00Z"]},
+    }

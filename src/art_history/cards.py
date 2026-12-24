@@ -84,6 +84,7 @@ class Writer:
         self.lang = edition.language
         self.text = edition.text
         self.names = {key: name for level in levels for key, name in level.painter_names.items()}
+        self.people = {key: p for level in levels for key, p in level.key_painters.items()}
 
     def title(self, work: Work) -> str:
         return work.title[self.lang]
@@ -126,13 +127,26 @@ class Writer:
         )
 
     def lifespan(self, key: str) -> str:
-        painter = self.catalog.painters[key]
-        if painter.born is not None and painter.died is not None:
-            return f"{painter.born}–{painter.died}"
-        if painter.born is not None:
-            return self.text["born"].format(year=painter.born)
-        if painter.died is not None:
-            return self.text["died"].format(year=painter.died)
+        """« 1452–1519 », « v. 1399–1464 », « née en 1954 »: the selection corrects Wikidata."""
+        facts = self.catalog.painters[key]
+        person = self.people.get(key)
+        born, died = facts.born, facts.died
+        circa_born = circa_died = feminine = False
+        if person is not None:
+            born = facts.born if person.born is None else person.born
+            died = None if person.living else (facts.died if person.died is None else person.died)
+            circa_born, circa_died, feminine = person.circa_born, person.circa_died, person.feminine
+
+        def shown(year: int, circa: bool) -> str:
+            return self.text["circa"].format(date=year) if circa else str(year)
+
+        suffix = "_f" if feminine else ""
+        if born is not None and died is not None:
+            return f"{shown(born, circa_born)}–{shown(died, circa_died)}"
+        if born is not None:
+            return self.text["born" + suffix].format(year=shown(born, circa_born))
+        if died is not None:
+            return self.text["died" + suffix].format(year=shown(died, circa_died))
         return ""
 
 
