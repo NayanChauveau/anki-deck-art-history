@@ -133,8 +133,10 @@ def load_photo(root: Path, painting_movements: set[str]) -> PhotoBranch | None:
     return PhotoBranch.model_validate(data, context={"painting_movements": set(painting_movements)})
 
 
-def photo_card(module: str, kind: str, key: str, **fields) -> Card:
-    return Card(id=f"{kind}::{key}", level=1, module=module, kind=kind, branch="photo", **fields)
+def photo_card(level: int, module: str, kind: str, key: str, **fields) -> Card:
+    return Card(
+        id=f"{kind}::{key}", level=level, module=module, kind=kind, branch="photo", **fields
+    )
 
 
 def photo_cards(
@@ -170,6 +172,7 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         common = dict(module="photos", key=photo.id, sources=sources, tags=tags)
         groups["photo-photographer"].append(
             photo_card(
+                level=branch.level,
                 kind="photo-photographer",
                 question=w.text["who_photographed"],
                 answer=who,
@@ -180,6 +183,7 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         )
         groups["photo-title"].append(
             photo_card(
+                level=branch.level,
                 kind="photo-title",
                 question=w.text["what_photo"],
                 answer=title,
@@ -194,6 +198,7 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         )
         groups["photo-date"].append(
             photo_card(
+                level=branch.level,
                 kind="photo-date",
                 question=w.text["photo_date"],
                 answer=w.date(photo),
@@ -204,10 +209,15 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         )
         groups["photo-recall"].append(
             photo_card(
+                level=branch.level,
                 kind="photo-recall",
                 question=w.text["photo_recall"].format(title=title, photographer=who),
-                answer=w.date(photo),
-                details=[movement, w.text["context"].format(value=photo.context[lang])],
+                answer=title,
+                details=[
+                    w.date(photo),
+                    movement,
+                    w.text["context"].format(value=photo.context[lang]),
+                ],
                 image=None,
                 back_images=(image,),
                 **common,
@@ -217,6 +227,8 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
 
 
 def photographers_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
+    """A photo counts for photographer X when X is among its catalog creators; `photographer_name`
+    only changes the name displayed on the photo's own cards."""
     lang = w.lang
     rank = {m.id: i for i, m in enumerate(branch.movements)}
     movements = {m.id: m for m in branch.movements}
@@ -243,6 +255,7 @@ def photographers_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         if person.country:
             kinds["photographer-origin"].append(
                 photo_card(
+                    level=branch.level,
                     kind="photographer-origin",
                     question=w.text["photographer_origin"].format(name=name),
                     answer=" · ".join(x for x in (person.country[lang], life, movement) if x),
@@ -252,19 +265,23 @@ def photographers_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
             )
         if len(own) >= 2:
             shown = [(p, image_of(w, p)) for p in own[:3]]
+            sources = list(dict.fromkeys(s for _, (_, ss) in shown for s in ss))
             kinds["photographer-works"].append(
                 photo_card(
+                    level=branch.level,
                     kind="photographer-works",
                     question=w.text["photographer_works"].format(name=name),
                     answer=" · ".join(w.quoted(p.title[lang]) for p, _ in shown),
                     details=[movement],
                     back_images=tuple(i for _, (i, _) in shown),
-                    **{**common, "sources": [s for _, (_, ss) in shown for s in ss]},
+                    **{k: v for k, v in common.items() if k != "sources"},
+                    sources=sources,
                 )
             )
         if person.anecdote:
             kinds["photographer-anecdote"].append(
                 photo_card(
+                    level=branch.level,
                     kind="photographer-anecdote",
                     question=w.text["photographer_anecdote"].format(text=person.anecdote[lang]),
                     answer=name,
@@ -289,6 +306,7 @@ def style_photo_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         image, sources = image_of(w, t)
         cards.append(
             photo_card(
+                level=branch.level,
                 module="photographers",
                 kind="photo-style",
                 key=t.id,
@@ -312,6 +330,7 @@ def style_photo_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
         right_image, right_sources = image_of(w, right)
         cards.append(
             photo_card(
+                level=branch.level,
                 module="photographers",
                 kind="photo-pair",
                 key=pair.id,

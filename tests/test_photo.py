@@ -3,7 +3,9 @@ import copy
 import pytest
 from pydantic import ValidationError
 
-from art_history.photo import PhotoBranch, load_photo
+from art_history.catalog import Catalog
+from art_history.locales import EDITIONS
+from art_history.photo import PhotoBranch, load_photo, photo_cards
 
 
 def L(fr: str, en: str | None = None) -> dict[str, str]:
@@ -178,10 +180,6 @@ def test_load_photo_reads_the_file(tmp_path):
 
 # --- cards ---------------------------------------------------------------------------------
 
-from art_history.catalog import Catalog  # noqa: E402
-from art_history.locales import EDITIONS  # noqa: E402
-from art_history.photo import photo_cards  # noqa: E402
-
 CATALOG = Catalog.model_validate(
     {
         "works": {
@@ -287,3 +285,27 @@ def test_photo_texts_in_both_languages():
     for edition in EDITIONS.values():
         assert all(k in edition.text for k in keys)
     assert [c.id for c in cards("fr")] == [c.id for c in cards("en")]
+
+
+def test_recall_card_asks_for_the_picture_and_answers_the_title():
+    recall = by_id()["photo-recall::Q1"]
+    assert recall.answer == "« Le Baiser de l'Hôtel de Ville »"
+    assert recall.details[0] == "v. 1950"
+    assert len(recall.back_images) == 1 and recall.back_images[0].endswith("art-1.jpg")
+
+
+def test_photographer_name_does_not_hide_the_catalog_creator():
+    c = by_id()
+    # Q3 has photographer_name set but catalog creator Q10: it still counts for Q10.
+    assert len(c["photographer-works::Q10"].back_images) == 2
+    assert "« Troisième »" in c["photographer-works::Q10"].answer
+    assert c["photo-photographer::Q3"].answer == "Doisneau"
+    sources = c["photographer-works::Q10"].sources
+    assert len(sources) == len(set(sources))
+
+
+def test_cards_follow_the_branch_level():
+    data = copy.deepcopy(PHOTO_BRANCH)
+    data["level"] = 2
+    cat = Catalog.model_validate(CATALOG.model_dump())
+    assert {c.level for c in photo_cards(validate(data), cat, EDITIONS["fr"], [])} == {2}
