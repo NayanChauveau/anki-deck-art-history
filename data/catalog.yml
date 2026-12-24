@@ -16580,14 +16580,6 @@ works:
     - Q234601
     source: commons.wikimedia.org/Worker and Kolkhoz Woman.jpg
     file: art-5aca88cdb7db124285e8.jpg
-  Q2418237:
-    title:
-      fr: Le Baiser
-      en: The Kiss
-    painters:
-    - Q30755
-    source: commons.wikimedia.org/Rodin - Le Baiser 06.jpg
-    file: art-aa50e9f090e0c9114387.jpg
   Q2628659:
     title:
       fr: colonne sans fin
@@ -16628,6 +16620,14 @@ works:
     - Q151097
     source: commons.wikimedia.org/ElGuerrerodeGoslar.JPG
     file: art-c8f6c2f6a895f648d469.jpg
+  Q2418237:
+    title:
+      fr: Le Baiser
+      en: The Kiss
+    painters:
+    - Q30755
+    source: commons.wikimedia.org/Auguste Rodin-The Kiss-Rodin Museum, Paris.jpg
+    file: art-a1a68d6b7addf2a0febf.jpg
 painters:
   Q102272:
     name:

@@ -351,10 +351,10 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 258 cartes
 | Jean-Antoine Houdon | Néoclassicisme | France |
 | Antonio Canova | Néoclassicisme | Italie (Venise, puis Rome) |
 | Bertel Thorvaldsen | Néoclassicisme | Danemark (actif à Rome) |
+| Edmonia Lewis | Néoclassicisme | États-Unis (installée à Rome) |
 | François Rude | Statuaire publique | France |
 | Jean-Baptiste Carpeaux | Statuaire publique | France |
 | Auguste Bartholdi | Statuaire publique | France (né à Colmar) |
-| Edmonia Lewis | Néoclassicisme | États-Unis (installée à Rome) |
 | Vera Moukhina | Statuaire publique | URSS |
 | Auguste Rodin | Rodin et le tournant moderne | France |
 | Camille Claudel | Rodin et le tournant moderne | France |
