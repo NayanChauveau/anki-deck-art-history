@@ -887,14 +887,6 @@ works:
     - Q296
     source: commons.wikimedia.org/La Gare Saint-Lazare - Claude Monet.jpg
     file: art-0dc5c0496dc33e8a8cf3.jpg
-  Q1189907:
-    title:
-      fr: Les Nymphéas
-      en: Water Lilies
-    painters:
-    - Q296
-    source: commons.wikimedia.org/Claude Monet Seerosen um 1915 Neue Pinakothek-4.jpg
-    file: art-003dea2a67ca43dd8c48.jpg
   Q5966403:
     title:
       fr: Le Berceau
@@ -12039,15 +12031,6 @@ works:
     - Q5681
     source: commons.wikimedia.org/Andrea Mantegna 036.jpg
     file: art-d6a237d629bbe5cc31b2.jpg
-  Q3937436:
-    title:
-      fr: Le Sultan Mehmet II
-      en: The Sultan Mehmet II
-    painters:
-    - Q290407
-    source: commons.wikimedia.org/Gentile Bellini (c.1429-1507) (attributed to) - The Sultan Mehmet II
-      - LOAN-NATIONAL GALLERY.425-2009 - Victoria and Albert Museum.jpg
-    file: art-712dda2a860cb2cb6f80.jpg
   Q3937678:
     title:
       fr: Portrait d'un chevalier
@@ -12536,14 +12519,6 @@ works:
     - Q265820
     source: commons.wikimedia.org/Chase William Merritt Terrace at the Mall 1890.jpg
     file: art-80a5f5f9c62cdb0d8960.jpg
-  Q2664039:
-    title:
-      fr: Madame X
-      en: Madame X
-    painters:
-    - Q155626
-    source: commons.wikimedia.org/Sargent MadameX.jpeg
-    file: art-ae2b20ae406db74c0cb0.jpg
   Q644106:
     title:
       fr: Les Filles d'Edward Darley Boit
@@ -14609,6 +14584,687 @@ works:
     - Q318352
     source: commons.wikimedia.org/Felice Beato, Musical Party, 1868, NGA 155442.jpg
     file: art-d1c57e5ac7a763c595df.jpg
+  Q2734881:
+    title:
+      fr: L'Annonciation
+      en: Annunciation
+    painters:
+    - Q102272
+    source: commons.wikimedia.org/Annunciation - Jan van Eyck - 1434 - NG Wash DC.jpg
+    file: art-ca3199ac10ff97ca9b75.jpg
+  Q2628761:
+    title:
+      fr: Adoration des mages
+      en: Adoration of the Magi
+    painters:
+    - Q5580
+    source: commons.wikimedia.org/Albrecht Dürer - Adorazione dei Magi - Google Art Project.jpg
+    file: art-d5e7b8e38f60926c46df.jpg
+  Q3699475:
+    title:
+      fr: La Cène
+      en: Last Supper
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens - Last Supper - WGA20255.jpg
+    file: art-90d542d849cd5cfb9e0b.jpg
+  Q541376:
+    title:
+      fr: L'Arrestation du Christ
+      en: The Taking of Christ
+    painters:
+    - Q42207
+    source: commons.wikimedia.org/Caravaggio - The Taking of Christ restored.jpg
+    file: art-33d3f99283010f0aecbc.jpg
+  Q568100:
+    title:
+      fr: Descente de croix
+      en: The Descent from the Cross
+    painters:
+    - Q5598
+    source: commons.wikimedia.org/Rembrandt Harmensz. van Rijn 071.jpg
+    file: art-6af04ee38712bafffb6a.jpg
+  Q735326:
+    title:
+      fr: La Lamentation sur le Christ mort
+      en: Lamentation over the Dead Christ
+    painters:
+    - Q5669
+    source: commons.wikimedia.org/Sandro Botticelli - Lamentation over the Dead Christ.jpg
+    file: art-07358742cffd3cd11964.jpg
+  Q21401882:
+    title:
+      fr: Les pélerins d'Emmaüs
+      en: The Supper at Emmaus
+    painters:
+    - Q5598
+    source: commons.wikimedia.org/Rembrandt Harmensz. van Rijn 022.jpg
+    file: art-931906163ac3c9e7a68e.jpg
+  Q3223807:
+    title:
+      fr: Le Jugement dernier
+      en: The Last Judgment
+    painters:
+    - Q5664
+    source: commons.wikimedia.org/Fra Angelico — The Last Judgment.jpg
+    file: art-a2878407c65745455ad7.jpg
+  Q4015932:
+    title:
+      fr: The Calling of Matthew
+      en: The Calling of Matthew
+    painters:
+    - Q5581
+    source: commons.wikimedia.org/Vittore carpaccio, vocazione di san matteo.jpg
+    file: art-ba96ddeb037773b1b761.jpg
+  Q3850304:
+    title:
+      fr: The Decapitation of Saint John the Baptist
+      en: The Decapitation of Saint John the Baptist
+    painters:
+    - Q5811
+    source: commons.wikimedia.org/Masaccio martirio di san giovanni Battista.jpg
+    file: art-2be250d511f73c77101d.jpg
+  Q21712166:
+    title:
+      fr: Le Christ dans la tempête sur la mer de Galilée
+      en: Christ in the Storm on the Sea of Galilee
+    painters:
+    - Q209050
+    source: commons.wikimedia.org/Brueghel, Jan I - Christ in the Storm on the Sea of Galilee - 1596.jpg
+    file: art-3cb047f9c9750ad83cec.jpg
+  Q11825956:
+    title:
+      fr: Le Retour du fils prodigue
+      en: The Return of the Prodigal Son
+    painters:
+    - Q192062
+    source: commons.wikimedia.org/Return of the Prodigal Son 1667-1670 Murillo.jpg
+    file: art-694734bdbd394fa6b2a5.jpg
+  Q3224308:
+    title:
+      fr: Le Mariage de la Vierge
+      en: Marriage of the Virgin
+    painters:
+    - Q5827
+    source: commons.wikimedia.org/Pietro Perugino cat66.jpg
+    file: art-212857a7e20fa4ffbacf.jpg
+  Q15295671:
+    title:
+      fr: La Tour de Babel
+      en: The Tower of Babel
+    painters:
+    - Q43270
+    source: commons.wikimedia.org/Pieter Bruegel the Elder - The Tower of Babel (Rotterdam) - Google Art
+      Project.jpg
+    file: art-4dc4d62a5273b2fde056.jpg
+  Q3769182:
+    title:
+      fr: Judith tenant la tête d'Holopherne
+      en: Judith and Holofernes
+    painters:
+    - Q5681
+    source: commons.wikimedia.org/Andrea Mantegna 099.jpg
+    file: art-170e0732df39471ab42c.jpg
+  Q3948607:
+    title:
+      fr: Samson et Dalila
+      en: Samson and Delilah
+    painters:
+    - Q150679
+    source: commons.wikimedia.org/Anthonis van Dyck, Kunsthistorisches Museum Wien, Gemäldegalerie - Gefangennahme
+      Simsons - GG 512 - Kunsthistorisches Museum.jpg
+    file: art-2768e1cf9cd016fe3e22.jpg
+  Q4884677:
+    title:
+      fr: Le Festin de Balthazar
+      en: Belshazzar's Feast
+    painters:
+    - Q937096
+    source: commons.wikimedia.org/John Martin - Belshazzar's Feast - Google Art Project.jpg
+    file: art-52927a9166660acfe397.jpg
+  Q2466780:
+    title:
+      fr: Vénus Anadyomène
+      en: Venus Anadyomene
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/TITIAN - Venus Anadyomene (National Galleries of Scotland, c. 1520.
+      Oil on canvas, 75.8 x 57.6 cm).jpg
+    file: art-8d10b09ef0c6ba60c400.jpg
+  Q11694127:
+    title:
+      fr: Diane et Actéon
+      en: Diana and Actaeon
+    painters:
+    - Q170339
+    - Q191748
+    source: commons.wikimedia.org/Lucas Cranach d. Ä. 012.jpg
+    file: art-9a7a4ba669e56bb5b268.jpg
+  Q20881588:
+    title:
+      fr: Bacchus and Ariadne
+      en: Bacchus and Ariadne
+    painters:
+    - Q109061
+    source: commons.wikimedia.org/Bacchus and Ariadne.jpg
+    file: art-46968d311d47d3123222.jpg
+  Q835286:
+    title:
+      fr: Mars désarmé par Vénus
+      en: Mars Being Disarmed by Venus
+    painters:
+    - Q83155
+    source: commons.wikimedia.org/Jacques-Louis David - Mars desarme par Venus.JPG
+    file: art-e6e8d19b7b60ad267199.jpg
+  Q14425553:
+    title:
+      fr: Danaé
+      en: Danaë
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Tizian - Danae receiving the Golden Rain - Prado.jpg
+    file: art-b343e2cc2a415b65773b.jpg
+  Q66074053:
+    title:
+      fr: Laocoön
+      en: Laocoön
+    painters:
+    - Q223725
+    source: commons.wikimedia.org/Francesco Hayez - Laocoonte.jpg
+    file: art-9a8ae49c30cae6a81b7a.jpg
+  Q20268018:
+    title:
+      fr: The Expulsion of Adam and Eve from Paradise
+      en: The Expulsion of Adam and Eve from Paradise
+    painters:
+    - Q313498
+    source: commons.wikimedia.org/Benjamin West - The Expulsion of Adam and Eve from Paradise - 1984.175
+      - Art Institute of Chicago.jpg
+    file: art-92071f817d6fb20ca28b.jpg
+  Q3636743:
+    title:
+      fr: Le Baptême du Christ
+      en: Baptism of Christ
+    painters:
+    - Q8453
+    source: commons.wikimedia.org/Baptism of Christ by Cima da Conegliano.jpg
+    file: art-b3a0652332b6c901b5cf.jpg
+  Q48383869:
+    title:
+      fr: La Résurrection du Christ
+      en: The Resurrection of Christ
+    painters:
+    - Q17169
+    source: commons.wikimedia.org/Die Auferstehung Christi - Gemäldegalerie Berlin - 5193421.jpg
+    file: art-0709adec70a7d4d0cb4e.jpg
+  Q3997723:
+    title:
+      fr: La Transfiguration
+      en: Transfiguration of Christ
+    painters:
+    - Q17169
+    source: commons.wikimedia.org/Paris 1er - Musée du Louvre - Exposition Naples à Paris - La Transfiguration
+      (Giovanni Bellini).jpg
+    file: art-6a0c0b9f35d6899157d6.jpg
+  Q9367602:
+    title:
+      fr: The Liberation of Saint Peter
+      en: The Liberation of Saint Peter
+    painters:
+    - Q437233
+    source: commons.wikimedia.org/Hendrick ter Brugghen - The Liberation of Peter - 966 - Mauritshuis.jpg
+    file: art-45737d0eca983ede4865.jpg
+  Q9068317:
+    title:
+      fr: The Raising of Lazarus
+      en: The Raising of Lazarus
+    painters:
+    - Q15792
+    source: commons.wikimedia.org/'The Raising of Lazarus', tempera and gold on panel by Duccio di Buoninsegna,
+      1310–11, Kimbell Art Museum.jpg
+    file: art-944040136df48373b54f.jpg
+  Q3978277:
+    title:
+      fr: Suzanne et les Vieillards
+      en: Susanna and the Elders
+    painters:
+    - Q9319
+    source: commons.wikimedia.org/Jacopo Robusti, called Tintoretto - Susanna and the Elders - Google
+      Art Project.jpg
+    file: art-1d43431002268ff75bf2.jpg
+  Q19863025:
+    title:
+      fr: Bethsabée à la fontaine
+      en: Bathsheba at Her Toilet
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens 013.jpg
+    file: art-cbb278e26d5ba156bad7.jpg
+  Q3224378:
+    title:
+      fr: Le Massacre des Innocents
+      en: Massacre of the Innocents
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Nicolas Poussin - Le massacre des Innocents - Google Art Project.jpg
+    file: art-1e369b563f96cf4aa860.jpg
+  Q745098:
+    title:
+      fr: Le Repos pendant la fuite en Égypte
+      en: Rest on the Flight into Egypt
+    painters:
+    - Q42207
+    source: commons.wikimedia.org/Rest on the Flight into Egypt-Caravaggio (c.1597).jpg
+    file: art-6404d1e45b5bb0a1fbb2.jpg
+  Q3605563:
+    title:
+      fr: L’Adoration des bergers
+      en: Adoration of the Shepherds
+    painters:
+    - Q8459
+    source: commons.wikimedia.org/Giorgione - Adoration of the Shepherds - National Gallery of Art.jpg
+    file: art-b4a002f263ecd84a1ed3.jpg
+  Q23946:
+    title:
+      fr: La Visitation avec Marie-Jacobie et Marie-Salomé
+      en: Visitation
+    painters:
+    - Q191423
+    source: commons.wikimedia.org/La Visitation avec Marie-Jacobie et Marie-Salomé - Domenico Ghirlandaio
+      - Musée du Louvre Peintures INV 297 ; MR 240.jpg
+    file: art-3328b2f8576c4f175153.jpg
+  Q20354594:
+    title:
+      fr: Le Déluge
+      en: The Deluge
+    painters:
+    - Q937096
+    source: commons.wikimedia.org/Horror und Delight-Martin-The Deluge DSC2262.jpg
+    file: art-7e216af3ccdcd05c3bd5.jpg
+  Q43092504:
+    title:
+      fr: La parabole des aveugles
+      en: The Blind Leading the Blind
+    painters:
+    - Q255828
+    source: commons.wikimedia.org/Pieter Brueghel de Jonge - De gelijkenis van de blinden - 0062 - Rijksmuseum
+      Twenthe.jpg
+    file: art-8741963c264e32d6473e.jpg
+  Q6057315:
+    title:
+      fr: Paysage avec Jupiter et Io
+      en: Landscape with Jupiter and Io
+    painters:
+    - Q1357759
+    source: commons.wikimedia.org/Andrea Schiavone (Andrea Meldolla) - Landscape with Jupiter and Io -
+      WGA20993.jpg
+    file: art-f19685484ef9776bc46d.jpg
+  Q117832067:
+    title:
+      fr: Atalante et Hippomène
+      en: Hippomenes and Atalanta
+    painters:
+    - Q109061
+    source: commons.wikimedia.org/Guido Reni - Atalanta and Hippomenes - Google Art Project.jpg
+    file: art-e55cbf38d5aae85a7c93.jpg
+  Q5701552:
+    title:
+      fr: Apollon écorchant Marsyas
+      en: Apollo Flaying Marsyas
+    painters:
+    - Q297838
+    source: commons.wikimedia.org/José de Ribera - Apollo Flaying Marsyas - WGA19374.jpg
+    file: art-76d84d09b648ea3f3c27.jpg
+  Q26689523:
+    title:
+      fr: Oedipus and the Sphinx
+      en: Oedipus and the Sphinx
+    painters:
+    - Q23380
+    source: commons.wikimedia.org/Jean-Auguste-Dominique Ingres (1780-1867) - Oedipus and the Sphinx -
+      NG3290 - National Gallery.jpg
+    file: art-96e20d7307c14e0b3406.jpg
+  Q3201883:
+    title:
+      fr: L'Amour et Psyché
+      en: Cupid and Psyche
+    painters:
+    - Q83155
+    source: commons.wikimedia.org/Jacques-Louis David - Cupid and Psyche - 1962.37 - Cleveland Museum
+      of Art.tiff
+    file: art-b88529ee9a97737240f7.jpg
+  Q26508954:
+    title:
+      fr: Jupiter et Sémélé
+      en: Jupiter and Semele
+    painters:
+    - Q9319
+    source: commons.wikimedia.org/Jacopo Tintoretto (c.1518-1594) (attributed to) - Jupiter and Semele
+      - NG1476 - National Gallery.jpg
+    file: art-a891c2d72e3cca5a6868.jpg
+  Q17491572:
+    title:
+      fr: Galatée
+      en: Galatea
+    painters:
+    - Q203828
+    source: commons.wikimedia.org/Galatée, par Gustave Moreau.jpg
+    file: art-0d0c7ff725a244d9728c.jpg
+  Q746716:
+    title:
+      fr: Narcisse
+      en: Narcissus
+    painters:
+    - Q42207
+    source: commons.wikimedia.org/Caravaggio - Narciso (1597-1599).jpg
+    file: art-3eac7ffae873dd674f10.jpg
+  Q3110586:
+    title:
+      fr: L'Enlèvement des Sabines
+      en: The Rape of the Sabine Women
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/L'Enlèvement des Sabines - Nicolas Poussin - Musée du Louvre Peintures
+      INV 7290 ; MR 2335.jpg
+    file: art-5a9f391c22a06d9ccf82.jpg
+  Q119626558:
+    title:
+      fr: Charon Ferrying Souls Across the Styx
+      en: Charon Ferrying Souls Across the Styx
+    painters:
+    - Q285933
+    source: commons.wikimedia.org/Jan Brueghel the Younger Charon.jpg
+    file: art-506538394bb4aec62dfe.jpg
+  Q970808:
+    title:
+      fr: La Fuite en Égypte
+      en: The Flight into Egypt
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Poussin-Fuite en Egypte-MBA-Lyon.jpg
+    file: art-2af25679e6af1bb86010.jpg
+  Q878981:
+    title:
+      fr: Le Christ outragé
+      en: The Mocking of Christ
+    painters:
+    - Q154338
+    source: commons.wikimedia.org/Mathis Gothart Grünewald 062.jpg
+    file: art-20ae9c136fa4cddfacff.jpg
+  Q3212033:
+    title:
+      fr: La Présentation au Temple
+      en: Presentation at the Temple
+    painters:
+    - Q5681
+    source: commons.wikimedia.org/Andrea Mantegna (um 1431 - 1506) - The Presentation at the Temple -
+      29 - Gemäldegalerie.jpg
+    file: art-57e4a9c44c53f8c4ba01.jpg
+  Q3463890:
+    title:
+      fr: Saint Jean à Patmos
+      en: Saint John the Evangelist on the Island of Patmos
+    painters:
+    - Q297
+    source: commons.wikimedia.org/Diego Velázquez 018 (John the Evangelist from Patmos).jpg
+    file: art-086db8e020730f35ca2d.jpg
+  Q14914880:
+    title:
+      fr: Le Parnasse
+      en: Parnassus
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/El Parnaso (Poussin).jpg
+    file: art-b5b40adb752a1cfd7b04.jpg
+  Q1087249:
+    title:
+      fr: Christ Giving the Keys to St. Peter
+      en: Christ Giving the Keys to St. Peter
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Christ giving the Keys of Heaven to St. Peter by Peter Paul Rubens -
+      Gemäldegalerie - Berlin - Germany 2017.jpg
+    file: art-88cbf280cccc4faa89f8.jpg
+  Q2680589:
+    title:
+      fr: L'Agonie dans le jardin
+      en: The Agony in the Garden
+    painters:
+    - Q301
+    source: commons.wikimedia.org/El Greco 019.jpg
+    file: art-619878962d9cd640b4b4.jpg
+  Q3885854:
+    title:
+      fr: L'Origine de la Voie lactée
+      en: The Origin of the Milky Way
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens - The Birth of the Milky Way, 1636-1637.jpg
+    file: art-18521d3b809a1f586d4c.jpg
+  Q68809896:
+    title:
+      fr: Le Dénombrement de Bethléem
+      en: Census at Bethlehem
+    painters:
+    - Q255828
+    source: commons.wikimedia.org/Pieter Brueghel II - De volkstelling in Betlehem - 776 - Royal Museum
+      of Fine Arts Antwerp.tiff
+    file: art-0a6e70cccec943d9be10.jpg
+  Q20890710:
+    title:
+      fr: Moses Defending the Daughters of Jethro
+      en: Moses Defending the Daughters of Jethro
+    painters:
+    - Q553795
+    source: commons.wikimedia.org/Sbastien Bourdon - Moses Defending the Daughters of Jethro - 24.3 -
+      Minneapolis Institute of Arts.jpg
+    file: art-c8193a56e6ed31f00e46.jpg
+  Q594406:
+    title:
+      fr: La Chute des anges rebelles
+      en: The Fall of the Rebel Angels
+    painters:
+    - Q43270
+    source: commons.wikimedia.org/Pieter Bruegel the Elder - The Fall of the Rebel Angels - Google Art
+      Project.jpg
+    file: art-a6625e58546e2b0685aa.jpg
+  Q20486566:
+    title:
+      fr: Hercule à la croisée des chemins
+      en: Hercules at the Crossroads
+    painters:
+    - Q505613
+    source: commons.wikimedia.org/Pompeo batoni - Hercules at the crossroads.jpeg
+    file: art-3c3b79570fb39a9dc70f.jpg
+  Q97378807:
+    title:
+      fr: Aurora
+      en: Aurora
+    painters:
+    - Q334262
+    source: commons.wikimedia.org/Guercino - Ceiling painting, Casino dell'Aurora, 02aurora.jpg
+    file: art-bd73017b956479346de6.jpg
+  Q19904878:
+    title:
+      fr: Abraham Dismissing Hagar and Ishmael
+      en: Abraham Dismissing Hagar and Ishmael
+    painters:
+    - Q505150
+    source: commons.wikimedia.org/Nicolaes Maes - Dismissal of Hagar and Ishmael.jpg
+    file: art-e5603bc0368db263a5d8.jpg
+  Q3689725:
+    title:
+      fr: La Conversion de saint Paul
+      en: The Conversion of Saint Paul
+    painters:
+    - Q9348
+    source: commons.wikimedia.org/Francesco Mazzola gen. Parmigianino, , Kunsthistorisches Museum Wien,
+      Gemäldegalerie - Paulussturz - GG 2035 - Kunsthistorisches Museum.jpg
+    file: art-e78538cc8ae9dd2f2551.jpg
+  Q3705722:
+    title:
+      fr: La Mise au tombeau
+      en: The Entombment
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Entierro de Cristo (Tiziano).jpg
+    file: art-748bdd6a255c502d874c.jpg
+  Q20267989:
+    title:
+      fr: Jael Kills Sisera
+      en: Jael Kills Sisera
+    painters:
+    - Q447682
+    source: commons.wikimedia.org/Bartholomeus Spranger - Jael Kills Sisera - KMS3089 - Statens Museum
+      for Kunst.jpg
+    file: art-166e498094a3be95f5fc.jpg
+  Q598913:
+    title:
+      fr: La Crucifixion Mond
+      en: Mond Crucifixion
+    painters:
+    - Q5597
+    source: commons.wikimedia.org/CrocefissioneRaffaello.jpg
+    file: art-2fff767d4d6ffa7346db.jpg
+  Q16944352:
+    title:
+      fr: Prométhée supplicié
+      en: Prometheus Bound
+    painters:
+    - Q29231
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens, Flemish (active Italy, Antwerp, and England) - Prometheus
+      Bound - Google Art Project.jpg
+    file: art-0f91b5fbc8b6af0a6861.jpg
+  Q2459887:
+    title:
+      fr: Le Christ au denier
+      en: The Tribute Money
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Titian - The Tribute Money - Google Art Project (715452).jpg
+    file: art-ce542c971686633b1cf3.jpg
+  Q65049971:
+    title:
+      fr: Pallas et Arachné
+      en: Pallas and Arachne
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Rubens Arachne.jpg
+    file: art-b9fe40662c4f16243f21.jpg
+  Q9140602:
+    title:
+      fr: La Chute de l'Homme
+      en: The Fall of Man
+    painters:
+    - Q47551
+    source: commons.wikimedia.org/Tizian 091.jpg
+    file: art-8a8d6785f4ae7cada5df.jpg
+  Q110877925:
+    title:
+      fr: Le sommeil d'Endymion
+      en: The Sleep of Endymion
+    painters:
+    - Q334262
+    source: commons.wikimedia.org/Guercino - Endimione, 1647.jpg
+    file: art-d48004110c8a70f6768a.jpg
+  Q17519102:
+    title:
+      fr: Le Jugement de Pâris
+      en: The Judgement of Paris
+    painters:
+    - Q5599
+    source: commons.wikimedia.org/Peter Paul Rubens 115.jpg
+    file: art-5ebff047a6b141544f24.jpg
+  Q5573243:
+    title:
+      fr: Médée furieuse
+      en: Medea about to Kill her Children
+    painters:
+    - Q33477
+    source: commons.wikimedia.org/Eugène Delacroix - Medea about to Kill her Children - Musée du Louvre.jpg
+    file: art-aad6903c5693df98ff62.jpg
+  Q113513113:
+    title:
+      fr: Hylas et la Nymphe
+      en: Hylas and the Nymph
+    painters:
+    - Q163543
+    source: commons.wikimedia.org/Hylas and the Nymph by François Gérard.jpg
+    file: art-a091a35b8a368b68aadc.jpg
+  Q111577849:
+    title:
+      fr: Pygmalion et Galatée
+      en: Pygmalion and Galatea
+    painters:
+    - Q7803
+    source: commons.wikimedia.org/Angelo Bronzino 068.jpg
+    file: art-76e59f22a6b4de06b0b5.jpg
+  Q377810:
+    title:
+      fr: L'Adoration du Veau d'or
+      en: The Adoration of the Golden Calf
+    painters:
+    - Q41554
+    source: commons.wikimedia.org/Nicolas poussin, adorazione del vitello d'oro, 1633-34FXD.jpg
+    file: art-a378e198adc840e5c3b7.jpg
+  Q1087244:
+    title:
+      fr: Le Christ et la femme adultère
+      en: Christ and the Woman Taken in Adultery
+    painters:
+    - Q43270
+    source: commons.wikimedia.org/Pieter Bruegel (I) - Christ and the woman taken in adultery.jpg
+    file: art-7fcb4fd539947d20bab5.jpg
+  Q59710099:
+    title:
+      fr: Joseph Sold by His Brothers
+      en: Joseph Sold by His Brothers
+    painters:
+    - Q606129
+    source: commons.wikimedia.org/Castillo-jose vendido.jpg
+    file: art-89716f135246b4c2963b.jpg
+  Q48808013:
+    title:
+      fr: Doge Giovanni Mocenigo
+      en: Portrait of Doge Giovanni Mocenigo
+    painters:
+    - Q290407
+    source: commons.wikimedia.org/(Venice) Doge Giovanni Mocenigo by Gentile Bellini - Correr Museum.jpg
+    file: art-204663a1a65be9efc5e2.jpg
+  Q12859122:
+    title:
+      fr: Mrs. Hugh Hammersley
+      en: Mrs. Hugh Hammersley
+    painters:
+    - Q155626
+    source: commons.wikimedia.org/Mrs Hugh Hammersley.jpg
+    file: art-df299eb8cee017f296af.jpg
+  Q1189907:
+    title:
+      fr: Les Nymphéas
+      en: Water Lilies
+    painters:
+    - Q296
+    source: commons.wikimedia.org/Claude Monet 038.jpg
+    file: art-591c55bced599896da36.jpg
+  Q3937436:
+    title:
+      fr: Le Sultan Mehmet II
+      en: The Sultan Mehmet II
+    painters:
+    - Q290407
+    source: commons.wikimedia.org/Gentile Bellini (c.1429-1507) (attributed to) - The Sultan Mehmet II
+      - LOAN-NATIONAL GALLERY.425-2009 - Victoria and Albert Museum.jpg
+    file: art-712dda2a860cb2cb6f80.jpg
+  Q2664039:
+    title:
+      fr: Madame X
+      en: Madame X
+    painters:
+    - Q155626
+    source: commons.wikimedia.org/Sargent MadameX.jpeg
+    file: art-ae2b20ae406db74c0cb0.jpg
 painters:
   Q102272:
     name:
@@ -15911,11 +16567,6 @@ painters:
       en: Thomas Hart Benton
     born: 1889
     died: 1975
-  Q475098:
-    name:
-      fr: Martial Raysse
-      en: Martial Raysse
-    born: 1936
   Q47551:
     name:
       fr: Titien
@@ -18261,3 +18912,68 @@ painters:
       en: Maxime Du Camp
     born: 1822
     died: 1894
+  Q1357759:
+    name:
+      fr: Lambert Sustris
+      en: Lambert Sustris
+    born: 1515
+    died: 1584
+  Q170339:
+    name:
+      fr: Lucas Cranach le Jeune
+      en: Lucas Cranach the Younger
+    born: 1515
+    died: 1586
+  Q255828:
+    name:
+      fr: Pieter Brueghel le Jeune
+      en: Pieter Brueghel the Younger
+    born: 1564
+    died: 1638
+  Q285933:
+    name:
+      fr: Jan Brueghel le Jeune
+      en: Jan Brueghel the Younger
+    born: 1601
+    died: 1678
+  Q29231:
+    name:
+      fr: Frans Snyders
+      en: Frans Snyders
+    born: 1579
+    died: 1657
+  Q447682:
+    name:
+      fr: Bartholomeus Spranger
+      en: Bartholomeus Spranger
+    born: 1546
+    died: 1611
+  Q505613:
+    name:
+      fr: Pompeo Batoni
+      en: Pompeo Batoni
+    born: 1708
+    died: 1787
+  Q553795:
+    name:
+      fr: Sébastien Bourdon
+      en: Sébastien Bourdon
+    born: 1616
+    died: 1671
+  Q606129:
+    name:
+      fr: Antonio del Castillo y Saavedra
+      en: Antonio del Castillo y Saavedra
+    born: 1616
+    died: 1668
+  Q8453:
+    name:
+      fr: Cima da Conegliano
+      en: Giovanni Battista Cima da Conegliano
+    born: 1459
+    died: 1517
+  Q475098:
+    name:
+      fr: Martial Raysse
+      en: Martial Raysse
+    born: 1936

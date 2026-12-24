@@ -15,7 +15,7 @@ Vue lisible de la sélection : la source est [`data/level-1.yml`](../data/level-
 | L'Annonciation | Simone Martini et Lippo Memmi | 1333 | Offices, Florence |
 | Allégorie du bon et du mauvais gouvernement | Ambrogio Lorenzetti | 1338–1339 | Palazzo Pubblico, Sienne |
 
-## 2. Primitifs flamands — 1420-1520, Flandres
+## 2. Primitifs flamands — 1420-1520, Flandre
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -217,7 +217,7 @@ Vue lisible de la sélection : la source est [`data/level-1.yml`](../data/level-
 | Ophélie | John Everett Millais | 1851–1852 | Tate Britain, Londres |
 | L'Île des morts | Arnold Böcklin | 1880 | Kunstmuseum, Bâle |
 | Les Yeux clos | Odilon Redon | 1890 | Musée d'Orsay, Paris |
-| Le Cri | Edvard Munch ★ | 1893 | Galerie nationale, Oslo |
+| Le Cri | Edvard Munch ★ | 1893 | Musée national, Oslo |
 | Portrait d'Adele Bloch-Bauer I | Gustav Klimt ★ | 1907 | Neue Galerie, New York |
 | Le Baiser | Gustav Klimt ★ | 1907–1908 | Belvédère, Vienne |
 

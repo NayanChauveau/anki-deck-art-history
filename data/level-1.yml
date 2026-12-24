@@ -10,8 +10,9 @@
 # relations    : maîtres, élèves et rivaux, en question et réponse (étape 1.4).
 # painter_names: corrections des noms de peintres venus de Wikidata.
 # styles       : les indices qui trahissent le style de chaque peintre entraîné (étape 1.3).
-# scenes, saints, genres, genre_hierarchy, symbols : lire un tableau (étape 1.5) ; chaque scène et
-#                chaque genre est illustré par une œuvre déjà dans le niveau.
+# scenes, saints, genres, genre_hierarchy, symbols : lire un tableau (étape 1.5) ; chaque genre est
+#                illustré par une œuvre du niveau, chaque scène par une autre version, que nul niveau
+#                ne liste (scene_works), pour que sa carte ne répète pas celle du titre.
 # terms        : le vocabulaire (étape 1.6), avec une œuvre du niveau en exemple quand c'est possible.
 # museums      : les grands musées (étape 1.7) : place = le lieu des œuvres tel qu'écrit dans works,
 #                highlights = trois œuvres phares à y voir.
@@ -62,7 +63,7 @@ movements:
   - 1420
   - 1520
   place:
-    fr: Flandres
+    fr: Flandre
     en: Flanders
   traits:
     fr:
@@ -118,6 +119,7 @@ movements:
     en: Botticelli
   emblem: Q151047
 - id: haute-renaissance
+  highlights: [Q12418, Q186953, Q500242]
   name:
     fr: Haute Renaissance
     en: High Renaissance
@@ -240,6 +242,7 @@ movements:
     en: El Greco
   emblem: Q867403
 - id: baroque
+  highlights: [Q969377, Q2653851, Q208758]
   name:
     fr: Baroque et caravagisme
     en: Baroque and Caravaggism
@@ -725,8 +728,8 @@ timeline:
 - postimpressionnisme
 - fauvisme-expressionnisme
 - cubisme-futurisme
-- surrealisme
 - abstraction
+- surrealisme
 - pop-art
 events:
 - id: de-pictura
@@ -910,6 +913,7 @@ key_painters:
   Q7814:
     name: Giotto
     movement: trecento
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -919,6 +923,7 @@ key_painters:
   Q102272:
     name: Jan van Eyck
     movement: primitifs-flamands
+    circa_born: true
     country:
       fr: Flandre (Belgique actuelle)
       en: Flanders (now Belgium)
@@ -928,6 +933,7 @@ key_painters:
   Q130531:
     name: Jérôme Bosch
     movement: primitifs-flamands
+    circa_born: true
     country:
       fr: Pays-Bas
       en: Netherlands
@@ -946,6 +952,7 @@ key_painters:
   Q5669:
     name: Sandro Botticelli
     movement: premiere-renaissance
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -955,6 +962,7 @@ key_painters:
   Q762:
     name: Léonard de Vinci
     movement: haute-renaissance
+    highlights: [Q12418, Q128910]
     country:
       fr: Italie
       en: Italy
@@ -982,6 +990,7 @@ key_painters:
   Q47551:
     name: Titien
     movement: renaissance-venitienne
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -1002,6 +1011,7 @@ key_painters:
   Q43270:
     name: Pieter Bruegel l'Ancien
     movement: renaissance-nordique
+    circa_born: true
     country:
       fr: Flandre (Belgique actuelle)
       en: Flanders (now Belgium)
@@ -1011,6 +1021,7 @@ key_painters:
   Q48319:
     name: Hans Holbein le Jeune
     movement: renaissance-nordique
+    circa_born: true
     country:
       fr: Allemagne, puis Angleterre
       en: Germany, then England
@@ -1125,6 +1136,7 @@ key_painters:
   Q83155:
     name: Jacques-Louis David
     movement: neoclassicisme
+    highlights: [Q476458, Q1231009]
     country:
       fr: France
       en: France
@@ -1225,6 +1237,7 @@ key_painters:
   Q296:
     name: Claude Monet
     movement: impressionnisme
+    highlights: [Q328523, Q1189907]
     country:
       fr: France
       en: France
@@ -1270,6 +1283,7 @@ key_painters:
   Q5582:
     name: Vincent van Gogh
     movement: postimpressionnisme
+    highlights: [Q45585, Q21948567]
     country:
       fr: Pays-Bas (actif en France)
       en: Netherlands (active in France)
@@ -1422,6 +1436,9 @@ painter_names:
   Q214074:
     fr: Claude Lorrain
     en: Claude Lorrain
+  Q43270:
+    fr: Pieter Bruegel l'Ancien
+    en: Pieter Bruegel the Elder
 relations:
 - id: perugin-raphael
   question:
@@ -1488,11 +1505,13 @@ relations:
     fr: Qui fut le maître de Fragonard ?
     en: Who was Fragonard's master?
   answer:
-    fr: François Boucher
-    en: François Boucher
+    fr: François Boucher, après quelques mois chez Chardin
+    en: François Boucher, after a few months with Chardin
   detail:
-    fr: Boucher l'envoya parfaire sa formation à l'Académie avant qu'il remporte le prix de Rome.
-    en: Boucher sent him to complete his training at the Academy before he won the Prix de Rome.
+    fr: Boucher l'envoya d'abord chez Chardin, puis le reprit dans son atelier ; Fragonard remporta le prix de Rome
+      en 1752 sans avoir été élève de l'Académie.
+    en: Boucher first sent him to Chardin, then took him back into his studio; Fragonard won the Prix de Rome in
+      1752 without having studied at the Academy.
 - id: david-ingres
   question:
     fr: Qui fut le maître d'Ingres ?
@@ -1646,15 +1665,16 @@ styles:
     fr: Huile minutieuse, reflets et textures précis, donateurs en prière, paysages lointains.
     en: Meticulous oil paint, precise reflections and textures, praying donors, distant landscapes.
   Q68631:
-    fr: Émotion intense, larmes et visages douloureux, figures sculpturales sur fond resserré.
-    en: Intense emotion, tears and grieving faces, sculptural figures in a shallow space.
+    fr: Figures élancées aux contours nets, drapés cassés, visages graves, souvent en larmes dans les scènes de
+      la Passion.
+    en: Slender figures with crisp outlines, angular drapery, solemn faces, often in tears in scenes of the Passion.
 scenes:
 - id: annonciation
   kind: bible
   name:
     fr: L'Annonciation
     en: The Annunciation
-  work: Q2378534
+  work: Q2734881
   clues:
     fr: L'ange Gabriel annonce à Marie qu'elle portera le Christ ; lys blanc, colombe du Saint-Esprit, Marie souvent
       en train de lire.
@@ -1664,7 +1684,7 @@ scenes:
   name:
     fr: L'Adoration des mages
     en: The Adoration of the Magi
-  work: Q488825
+  work: Q2628761
   clues:
     fr: Trois rois, souvent de trois âges, offrent or, encens et myrrhe à l'Enfant ; étoile, crèche et cortège.
     en: Three kings, often of three ages, offer gold, frankincense and myrrh to the Child; star, stable and retinue.
@@ -1673,7 +1693,7 @@ scenes:
   name:
     fr: La Cène
     en: The Last Supper
-  work: Q128910
+  work: Q3699475
   clues:
     fr: Le Christ et les douze apôtres à table, la veille de sa mort ; Judas souvent isolé, tenant la bourse ; pain
       et vin.
@@ -1684,16 +1704,16 @@ scenes:
   name:
     fr: Le Baiser de Judas
     en: The Kiss of Judas
-  work: Q3504778
+  work: Q541376
   clues:
-    fr: Judas embrasse Jésus pour le désigner aux soldats ; torches, lances, Pierre tranchant l'oreille d'un serviteur.
-    en: Judas kisses Jesus to point him out to the soldiers; torches, lances, Peter cutting off a servant's ear.
+    fr: Judas embrasse Jésus pour le désigner aux soldats en armes ; torches ou lanternes, disciples qui fuient, parfois Pierre tranchant l'oreille d'un serviteur.
+    en: Judas kisses Jesus to point him out to the armed soldiers; torches or lanterns, fleeing disciples, sometimes Peter cutting off a servant's ear.
 - id: descente-croix
   kind: bible
   name:
     fr: La Descente de croix
     en: The Descent from the Cross
-  work: Q568847
+  work: Q568100
   clues:
     fr: Joseph d'Arimathie et Nicodème descendent de la croix le corps du Christ ; échelle, linceul, Marie évanouie.
     en: Joseph of Arimathea and Nicodemus lower Christ's body from the cross; ladder, shroud, the fainting Virgin.
@@ -1702,7 +1722,7 @@ scenes:
   name:
     fr: La Lamentation sur le Christ mort
     en: The Lamentation
-  work: Q2067212
+  work: Q735326
   clues:
     fr: Les proches pleurent autour du corps du Christ étendu ; avec la Vierge seule tenant son fils sur ses genoux,
       c'est une Pietà.
@@ -1713,7 +1733,7 @@ scenes:
   name:
     fr: Les Pèlerins d'Emmaüs
     en: The Supper at Emmaus
-  work: Q318947
+  work: Q21401882
   clues:
     fr: Deux disciples reconnaissent le Christ ressuscité au moment où il bénit le pain, à l'auberge.
     en: Two disciples recognise the risen Christ as he blesses the bread at an inn.
@@ -1722,7 +1742,7 @@ scenes:
   name:
     fr: Le Jugement dernier
     en: The Last Judgment
-  work: Q567861
+  work: Q3223807
   clues:
     fr: Le Christ juge au centre ; à sa droite les élus montent au ciel, à sa gauche les damnés tombent en enfer
       ; anges aux trompettes.
@@ -1733,16 +1753,16 @@ scenes:
   name:
     fr: La Vocation de saint Matthieu
     en: The Calling of Saint Matthew
-  work: Q969377
+  work: Q4015932
   clues:
-    fr: Le Christ désigne du doigt Matthieu, collecteur d'impôts assis à sa table avec ses pièces.
-    en: Christ points at Matthew, a tax collector sitting at his table with his coins.
+    fr: Le Christ appelle Matthieu, collecteur d'impôts, qui quitte sa table couverte de pièces pour le suivre.
+    en: Christ calls Matthew, a tax collector, who leaves his table covered with coins to follow him.
 - id: decollation
   kind: bible
   name:
     fr: La Décollation de saint Jean-Baptiste
     en: The Beheading of Saint John the Baptist
-  work: Q2727560
+  work: Q3850304
   clues:
     fr: Le prophète est décapité dans sa prison à la demande de Salomé ; un plateau attend sa tête.
     en: The prophet is beheaded in his prison at Salome's request; a dish waits for his head.
@@ -1751,7 +1771,7 @@ scenes:
   name:
     fr: La Tempête apaisée
     en: Christ Calming the Storm
-  work: Q2246489
+  work: Q21712166
   clues:
     fr: Les disciples luttent dans une barque secouée par la tempête ; le Christ, réveillé, va calmer les flots.
     en: The disciples struggle in a boat tossed by the storm; Christ, woken, is about to calm the waves.
@@ -1760,7 +1780,7 @@ scenes:
   name:
     fr: Le Retour du fils prodigue
     en: The Return of the Prodigal Son
-  work: Q512755
+  work: Q11825956
   clues:
     fr: Le fils qui a dilapidé son héritage revient en haillons et s'agenouille ; son père l'accueille et lui pardonne.
     en: The son who squandered his inheritance returns in rags and kneels; his father welcomes and forgives him.
@@ -1769,7 +1789,7 @@ scenes:
   name:
     fr: Le Mariage de la Vierge
     en: The Marriage of the Virgin
-  work: Q2030685
+  work: Q3224308
   clues:
     fr: Joseph passe l'anneau au doigt de Marie devant le grand prêtre ; un prétendant éconduit brise sa baguette
       restée sans fleurs.
@@ -1789,7 +1809,7 @@ scenes:
   name:
     fr: La Tour de Babel
     en: The Tower of Babel
-  work: Q15293656
+  work: Q15295671
   clues:
     fr: Les hommes bâtissent une tour pour atteindre le ciel ; Dieu les punit en confondant leurs langues.
     en: People build a tower to reach heaven; God punishes them by confusing their languages.
@@ -1798,27 +1818,25 @@ scenes:
   name:
     fr: Judith et Holopherne
     en: Judith and Holofernes
-  work: Q3769169
+  work: Q3769182
   clues:
-    fr: La veuve Judith décapite le général assyrien Holopherne pour sauver sa ville, aidée de sa servante.
-    en: The widow Judith beheads the Assyrian general Holofernes to save her town, helped by her maid.
+    fr: La veuve Judith tranche la tête du général assyrien Holopherne pour sauver sa ville, puis l'emporte dans un sac tenu par sa servante.
+    en: The widow Judith cuts off the head of the Assyrian general Holofernes to save her town, then carries it off in a sack held by her maid.
 - id: samson-dalila
   kind: bible
   name:
     fr: Samson et Dalila
     en: Samson and Delilah
-  work: Q2594673
+  work: Q3948607
   clues:
-    fr: Samson dort sur les genoux de Dalila ; on lui coupe les cheveux, source de sa force, avant de le livrer
-      aux Philistins.
-    en: Samson sleeps on Delilah's lap; his hair, the source of his strength, is cut before he is handed to the
-      Philistines.
+    fr: Pendant le sommeil de Samson, Dalila fait couper ses cheveux, source de sa force, et les Philistins se jettent sur lui.
+    en: While Samson sleeps, Delilah has his hair, the source of his strength, cut off, and the Philistines fall upon him.
 - id: balthazar
   kind: bible
   name:
     fr: Le Festin de Balthazar
     en: Belshazzar's Feast
-  work: Q1167932
+  work: Q4884677
   clues:
     fr: Pendant un banquet, une main mystérieuse écrit sur le mur la chute prochaine du roi de Babylone.
     en: During a banquet, a mysterious hand writes on the wall the coming fall of the king of Babylon.
@@ -1827,16 +1845,16 @@ scenes:
   name:
     fr: La Naissance de Vénus
     en: The Birth of Venus
-  work: Q151047
+  work: Q2466780
   clues:
-    fr: Née de l'écume de la mer, Vénus arrive sur le rivage debout sur une coquille, poussée par les vents.
-    en: Born from the sea foam, Venus comes ashore standing on a shell, blown by the winds.
+    fr: Née de l'écume de la mer, Vénus nue sort des flots ou arrive sur une coquille ; elle tord souvent sa chevelure mouillée.
+    en: Born of the sea foam, the naked Venus rises from the waves or comes ashore on a shell; she often wrings out her wet hair.
 - id: diane-acteon
   kind: myth
   name:
     fr: Diane et Actéon
     en: Diana and Actaeon
-  work: Q2528177
+  work: Q11694127
   clues:
     fr: Le chasseur Actéon surprend Diane au bain avec ses nymphes ; elle le changera en cerf, dévoré par ses chiens.
     en: The hunter Actaeon surprises Diana bathing with her nymphs; she will turn him into a stag, torn apart by
@@ -1846,10 +1864,10 @@ scenes:
   name:
     fr: Bacchus et Ariane
     en: Bacchus and Ariadne
-  work: Q1206860
+  work: Q20881588
   clues:
-    fr: Abandonnée par Thésée sur l'île de Naxos, Ariane voit arriver Bacchus sur un char tiré par des fauves.
-    en: Abandoned by Theseus on the island of Naxos, Ariadne sees Bacchus arrive on a chariot drawn by big cats.
+    fr: Abandonnée par Thésée sur l'île de Naxos, Ariane, seule sur le rivage, voit venir Bacchus, souvent sur un char tiré par des fauves.
+    en: Abandoned by Theseus on the island of Naxos, Ariadne, alone on the shore, sees Bacchus come to her, often on a chariot drawn by big cats.
 - id: leucippe
   kind: myth
   name:
@@ -1864,16 +1882,16 @@ scenes:
   name:
     fr: Vénus et Mars
     en: Venus and Mars
-  work: Q2293953
+  work: Q835286
   clues:
-    fr: 'Mars, dieu de la guerre, dort désarmé tandis que Vénus veille : l''amour l''emporte sur la guerre.'
-    en: 'Mars, god of war, sleeps disarmed while Venus watches: love triumphs over war.'
+    fr: 'Vénus désarme Mars, dieu de la guerre, endormi ou sous le charme, pendant que des amours jouent avec ses armes : l''amour l''emporte sur la guerre.'
+    en: 'Venus disarms Mars, god of war, asleep or spellbound, while cupids play with his weapons: love triumphs over war.'
 - id: danae
   kind: myth
   name:
     fr: Danaé
     en: Danaë
-  work: Q1445107
+  work: Q14425553
   clues:
     fr: Enfermée par son père, Danaé reçoit Jupiter changé en pluie d'or ; de leur union naîtra Persée.
     en: Locked away by her father, Danaë receives Jupiter in the form of a shower of gold; Perseus will be born
@@ -1883,11 +1901,104 @@ scenes:
   name:
     fr: Laocoon
     en: Laocoön
-  work: Q2255224
+  work: Q66074053
   clues:
     fr: Le prêtre troyen et ses fils sont étouffés par des serpents envoyés par les dieux pour avoir mis en garde
       contre le cheval de Troie.
     en: The Trojan priest and his sons are crushed by serpents sent by the gods for warning against the Trojan Horse.
+scene_works:
+- id: Q2734881
+  title:
+    fr: L'Annonciation
+    en: The Annunciation
+- id: Q2628761
+  title:
+    fr: L'Adoration des mages
+    en: The Adoration of the Magi
+- id: Q3699475
+  title:
+    fr: La Cène
+    en: The Last Supper
+- id: Q541376
+  title:
+    fr: L'Arrestation du Christ
+    en: The Taking of Christ
+- id: Q568100
+  title:
+    fr: La Descente de croix
+    en: The Descent from the Cross
+- id: Q735326
+  title:
+    fr: Lamentation sur le Christ mort
+    en: Lamentation over the Dead Christ
+- id: Q21401882
+  title:
+    fr: Les Pèlerins d'Emmaüs
+    en: The Supper at Emmaus
+- id: Q3223807
+  title:
+    fr: Le Jugement dernier
+    en: The Last Judgement
+- id: Q4015932
+  title:
+    fr: La Vocation de saint Matthieu
+    en: The Calling of Saint Matthew
+- id: Q3850304
+  title:
+    fr: La Décollation de saint Jean-Baptiste
+    en: The Beheading of Saint John the Baptist
+- id: Q21712166
+  title:
+    fr: Le Christ dans la tempête sur la mer de Galilée
+    en: Christ in the Storm on the Sea of Galilee
+- id: Q11825956
+  title:
+    fr: Le Retour du fils prodigue
+    en: The Return of the Prodigal Son
+- id: Q3224308
+  title:
+    fr: Le Mariage de la Vierge
+    en: The Marriage of the Virgin
+- id: Q15295671
+  title:
+    fr: La Petite Tour de Babel
+    en: The Little Tower of Babel
+- id: Q3769182
+  title:
+    fr: Judith et Holopherne
+    en: Judith and Holofernes
+- id: Q3948607
+  title:
+    fr: Samson et Dalila
+    en: Samson and Delilah
+- id: Q4884677
+  title:
+    fr: Le Festin de Balthazar
+    en: Belshazzar's Feast
+- id: Q2466780
+  title:
+    fr: Vénus anadyomène
+    en: Venus Anadyomene
+- id: Q11694127
+  title:
+    fr: Diane et Actéon
+    en: Diana and Actaeon
+- id: Q20881588
+  title:
+    fr: Bacchus et Ariane
+    en: Bacchus and Ariadne
+- id: Q835286
+  title:
+    fr: Mars désarmé par Vénus et les Grâces
+    en: Mars Being Disarmed by Venus
+- id: Q14425553
+  title:
+    fr: Danaé
+    en: Danaë
+- id: Q66074053
+  title:
+    fr: Laocoon
+    en: Laocoön
 saints:
 - id: pierre
   name:
@@ -1939,6 +2050,7 @@ saints:
     fr: Le taureau ailé ; souvent en train de peindre la Vierge
     en: The winged ox; often painting the Virgin
 - id: catherine
+  feminine: true
   name:
     fr: Sainte Catherine d'Alexandrie
     en: Saint Catherine of Alexandria
@@ -1960,6 +2072,7 @@ saints:
     fr: Le gril sur lequel il fut brûlé
     en: The gridiron on which he was burned
 - id: barbe
+  feminine: true
   name:
     fr: Sainte Barbe
     en: Saint Barbara
@@ -1967,6 +2080,7 @@ saints:
     fr: Une tour
     en: A tower
 - id: lucie
+  feminine: true
   name:
     fr: Sainte Lucie
     en: Saint Lucy
@@ -1974,6 +2088,7 @@ saints:
     fr: Ses yeux posés sur un plateau
     en: Her eyes on a dish
 - id: madeleine
+  feminine: true
   name:
     fr: Marie-Madeleine
     en: Mary Magdalene
@@ -2077,6 +2192,7 @@ symbols:
     fr: Le temps qui s'écoule
     en: Time running out
 - id: fleurs-fanees
+  plural: true
   symbol:
     fr: Des fleurs fanées ou des fruits gâtés
     en: Wilting flowers or rotting fruit
@@ -2147,6 +2263,7 @@ symbols:
     fr: Une belle apparence qui cache l'amertume
     en: A fair appearance hiding bitterness
 - id: instruments
+  plural: true
   symbol:
     fr: Des instruments de musique
     en: Musical instruments
@@ -2523,7 +2640,7 @@ works:
 - id: Q979440
   title:
     fr: L'Annonciation
-    en: Annunciation with Saints Maxima and Ansanus
+    en: The Annunciation
   date: '1333'
   movement: trecento
   place:
@@ -3825,12 +3942,15 @@ works:
     en: Water Lilies
   date: 1914-1926
   movement: impressionnisme
+  image: commons.wikimedia.org/Claude Monet 038.jpg
   place:
     fr: Musée de l'Orangerie, Paris
     en: Musée de l'Orangerie, Paris
   note:
-    fr: De grandes toiles sans horizon peintes dans le jardin de Giverny, offertes par Monet à l'État après 1918.
-    en: Huge canvases with no horizon painted in his Giverny garden, given by Monet to the French State after 1918.
+    fr: Une série d'environ 250 toiles ; les plus grandes, sans horizon, peintes d'après le bassin de Giverny,
+      furent offertes par Monet à l'État après 1918.
+    en: A series of some 250 canvases; the largest, with no horizon, painted from the Giverny pond, were given by
+      Monet to the French State after 1918.
 - id: Q5966403
   title:
     fr: Le Berceau
@@ -4091,8 +4211,8 @@ works:
   date: '1893'
   movement: symbolisme
   place:
-    fr: Galerie nationale, Oslo
-    en: National Gallery, Oslo
+    fr: Musée national, Oslo
+    en: National Museum, Oslo
   note:
     fr: 'Un personnage hurle sous un ciel rouge sang : l''angoisse moderne. Il en existe plusieurs versions.'
     en: 'A figure screams under a blood-red sky: modern anxiety. Several versions exist.'
@@ -4705,7 +4825,7 @@ training:
   movement: haute-renaissance
   title:
     fr: La Fornarina
-    en: La fornarina
+    en: La Fornarina
 - id: Q794077
   painter: Q47551
   movement: renaissance-venitienne
@@ -4752,7 +4872,7 @@ training:
   painter: Q43270
   movement: renaissance-nordique
   title:
-    fr: Les Jeux d’enfants
+    fr: Les Jeux d'enfants
     en: Children's Games
 - id: Q2714617
   painter: Q301
@@ -4824,7 +4944,7 @@ training:
   painter: Q5599
   movement: baroque
   title:
-    fr: La Descente de Croix
+    fr: La Descente de croix
     en: The Descent from the Cross
 - id: Q766782
   painter: Q5598
@@ -5456,10 +5576,10 @@ pairs:
   - Q1571678
   - Q6025964
   clue:
-    fr: 'Entre 1908 et 1912, ils peignent presque pareil : Braque préfère natures mortes, instruments et lettres
-      au pochoir ; Picasso, les figures et les visages.'
-    en: 'Between 1908 and 1912 they paint almost alike: Braque prefers still lifes, instruments and stencilled letters;
-      Picasso, figures and faces.'
+    fr: 'Entre 1908 et 1912, ils peignent presque pareil, natures mortes comme figures : Braque, en tons doux gris
+      et ocre, aime les instruments de musique ; Picasso taille des facettes plus anguleuses et plus contrastées.'
+    en: 'Between 1908 and 1912 they paint almost alike, still lifes and figures alike: Braque, in soft greys and ochres,
+      loves musical instruments; Picasso cuts sharper, more contrasted facets.'
 - id: van-gogh-gauguin
   works:
   - Q674846
@@ -5481,13 +5601,16 @@ pairs:
   - Q3137278
   - Q2619037
   clue:
-    fr: David, le maître, peint des scènes héroïques en frise ; Ingres, son élève, des lignes plus pures et des
-      corps plus étirés.
-    en: David, the master, paints heroic frieze-like scenes; Ingres, his pupil, purer lines and more elongated bodies.
+    fr: 'David, le maître : fond nu, pose sobre, presque aucun accessoire. Ingres, son élève : lignes pures, corps
+      étirés, étoffes, bijoux et décor luxueux rendus avec minutie.'
+    en: 'David, the master: a bare background, a plain pose, hardly any props. Ingres, his pupil: pure lines, elongated
+      bodies, fabrics, jewels and rich settings painted in detail.'
 - id: van-eyck-van-der-weyden
   works:
   - Q2480921
   - Q286096
   clue:
-    fr: Van Eyck décrit le monde avec une précision calme ; Van der Weyden met l'accent sur l'émotion et les larmes.
-    en: Van Eyck describes the world with calm precision; Van der Weyden stresses emotion and tears.
+    fr: Van Eyck décrit le monde avec une précision calme, lumière douce et textures minutieuses ; Van der Weyden,
+      plus graphique, dessine des figures élancées aux contours nets et aux drapés cassés.
+    en: Van Eyck describes the world with calm precision, soft light and meticulous textures; Van der Weyden, more
+      linear, draws slender figures with crisp outlines and angular drapery.
