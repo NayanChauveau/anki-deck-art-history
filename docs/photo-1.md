@@ -164,7 +164,7 @@ Les courants portent leurs propres identifiants, jamais ceux des mouvements de p
 | Prise d'otages de Munich ◆ | Kurt Strumpf | 1972 | Munich, village olympique |
 | La Bille bleue ◆ | L'équipage d'Apollo 17 | 1972 | En route vers la Lune, mission Apollo 17 |
 
-## Portrait et mode — 1930-1990, Paris et New York
+## Portrait et mode — 1930-2000, Paris et New York
 
 | Photo | Photographe | Date | Contexte |
 | --- | --- | --- | --- |
@@ -194,7 +194,7 @@ Les courants portent leurs propres identifiants, jamais ceux des mouvements de p
 | Rhein II | Andreas Gursky ★ | 1999 | Le Rhin près de Düsseldorf, retouché par ordinateur |
 | 99 Cent II Diptychon | Andreas Gursky ★ | 2001 | Un magasin à prix unique de Los Angeles |
 
-## Photographie plasticienne — 1975-2020, Amérique du Nord et Europe
+## Photographie mise en scène — 1975-2020, Amérique du Nord et Europe
 
 | Photo | Photographe | Date | Contexte |
 | --- | --- | --- | --- |
@@ -270,8 +270,8 @@ Les courants portent leurs propres identifiants, jamais ceux des mouvements de p
 | Weegee | Photographie de rue | États-Unis (né en Galicie) |
 | William Eggleston | Nouvelle couleur | États-Unis |
 | Andreas Gursky | École de Düsseldorf | Allemagne |
-| Cindy Sherman | Photographie plasticienne | États-Unis |
-| Jeff Wall | Photographie plasticienne | Canada |
+| Cindy Sherman | Photographie mise en scène | États-Unis |
+| Jeff Wall | Photographie mise en scène | Canada |
 | Steve McCurry | Photojournalisme contemporain | États-Unis |
 
 ## Événements

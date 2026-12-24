@@ -272,7 +272,7 @@ movements:
     en: Portrait and fashion
   period:
   - 1930
-  - 1990
+  - 2000
   place:
     fr: Paris et New York
     en: Paris and New York
@@ -376,7 +376,7 @@ movements:
   emblem: Q388850
 - id: photographie-plasticienne
   name:
-    fr: Photographie plasticienne
+    fr: Photographie mise en scène
     en: Staged photography
   period:
   - 1975
@@ -624,9 +624,10 @@ photographers:
       fr: France
       en: France
     anecdote:
-      fr: Il fixe la première image durable sur une plaque d'étain enduite de bitume, après une pose de plusieurs
-        heures.
-      en: He fixed the first lasting image on a bitumen-coated pewter plate, after an exposure of several hours.
+      fr: Avant ses images, il inventa avec son frère Claude un moteur, le pyréolophore ; en 1829, il s'associa avec
+        Daguerre, qui poursuivit ses recherches après sa mort.
+      en: Before his pictures, he invented an engine, the Pyréolophore, with his brother Claude; in 1829 he went into
+        partnership with Daguerre, who carried on his research after his death.
   Q131405:
     name: Louis Daguerre
     movement: pionniers
@@ -711,7 +712,7 @@ photographers:
     movement: ere-du-collodion
     country:
       fr: Royaume-Uni et États-Unis
-      en: United Kingdom and United States
+      en: United Kingdom and the United States
     anecdote:
       fr: Il tua l'amant de sa femme en 1874 et fut acquitté ; quatre ans plus tard, il décomposait le galop d'un
         cheval.
@@ -839,8 +840,10 @@ photographers:
       fr: Hongrie et Allemagne
       en: Hungary and Germany
     anecdote:
-      fr: Professeur au Bauhaus, il commanda par téléphone des tableaux en émail à une usine d'enseignes.
-      en: A Bauhaus teacher, he ordered enamel paintings from a sign factory by telephone.
+      fr: Futur professeur du Bauhaus, il aurait commandé par téléphone, en 1922, des tableaux en émail à une usine
+        d'enseignes.
+      en: A future Bauhaus teacher, he is said to have ordered enamel paintings from a sign factory by telephone in
+        1922.
   Q46139:
     name: Man Ray
     movement: surrealisme-photographique
@@ -874,7 +877,7 @@ photographers:
     movement: photographie-humaniste
     country:
       fr: Hongrie, France et États-Unis
-      en: Hungary, France and United States
+      en: Hungary, France and the United States
     anecdote:
       fr: 'Installé à New York en 1936, il se sentit méconnu : Life refusa ses photos parce qu''elles « en disaient
         trop ».'
@@ -885,7 +888,7 @@ photographers:
     movement: photojournalisme
     country:
       fr: Hongrie, puis France et États-Unis
-      en: Hungary, then France and United States
+      en: Hungary, then France and the United States
     anecdote:
       fr: « Robert Capa » est un nom inventé avec sa compagne Gerda Taro pour vendre plus cher les photos d'Endre
         Friedmann.
@@ -896,7 +899,7 @@ photographers:
     movement: photojournalisme
     country:
       fr: Allemagne et États-Unis
-      en: Germany and United States
+      en: Germany and the United States
     anecdote:
       fr: L'un des quatre premiers photographes de Life, il en signa près de 90 couvertures.
       en: One of Life's first four photographers, he shot nearly 90 of its covers.
@@ -984,6 +987,7 @@ photographers:
   Q229455:
     name: Cindy Sherman
     movement: photographie-plasticienne
+    feminine: true
     country: *id003
     anecdote:
       fr: Elle est le modèle de presque toutes ses photos, mais refuse qu'on les appelle des autoportraits.
@@ -1003,9 +1007,12 @@ photographers:
     movement: photojournalisme-contemporain
     country: *id003
     anecdote:
-      fr: Il passa en Afghanistan en 1979 déguisé en habits locaux, ses pellicules cousues dans ses vêtements.
+      fr: Il passa en Afghanistan en 1979 vêtu à l'afghane, ses pellicules cousues dans ses vêtements.
       en: He crossed into Afghanistan in 1979 in local dress, with his film sewn into his clothes.
 creator_names:
+  Q19242:
+    fr: William Anders
+    en: William Anders
   Q238364:
     fr: Margaret Bourke-White
     en: Margaret Bourke-White
@@ -1074,8 +1081,10 @@ styles:
     fr: 'Tirages bruns et doux du négatif papier : objets alignés, dentelle, feuilles, façades de Lacock Abbey.'
     en: 'Soft brown prints from paper negatives: rows of objects, lace, leaves, the façades of Lacock Abbey.'
   Q345666:
-    fr: Campements et collines nues de Crimée, officiers posant ; ou scènes orientalistes posées en studio.
-    en: Camps and bare Crimean hills, officers posing; or orientalist scenes staged in the studio.
+    fr: Campements et collines nues de Crimée, officiers posant ; paysages et cours d'eau du pays de Galles ; ou scènes
+      orientalistes posées en studio.
+    en: Camps and bare Crimean hills, officers posing; rivers and landscapes of Wales; or orientalist scenes staged
+      in the studio.
   Q515839:
     fr: 'Les marais du Norfolk : barques, roseaux, paysans au travail, net au centre et plus doux sur les bords.'
     en: 'The Norfolk marshes: boats, reeds, country people at work, sharp in the centre and softer at the edges.'
@@ -1086,8 +1095,8 @@ styles:
     fr: Objets et ombres cadrés jusqu'à l'abstraction (bols, clôture, porche), lumière franche.
     en: Objects and shadows framed to the point of abstraction (bowls, fence, porch), crisp light.
   Q190568:
-    fr: 'Grilles de vues successives sur fond quadrillé : un corps ou un animal décomposé en mouvement.'
-    en: 'Grids of successive frames against a gridded backdrop: a body or animal broken down into motion.'
+    fr: 'Grilles de vues successives sur fond quadrillé ou uni : un corps ou un animal décomposé en mouvement.'
+    en: 'Grids of successive frames against a gridded or plain backdrop: a body or animal broken down into motion.'
   Q187850:
     fr: Portraits officiels en pied ou en buste, pose solennelle, colonne ou fauteuil d'atelier ; généraux de la
       guerre de Sécession.
@@ -1705,8 +1714,10 @@ photos:
     fr: Antarctique, expédition de Scott
     en: Antarctica, Scott's expedition
   note:
-    fr: 'Deux savants vus depuis une grotte de glace : Ponting fait de l''expédition polaire un grand spectacle.'
-    en: 'Two scientists seen from inside an ice grotto: Ponting turns the polar expedition into a great spectacle.'
+    fr: 'Deux savants minuscules au pied d''une grotte creusée dans un iceberg : Ponting fait de l''expédition
+      polaire un grand spectacle.'
+    en: 'Two tiny scientists at the foot of a grotto carved into an iceberg: Ponting turns the polar expedition into
+      a great spectacle.'
 - id: Q61986851
   title:
     fr: Jeunes Paysans
@@ -2492,10 +2503,10 @@ photos:
     fr: Saïgon (Viêt Nam du Sud)
     en: Saigon (South Vietnam)
   note:
-    fr: Le bonze Thích Quảng Đức s'immole contre la persécution des bouddhistes ; Kennedy dira qu'aucune photo ne
-      l'a autant ému.
+    fr: Le bonze Thích Quảng Đức s'immole contre la persécution des bouddhistes ; Kennedy dira qu'aucune photo de
+      presse n'avait jamais soulevé autant d'émotion dans le monde.
     en: The monk Thích Quảng Đức burns himself to protest the persecution of Buddhists; Kennedy said no news photo
-      had moved him more.
+      had ever stirred such emotion around the world.
 - id: Q22955145
   title:
     fr: La Jeune Fille à la fleur
@@ -3360,7 +3371,7 @@ training:
     en: The Terminal
 - id: Q106910965
   painter: Q313055
-  movement: straight-photography
+  movement: pictorialisme
   title:
     fr: La Main de l'homme
     en: The Hand of Man
