@@ -189,6 +189,9 @@ EDITIONS = {
             "sculptor_anecdote_f": "Quelle sculptrice ? {text}",
             "sculpture_style": "Autre œuvre : qui l'a sculptée ?",
             "sculpture_pair": "{a} ou {b} : qui a sculpté chacune ?",
+            "sculpture_movement_figures": "{name} : quelles figures ?",
+            "sculpture_movement_emblem": "À quel courant ou civilisation appartient cette œuvre ?",
+            "sculpture_year_event": "{place}, {year} : quel événement marque la sculpture ?",
         },
     ),
     "en": Edition(
@@ -344,6 +347,9 @@ EDITIONS = {
             "sculptor_anecdote_f": "Which sculptor? {text}",
             "sculpture_style": "Another work: who sculpted it?",
             "sculpture_pair": "{a} or {b}: who sculpted each?",
+            "sculpture_movement_figures": "{name}: who are its leading figures?",
+            "sculpture_movement_emblem": "Which movement or civilisation does this work belong to?",
+            "sculpture_year_event": "{place}, {year}: what event marks sculpture?",
         },
     ),
 }

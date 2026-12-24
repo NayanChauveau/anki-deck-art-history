@@ -6,6 +6,7 @@ sculptures and training sculptures.
 
 from __future__ import annotations
 
+from collections.abc import Collection
 from pathlib import Path
 from typing import TYPE_CHECKING, Literal
 
@@ -107,7 +108,9 @@ class SculptureBranch(Strict):
 
     @model_validator(mode="after")
     def references_resolve(self, info: ValidationInfo):
-        others = ((info.context or {}) if info else {}).get("other_movements", set())
+        context = (info.context or {}) if info else {}
+        others = context.get("other_movements", set())
+        painting_events = context.get("painting_events", set())
         ids = [m.id for m in self.movements]
         if len(ids) != len(set(ids)):
             raise ValueError("duplicate movement ids")
@@ -154,6 +157,16 @@ class SculptureBranch(Strict):
                     raise ValueError(f"{m.id}: emblem {m.emblem} is in another movement")
                 if emblem.year < m.period[0] or emblem.last_year > m.period[1]:
                     raise ValueError(f"{m.id}: emblem {m.emblem} is dated outside the period")
+                if emblem.anonymous and emblem.origin is not None:
+                    # Its « D'où et de quand ? » card shows the same image and answers with the
+                    # origin: the emblem card would repeat it if the answers overlap.
+                    for lang in ("fr", "en"):
+                        name, origin = m.name[lang].lower(), emblem.origin[lang].lower()
+                        if name in origin or origin in name:
+                            raise ValueError(
+                                f"{m.id}: emblem {m.emblem} repeats its origin card "
+                                f"({lang}): choose another emblem"
+                            )
         for key, sculptor in self.sculptors.items():
             if missing := [h for h in sculptor.highlights if h not in works]:
                 raise ValueError(f"{key}: highlights are not sculptures: {missing}")
@@ -173,6 +186,9 @@ class SculptureBranch(Strict):
         years = [e.year for e in self.events]
         if len(set(years)) != len(years) or len({e.id for e in self.events}) != len(years):
             raise ValueError("events need distinct ids and years")
+        for e in self.events:
+            if (e.year, e.place["fr"]) in painting_events:
+                raise ValueError(f"{e.id}: a painting event has the same year and place")
         return self
 
     @property
@@ -185,12 +201,17 @@ class SculptureBranch(Strict):
         return self.sculptors
 
 
-def load_sculpture(root: Path, other_movements: set[str]) -> SculptureBranch | None:
+def load_sculpture(
+    root: Path,
+    other_movements: set[str],
+    painting_events: Collection[tuple[int, str]] = frozenset(),
+) -> SculptureBranch | None:
     path = root / "data" / "sculpture-1.yml"
     if not path.exists():
         return None
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
-    return SculptureBranch.model_validate(data, context={"other_movements": set(other_movements)})
+    context = {"other_movements": set(other_movements), "painting_events": set(painting_events)}
+    return SculptureBranch.model_validate(data, context=context)
 
 
 def _roman(n: int) -> str:
@@ -275,6 +296,8 @@ def sculpture_cards(
     return [
         *sculptures_cards(branch, w),
         *sculptors_cards(branch, w, painting_creators(painting_levels, catalog)),
+        *movements_cards(branch, w, painting_levels),
+        *chronology_cards(branch, w),
     ]
 
 
@@ -536,6 +559,114 @@ def style_sculpture_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
                 image=left_image,
                 second_image=right_image,
                 sources=left_sources + right_sources,
+            )
+        )
+    return cards
+
+
+def movements_cards(branch: SculptureBranch, w: Writer, painting_levels: list[Level]) -> list[Card]:
+    """Period, traits, figures (a movement only), then the emblem; a kind only when filled."""
+    lang = w.lang
+    painting = {m.id: m for level in painting_levels for m in level.movements}
+    works = {s.id: s for s in branch.sculptures}
+    kinds: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "sculpture-movement-period",
+            "sculpture-movement-traits",
+            "sculpture-movement-figures",
+            "sculpture-movement-emblem",
+        )
+    }
+    for m in branch.movements:
+        name = m.name[lang]
+        period = f"{format_date(*m.period, False, False, lang)} · {m.place[lang]}"
+        common = dict(
+            module="civilisations",
+            key=m.id,
+            image=None,
+            sources=[],
+            tags=(f"movement::{m.id}",),
+        )
+        link = (
+            [w.text["painting_link"].format(value=painting[m.painting].name[lang])]
+            if m.painting in painting
+            else []
+        )
+        kinds["sculpture-movement-period"].append(
+            sculpture_card(
+                kind="sculpture-movement-period",
+                question=w.text["movement_period"].format(name=name),
+                answer=period,
+                details=link,
+                **common,
+            )
+        )
+        if m.traits:
+            kinds["sculpture-movement-traits"].append(
+                sculpture_card(
+                    kind="sculpture-movement-traits",
+                    question=w.text["movement_traits"].format(name=name),
+                    answer=" · ".join(m.traits[lang]),
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.figures:
+            kinds["sculpture-movement-figures"].append(
+                sculpture_card(
+                    kind="sculpture-movement-figures",
+                    question=w.text["sculpture_movement_figures"].format(name=name),
+                    answer=", ".join(f[lang] for f in m.figures),
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.emblem:
+            image, sources = image_of(w, works[m.emblem])
+            kinds["sculpture-movement-emblem"].append(
+                sculpture_card(
+                    kind="sculpture-movement-emblem",
+                    question=w.text["sculpture_movement_emblem"],
+                    answer=name,
+                    details=[period],
+                    **{**common, "image": image, "sources": sources},
+                )
+            )
+    return [c for group in kinds.values() for c in group]
+
+
+def chronology_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
+    """The events by year (BC first), asked for their year, then (last) for the event."""
+    lang = w.lang
+    events = sorted(branch.events, key=lambda e: e.year)
+    cards = []
+    for event in events:
+        cards.append(
+            sculpture_card(
+                module="chronology",
+                kind="sculpture-event-year",
+                key=event.id,
+                question=w.text["event_year"].format(name=event.name[lang]),
+                answer=format_date(event.year, None, False, False, lang),
+                details=[event.place[lang], event.impact[lang]],
+                image=None,
+                sources=[],
+            )
+        )
+    for event in events:
+        cards.append(
+            sculpture_card(
+                module="chronology",
+                kind="sculpture-year-event",
+                key=event.id,
+                question=w.text["sculpture_year_event"].format(
+                    place=event.place[lang], year=format_date(event.year, None, False, False, lang)
+                ),
+                answer=event.name[lang],
+                details=[event.impact[lang]],
+                image=None,
+                sources=[],
             )
         )
     return cards

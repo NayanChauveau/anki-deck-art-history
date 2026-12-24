@@ -462,12 +462,21 @@ def test_no_card_and_reverse_adjacent():
     recalls = [i for i, c in enumerate(ids) if c.startswith("sculpture-recall::")]
     assert max(titles) < min(recalls)
     modules = [c.module for c in sculpture_cards_of()]
-    assert modules == sorted(modules, key=["sculptures", "sculptors"].index)
+    assert modules == sorted(
+        modules, key=["sculptures", "sculptors", "civilisations", "chronology"].index
+    )
+    kinds = [c.kind for c in sculpture_cards_of()]
+    events = [i for i, k in enumerate(kinds) if k == "sculpture-event-year"]
+    reverses = [i for i, k in enumerate(kinds) if k == "sculpture-year-event"]
+    assert max(events) < min(reverses)
 
 
 def test_no_image_twice_with_same_answer():
     for lang in ("fr", "en"):
-        shown = [c for c in sculpture_cards_of(lang=lang) if c.image and not c.second_image]
+        data = card_branch()
+        data["movements"][0]["emblem"] = "Q5"  # Another image than the origin card's.
+        shown = [c for c in sculpture_cards_of(data, lang) if c.image and not c.second_image]
+        assert any(c.kind == "sculpture-movement-emblem" for c in shown)
         for i, a in enumerate(shown):
             for b in shown[i + 1 :]:
                 if a.image == b.image:
@@ -525,3 +534,107 @@ def test_style_card_of_a_civilisation_training_work():
     assert "Civilisation : Égypte antique" in style.details
     assert not any(d.startswith("Mouvement") for d in style.details)
     assert "Mouvement : Grèce classique" in by_id()["sculpture-style::Q3"].details
+
+
+def test_civilisation_has_no_figures_card():
+    c = by_id()
+    assert "sculpture-movement-figures::grece-classique" in c
+    assert "sculpture-movement-figures::egypte" not in c
+    assert "sculpture-movement-traits::egypte" not in c  # No traits filled in.
+    assert "sculpture-movement-emblem::egypte" not in c
+
+
+def test_period_with_bc_years():
+    c = by_id()
+    assert c["sculpture-movement-period::egypte"].answer == "3000–30 av. J.-C. · Égypte"
+    assert by_id(lang="en")["sculpture-movement-period::egypte"].answer == "3000–30 BC · Égypte"
+    data = card_branch()
+    data["movements"][0].pop("emblem")
+    data["sculptures"] = data["sculptures"][1:]
+    data["sculptors"]["Q10"]["highlights"] = []
+    data["movements"][0]["period"] = [1880, 1917]
+    assert by_id(data)["sculpture-movement-period::grece-classique"].answer == "1880–1917 · Grèce"
+    data["movements"][0]["period"] = [-480, 14]
+    assert by_id(data)["sculpture-movement-period::grece-classique"].answer == (
+        "480 av. J.-C.–14 apr. J.-C. · Grèce"
+    )
+
+
+def test_movement_and_emblem_cards():
+    c = by_id()
+    period = c["sculpture-movement-period::grece-classique"]
+    assert period.question == "Grèce classique : quand et où ?"
+    assert period.details == ["Peinture : Renaissance"] and period.module == "civilisations"
+    assert c["sculpture-movement-period::egypte"].details == []
+    assert c["sculpture-movement-traits::grece-classique"].answer == "a · b · c"
+    emblem = c["sculpture-movement-emblem::grece-classique"]
+    assert emblem.question == "À quel courant ou civilisation appartient cette œuvre ?"
+    assert emblem.answer == "Grèce classique" and emblem.image.endswith("sc-1.jpg")
+    assert by_id(painting=True)["sculpture-movement-figures::grece-classique"].answer == "Phidias"
+
+
+def test_emblem_repeating_its_origin_card_is_refused():
+    data = card_branch()
+    data["movements"][1]["emblem"] = "Q2"
+    with pytest.raises(ValidationError, match="repeats its origin card"):
+        validate(data)
+    data["movements"][1].pop("emblem")
+    data["movements"][1]["emblem"] = "Q8"  # Q8 is in egypte but originates in Grèce hellénistique
+    validate(data)
+
+
+def test_chronology_sorted_by_year():
+    data = card_branch()
+    data["events"] = [
+        {**data["events"][0], "id": "late", "year": 1500},
+        {**data["events"][0], "id": "bc", "year": -450},
+        {**data["events"][0], "id": "mid", "year": 100},
+    ]
+    ids = [c.id for c in sculpture_cards_of(data) if c.module == "chronology"]
+    assert ids == [
+        "sculpture-event-year::bc",
+        "sculpture-event-year::mid",
+        "sculpture-event-year::late",
+        "sculpture-year-event::bc",
+        "sculpture-year-event::mid",
+        "sculpture-year-event::late",
+    ]
+    c = by_id(data)
+    assert c["sculpture-event-year::bc"].answer == "450 av. J.-C."
+    assert (
+        c["sculpture-year-event::bc"].question
+        == "Rome, 450 av. J.-C. : quel événement marque la sculpture ?"
+    )
+    assert by_id(data, "en")["sculpture-event-year::bc"].answer == "450 BC"
+
+
+def test_year_event_not_same_front_as_painting():
+    data = build()
+    context = {"other_movements": set(OTHER), "painting_events": {(1500, "Rome")}}
+    with pytest.raises(ValidationError, match="same year and place"):
+        SculptureBranch.model_validate(data, context=context)
+    context["painting_events"] = {(1500, "Florence")}
+    SculptureBranch.model_validate(data, context=context)
+
+
+def test_load_sculpture_takes_painting_events(tmp_path):
+    import yaml
+
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "sculpture-1.yml").write_text(yaml.safe_dump(build()), encoding="utf-8")
+    assert load_sculpture(tmp_path, set(OTHER)) is not None
+    with pytest.raises(ValidationError, match="same year and place"):
+        load_sculpture(tmp_path, set(OTHER), {(1500, "Rome")})
+
+
+def test_painting_cards_unchanged():
+    from art_history.cards import generate
+    from art_history.catalog import Catalog
+    from art_history.locales import EDITIONS
+    from art_history.selection import Level
+
+    catalog = Catalog.model_validate(CATALOG)
+    level = Level.model_validate(PAINTING)
+    before = generate([level], catalog, EDITIONS["fr"])
+    sculpture_cards_of()
+    assert generate([level], catalog, EDITIONS["fr"]) == before
