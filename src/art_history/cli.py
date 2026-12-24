@@ -8,6 +8,7 @@ from art_history import catalog, deck, media
 from art_history.cards import generate
 from art_history.compare import compare
 from art_history.locales import EDITIONS
+from art_history.photo import check_distinct_works, check_shared_creators, load_photo, photo_cards
 from art_history.selection import load_levels
 
 CATALOG = Path("data/catalog.yml")
@@ -56,20 +57,31 @@ def main():
             run_compare(root, args)
             return
         levels = load_levels(root)
+        photo = load_photo(root, {m.id for level in levels for m in level.movements})
+        if photo:
+            check_distinct_works(levels, photo)
+        sources = [*levels, photo] if photo else levels
         if args.command == "fetch":
             previous = None
             if (root / CATALOG).exists() and not args.refresh:
                 previous = catalog.load(root / CATALOG)
-            base = catalog.fetch(levels, root / "build/cache", media.media_dir(root), previous)
+            base = catalog.fetch(sources, root / "build/cache", media.media_dir(root), previous)
             catalog.save(base, root / CATALOG)
             print(f"{len(base.works)} œuvres, {len(base.painters)} peintres → {CATALOG}")
             return
         base = catalog.load(root / CATALOG)
-        listed = {w.id for level in levels for w in level.all_works}
+        listed = {w.id for level in sources for w in level.all_works}
         missing = listed - base.works.keys()
         if missing:
             raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")
-        editions = {lang: generate(levels, base, edition) for lang, edition in EDITIONS.items()}
+        if photo:
+            check_shared_creators(levels, photo, base)
+
+        def edition_cards(edition):
+            cards = generate(levels, base, edition)
+            return cards + photo_cards(photo, base, edition, levels) if photo else cards
+
+        editions = {lang: edition_cards(edition) for lang, edition in EDITIONS.items()}
         retired = retired_ids(root)
         for cards in editions.values():
             ids = [card.id for card in cards]

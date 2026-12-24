@@ -133,6 +133,28 @@ def load_photo(root: Path, painting_movements: set[str]) -> PhotoBranch | None:
     return PhotoBranch.model_validate(data, context={"painting_movements": set(painting_movements)})
 
 
+def check_distinct_works(levels: list[Level], photo: PhotoBranch) -> None:
+    painted = {w.id for level in levels for w in level.all_works}
+    if shared := sorted(painted & {w.id for w in photo.all_works}):
+        raise ValueError(f"a work appears in painting and photography: {shared}")
+
+
+def check_shared_creators(levels: list[Level], photo: PhotoBranch, catalog: Catalog) -> None:
+    """The photography branch must not rename a creator the painting branch already shows, and
+    every photo needs a known photographer (from Wikidata or `photographer_name`)."""
+    creators = {key for level in levels for key in level.key_painters}
+    for level in levels:
+        for work in level.all_works:
+            if work.id in catalog.works:
+                creators |= set(catalog.works[work.id].painters)
+    if clash := sorted(creators & photo.creator_names.keys()):
+        raise ValueError(f"photography creator_names rename painting creators: {clash}")
+    for p in photo.photos:
+        entry = catalog.works.get(p.id)
+        if entry and not entry.painters and not p.photographer_name:
+            raise ValueError(f"{p.id}: photo without a known photographer")
+
+
 def photo_card(level: int, module: str, kind: str, key: str, **fields) -> Card:
     return Card(
         id=f"{kind}::{key}", level=level, module=module, kind=kind, branch="photo", **fields

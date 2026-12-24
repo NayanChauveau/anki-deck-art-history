@@ -4,10 +4,17 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
+from art_history import catalog as catalog_module
 from art_history.cards import generate
 from art_history.catalog import Catalog, load
 from art_history.locales import EDITIONS
-from art_history.photo import PhotoBranch, load_photo, photo_cards
+from art_history.photo import (
+    PhotoBranch,
+    check_distinct_works,
+    check_shared_creators,
+    load_photo,
+    photo_cards,
+)
 from art_history.selection import Level, load_levels
 
 
@@ -406,3 +413,96 @@ def test_painting_cards_untouched_by_painting_link():
     movement_cards(movements=None)  # photo cards built with a painting link in between
     after = generate(levels, base, EDITIONS["fr"])
     assert before == after
+
+
+# --- wiring: fetch, validate, build --------------------------------------------------------
+
+
+def painting_level(works):
+    return Level.model_validate(
+        {
+            "level": 1,
+            "movements": [
+                {
+                    "id": "surrealisme",
+                    "name": L("Surréalisme", "Surrealism"),
+                    "period": [1924, 1966],
+                    "place": L("France"),
+                }
+            ],
+            "key_painters": {},
+            "works": works,
+        }
+    )
+
+
+def painting_work(qid):
+    return {
+        "id": qid,
+        "title": L("Une peinture"),
+        "date": "1930",
+        "movement": "surrealisme",
+        "place": L("Paris"),
+        "note": L("n"),
+    }
+
+
+def test_fetch_keeps_photos_and_existing_entries(monkeypatch, tmp_path):
+    previous = Catalog.model_validate(
+        {
+            "works": {"Q50": {"title": L("Rêve"), "painters": ["Q2"], "file": "art-50.jpg"}},
+            "painters": {"Q2": {"name": L("Peintre"), "born": 1900, "died": 1980}},
+        }
+    )
+    level = painting_level([painting_work("Q50")])
+    asked = []
+
+    def claims(ids, props):
+        asked.extend(ids)
+        return {"Q1": {"creator": ["Q10"]}}
+
+    monkeypatch.setattr(catalog_module.wikidata, "claims", claims)
+    monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
+    monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
+    monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
+    monkeypatch.setattr(catalog_module.media, "host_file", lambda *a: "art-1.jpg")
+    result = catalog_module.fetch(
+        [level, validate(PHOTO_BRANCH)],
+        tmp_path,
+        tmp_path,
+        previous=previous,
+        report=lambda m: None,
+    )
+    assert result.works["Q50"] == previous.works["Q50"]
+    assert result.painters["Q2"] == previous.painters["Q2"]
+    assert {"Q1", "Q2", "Q20", "Q21"} <= result.works.keys()
+    assert "Q50" not in asked
+    assert {"Q10", "Q11"} <= result.painters.keys()
+
+
+def test_photo_cannot_rename_a_painting_creator():
+    level = painting_level([painting_work("Q50")])
+    cat = copy.deepcopy(CATALOG.model_dump())
+    cat["works"]["Q50"] = {"title": L("Rêve"), "painters": ["Q12"], "file": "art-50.jpg"}
+    data = branch(creator_names={"Q12": L("Autre nom")})
+    with pytest.raises(ValueError, match="Q12"):
+        check_shared_creators([level], validate(data), Catalog.model_validate(cat))
+    check_shared_creators([level], validate(PHOTO_BRANCH), Catalog.model_validate(cat))
+
+
+def test_photo_cannot_be_a_painting_work():
+    level = painting_level([painting_work("Q1")])
+    with pytest.raises(ValueError, match="painting and photography"):
+        check_distinct_works([level], validate(PHOTO_BRANCH))
+    check_distinct_works([painting_level([painting_work("Q99")])], validate(PHOTO_BRANCH))
+
+
+def test_photo_needs_a_known_photographer():
+    cat = copy.deepcopy(CATALOG.model_dump())
+    cat["works"]["Q1"]["painters"] = []
+    cat = Catalog.model_validate(cat)
+    with pytest.raises(ValueError, match="Q1"):
+        check_shared_creators([SURREALISM], validate(PHOTO_BRANCH), cat)
+    data = copy.deepcopy(PHOTO_BRANCH)
+    data["photos"][0]["photographer_name"] = L("Anonyme")
+    check_shared_creators([SURREALISM], validate(data), cat)
