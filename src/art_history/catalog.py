@@ -34,6 +34,7 @@ class Painter(Strict):
     name: Label
     born: int | None = None
     died: int | None = None
+    group: bool = False  # Not a person: a people, a culture or a place given as creator.
 
 
 class Catalog(Strict):
@@ -117,6 +118,10 @@ def fetch(
     for chunk in batches(painter_ids):
         # Several dates: the preferred-rank one (a painter's dates can be disputed).
         painter_claims |= wikidata.best_claims(chunk, {"P569": "birth", "P570": "death"})
+    kinds: dict[str, dict[str, list[str]]] = {}
+    for chunk in batches(painter_ids):
+        # What each creator is: a person (Q5), or a people or place (the Mexica, Chalco…).
+        kinds |= wikidata.claims(chunk, {"P31": "kind"})
     names: dict[str, dict[str, str]] = {}
     for chunk in batches(ids + painter_ids):
         names |= wikidata.labels(chunk)
@@ -165,6 +170,7 @@ def fetch(
             name=names[key],
             born=first_year(painter_claims.get(key, {}).get("birth", [])),
             died=first_year(painter_claims.get(key, {}).get("death", [])),
+            group=bool(kind := kinds.get(key, {}).get("kind")) and "Q5" not in kind,
         )
         for key in painter_ids
     }

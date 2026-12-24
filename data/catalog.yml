@@ -15426,12 +15426,6 @@ works:
     - Q281100
     source: commons.wikimedia.org/Nofretete Neues Museum.jpg
     file: art-cb4fb74ab6dbd47876f6.jpg
-  Q116275119:
-    title:
-      fr: Large Seated Statue of Hatshepsut
-      en: Large Seated Statue of Hatshepsut
-    source: commons.wikimedia.org/Large Seated Statue of Hatshepsut MET 21P FIG3A3 3R3.jpg
-    file: art-b358159f8540a040ad87.jpg
   Q5149114:
     title:
       fr: Statues colossales d'Akhenaton
@@ -15888,14 +15882,6 @@ works:
     - Q160538
     source: commons.wikimedia.org/Ecstasy of Saint Teresa September 2015-2a.jpg
     file: art-689d98c65db0b7206605.jpg
-  Q152072:
-    title:
-      fr: Manneken Pis
-      en: Manneken Pis
-    painters:
-    - Q638870
-    source: commons.wikimedia.org/Bruxelles Manneken Pis.jpg
-    file: art-bf5ab16fd09b921367a1.jpg
   Q1401615:
     title:
       fr: Sainte-Cécile
@@ -16426,22 +16412,6 @@ works:
     - Q120582
     source: commons.wikimedia.org/Camille Claudel.- Les Causeuses (1).jpg
     file: art-54afc83a43b88ce195b0.jpg
-  Q9076685:
-    title:
-      fr: Mademoiselle Pogany
-      en: Mademoiselle Pogany
-    painters:
-    - Q153048
-    source: commons.wikimedia.org/Negropontes-galerie-photos-mademoiselle-pogany-brancusi.jpg
-    file: art-72c711594f6170145a7d.jpg
-  Q24962902:
-    title:
-      fr: Torso of a Young Man
-      en: Torso of a Young Man
-    painters:
-    - Q153048
-    source: commons.wikimedia.org/Male Torso - Cleveland Museum of Art - 2014-11-26 (17840571301).jpg
-    file: art-d0028f71250f3e35ed20.jpg
   Q90602935:
     title:
       fr: Berger des Nuages
@@ -16614,14 +16584,51 @@ works:
     - Q327293
     source: en.wikipedia.org/Cloud Gate (The Bean) from east'.jpg
     file: art-ed68edd1d04c504e0d89.jpg
-  Q9031865:
+  Q29385790:
     title:
-      fr: La Table du silence
-      en: Table of Silence
+      fr: Seated Statue of Hatshepsut
+      en: Seated Statue of Hatshepsut
+    source: commons.wikimedia.org/Seated Statue of Hatshepsut MET 21V CAT096R3.jpg
+    file: art-0538718a21830e981544.jpg
+  Q9048095:
+    title:
+      fr: Masque funéraire de Toutânkhamon
+      en: mask of Tutankhamun
+    source: commons.wikimedia.org/Funerary mask of Tutankhamun - 2015.jpg
+    file: art-cb0d2859ca27de3f4ccb.jpg
+  Q786806:
+    title:
+      fr: Pierre du Soleil
+      en: Aztec sun stone
     painters:
-    - Q153048
-    source: commons.wikimedia.org/Masa tăcerii din Târgu Jiu img-07042.jpg
-    file: art-0deaef5b29e37b6b19f5.jpg
+    - Q3307681
+    source: commons.wikimedia.org/Piedra del Sol.tif
+    file: art-f9627007279bf4e938f2.jpg
+  Q1747560:
+    title:
+      fr: Pierre de Tizoc
+      en: Stone of Tizoc
+    painters:
+    - Q3307681
+    source: commons.wikimedia.org/Piedra de Tizoc 03.jpg
+    file: art-39d65442bb4a87af0d51.jpg
+  Q120998937:
+    title:
+      fr: Xochipilli
+      en: Xochipilli
+    painters:
+    - Q5068621
+    source: commons.wikimedia.org/Statue of Xochipilli (From the National Museum of Anthropology, Mexico
+      City).jpg
+    file: art-258ecdc5a8cb7503e37a.jpg
+  Q3087894:
+    title:
+      fr: frise du Parthénon
+      en: Parthenon Frieze
+    painters:
+    - Q177302
+    source: commons.wikimedia.org/Parthenon West Frieze Block VI.jpg
+    file: art-6b945a1222aaae6a41fc.jpg
 painters:
   Q102272:
     name:
@@ -20622,12 +20629,6 @@ painters:
       en: Antonio Canova
     born: 1757
     died: 1822
-  Q638870:
-    name:
-      fr: Jérôme Duquesnoy l'Ancien
-      en: Hiëronymus Duquesnoy the Elder
-    born: 1570
-    died: 1641
   Q701769:
     name:
       fr: Franz Xaver Messerschmidt
@@ -20693,3 +20694,19 @@ painters:
       en: Edvard Eriksen
     born: 1876
     died: 1959
+  Q177302:
+    name:
+      fr: Phidias
+      en: Phidias
+    born: -499
+    died: -429
+  Q3307681:
+    name:
+      fr: Mexicas
+      en: Mexica
+    group: true
+  Q5068621:
+    name:
+      fr: Chalco (altepetl)
+      en: Chalco
+    group: true

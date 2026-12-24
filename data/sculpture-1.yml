@@ -670,8 +670,8 @@ events:
     fr: L'Âge d'airain de Rodin, accusé d'être moulé sur le modèle
     en: Rodin's The Age of Bronze is accused of being cast from life
   impact:
-    fr: 'Le scandale du Salon fait connaître Rodin, qui exécutera désormais ses figures plus grandes que nature.'
-    en: 'The Salon scandal makes Rodin known; from then on he makes his figures larger than life.'
+    fr: 'Le scandale du Salon fait connaître Rodin, qui fera son Saint Jean-Baptiste plus grand que nature.'
+    en: 'The Salon scandal makes Rodin known; he makes his Saint John the Baptist larger than life.'
 - id: liberte-inauguree
   year: 1886
   place:
@@ -681,8 +681,8 @@ events:
     fr: Inauguration de la statue de la Liberté
     en: The Statue of Liberty is dedicated
   impact:
-    fr: 'Le plus grand monument de cuivre jamais construit : la statue devient le symbole des immigrants.'
-    en: 'The largest copper monument ever built: the statue becomes the symbol of immigrants.'
+    fr: 'Alors le plus grand monument de cuivre jamais construit : la statue devient le symbole des immigrants.'
+    en: 'Then the largest copper monument ever built: the statue becomes the symbol of immigrants.'
 - id: benin-1897
   year: 1897
   place:
@@ -745,8 +745,8 @@ events:
 - id: pieta-attaquee
   year: 1972
   place:
-    fr: Rome
-    en: Rome
+    fr: Rome (Vatican)
+    en: Rome (Vatican City)
   name:
     fr: Un déséquilibré frappe la Pietà de Michel-Ange à coups de marteau
     en: A disturbed man attacks Michelangelo's Pietà with a hammer
@@ -774,6 +774,21 @@ sculptors:
         et sculpteur ».
       en: His name is known only from an ivory horse blinker found in his house, which calls him "chief of works
         and sculptor".
+  Q177302:
+    name: Phidias
+    movement: grece-archaique-classique
+    country:
+      fr: Grèce antique (Athènes)
+      en: Ancient Greece (Athens)
+    born: -480
+    circa_born: true
+    died: -430
+    circa_died: true
+    anecdote:
+      fr: À Olympie, on a retrouvé son atelier, où il fit le Zeus d'or et d'ivoire, et une coupe gravée « J'appartiens
+        à Phidias ».
+      en: At Olympia, archaeologists found his workshop, where he made the gold and ivory Zeus, and a cup inscribed
+        "I belong to Pheidias".
   Q192211:
     name: Myron
     movement: grece-archaique-classique
@@ -834,10 +849,10 @@ sculptors:
       en: Duchy of Burgundy (born in Haarlem)
     circa_born: true
     anecdote:
-      fr: Sculpteur du duc de Bourgogne Philippe le Hardi, il commença son tombeau, aux pleurants encapuchonnés,
+      fr: Sculpteur du duc de Bourgogne Philippe le Hardi, il reprit son tombeau, aux pleurants encapuchonnés,
         achevé après sa mort.
-      en: Sculptor to Philip the Bold, Duke of Burgundy, he began the duke's tomb with its hooded mourners, finished
-        after his death.
+      en: Sculptor to Philip the Bold, Duke of Burgundy, he took over the duke's tomb with its hooded mourners,
+        finished after his death.
   Q208125:
     name: Lorenzo Ghiberti
     movement: sculpture-renaissance
@@ -971,6 +986,7 @@ sculptors:
     name: Edmonia Lewis
     movement: statuaire-publique
     feminine: true
+    circa_born: true
     country:
       fr: États-Unis (installée à Rome)
       en: United States (settled in Rome)
@@ -1421,9 +1437,9 @@ pairs:
   - Q19759502
   - Q99203694
   clue:
-    fr: Moore garde toujours un corps couché, devenu paysage ; Hepworth part de formes géométriques pures, sphère
+    fr: Moore garde le plus souvent un corps couché, devenu paysage ; Hepworth part de formes géométriques pures, sphère
       ou ovale, qu'elle creuse.
-    en: Moore always keeps a reclining body, turned into landscape; Hepworth starts from pure geometric forms,
+    en: Moore usually keeps a reclining body, turned into landscape; Hepworth starts from pure geometric forms,
       a sphere or oval, which she hollows out.
 - id: michel-ange-bernin
   works:
@@ -1839,9 +1855,10 @@ sculptures:
     fr: Musée archéologique national de Naples
     en: National Archaeological Museum, Naples
   note:
-    fr: 'Le héros épuisé s''appuie sur sa massue et cache dans son dos les pommes des Hespérides, son dernier
-      exploit.'
-    en: 'The weary hero leans on his club and hides behind his back the apples of the Hesperides, his last labour.'
+    fr: 'Le héros épuisé s''appuie sur sa massue et cache dans son dos les pommes des Hespérides, l''un de ses
+      derniers travaux.'
+    en: 'The weary hero leans on his club and hides behind his back the apples of the Hesperides, one of his
+      last labours.'
 - id: Q667124
   title:
     fr: Auguste de Prima Porta
@@ -1946,6 +1963,27 @@ sculptures:
       les autres, poids sur une jambe.'
     en: 'The spear-bearer that illustrated Polykleitos''s "Canon": each part of the body measured against the
       others, weight on one leg.'
+- id: Q3087894
+  title:
+    fr: La Frise du Parthénon
+    en: The Parthenon Frieze
+  year: -443
+  year_end: -437
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Phidias et son atelier
+    en: Phidias and his workshop
+  image: commons.wikimedia.org/Parthenon West Frieze Block VI.jpg
+  place:
+    fr: British Museum, Londres, et musée de l'Acropole, Athènes
+    en: British Museum, London, and Acropolis Museum, Athens
+  note:
+    fr: 'Cent soixante mètres de relief qui couraient autour du temple : cavaliers, sacrifiants et dieux de la
+      procession des Panathénées.'
+    en: 'A hundred and sixty metres of relief that ran around the temple: horsemen, sacrifice-bearers and gods
+      of the Panathenaic procession.'
 - id: Q368138
   title:
     fr: Palette de Narmer
@@ -1965,7 +2003,7 @@ sculptures:
   note:
     fr: 'Le roi Narmer frappe un ennemi, coiffé de la couronne de Haute-Égypte, et défile de l''autre côté avec
       celle de Basse-Égypte : l''unification du pays.'
-    en: 'King Narmer smites an enemy wearing the crown of Upper Egypt, and parades on the other side in that
+    en: 'Wearing the crown of Upper Egypt, King Narmer smites an enemy; on the other side he parades in that
       of Lower Egypt: the unification of the country.'
 - id: Q130958
   title:
@@ -2066,7 +2104,7 @@ sculptures:
       modèle de l''atelier, laissé inachevé.'
     en: 'The queen with a long neck and tall blue crown, one eye never inlaid: a workshop model, left
       unfinished.'
-- id: Q116275119
+- id: Q29385790
   title:
     fr: Hatchepsout assise
     en: Seated Statue of Hatshepsut
@@ -2087,6 +2125,26 @@ sculptures:
       en morceaux à Deir el-Bahari.'
     en: 'A woman pharaoh in the royal headdress and a man''s kilt: her successor had her statues smashed, found
       in pieces at Deir el-Bahari.'
+- id: Q9048095
+  title:
+    fr: Masque funéraire de Toutânkhamon
+    en: Funerary Mask of Tutankhamun
+  year: -1323
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Nouvel Empire (XVIIIe dynastie), Vallée des Rois
+    en: Egypt, New Kingdom (18th Dynasty), Valley of the Kings
+  anonymous: true
+  place:
+    fr: Grand Musée égyptien, Gizeh
+    en: Grand Egyptian Museum, Giza
+  note:
+    fr: 'Plus de dix kilos d''or incrusté de lapis-lazuli et de verre, posés sur la momie du jeune roi : trouvé
+      par Howard Carter en 1925.'
+    en: 'More than ten kilos of gold inlaid with lapis lazuli and glass, laid on the young king''s mummy: found
+      by Howard Carter in 1925.'
 - id: Q5149114
   title:
     fr: Colosses d'Akhenaton
@@ -2122,10 +2180,10 @@ sculptures:
     fr: British Museum, Londres
     en: British Museum, London
   note:
-    fr: 'Le buste colossal de Ramsès II, arraché au Ramesseum en 1816 par Belzoni : il inspira à Shelley son poème
-      Ozymandias.'
-    en: 'The colossal bust of Ramesses II, removed from the Ramesseum in 1816 by Belzoni: it inspired Shelley''s
-      poem Ozymandias.'
+    fr: 'Le buste colossal de Ramsès II, arraché au Ramesseum en 1816 par Belzoni : il aurait inspiré à Shelley son
+      poème Ozymandias.'
+    en: 'The colossal bust of Ramesses II, removed from the Ramesseum in 1816 by Belzoni: it is said to have inspired
+      Shelley''s poem Ozymandias.'
 - id: Q112063813
   title:
     fr: Tête nok
@@ -2750,6 +2808,69 @@ sculptures:
     fr: 'Un guerrier d''élite en terre cuite grandeur nature, le visage dans un bec d''aigle, bras prêts à
       battre comme des ailes.'
     en: 'A life-size terracotta elite warrior, his face inside an eagle''s beak, arms ready to beat like wings.'
+- id: Q786806
+  title:
+    fr: La Pierre du Soleil
+    en: The Sun Stone
+  year: 1502
+  year_end: 1521
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Mexicas), Tenochtitlan
+    en: Aztecs (Mexica), Tenochtitlan
+  anonymous: true
+  image: commons.wikimedia.org/Piedra del Sol.tif
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'Un disque de basalte de plus de trois mètres, un visage au centre entouré des signes des jours : souvent
+      appelé « calendrier aztèque », c''est une pierre rituelle.'
+    en: 'A basalt disc over three metres across, a face at its centre ringed by the day signs: often called the
+      "Aztec calendar", it is a ritual stone.'
+- id: Q1747560
+  title:
+    fr: Pierre de Tizoc
+    en: Stone of Tizoc
+  year: 1481
+  year_end: 1486
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Mexicas), Tenochtitlan
+    en: Aztecs (Mexica), Tenochtitlan
+  anonymous: true
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'Un disque de basalte où le roi Tizoc, en guerrier, saisit par les cheveux les chefs des peuples vaincus.'
+    en: 'A basalt disc on which King Tizoc, dressed as a warrior, seizes the leaders of conquered peoples by the
+      hair.'
+- id: Q120998937
+  title:
+    fr: Xochipilli
+    en: Xochipilli
+  year: 1450
+  year_end: 1521
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Chalcas), Tlalmanalco, vallée de Mexico
+    en: Aztecs (Chalca), Tlalmanalco, Valley of Mexico
+  anonymous: true
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'Le dieu des fleurs, de la musique et des jeux, assis en tailleur, le visage tendu vers le ciel, le corps
+      couvert de fleurs sculptées.'
+    en: 'The god of flowers, music and games, sitting cross-legged, his face turned to the sky, his body covered
+      in carved flowers.'
 - id: Q1444526
   title:
     fr: Le Lanzón
@@ -2908,10 +3029,10 @@ sculptures:
     fr: Trésor de l'abbatiale Sainte-Foy de Conques
     en: Treasury of the abbey church of Sainte-Foy, Conques
   note:
-    fr: 'Une statue-reliquaire d''or et de pierreries, au regard fixe : elle attirait les pèlerins de Compostelle
-      à Conques.'
-    en: 'A reliquary statue of gold and gems with a staring gaze: it drew pilgrims on the way to Compostela to
-      Conques.'
+    fr: 'Une statue-reliquaire d''or et de pierreries, au regard fixe : elle attirait à Conques les pèlerins
+      en route vers Compostelle.'
+    en: 'A reliquary statue of gold and gems with a staring gaze: it drew pilgrims to Conques on their way to
+      Compostela.'
 - id: Q653601
   title:
     fr: Croix de Géron
@@ -3387,20 +3508,6 @@ sculptures:
       cachée : la chapelle est un théâtre.'
     en: 'An angel is about to pierce the swooning saint with his arrow, under gilt bronze rays lit by a hidden
       window: the chapel is a theatre.'
-- id: Q152072
-  title:
-    fr: Manneken-Pis
-    en: Manneken Pis
-  year: 1619
-  movement: sculpture-baroque
-  region: west
-  place:
-    fr: Bruxelles (l'original est à la Maison du Roi, musée de la Ville)
-    en: Brussels (the original is in the King's House, Brussels City Museum)
-  note:
-    fr: 'Un petit garçon de bronze de soixante centimètres qui fait pipi dans une fontaine : il possède plus de
-      mille costumes.'
-    en: 'A sixty-centimetre bronze boy peeing into a fountain: he owns more than a thousand costumes.'
 - id: Q1401615
   title:
     fr: Sainte Cécile
@@ -3537,9 +3644,9 @@ sculptures:
     en: Galleria Borghese, Rome
   note:
     fr: 'La sœur de Napoléon à demi nue sur un lit de repos, la pomme de Pâris à la main : le prince Borghèse
-      ne la montrait qu''à la lueur d''une torche.'
-    en: 'Napoleon''s sister half naked on a daybed, Paris''s apple in her hand: Prince Borghese showed
-      it only by torchlight.'
+      la faisait voir à la lueur d''une torche.'
+    en: 'Napoleon''s sister half naked on a daybed, Paris''s apple in her hand: Prince Borghese had
+      it shown by torchlight.'
 - id: Q1058055
   title:
     fr: Les Trois Grâces
@@ -3886,14 +3993,17 @@ sculptures:
     fr: L'Oiseau dans l'espace
     en: Bird in Space
   year: 1923
+  year_end: 1940
   movement: avant-gardes-modernite
   region: west
   place:
-    fr: Metropolitan Museum of Art, New York (et d'autres versions, dont le MoMA)
-    en: Metropolitan Museum of Art, New York (and other versions, including MoMA)
+    fr: Une série de versions en marbre et en bronze, dont le Philadelphia Museum of Art, le Met et le MoMA (New
+      York)
+    en: A series of versions in marble and bronze, including the Philadelphia Museum of Art, the Met and MoMA
+      (New York)
   note:
-    fr: 'Plus d''ailes ni de plumes : un fuseau de bronze poli qui ne montre que l''élan du vol.'
-    en: 'No wings or feathers left: a spindle of polished bronze that shows only the surge of flight.'
+    fr: 'Plus d''ailes ni de plumes : un fuseau poli qui ne montre que l''élan du vol.'
+    en: 'No wings or feathers left: a polished spindle that shows only the surge of flight.'
 - id: Q2628659
   title:
     fr: La Colonne sans fin

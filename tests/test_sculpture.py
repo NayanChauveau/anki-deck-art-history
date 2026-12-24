@@ -853,3 +853,37 @@ def test_sculpture_selection_is_balanced():
         "XXIe": any(s.year >= 2000 for s in works),
     }
     assert all(eras.values()), eras
+
+
+def test_anonymous_ignores_a_creator_that_is_not_a_person():
+    """Wikidata sometimes names a people or a place as creator (the Mexica for the Sun Stone)."""
+    from art_history.catalog import Catalog
+    from art_history.sculpture import check_sculpture_creators
+
+    cat = copy.deepcopy(CATALOG)
+    cat["works"]["Q2"] = {"title": L("Scribe"), "painters": ["Q30"], "file": "sc-2.jpg"}
+    cat["painters"]["Q30"] = {"name": L("Mexicas"), "group": True}
+    check_sculpture_creators([], None, validate(build()), Catalog.model_validate(cat))
+    cat["painters"]["Q30"] = {"name": L("Un sculpteur")}
+    with pytest.raises(ValueError, match="Q2"):
+        check_sculpture_creators([], None, validate(build()), Catalog.model_validate(cat))
+
+
+def test_fetch_marks_creators_that_are_not_people(monkeypatch, tmp_path):
+    from art_history import catalog as catalog_module
+
+    def claims(ids, props):
+        if "P31" in props:
+            return {"Q10": {"kind": ["Q5"]}, "Q11": {"kind": ["Q41710"]}}
+        return {"Q1": {"creator": ["Q10"]}, "Q2": {"creator": ["Q11"]}}
+
+    monkeypatch.setattr(catalog_module.wikidata, "claims", claims)
+    monkeypatch.setattr(catalog_module.wikidata, "best_claims", lambda ids, props: {})
+    monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
+    monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
+    monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
+    monkeypatch.setattr(catalog_module.media, "host_file", lambda *a: "art-1.jpg")
+    result = catalog_module.fetch([validate(build())], tmp_path, tmp_path, report=lambda m: None)
+    assert result.painters["Q11"].group
+    assert not result.painters["Q10"].group
+    assert "group" not in result.model_dump(exclude_defaults=True)["painters"]["Q10"]

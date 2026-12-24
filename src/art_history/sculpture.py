@@ -290,7 +290,7 @@ def check_sculpture_creators(
 ) -> None:
     """The sculpture branch must not rename a creator the painting or photography branch shows;
     a named work needs a known author (Wikidata or `sculptor_name`); an anonymous work gets none
-    from Wikidata; a training work is by the announced sculptor."""
+    from Wikidata, other than a people or a place; a training work is by the announced sculptor."""
     creators = painting_creators(levels, catalog)
     if photo:
         creators |= set(photo.key_painters)
@@ -303,7 +303,9 @@ def check_sculpture_creators(
         entry = catalog.works.get(s.id)
         if entry is None:
             continue
-        if s.anonymous and entry.painters:
+        people = [p for p in entry.painters if not catalog.painters[p].group]
+        if s.anonymous and people:
+            # A people or a place given as creator (the Mexica) does not make a work authored.
             raise ValueError(f"{s.id}: anonymous work has a creator in the catalog")
         if not s.anonymous and not entry.painters and s.sculptor_name is None:
             raise ValueError(f"{s.id}: sculpture without a known sculptor")
