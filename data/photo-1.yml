@@ -1183,7 +1183,7 @@ photos:
     fr: Abou Simbel, entrée du spéos d'Hathor
     en: 'Abu Simbel: Entrance to the Speos of Hathor'
   date: '1850'
-  movement: ere-du-collodion
+  movement: pionniers
   kind: art
   context:
     fr: Nubie (Égypte), voyage avec Gustave Flaubert
@@ -1575,8 +1575,8 @@ photos:
     en: 'A mother and daughter in soft light: Käsebier gives photography the gravity of a religious painting.'
 - id: Q115804429
   title:
-    fr: Rodin, le Monument à Victor Hugo et Le Penseur
-    en: Rodin — The Thinker
+    fr: Rodin – Le Penseur
+    en: Rodin – The Thinker
   date: '1902'
   movement: pictorialisme
   kind: art
@@ -1689,8 +1689,8 @@ photos:
   movement: documentaire
   kind: history
   context:
-    fr: Caroline du Nord, filature de coton
-    en: North Carolina, a cotton mill
+    fr: Une filature de coton dans les Carolines
+    en: A cotton mill in the Carolinas
   note:
     fr: 'Hine photographie le travail des enfants : ses images feront voter les lois qui l''interdisent.'
     en: 'Hine photographs child labour: his pictures helped pass the laws that banned it.'
@@ -2076,8 +2076,10 @@ photos:
     fr: New York, atelier de Philippe Halsman
     en: New York, Philippe Halsman's studio
   note:
-    fr: 'Chats lancés, seau d''eau et chevalet suspendu : 28 essais avant la bonne image, sans aucun trucage.'
-    en: 'Cats thrown, a bucket of water and a hanging easel: 28 attempts before the right shot, without any trickery.'
+    fr: 'Chats lancés, seau d''eau et chevalet suspendu : 28 essais avant la bonne image, sans photomontage (les
+      fils seront retouchés au tirage).'
+    en: 'Cats thrown, a bucket of water and a hanging easel: 28 attempts before the right shot, without photomontage
+      (the wires were retouched out of the print).'
 - id: Q64074257
   title:
     fr: Les Lunettes et la pipe de Mondrian
@@ -2473,8 +2475,8 @@ photos:
   movement: photojournalisme
   kind: history
   context:
-    fr: Berlin, Bernauer Straße, trois jours après la fermeture de la frontière
-    en: Berlin, Bernauer Straße, three days after the border closed
+    fr: Berlin, Bernauer Straße, deux jours après la fermeture de la frontière
+    en: Berlin, Bernauer Straße, two days after the border closed
   note:
     fr: Le soldat est-allemand Conrad Schumann saute les barbelés vers l'Ouest.
     en: East German soldier Conrad Schumann jumps the barbed wire into the West.
@@ -2502,8 +2504,8 @@ photos:
   movement: photojournalisme
   kind: history
   context:
-    fr: Washington, marche contre la guerre du Viêt Nam, devant le Pentagone
-    en: Washington, march against the Vietnam War, outside the Pentagon
+    fr: Arlington (Virginie), lors de la marche sur le Pentagone contre la guerre du Viêt Nam
+    en: Arlington (Virginia), during the March on the Pentagon against the Vietnam War
   note:
     fr: 'Jan Rose Kasmir tend une fleur aux baïonnettes : le symbole du mouvement pacifiste.'
     en: 'Jan Rose Kasmir holds out a flower to the bayonets: the emblem of the peace movement.'
@@ -2752,8 +2754,9 @@ photos:
     fr: Le Rhin près de Düsseldorf, retouché par ordinateur
     en: The Rhine near Düsseldorf, digitally retouched
   note:
-    fr: Gursky efface une usine et des promeneurs ; vendue 4,3 millions de dollars en 2011, un record pour une photo.
-    en: Gursky erased a factory and walkers; it sold for 4.3 million dollars in 2011, a record for a photograph.
+    fr: Gursky efface une usine et des promeneurs ; vendue 4,3 millions de dollars en 2011, alors un record pour
+      une photo.
+    en: Gursky erased a factory and walkers; it sold for 4.3 million dollars in 2011, then a record for a photograph.
 - id: Q3600257
   title:
     fr: 99 Cent II Diptychon
@@ -3151,6 +3154,12 @@ training:
   title:
     fr: Le Palais d'été avant l'incendie
     en: Imperial Summer Palace Before the Burning
+- id: Q64147539
+  painter: Q318352
+  movement: ere-du-collodion
+  title:
+    fr: Concert de musique
+    en: Musical Party
 - id: Q97580211
   painter: Q187850
   movement: ere-du-collodion

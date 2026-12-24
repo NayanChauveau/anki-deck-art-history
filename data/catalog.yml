@@ -14601,6 +14601,14 @@ works:
     - Q3101846
     source: commons.wikimedia.org/Atomic cloud over Hiroshima - NARA 542192 - Edit.jpg
     file: art-a4094f347e4f0176e898.jpg
+  Q64147539:
+    title:
+      fr: Musical Party
+      en: Musical Party
+    painters:
+    - Q318352
+    source: commons.wikimedia.org/Felice Beato, Musical Party, 1868, NGA 155442.jpg
+    file: art-d1c57e5ac7a763c595df.jpg
 painters:
   Q102272:
     name:
