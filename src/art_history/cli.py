@@ -1,10 +1,12 @@
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
 
 from art_history import catalog, deck, media
 from art_history.cards import generate
+from art_history.compare import compare
 from art_history.locales import EDITIONS
 from art_history.selection import load_levels
 
@@ -20,16 +22,39 @@ def retired_ids(root: Path) -> set[str]:
     return {line for line in lines if line and not line.startswith("#")}
 
 
+def run_compare(root: Path, args) -> None:
+    prefixes = {"fr": args.prefix_fr, "en": args.prefix_en}
+    problems, report = [], []
+    for lang in EDITIONS:
+        old = json.loads((args.baseline / lang / "deck.json").read_text(encoding="utf-8"))
+        new = json.loads((root / "dist/engrami" / lang / "deck.json").read_text(encoding="utf-8"))
+        found = compare(old, new, prefixes[lang])
+        problems += [f"({lang}) {problem}" for problem in found]
+        added = len(new["notes"]) - len(old["notes"])
+        report.append(f"{len(old['notes'])} notes inchangées, {added} nouvelles ({lang})")
+    if problems:
+        raise ValueError("\n".join(problems))
+    print("Comparaison réussie : " + " ; ".join(report))
+
+
 def main():
     parser = argparse.ArgumentParser(description="Histoire de l'art — decks Anki et Engrami")
-    parser.add_argument("command", choices=["fetch", "validate", "build", "check", "verify-media"])
+    parser.add_argument(
+        "command", choices=["fetch", "validate", "build", "check", "verify-media", "compare"]
+    )
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument(
         "--refresh", action="store_true", help="fetch: refetch every work, not only new ones"
     )
+    parser.add_argument("--baseline", type=Path, help="compare: dir holding <lang>/deck.json")
+    parser.add_argument("--prefix-fr", default="", help="compare: expected deck prefix (fr)")
+    parser.add_argument("--prefix-en", default="", help="compare: expected deck prefix (en)")
     args = parser.parse_args()
     root = args.root.resolve()
     try:
+        if args.command == "compare":
+            run_compare(root, args)
+            return
         levels = load_levels(root)
         if args.command == "fetch":
             previous = None

@@ -11,3 +11,15 @@ test:
 format:
 	uv run --frozen ruff check --fix .
 	uv run --frozen ruff format .
+
+REF ?= origin/main
+COMPARE_ARGS ?= --prefix-fr Peinture:: --prefix-en Painting::
+.PHONY: baseline compare
+# Builds REF with REF's own code into build/baseline/engrami.
+baseline:
+	rm -rf build/baseline && mkdir -p build/baseline/src
+	git archive $(REF) | tar -x -C build/baseline/src
+	cd build/baseline/src && PYTHONPATH=src uv run --frozen --project ../../.. python -m art_history.cli build --root .
+	mv build/baseline/src/dist/engrami build/baseline/engrami
+compare:
+	uv run --frozen art-history compare --baseline build/baseline/engrami $(COMPARE_ARGS)
