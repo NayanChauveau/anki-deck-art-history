@@ -65,7 +65,7 @@ class Photo(Strict):
 
 
 class PhotoBranch(Strict):
-    level: int
+    level: Literal[1]  # One level so far; its deck ids are photo-1/<module>.
     movements: list[PhotoMovement]
     events: list[Event] = []
     photographers: dict[QID, Photographer]
@@ -94,6 +94,10 @@ class PhotoBranch(Strict):
         if len(photo_ids) != len(set(photo_ids)):
             raise ValueError("duplicate photo ids")
         photos = {p.id: p for p in self.photos}
+        for lang in ("fr", "en"):
+            titles = [p.title[lang] for p in [*self.photos, *self.training]]
+            if twice := sorted({t for t in titles if titles.count(t) > 1}):
+                raise ValueError(f"photo titles appear twice ({lang}): {twice}")
         for p in self.photos:
             if p.movement not in own:
                 raise ValueError(f"{p.id}: unknown movement {p.movement}")
@@ -163,6 +167,10 @@ def check_shared_creators(levels: list[Level], photo: PhotoBranch, catalog: Cata
         entry = catalog.works.get(p.id)
         if entry and not entry.painters and not p.photographer_name:
             raise ValueError(f"{p.id}: photo without a known photographer")
+    for t in photo.training:
+        entry = catalog.works.get(t.id)
+        if entry and t.painter not in entry.painters:
+            raise ValueError(f"{t.id}: training photo not by {t.painter} in the catalog")
 
 
 def photo_card(level: int, module: str, kind: str, key: str, **fields) -> Card:
@@ -250,14 +258,14 @@ def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
                 level=branch.level,
                 kind="photo-recall",
                 question=w.text["photo_recall"].format(title=title, photographer=who),
-                answer=title,
+                answer="",
+                answer_image=image,
                 details=[
                     w.date(photo),
                     movement,
                     w.text["context"].format(value=photo.context[lang]),
                 ],
                 image=None,
-                back_images=(image,),
                 **common,
             )
         )

@@ -259,7 +259,7 @@ def test_each_photo_has_four_cards():
         assert c[f"{kind}::Q1"].branch == "photo"
         assert c[f"{kind}::Q1"].module == "photos"
     recall = c["photo-recall::Q1"]
-    assert recall.image is None and recall.back_images
+    assert recall.image is None and recall.answer_image
     assert c["photo-photographer::Q1"].answer == "Robert Doisneau"
     assert c["photo-date::Q1"].answer == "v. 1950"
 
@@ -314,11 +314,16 @@ def test_photo_texts_in_both_languages():
     assert [c.id for c in cards("fr")] == [c.id for c in cards("en")]
 
 
-def test_recall_card_asks_for_the_picture_and_answers_the_title():
+def test_recall_card_answers_with_the_picture():
+    from art_history.deck import fields
+
     recall = by_id()["photo-recall::Q1"]
-    assert recall.answer == "« Le Baiser de l'Hôtel de Ville »"
+    assert "« Le Baiser de l'Hôtel de Ville »" in recall.question
+    assert recall.answer == "" and recall.answer_image.endswith("art-1.jpg")
     assert recall.details[0] == "v. 1950"
-    assert len(recall.back_images) == 1 and recall.back_images[0].endswith("art-1.jpg")
+    assert recall.back_images == ()
+    answer = fields(recall)[3]
+    assert answer.startswith('<div class="artwork"><img src="') and "art-1.jpg" in answer
 
 
 def test_photographer_name_does_not_hide_the_catalog_creator():
@@ -331,11 +336,46 @@ def test_photographer_name_does_not_hide_the_catalog_creator():
     assert len(sources) == len(set(sources))
 
 
-def test_cards_follow_the_branch_level():
+def test_the_branch_has_one_level():
+    assert {c.level for c in cards()} == {1}
+    with pytest.raises(ValidationError):
+        validate(branch(level=2))
+
+
+def test_photo_titles_are_unique_per_language():
     data = copy.deepcopy(PHOTO_BRANCH)
-    data["level"] = 2
-    cat = Catalog.model_validate(CATALOG.model_dump())
-    assert {c.level for c in photo_cards(validate(data), cat, EDITIONS["fr"], [SURREALISM])} == {2}
+    data["photos"][1]["title"] = {"fr": "Autre titre", "en": "Le Baiser de l'Hôtel de Ville"}
+    with pytest.raises(ValidationError, match="title"):
+        validate(data)
+
+
+def test_training_photo_is_by_its_photographer():
+    cat = copy.deepcopy(CATALOG.model_dump())
+    cat["works"]["Q20"]["painters"] = ["Q12"]
+    with pytest.raises(ValueError, match="Q20"):
+        check_shared_creators([SURREALISM], validate(PHOTO_BRANCH), Catalog.model_validate(cat))
+
+
+def test_three_works_fit_side_by_side():
+    from art_history.cards import Card
+    from art_history.deck import fields
+
+    def works(n):
+        return Card(
+            id="x",
+            level=1,
+            module="photographers",
+            kind="photographer-works",
+            question="q",
+            answer="a",
+            details=[],
+            image=None,
+            sources=[],
+            back_images=("a.jpg",) * n,
+        )
+
+    assert 'style="max-width:calc(33% - 8px)"' in fields(works(3))[4]
+    assert "33%" not in fields(works(2))[4]
 
 
 def movement_cards(lang="fr", movements=None, events=None):

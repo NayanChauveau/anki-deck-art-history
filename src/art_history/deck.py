@@ -48,17 +48,24 @@ def fields(card: Card) -> list[str]:
         image = f'<div class="two">{image}</div>'
     details = "<br>".join(html.escape(line) for line in card.details)
     if card.back_images:
-        # Details only show on the back: images placed here stay hidden on the front.
+        # Details only show on the back: images placed here stay hidden on the front. The card
+        # CSS fits two images side by side; a third needs narrower ones (the CSS is part of the
+        # published notetype, so it does not change).
+        narrow = ' style="max-width:calc(33% - 8px)"' if len(card.back_images) > 2 else ""
         back = "".join(
-            f'<img src="{html.escape(url, quote=True)}" alt="">' for url in card.back_images
+            f'<img src="{html.escape(url, quote=True)}" alt=""{narrow}>' for url in card.back_images
         )
         frame = '<div class="two">{}</div>' if len(card.back_images) > 1 else "{}"
         details = f'<div class="artwork">{frame.format(back)}</div>' + details
+    answer = html.escape(card.answer)
+    if card.answer_image:
+        url = html.escape(card.answer_image, quote=True)
+        answer = f'<div class="artwork"><img src="{url}" alt=""></div>'
     return [
         card.id,
         html.escape(card.question),
         image,
-        html.escape(card.answer),
+        answer,
         details,
         links(card.sources),
     ]
