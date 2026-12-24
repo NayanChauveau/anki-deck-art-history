@@ -2,7 +2,7 @@
 
 Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-2.yml). Lieu = où l'œuvre est conservée aujourd'hui ; ★ = grand peintre du niveau 2 ; (nouveau) = mouvement introduit au niveau 2.
 
-388 œuvres réparties entre 43 mouvements, dont 20 nouveaux ; 253 peintres dont 82 grands peintres ; 75 œuvres d'entraînement, 15 autoportraits.
+388 œuvres réparties entre 43 mouvements, dont 20 nouveaux ; 253 peintres dont 81 grands peintres ; 75 œuvres d'entraînement, 15 autoportraits.
 
 ## Pré-Renaissance italienne — 1280-1400, Florence et Sienne
 
@@ -30,7 +30,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | Portrait d'une princesse d'Este | Pisanello ★ | v. 1435–1440 | Louvre, Paris |
 | La Vierge au buisson de roses | Stefan Lochner | v. 1440–1442 | Musée Wallraf-Richartz, Cologne |
 
-## Primitifs flamands — 1420-1520, Flandres
+## Primitifs flamands — 1420-1520, Flandre
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -148,7 +148,6 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | Nature morte au coing, chou, melon et concombre | Juan Sánchez Cotán | v. 1602 | San Diego Museum of Art, San Diego |
 | Saint Sérapion | Francisco de Zurbarán ★ | 1628 | Wadsworth Atheneum, Hartford |
 | Nature morte aux citrons, oranges et rose | Francisco de Zurbarán ★ | 1633 | Norton Simon Museum, Pasadena |
-| Le Pied-bot | José de Ribera ★ | 1642 | Louvre, Paris |
 | Le Jeune Mendiant | Bartolomé Esteban Murillo ★ | v. 1645–1650 | Louvre, Paris |
 | La Vénus à son miroir | Diego Vélasquez | v. 1647–1651 | National Gallery, Londres |
 | Portrait du pape Innocent X | Diego Vélasquez | 1650 | Galerie Doria Pamphilj, Rome |
@@ -200,6 +199,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | Le Joyeux Violoniste | Gerrit van Honthorst ★ | 1623 | Rijksmuseum, Amsterdam |
 | L'Annonciation | Orazio Gentileschi | 1623 | Galerie Sabauda, Turin |
 | Apollon et Marsyas | José de Ribera ★ | 1637 | Musée de Capodimonte, Naples |
+| Le Pied-bot | José de Ribera ★ | 1642 | Louvre, Paris |
 
 ## Classicisme français — 1630-1700, France
 
@@ -244,7 +244,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | Autoportrait avec deux élèves | Adélaïde Labille-Guiard | 1785 | Metropolitan Museum, New York |
 | La Bastille dans les premiers jours de sa démolition | Hubert Robert | 1789 | Musée Carnavalet, Paris |
 
-## Peinture anglaise du XVIIIe siècle (nouveau) — 1730-1820, Londres et la campagne anglaise
+## Peinture britannique du XVIIIe siècle (nouveau) — 1730-1820, Londres et la campagne anglaise
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -387,7 +387,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | La Danse de la vie | Edvard Munch | 1899–1900 | Musée national, Oslo |
 | Le Cyclope | Odilon Redon | v. 1914 | Musée Kröller-Müller, Otterlo |
 
-## Académisme et art pompier (nouveau) — 1850-1900, France (Salon de Paris), Royaume-Uni
+## Académisme et art pompier (nouveau) — 1840-1900, France (Salon de Paris), Royaume-Uni
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -592,7 +592,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 | Mr and Mrs Clark and Percy | David Hockney ★ | 1970–1971 | Tate Britain, Londres |
 | Portrait of an Artist (Pool with Two Figures) | David Hockney ★ | 1972 | Collection privée |
 
-## Nouveau Réalisme (nouveau) — 1960-1970, France, Europe
+## Nouveau Réalisme (nouveau) — 1958-1970, France, Europe
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -602,7 +602,7 @@ Vue lisible de la sélection : la source est [`data/level-2.yml`](../data/level-
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
-| Rayons de soleil | Vilhelm Hammershøi | 1900 | Ordrupgaard, Copenhague |
+| Poussière dansant dans les rayons du soleil | Vilhelm Hammershøi | 1900 | Ordrupgaard, Copenhague |
 | Trois études de figures au pied d'une crucifixion | Francis Bacon ★ | 1944 | Tate Britain, Londres |
 | Étude d'après le portrait du pape Innocent X par Velázquez | Francis Bacon ★ | 1953 | Des Moines Art Center, Des Moines |
 | Benefits Supervisor Sleeping | Lucian Freud | 1995 | Collection privée |

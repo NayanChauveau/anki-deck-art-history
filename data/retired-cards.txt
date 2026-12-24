@@ -5,13 +5,7 @@ painting-painter::Q154469
 # painting-title card shows it). Pointing the scene at a work of another level or at one of its
 # scene_works brings the card back: delete its line here while this batch is unpublished.
 scene-image::abraham-agar
-scene-image::adoration-bergers
-scene-image::apollon-marsyas
-scene-image::atalante-hippomene
 scene-image::aurore
-scene-image::bapteme-christ
-scene-image::bethsabee
-scene-image::charon-styx
 scene-image::choix-hercule
 scene-image::christ-aux-outrages
 scene-image::chute-adam-eve
@@ -19,49 +13,38 @@ scene-image::chute-anges-rebelles
 scene-image::conversion-saint-paul
 scene-image::creation-adam
 scene-image::crucifixion
-scene-image::delivrance-saint-pierre
-scene-image::deluge
 scene-image::denier-de-cesar
 scene-image::denombrement-bethleem
-scene-image::enlevement-sabines
-scene-image::expulsion-paradis
 scene-image::femme-adultere
 scene-image::fuite-en-egypte
 scene-image::hylas-nymphes
 scene-image::jardin-des-oliviers
 scene-image::joseph-vendu
 scene-image::jugement-paris
-scene-image::jupiter-io
-scene-image::jupiter-semele
 scene-image::jupiter-thetis
 scene-image::leucippe
-scene-image::massacre-innocents
 scene-image::medee
 scene-image::minerve-arachne
 scene-image::mise-au-tombeau
 scene-image::moise-filles-jethro
-scene-image::narcisse
-scene-image::oedipe-sphinx
 scene-image::origine-voie-lactee
-scene-image::parabole-aveugles
 scene-image::parnasse
-scene-image::polypheme-galatee
 scene-image::presentation-au-temple
 scene-image::promethee
-scene-image::psyche-amour
 scene-image::pygmalion-galatee
 scene-image::remise-des-clefs
-scene-image::repos-fuite-egypte
-scene-image::resurrection-christ
-scene-image::resurrection-lazare
 scene-image::saint-jean-patmos
 scene-image::sommeil-endymion
-scene-image::suzanne-vieillards
-scene-image::transfiguration
 scene-image::veau-d-or
-scene-image::visitation
 scene-image::yael-sisera
 # 2026-12-24: Martial Raysse has no work in level 2 (a key painter with no work gets no card).
 painter-anecdote::Q475098
 painter-movement::Q475098
 painter-origin::Q475098
+# 2026-12-24: no painter one can learn (anonymous: true), or the title painted on the image
+# (title_on_image: true).
+painting-painter::Q1813497
+painting-painter::Q18761379
+painting-title::Q4896868
+painting-title::Q3937645
+painting-title::Q44848921

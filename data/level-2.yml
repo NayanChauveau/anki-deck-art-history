@@ -127,7 +127,7 @@ movements:
 - id: venise-xviiie
   name:
     fr: Venise au XVIIIe siècle et védutisme
-    en: Eighteenth-century Venice and the veduta
+    en: 18th-century Venice and the veduta
   period:
   - 1700
   - 1800
@@ -158,8 +158,8 @@ movements:
   emblem: Q2943415
 - id: peinture-anglaise
   name:
-    fr: Peinture anglaise du XVIIIe siècle
-    en: Eighteenth-century British painting
+    fr: Peinture britannique du XVIIIe siècle
+    en: 18th-century British painting
   period:
   - 1730
   - 1820
@@ -223,7 +223,7 @@ movements:
     fr: Académisme et art pompier
     en: Academic art
   period:
-  - 1850
+  - 1840
   - 1900
   place:
     fr: France (Salon de Paris), Royaume-Uni
@@ -429,7 +429,7 @@ movements:
     en: Marcel Duchamp
   - fr: Francis Picabia
     en: Francis Picabia
-  emblem: Q44848921
+  emblem: Q2915336
 - id: nouvelle-objectivite
   name:
     fr: Nouvelle Objectivité
@@ -592,7 +592,7 @@ movements:
     fr: Nouveau Réalisme
     en: Nouveau Réalisme
   period:
-  - 1960
+  - 1958
   - 1970
   place:
     fr: France, Europe
@@ -790,14 +790,16 @@ events:
     fr: Ouverture du Museum of Modern Art (MoMA)
     en: Opening of the Museum of Modern Art (MoMA)
   impact:
-    fr: Premier grand musée consacré à l'art moderne, il fait de New York un centre de l'art, avant de lui ravir
-      la première place.
+    fr: Premier grand musée consacré à l'art moderne, il fait de New York un centre de l'art, avant que la ville ne
+      ravisse à Paris la première place.
     en: The first major museum devoted to modern art, it makes New York an art centre, before the city takes the
-      lead.
+      lead from Paris.
 key_painters:
   Q15792:
     name: Duccio di Buoninsegna
     movement: trecento
+    circa_born: true
+    circa_died: true
     country:
       fr: Italie (Sienne)
       en: Italy (Siena)
@@ -808,6 +810,7 @@ key_painters:
   Q221043:
     name: Simone Martini
     movement: trecento
+    circa_born: true
     country:
       fr: Italie (Sienne, actif à Avignon)
       en: Italy (Siena, active in Avignon)
@@ -818,6 +821,8 @@ key_painters:
   Q311082:
     name: Pisanello
     movement: gothique-international
+    circa_born: true
+    circa_died: true
     country:
       fr: Italie (Vérone)
       en: Italy (Verona)
@@ -829,6 +834,8 @@ key_painters:
   Q312616:
     name: Petrus Christus
     movement: primitifs-flamands
+    circa_born: true
+    circa_died: true
     country:
       fr: Flandre
       en: Flanders
@@ -838,6 +845,7 @@ key_painters:
   Q106851:
     name: Hans Memling
     movement: primitifs-flamands
+    circa_born: true
     country:
       fr: Flandre (né en Allemagne)
       en: Flanders (born in Germany)
@@ -847,6 +855,7 @@ key_painters:
   Q5822:
     name: Piero della Francesca
     movement: premiere-renaissance
+    circa_born: true
     country:
       fr: Italie (Toscane)
       en: Italy (Tuscany)
@@ -858,6 +867,7 @@ key_painters:
   Q5594:
     name: Antonello de Messine
     movement: premiere-renaissance
+    circa_born: true
     country:
       fr: Italie (Sicile)
       en: Italy (Sicily)
@@ -869,6 +879,7 @@ key_painters:
   Q8457:
     name: Le Corrège
     movement: haute-renaissance
+    circa_born: true
     country:
       fr: Italie (Parme)
       en: Italy (Parma)
@@ -878,6 +889,7 @@ key_painters:
   Q17169:
     name: Giovanni Bellini
     movement: renaissance-venitienne
+    circa_born: true
     country:
       fr: Italie (Venise)
       en: Italy (Venice)
@@ -888,6 +900,7 @@ key_painters:
   Q8459:
     name: Giorgione
     movement: renaissance-venitienne
+    circa_born: true
     country:
       fr: Italie (Venise)
       en: Italy (Venice)
@@ -897,6 +910,7 @@ key_painters:
   Q9319:
     name: Le Tintoret
     movement: renaissance-venitienne
+    circa_born: true
     country:
       fr: Italie (Venise)
       en: Italy (Venice)
@@ -916,6 +930,7 @@ key_painters:
   Q153746:
     name: Albrecht Altdorfer
     movement: renaissance-nordique
+    circa_born: true
     country:
       fr: Allemagne
       en: Germany
@@ -971,8 +986,10 @@ key_painters:
       fr: Flandre (actif en Angleterre)
       en: Flanders (active in England)
     anecdote:
-      fr: Ancien assistant de Rubens, il devint le premier peintre de Charles Ier, qui l'anoblit en 1632.
-      en: Once Rubens's assistant, he became principal painter to Charles I, who knighted him in 1632.
+      fr: Premier peintre de Charles Ier, qui l'anoblit en 1632, il mourut à Londres en 1641, à 42 ans, et fut enterré
+        dans la cathédrale Saint-Paul.
+      en: Principal painter to Charles I, who knighted him in 1632, he died in London in 1641, aged 42, and was buried
+        in St Paul's Cathedral.
   Q314548:
     name: Gerrit van Honthorst
     movement: caravagisme-europeen
@@ -1299,8 +1316,10 @@ key_painters:
       fr: France
       en: France
     anecdote:
-      fr: Il légua à l'État sa maison-atelier pleine de ses œuvres, et compta Matisse et Rouault parmi ses élèves.
-      en: He left his studio-house full of his works to the State, and counted Matisse and Rouault among his pupils.
+      fr: Il légua à l'État sa maison-atelier de la rue de La Rochefoucauld, avec des milliers de peintures et de
+        dessins ; elle devint un musée en 1903.
+      en: He left his studio-house in the rue de La Rochefoucauld to the State, with thousands of paintings and
+        drawings; it became a museum in 1903.
   Q216873:
     name: Pierre Puvis de Chavannes
     movement: symbolisme
@@ -1357,10 +1376,10 @@ key_painters:
       fr: Allemagne
       en: Germany
     anecdote:
-      fr: Cofondateur du Cavalier bleu, il voyait les animaux plus purs que les hommes ; il fut tué par un éclat
-        d'obus devant Verdun en 1916, à 36 ans.
-      en: A co-founder of the Blue Rider who saw animals as purer than humans, he was killed by shellfire near Verdun
-        in 1916, aged 36.
+      fr: Il voyait les animaux plus purs que les hommes et peignit des chevaux bleus et des vaches jaunes ; il fut
+        tué par un éclat d'obus devant Verdun en 1916, à 36 ans.
+      en: He saw animals as purer than humans and painted blue horses and yellow cows; he was killed by shellfire
+        near Verdun in 1916, aged 36.
   Q33981:
     name: August Macke
     movement: blaue-reiter
@@ -1368,10 +1387,10 @@ key_painters:
       fr: Allemagne
       en: Germany
     anecdote:
-      fr: Son voyage en Tunisie avec Paul Klee au printemps 1914 transforma sa couleur ; il fut tué en Champagne
-        dès septembre, à 27 ans.
-      en: His trip to Tunisia with Paul Klee in spring 1914 transformed his colour; he was killed in Champagne that
-        September, aged 27.
+      fr: Il peignait promeneurs, vitrines et jardins aux couleurs vives, dans l'élan de Delaunay ; il fut tué en
+        Champagne dès septembre 1914, à 27 ans.
+      en: He painted strollers, shop windows and gardens in bright colours, spurred on by Delaunay; he was killed in
+        Champagne in September 1914, aged 27.
   Q157183:
     name: Fernand Léger
     movement: cubisme-futurisme
@@ -1561,15 +1580,6 @@ key_painters:
     anecdote:
       fr: 'Il exposa en 1958 une galerie totalement vide, peinte en blanc : l''exposition dite du Vide.'
       en: 'In 1958 he exhibited a completely empty gallery painted white: the so-called Void show.'
-  Q475098:
-    name: Martial Raysse
-    movement: nouveau-realisme
-    country:
-      fr: France
-      en: France
-    anecdote:
-      fr: Il représenta la France à la Biennale de Venise en 1966 avec ses visages aux couleurs fluo.
-      en: He represented France at the 1966 Venice Biennale with his fluorescent-coloured faces.
   Q154340:
     name: Francis Bacon
     movement: independants
@@ -1595,9 +1605,17 @@ key_painters:
       fr: Suisse et Allemagne
       en: Switzerland and Germany
     anecdote:
-      fr: 'Après un voyage en Tunisie en 1914, il écrivit : la couleur et moi sommes un, je suis peintre.'
-      en: 'After a trip to Tunisia in 1914, he wrote: colour and I are one, I am a painter.'
+      fr: Professeur au Bauhaus pendant dix ans, il fut chassé de son poste à Düsseldorf par les nazis en 1933 et se
+        réfugia en Suisse, où il mourut en 1940.
+      en: A Bauhaus teacher for ten years, he was dismissed from his post in Düsseldorf by the Nazis in 1933 and took
+        refuge in Switzerland, where he died in 1940.
 painter_names:
+  Q8453:
+    fr: Cima da Conegliano
+    en: Cima da Conegliano
+  Q205148:
+    fr: Fra Filippo Lippi
+    en: Fra Filippo Lippi
   Q221043:
     fr: Simone Martini
     en: Simone Martini
@@ -1733,10 +1751,10 @@ relations:
     en: Klimt bought his drawings, introduced him to models and patrons, and invited him to show at the 1909 Kunstschau.
 styles:
   Q182664:
-    fr: 'Venise d''une netteté d''architecte : ciel bleu limpide, eau vert sombre striée de vaguelettes blanches,
-      foule de minuscules silhouettes.'
-    en: 'Venice drawn with an architect''s precision: clear blue sky, dark green water flecked with white ripples,
-      crowds of tiny figures.'
+    fr: 'Vues de Venise, puis de Londres, d''une netteté d''architecte : ciel bleu limpide, bâtiments au cordeau,
+      eau vert sombre striée de vaguelettes, foule de minuscules silhouettes.'
+    en: 'Views of Venice, then London, drawn with an architect''s precision: clear blue sky, ruler-straight buildings,
+      dark green rippled water, crowds of tiny figures.'
   Q164688:
     fr: Vues urbaines à la lumière froide, presque métallique, aux ombres profondes ; Dresde ou Varsovie détaillées
       pierre par pierre.
@@ -1759,16 +1777,18 @@ styles:
       angoisse.'
     en: 'Bright, cheerful flat colours, elegant strollers, shop windows and parks: a happy modernity, free of anguish.'
   Q192720:
-    fr: Portraits à la touche légère et plumeuse, modèles fondus dans un paysage vaporeux, tons argentés et bleutés.
-    en: Portraits in light, feathery brushwork, sitters melting into a hazy landscape, silvery and bluish tones.
+    fr: Touche légère et plumeuse, portraits aux modèles fondus dans un paysage vaporeux, paysages anglais de sous-bois
+      et de chemins, tons argentés et bleutés.
+    en: Light, feathery brushwork, portraits with sitters melting into a hazy landscape, English woodland and lane
+      scenes, silvery and bluish tones.
   Q194402:
     fr: Portraits du grand genre, poses empruntées aux maîtres anciens et à l'Antiquité, ombres chaudes et dorées.
     en: Grand Manner portraits, poses borrowed from the Old Masters and antiquity, warm golden shadows.
   Q209615:
-    fr: Moines en bure blanche aux plis sculpturaux sur fond sombre et nu ; silence, immobilité, objets posés comme
-      des offrandes.
-    en: Monks in white habits with sculptural folds against a bare dark ground; silence, stillness, objects laid
-      out like offerings.
+    fr: Figures et objets isolés sur fond sombre et nu, moines en bure blanche aux plis sculpturaux, saintes en
+      riches étoffes ; silence, immobilité, choses posées comme des offrandes.
+    en: Figures and objects set alone against a bare dark ground, monks in white habits with sculptural folds,
+      female saints in rich fabrics; silence, stillness, things laid out like offerings.
   Q297838:
     fr: Vieillards à la peau tannée et ridée en pâte épaisse, martyres crus, clair-obscur violent hérité du Caravage.
     en: Old men with weathered, wrinkled skin in thick paint, raw martyrdoms, violent chiaroscuro inherited from
@@ -1832,18 +1852,16 @@ scenes:
   name:
     fr: L'Expulsion du Paradis
     en: The Expulsion from Paradise
-  work: Q2736379
+  work: Q20268018
   clues:
-    fr: Adam se cache le visage, Ève nue hurle en couvrant son corps ; un ange armé d'une épée les pousse hors de
-      la porte du jardin.
-    en: Adam hides his face, naked Eve wails and covers her body; an angel with a sword drives them out through
-      the garden gate.
+    fr: Adam et Ève, nus et honteux, quittent le jardin d'Éden en se cachant le visage ou le corps, chassés par un ange, souvent armé d'une épée.
+    en: Adam and Eve, naked and ashamed, leave the Garden of Eden hiding their faces or bodies, driven out by an angel, often with a sword.
 - id: bapteme-christ
   kind: bible
   name:
     fr: Le Baptême du Christ
     en: The Baptism of Christ
-  work: Q2632688
+  work: Q3636743
   clues:
     fr: Le Christ debout dans le Jourdain, saint Jean-Baptiste verse l'eau sur sa tête, la colombe du Saint-Esprit
       plane au-dessus.
@@ -1854,7 +1872,7 @@ scenes:
   name:
     fr: La Résurrection du Christ
     en: The Resurrection of Christ
-  work: Q430293
+  work: Q48383869
   clues:
     fr: Le Christ sort du tombeau en tenant un étendard à croix rouge, tandis que les soldats chargés de le garder
       dorment à ses pieds.
@@ -1865,90 +1883,79 @@ scenes:
   name:
     fr: La Transfiguration
     en: The Transfiguration
-  work: Q2344437
+  work: Q3997723
   clues:
-    fr: Sur une montagne, le Christ s'élève dans la lumière entre Moïse et Élie ; trois apôtres éblouis se couvrent
-      les yeux.
-    en: On a mountain, Christ rises in light between Moses and Elijah; three dazzled apostles shield their eyes.
+    fr: Sur une montagne, le Christ en blanc éclatant apparaît entre Moïse et Élie ; trois apôtres éblouis sont jetés à terre.
+    en: On a mountain, Christ in dazzling white appears between Moses and Elijah; three dazzled apostles are thrown to the ground.
 - id: delivrance-saint-pierre
   kind: bible
   name:
     fr: La Délivrance de saint Pierre
     en: The Deliverance of Saint Peter
-  work: Q2719737
+  work: Q9367602
   clues:
-    fr: La nuit, un ange lumineux réveille Pierre enchaîné dans sa prison et le fait sortir pendant que les gardes
-      dorment.
-    en: At night, a shining angel wakes Peter, chained in his prison, and leads him out while the guards sleep.
+    fr: La nuit, un ange réveille Pierre enchaîné dans sa prison et le fait sortir, souvent pendant que les gardes dorment.
+    en: At night, an angel wakes Peter, chained in his prison, and leads him out, often while the guards sleep.
 - id: resurrection-lazare
   kind: bible
   name:
     fr: La Résurrection de Lazare
     en: The Raising of Lazarus
-  work: Q3933578
+  work: Q9068317
   clues:
-    fr: Le Christ lève la main vers un mort qui se redresse au bord de son tombeau et que l'on débarrasse de son
-      linceul, devant la foule.
-    en: Christ raises his hand towards a dead man sitting up at the edge of his tomb, being freed from his shroud
-      before a crowd.
+    fr: Le Christ lève la main vers Lazare, mort depuis quatre jours, qui se dresse dans son tombeau, enveloppé de son linceul, devant la foule et ses sœurs.
+    en: Christ raises his hand towards Lazarus, four days dead, who stands up in his tomb, wrapped in his shroud, before the crowd and his sisters.
 - id: suzanne-vieillards
   kind: bible
   name:
     fr: Suzanne et les vieillards
     en: Susanna and the Elders
-  work: Q18573260
+  work: Q3978277
   clues:
-    fr: Une femme nue se baigne dans un jardin, un miroir devant elle, pendant que deux vieillards l'épient caché
-      derrière une haie.
+    fr: Une femme nue se baigne dans un jardin, un miroir devant elle, pendant que deux vieillards l'épient, cachés derrière une haie.
     en: A naked woman bathes in a garden with a mirror before her, while two old men spy on her from behind a hedge.
 - id: bethsabee
   kind: bible
   name:
     fr: Bethsabée au bain
     en: Bathsheba at Her Bath
-  work: Q32496
+  work: Q19863025
   clues:
-    fr: Une femme nue, assise, tient la lettre du roi David qui la convoite, pendant qu'une servante lui lave les
-      pieds.
-    en: A seated naked woman holds the letter from King David, who desires her, while a servant washes her feet.
+    fr: Une femme nue, au bain, reçoit la lettre du roi David qui la convoite, souvent apportée par un messager, entourée de servantes.
+    en: A naked woman at her bath receives a letter from King David, who desires her, often brought by a messenger, with maids around her.
 - id: massacre-innocents
   kind: bible
   name:
     fr: Le Massacre des Innocents
     en: The Massacre of the Innocents
-  work: Q2448678
+  work: Q3224378
   clues:
-    fr: Sur l'ordre d'Hérode, des soldats armés de poignards tuent des nouveau-nés ; les mères hurlent, des bébés
-      morts gisent au sol.
-    en: On Herod's orders, soldiers with daggers kill newborn babies; the mothers scream and dead infants lie on
-      the ground.
+    fr: Sur l'ordre d'Hérode, des soldats tuent les nouveau-nés ; les mères hurlent et tentent de les protéger, des bébés morts gisent au sol.
+    en: On Herod's orders, soldiers kill the newborn babies; the mothers scream and try to shield them, dead babies lie on the ground.
 - id: repos-fuite-egypte
   kind: bible
   name:
     fr: Le Repos pendant la fuite en Égypte
     en: The Rest on the Flight into Egypt
-  work: Q5948994
+  work: Q745098
   clues:
-    fr: Marie, Joseph et l'Enfant Jésus font halte dans un paysage, sur la route de l'Égypte, entourés de petits
-      anges.
-    en: Mary, Joseph and the Christ Child pause in a landscape on the road to Egypt, surrounded by little angels.
+    fr: Marie, Joseph et l'Enfant Jésus font halte dans un paysage, sur la route de l'Égypte ; des anges les servent ou leur jouent de la musique.
+    en: Mary, Joseph and the Christ Child rest in a landscape on the road to Egypt; angels wait on them or play music for them.
 - id: adoration-bergers
   kind: bible
   name:
     fr: L'Adoration des bergers
     en: The Adoration of the Shepherds
-  work: Q1114913
+  work: Q3605563
   clues:
-    fr: De pauvres bergers s'agenouillent autour du nouveau-né, dont la lumière éclaire leurs visages, avec Marie
-      et Joseph et des anges au-dessus.
-    en: Poor shepherds kneel around the newborn, whose light falls on their faces, with Mary, Joseph and angels
-      above.
+    fr: De pauvres bergers s'agenouillent devant le nouveau-né, avec Marie et Joseph, devant une grotte ou une étable ; souvent des anges au-dessus.
+    en: Poor shepherds kneel before the newborn, with Mary and Joseph, outside a cave or a stable; often angels above.
 - id: visitation
   kind: bible
   name:
     fr: La Visitation
     en: The Visitation
-  work: Q4014807
+  work: Q23946
   clues:
     fr: 'Deux femmes enceintes s''étreignent : Marie rend visite à sa cousine Élisabeth, future mère de Jean-Baptiste.'
     en: 'Two pregnant women embrace: Mary visits her cousin Elizabeth, the future mother of John the Baptist.'
@@ -1957,18 +1964,16 @@ scenes:
   name:
     fr: Le Déluge
     en: The Flood
-  work: Q25445132
+  work: Q20354594
   clues:
-    fr: Sous un ciel sombre, les eaux montent et engloutissent tout ; des hommes s'accrochent à une barque et aux
-      rochers, un serpent rampe.
-    en: Under a dark sky the waters rise and swallow everything; people cling to a boat and to rocks, and a serpent
-      crawls.
+    fr: Sous un ciel noir, les eaux montent et engloutissent tout ; les hommes s'accrochent aux rochers, l'arche de Noé flotte parfois au loin.
+    en: Under a black sky the waters rise and swallow everything; people cling to the rocks, Noah's Ark sometimes floats in the distance.
 - id: parabole-aveugles
   kind: bible
   name:
     fr: La Parabole des aveugles
     en: The Parable of the Blind
-  work: Q1192570
+  work: Q43092504
   clues:
     fr: Une file d'aveugles se tient par l'épaule ou par un bâton ; le premier tombe dans un fossé et entraîne les
       autres.
@@ -1979,28 +1984,25 @@ scenes:
   name:
     fr: Charon traversant le Styx
     en: Charon Crossing the Styx
-  work: Q3897210
+  work: Q119626558
   clues:
-    fr: Un passeur mène une âme en barque sur un fleuve qui sépare un paradis lumineux d'un enfer gardé par le chien
-      Cerbère.
-    en: A ferryman rows a soul across a river that divides a bright paradise from a hell guarded by the dog Cerberus.
+    fr: Le passeur Charon fait traverser aux âmes des morts, dans sa barque, le fleuve des Enfers ; au loin, l'enfer en flammes, parfois le chien Cerbère.
+    en: The ferryman Charon carries the souls of the dead in his boat across the river of the Underworld; beyond, hell in flames, sometimes the dog Cerberus.
 - id: jupiter-io
   kind: myth
   name:
     fr: Jupiter et Io
     en: Jupiter and Io
-  work: Q700834
+  work: Q6057315
   clues:
-    fr: 'Une jeune femme nue, vue de dos, s''abandonne à l''étreinte d''un nuage gris : Jupiter, dont on devine
-      le visage dans la nuée.'
-    en: 'A naked young woman, seen from behind, yields to the embrace of a grey cloud: Jupiter, whose face can be
-      made out in it.'
+    fr: Jupiter, caché dans un nuage pour tromper Junon, s'unit à la nymphe Io, qu'il changera ensuite en génisse.
+    en: Jupiter, hidden in a cloud to deceive Juno, makes love to the nymph Io, whom he will later turn into a heifer.
 - id: atalante-hippomene
   kind: myth
   name:
     fr: Atalante et Hippomène
     en: Atalanta and Hippomenes
-  work: Q16327457
+  work: Q117832067
   clues:
     fr: Pendant une course, une jeune femme se penche pour ramasser une pomme d'or que son rival a lancée pour la
       ralentir.
@@ -2010,7 +2012,7 @@ scenes:
   name:
     fr: Apollon et Marsyas
     en: Apollo and Marsyas
-  work: Q67203478
+  work: Q5701552
   clues:
     fr: Un dieu couronné de laurier écorche vif un satyre renversé qui hurle, puni pour l'avoir défié dans un concours
       de musique.
@@ -2032,7 +2034,7 @@ scenes:
   name:
     fr: Œdipe et le Sphinx
     en: Oedipus and the Sphinx
-  work: Q5818528
+  work: Q26689523
   clues:
     fr: Un jeune homme nu, armé de lances, répond à l'énigme d'un monstre à tête de femme et corps de lion, devant
       une grotte jonchée d'os.
@@ -2043,55 +2045,145 @@ scenes:
   name:
     fr: Psyché et l'Amour
     en: Cupid and Psyche
-  work: Q8777422
+  work: Q3201883
   clues:
-    fr: Un jeune dieu ailé pose un baiser sur le front d'une jeune fille qui ne le voit pas ; un papillon, symbole
-      de l'âme, vole au-dessus d'elle.
-    en: A young winged god kisses the forehead of a girl who cannot see him; a butterfly, symbol of the soul, flies
-      above her.
+    fr: L'Amour, jeune dieu ailé, rejoint la nuit Psyché, qui n'a pas le droit de voir son visage ; souvent un papillon, symbole de l'âme.
+    en: Cupid, a young winged god, visits Psyche at night, and she may not see his face; often a butterfly, symbol of the soul.
 - id: jupiter-semele
   kind: myth
   name:
     fr: Jupiter et Sémélé
     en: Jupiter and Semele
-  work: Q6314660
+  work: Q26508954
   clues:
-    fr: Une mortelle qui a voulu voir le roi des dieux dans toute sa gloire meurt foudroyée sur ses genoux, devant
-      son trône.
-    en: A mortal woman who asked to see the king of the gods in all his glory dies, struck down, on his lap before
-      his throne.
+    fr: 'Sémélé, une mortelle aimée de Jupiter, veut voir le roi des dieux dans toute sa gloire : elle meurt foudroyée par son éclat.'
+    en: 'Semele, a mortal loved by Jupiter, wants to see the king of the gods in all his glory: she is struck dead by his splendour.'
 - id: polypheme-galatee
   kind: myth
   name:
     fr: Polyphème et Galatée
     en: Polyphemus and Galatea
-  work: Q3793426
+  work: Q17491572
   clues:
-    fr: Un géant à un seul œil surgit derrière les rochers et contemple, amoureux, une nymphe nue endormie sur le
-      flanc d'une colline.
-    en: A one-eyed giant rises behind the rocks and gazes, in love, at a naked nymph asleep on a hillside.
+    fr: Un géant à un seul œil, le cyclope Polyphème, contemple, amoureux, la nymphe Galatée, nue, qui l'ignore.
+    en: A one-eyed giant, the Cyclops Polyphemus, gazes lovingly at the naked nymph Galatea, who ignores him.
 - id: narcisse
   kind: myth
   name:
     fr: Narcisse
     en: Narcissus
-  work: Q2464824
+  work: Q746716
   clues:
-    fr: 'Un jeune homme penché sur l''eau, épris de son reflet, se change en fleur : à côté, une main de pierre
-      tient un œuf d''où sort un narcisse.'
-    en: 'A young man bent over the water, in love with his reflection, turns into a flower: beside him a stone hand
-      holds an egg sprouting a narcissus.'
+    fr: Un jeune homme penché sur l'eau tombe amoureux de son propre reflet ; il s'y consume et se change en fleur, le narcisse.
+    en: A young man leaning over the water falls in love with his own reflection; he pines away and turns into a flower, the narcissus.
 - id: enlevement-sabines
   kind: myth
   name:
     fr: L'Enlèvement des Sabines
     en: The Abduction of the Sabine Women
-  work: Q19911410
+  work: Q3110586
   clues:
     fr: Sur un signal de Romulus, debout sur une estrade, les soldats romains saisissent les femmes de leurs voisins
       sabins, qui se débattent.
     en: At a signal from Romulus, standing on a dais, Roman soldiers seize the struggling women of their Sabine
       neighbours.
+scene_works:
+- id: Q20268018
+  title:
+    fr: Adam et Ève chassés du Paradis
+    en: The Expulsion of Adam and Eve from Paradise
+- id: Q3636743
+  title:
+    fr: Le Baptême du Christ
+    en: The Baptism of Christ
+- id: Q48383869
+  title:
+    fr: La Résurrection du Christ
+    en: The Resurrection of Christ
+- id: Q3997723
+  title:
+    fr: La Transfiguration
+    en: The Transfiguration
+- id: Q9367602
+  title:
+    fr: La Délivrance de saint Pierre
+    en: The Liberation of Saint Peter
+- id: Q9068317
+  title:
+    fr: La Résurrection de Lazare
+    en: The Raising of Lazarus
+- id: Q3978277
+  title:
+    fr: Suzanne et les vieillards
+    en: Susanna and the Elders
+- id: Q19863025
+  title:
+    fr: Bethsabée à la fontaine
+    en: Bathsheba at the Fountain
+- id: Q3224378
+  title:
+    fr: Le Massacre des Innocents
+    en: The Massacre of the Innocents
+- id: Q745098
+  title:
+    fr: Le Repos pendant la fuite en Égypte
+    en: Rest on the Flight into Egypt
+- id: Q3605563
+  title:
+    fr: L'Adoration des bergers
+    en: The Adoration of the Shepherds
+- id: Q23946
+  title:
+    fr: La Visitation
+    en: The Visitation
+- id: Q20354594
+  title:
+    fr: Le Déluge
+    en: The Deluge
+- id: Q43092504
+  title:
+    fr: La Parabole des aveugles
+    en: The Blind Leading the Blind
+- id: Q6057315
+  title:
+    fr: Paysage avec Jupiter et Io
+    en: Landscape with Jupiter and Io
+- id: Q117832067
+  title:
+    fr: Hippomène et Atalante
+    en: Hippomenes and Atalanta
+- id: Q5701552
+  title:
+    fr: Apollon écorchant Marsyas
+    en: Apollo Flaying Marsyas
+- id: Q26689523
+  title:
+    fr: Œdipe et le Sphinx
+    en: Oedipus and the Sphinx
+- id: Q3201883
+  title:
+    fr: L'Amour et Psyché
+    en: Cupid and Psyche
+- id: Q26508954
+  title:
+    fr: Jupiter et Sémélé
+    en: Jupiter and Semele
+- id: Q17491572
+  title:
+    fr: Galatée
+    en: Galatea
+- id: Q746716
+  title:
+    fr: Narcisse
+    en: Narcissus
+- id: Q3110586
+  title:
+    fr: L'Enlèvement des Sabines
+    en: The Abduction of the Sabine Women
+- id: Q119626558
+  title:
+    fr: Charon faisant traverser le Styx aux âmes
+    en: Charon Ferrying Souls across the Styx
 saints:
 - id: andre
   name:
@@ -2108,6 +2200,7 @@ saints:
     fr: Un couteau et sa propre peau (il fut écorché vif)
     en: A knife and his own skin (he was flayed alive)
 - id: agathe
+  feminine: true
   name:
     fr: Sainte Agathe
     en: Saint Agatha
@@ -2115,6 +2208,7 @@ saints:
     fr: Ses seins posés sur un plateau
     en: Her breasts on a dish
 - id: apolline
+  feminine: true
   name:
     fr: Sainte Apolline
     en: Saint Apollonia
@@ -2143,6 +2237,7 @@ saints:
     fr: Un manteau qu'il coupe en deux avec son épée pour un pauvre
     en: A cloak he cuts in two with his sword for a beggar
 - id: agnes
+  feminine: true
   name:
     fr: Sainte Agnès
     en: Saint Agnes
@@ -2150,6 +2245,7 @@ saints:
     fr: Un agneau
     en: A lamb
 - id: cecile
+  feminine: true
   name:
     fr: Sainte Cécile
     en: Saint Cecilia
@@ -2164,6 +2260,7 @@ saints:
     fr: Sa tête coupée, qu'il porte dans ses mains
     en: His severed head, carried in his hands
 - id: ursule
+  feminine: true
   name:
     fr: Sainte Ursule
     en: Saint Ursula
@@ -2609,7 +2706,7 @@ works:
 - id: Q1608116
   title:
     fr: La Vierge et l'Enfant en majesté entourés de six anges
-    en: Maestà (Cimabue, Louvre)
+    en: Maestà
   date: '1280'
   circa: true
   movement: trecento
@@ -2681,7 +2778,7 @@ works:
 - id: Q3276413
   title:
     fr: Maestà
-    en: Maestà (Simone Martini)
+    en: Maestà
   date: '1315'
   movement: trecento
   place:
@@ -2734,7 +2831,7 @@ works:
 - id: Q1055117
   title:
     fr: L'Adoration des mages
-    en: Adoration of the Magi (Gentile da Fabriano)
+    en: The Adoration of the Magi
   date: '1423'
   movement: gothique-international
   place:
@@ -2772,7 +2869,7 @@ works:
 - id: Q3797775
   title:
     fr: Le Couronnement de la Vierge
-    en: Coronation of the Virgin (Lorenzo Monaco)
+    en: The Coronation of the Virgin
   date: '1414'
   movement: gothique-international
   place:
@@ -2782,6 +2879,7 @@ works:
     fr: 'Peint par un moine pour son couvent florentin : bleus intenses, or et drapés en courbes infinies.'
     en: 'Painted by a monk for his own Florentine monastery: intense blues, gold and endlessly curving drapery.'
 - id: Q1813497
+  anonymous: true
   title:
     fr: Diptyque Wilton
     en: Wilton Diptych
@@ -2827,7 +2925,7 @@ works:
 - id: Q2392901
   title:
     fr: L'Homme au turban rouge
-    en: Portrait of a Man (Self Portrait?)
+    en: Man in a Red Turban
   date: '1433'
   movement: primitifs-flamands
   place:
@@ -2946,7 +3044,7 @@ works:
 - id: Q655657
   title:
     fr: La Mort de la Vierge
-    en: Death of the Virgin (Hugo van der Goes)
+    en: The Death of the Virgin
   date: 1472-1480
   circa: true
   movement: primitifs-flamands
@@ -2999,7 +3097,7 @@ works:
 - id: Q1215717
   title:
     fr: Le Couronnement de la Vierge
-    en: Coronation of the Virgin (Fra Angelico, Louvre)
+    en: The Coronation of the Virgin
   date: 1430-1432
   circa: true
   movement: premiere-renaissance
@@ -3026,7 +3124,7 @@ works:
 - id: Q2632688
   title:
     fr: Le Baptême du Christ
-    en: The Baptism of Christ (Piero della Francesca)
+    en: The Baptism of Christ
   date: '1450'
   circa: true
   movement: premiere-renaissance
@@ -3053,7 +3151,7 @@ works:
 - id: Q430293
   title:
     fr: La Résurrection
-    en: The Resurrection (Piero della Francesca)
+    en: The Resurrection
   date: 1463-1465
   circa: true
   movement: premiere-renaissance
@@ -3068,7 +3166,7 @@ works:
 - id: Q18891273
   title:
     fr: Saint Georges terrassant le dragon
-    en: Saint George and the Dragon (Uccello)
+    en: Saint George and the Dragon
   date: '1470'
   circa: true
   movement: premiere-renaissance
@@ -3082,7 +3180,7 @@ works:
 - id: Q18565594
   title:
     fr: Saint Sébastien
-    en: Saint Sebastian (Mantegna, Louvre)
+    en: Saint Sebastian
   date: '1480'
   circa: true
   movement: premiere-renaissance
@@ -3110,7 +3208,7 @@ works:
 - id: Q2715353
   title:
     fr: Saint Jérôme dans son cabinet
-    en: Saint Jerome in His Study (Antonello da Messina)
+    en: Saint Jerome in His Study
   date: '1475'
   circa: true
   movement: premiere-renaissance
@@ -3152,7 +3250,7 @@ works:
 - id: Q1059211
   title:
     fr: Le Baptême du Christ
-    en: The Baptism of Christ (Verrocchio and Leonardo)
+    en: The Baptism of Christ
   date: 1470-1475
   circa: true
   movement: premiere-renaissance
@@ -3182,7 +3280,7 @@ works:
 - id: Q783215
   title:
     fr: Saint Jean-Baptiste
-    en: Saint John the Baptist (Leonardo)
+    en: Saint John the Baptist
   date: 1513-1516
   circa: true
   movement: haute-renaissance
@@ -3260,7 +3358,7 @@ works:
 - id: Q2344437
   title:
     fr: La Transfiguration
-    en: The Transfiguration (Raphael)
+    en: The Transfiguration
   date: 1516-1520
   movement: haute-renaissance
   place:
@@ -3285,7 +3383,7 @@ works:
 - id: Q3933578
   title:
     fr: La Résurrection de Lazare
-    en: The Raising of Lazarus (Sebastiano del Piombo)
+    en: The Raising of Lazarus
   date: 1517-1519
   movement: haute-renaissance
   place:
@@ -3312,7 +3410,7 @@ works:
 - id: Q1527541
   title:
     fr: La Nuit
-    en: The Holy Night (Correggio)
+    en: The Holy Night
   date: 1528-1530
   circa: true
   movement: haute-renaissance
@@ -3408,7 +3506,7 @@ works:
 - id: Q2665840
   title:
     fr: Pietà
-    en: Pietà (Titian)
+    en: Pietà
   date: '1576'
   circa: true
   movement: renaissance-venitienne
@@ -3449,7 +3547,7 @@ works:
 - id: Q18573260
   title:
     fr: Suzanne au bain
-    en: Susanna and the Elders (Tintoretto)
+    en: Susanna and the Elders
   date: 1555-1556
   circa: true
   movement: renaissance-venitienne
@@ -3678,7 +3776,7 @@ works:
 - id: Q699319
   title:
     fr: Autoportrait au miroir convexe
-    en: Self-portrait in a Convex Mirror
+    en: Self-Portrait in a Convex Mirror
   date: '1524'
   circa: true
   movement: manierisme
@@ -3851,6 +3949,7 @@ works:
     fr: Jean Clouet
     en: Jean Clouet
 - id: Q18761379
+  anonymous: true
   title:
     fr: Diane chasseresse
     en: Diana the Huntress
@@ -3929,7 +4028,7 @@ works:
 - id: Q3788158
   title:
     fr: Hélène Fourment au manteau de fourrure
-    en: Het Pelsken
+    en: Helena Fourment in a Fur Wrap (Het Pelsken)
   date: 1636-1638
   circa: true
   movement: baroque
@@ -3996,7 +4095,7 @@ works:
 - id: Q97378816
   title:
     fr: Apothéose de saint Ignace
-    en: Apotheosis of St. Ignatius
+    en: Apotheosis of Saint Ignatius
   date: 1691-1694
   movement: baroque
   place:
@@ -4226,7 +4325,7 @@ works:
     fr: Le Pied-bot
     en: The Clubfoot
   date: '1642'
-  movement: siecle-d-or-espagnol
+  movement: caravagisme-europeen
   place:
     fr: Louvre, Paris
     en: Louvre, Paris
@@ -6043,6 +6142,7 @@ works:
     fr: Le titre signifie « joyeusetés » ; son chien rouge fit ricaner le public parisien en 1893.
     en: The title means amusement; its red dog drew sneers from the Paris public in 1893.
 - id: Q4896868
+  title_on_image: true
   title:
     fr: La Belle Angèle
     en: La Belle Angèle
@@ -6831,6 +6931,7 @@ works:
     en: 'More than three and a half metres wide: Gleizes, a theorist of Cubism, wanted an epic Cubism on the scale
       of great murals.'
 - id: Q3937645
+  title_on_image: true
   title:
     fr: Paul Guillaume, Novo Pilota
     en: Paul Guillaume, Novo Pilota
@@ -6917,7 +7018,7 @@ works:
 - id: Q19901889
   title:
     fr: Autoportrait (Tamara dans la Bugatti verte)
-    en: Autoportrait (Tamara in a Green Bugatti)
+    en: Self-Portrait (Tamara in the Green Bugatti)
   date: '1929'
   movement: ecole-de-paris
   place:
@@ -6957,6 +7058,7 @@ works:
     en: Oil and lead wire between two glass panes, left definitively unfinished in 1923; cracked in transit, Duchamp
       kept the cracks.
 - id: Q44848921
+  title_on_image: true
   title:
     fr: L'Œil cacodylate
     en: The Cacodylic Eye
@@ -7751,8 +7853,8 @@ works:
     fr: Tate Modern, Londres
     en: Tate Modern, London
   note:
-    fr: Un monochrome du bleu qu'il fit breveter, l'International Klein Blue, pigment pur et mat.
-    en: A monochrome in the blue he patented, International Klein Blue, a pure matt pigment.
+    fr: Un monochrome de l'International Klein Blue, pigment pur et mat dont il déposa la formule du liant en 1960.
+    en: A monochrome in International Klein Blue, a pure matt pigment whose binder formula he registered in 1960.
 - id: Q987711
   title:
     fr: Trois études de figures au pied d'une crucifixion
@@ -7792,7 +7894,7 @@ works:
     en: A sleeping benefits supervisor, flesh painted without flattery; a record for a living artist in 2008.
 - id: Q4310524
   title:
-    fr: Rayons de soleil
+    fr: Poussière dansant dans les rayons du soleil
     en: Dust Motes Dancing in the Sunbeams
   date: '1900'
   movement: independants
@@ -8048,7 +8150,7 @@ training:
   movement: nouvelle-objectivite
   title:
     fr: Le Malade d'amour
-    en: The Love Sick
+    en: The Lovesick Man
 - id: Q108517416
   painter: Q107194
   movement: nouvelle-objectivite
