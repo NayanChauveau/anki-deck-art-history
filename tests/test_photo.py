@@ -1,11 +1,14 @@
 import copy
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
 
-from art_history.catalog import Catalog
+from art_history.cards import generate
+from art_history.catalog import Catalog, load
 from art_history.locales import EDITIONS
 from art_history.photo import PhotoBranch, load_photo, photo_cards
+from art_history.selection import Level, load_levels
 
 
 def L(fr: str, en: str | None = None) -> dict[str, str]:
@@ -197,6 +200,23 @@ CATALOG = Catalog.model_validate(
 )
 
 
+SURREALISM = Level.model_validate(
+    {
+        "level": 1,
+        "movements": [
+            {
+                "id": "surrealisme",
+                "name": L("Surréalisme", "Surrealism"),
+                "period": [1924, 1966],
+                "place": L("France"),
+            }
+        ],
+        "key_painters": {},
+        "works": [],
+    }
+)
+
+
 def cards(lang="fr"):
     data = copy.deepcopy(PHOTO_BRANCH)
     data["photographers"]["Q10"].update(
@@ -218,7 +238,7 @@ def cards(lang="fr"):
     data["photos"][0]["circa"] = True
     cat = copy.deepcopy(CATALOG.model_dump())
     cat["works"]["Q3"] = {"title": L("Troisième"), "painters": ["Q10"], "file": "art-3.jpg"}
-    return photo_cards(validate(data), Catalog.model_validate(cat), EDITIONS[lang], [])
+    return photo_cards(validate(data), Catalog.model_validate(cat), EDITIONS[lang], [SURREALISM])
 
 
 def by_id(lang="fr"):
@@ -308,4 +328,81 @@ def test_cards_follow_the_branch_level():
     data = copy.deepcopy(PHOTO_BRANCH)
     data["level"] = 2
     cat = Catalog.model_validate(CATALOG.model_dump())
-    assert {c.level for c in photo_cards(validate(data), cat, EDITIONS["fr"], [])} == {2}
+    assert {c.level for c in photo_cards(validate(data), cat, EDITIONS["fr"], [SURREALISM])} == {2}
+
+
+def movement_cards(lang="fr", movements=None, events=None):
+    data = copy.deepcopy(PHOTO_BRANCH)
+    data["movements"][0]["figures"] = [L("Doisneau"), L("Cartier-Bresson")]
+    if movements:
+        movements(data["movements"])
+    data["events"] = events or [
+        {
+            "id": "daguerreotype",
+            "year": 1839,
+            "place": L("Paris"),
+            "name": L("Invention du daguerréotype", "Invention of the daguerreotype"),
+            "impact": L("La photographie naît", "Photography is born"),
+        },
+        {
+            "id": "kodak",
+            "year": 1888,
+            "place": L("Rochester"),
+            "name": L("Le Kodak", "The Kodak"),
+            "impact": L("Photo grand public", "Photography for all"),
+        },
+    ]
+    cat = Catalog.model_validate(CATALOG.model_dump())
+    return photo_cards(validate(data), cat, EDITIONS[lang], [SURREALISM])
+
+
+def test_photo_movement_cards():
+    c = {x.id: x for x in movement_cards()}
+    assert c["photo-movement-period::humaniste"].answer == "1930–1960 · France"
+    assert c["photo-movement-traits::humaniste"].answer == "a · b · c"
+    assert c["photo-movement-figures::humaniste"].answer == "Doisneau, Cartier-Bresson"
+    emblem = c["photo-movement-emblem::humaniste"]
+    assert emblem.answer == "Photographie humaniste" and emblem.image
+    period = c["photo-movement-period::surrealisme-photo"]
+    assert "Peinture : Surréalisme" in period.details
+    assert all(
+        x.module == "movements" and x.branch == "photo" for x in c.values() if "movement" in x.kind
+    )
+    en = {x.id: x for x in movement_cards("en")}
+    assert "Painting: Surrealism" in en["photo-movement-period::surrealisme-photo"].details
+
+
+def test_movement_without_traits_has_no_traits_card():
+    c = {x.id for x in movement_cards()}
+    assert "photo-movement-traits::surrealisme-photo" not in c
+    assert "photo-movement-figures::surrealisme-photo" not in c
+    assert "photo-movement-emblem::surrealisme-photo" not in c
+
+
+def test_photo_event_cards_reverse_last():
+    ids = [x.id for x in movement_cards()]
+    chrono = [i for i in ids if "event" in i]
+    assert chrono == [
+        "photo-event-year::daguerreotype",
+        "photo-event-year::kodak",
+        "photo-year-event::daguerreotype",
+        "photo-year-event::kodak",
+    ]
+    c = {x.id: x for x in movement_cards()}
+    assert c["photo-event-year::kodak"].answer == "1888"
+    assert c["photo-year-event::kodak"].answer == "Le Kodak"
+    assert c["photo-event-year::kodak"].module == "chronology"
+    modules = [x.module for x in movement_cards()]
+    assert modules.index("movements") > max(
+        i for i, m in enumerate(modules) if m == "photographers"
+    )
+
+
+def test_painting_cards_untouched_by_painting_link():
+    root = Path(__file__).resolve().parents[1]
+    levels = load_levels(root)
+    base = load(root / "data" / "catalog.yml")
+    before = generate(levels, base, EDITIONS["fr"])
+    movement_cards(movements=None)  # photo cards built with a painting link in between
+    after = generate(levels, base, EDITIONS["fr"])
+    assert before == after

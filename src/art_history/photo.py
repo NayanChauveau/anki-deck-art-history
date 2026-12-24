@@ -145,7 +145,12 @@ def photo_cards(
     """The cards of the branch, module by module; a card and its reverse are never neighbours."""
     w = Writer(catalog, edition, painting_levels)
     w.names = {**w.names, **branch.creator_names}
-    return [*photos_cards(branch, w), *photographers_cards(branch, w)]
+    return [
+        *photos_cards(branch, w),
+        *photographers_cards(branch, w),
+        *movements_cards(branch, w, painting_levels),
+        *chronology_cards(branch, w),
+    ]
 
 
 def photographer_of(photo: Photo, w: Writer) -> str:
@@ -345,6 +350,117 @@ def style_photo_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
                 image=left_image,
                 second_image=right_image,
                 sources=left_sources + right_sources,
+            )
+        )
+    return cards
+
+
+def movements_cards(branch: PhotoBranch, w: Writer, painting_levels: list[Level]) -> list[Card]:
+    """Period, traits, figures, then the emblem photo; a kind only when its field is filled."""
+    lang = w.lang
+    painting = {m.id: m for level in painting_levels for m in level.movements}
+    kinds: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "photo-movement-period",
+            "photo-movement-traits",
+            "photo-movement-figures",
+            "photo-movement-emblem",
+        )
+    }
+    photos = {p.id: p for p in branch.photos}
+    for m in branch.movements:
+        name = m.name[lang]
+        start, end = m.period
+        period = w.text["period"].format(start=start, end=end, place=m.place[lang])
+        common = dict(
+            level=branch.level,
+            module="movements",
+            key=m.id,
+            image=None,
+            sources=[],
+            tags=(f"movement::{m.id}",),
+        )
+        link = (
+            [w.text["painting_link"].format(value=painting[m.painting].name[lang])]
+            if m.painting
+            else []
+        )
+        kinds["photo-movement-period"].append(
+            photo_card(
+                kind="photo-movement-period",
+                question=w.text["movement_period"].format(name=name),
+                answer=period,
+                details=link,
+                **common,
+            )
+        )
+        if m.traits:
+            kinds["photo-movement-traits"].append(
+                photo_card(
+                    kind="photo-movement-traits",
+                    question=w.text["movement_traits"].format(name=name),
+                    answer=" · ".join(m.traits[lang]),
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.figures:
+            kinds["photo-movement-figures"].append(
+                photo_card(
+                    kind="photo-movement-figures",
+                    question=w.text["photo_movement_figures"].format(name=name),
+                    answer=", ".join(f[lang] for f in m.figures),
+                    details=[period],
+                    **common,
+                )
+            )
+        if m.emblem:
+            image, sources = image_of(w, photos[m.emblem])
+            kinds["photo-movement-emblem"].append(
+                photo_card(
+                    kind="photo-movement-emblem",
+                    question=w.text["photo_movement_emblem"],
+                    answer=name,
+                    details=[period],
+                    **{**common, "image": image, "sources": sources},
+                )
+            )
+    return [c for group in kinds.values() for c in group]
+
+
+def chronology_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
+    """The event asked for its year, then (last) the year and place asked for the event."""
+    lang = w.lang
+    cards = []
+    for event in branch.events:
+        cards.append(
+            photo_card(
+                level=branch.level,
+                module="chronology",
+                kind="photo-event-year",
+                key=event.id,
+                question=w.text["event_year"].format(name=event.name[lang]),
+                answer=str(event.year),
+                details=[event.place[lang], event.impact[lang]],
+                image=None,
+                sources=[],
+            )
+        )
+    for event in branch.events:
+        cards.append(
+            photo_card(
+                level=branch.level,
+                module="chronology",
+                kind="photo-year-event",
+                key=event.id,
+                question=w.text["photo_year_event"].format(
+                    place=event.place[lang], year=event.year
+                ),
+                answer=event.name[lang],
+                details=[event.impact[lang]],
+                image=None,
+                sources=[],
             )
         )
     return cards
