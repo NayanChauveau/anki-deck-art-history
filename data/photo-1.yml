@@ -1,0 +1,3505 @@
+# Photographie · 1 — Les incontournables. Sélection éditoriale, écrite à la main.
+#
+# movements    : les courants de la photographie, dans l'ordre chronologique (id permanent, jamais
+#                celui d'un mouvement de peinture), avec trois traits visibles, trois figures et une
+#                photo emblématique (emblem : id d'une photo du courant) ; painting renvoie au
+#                mouvement de peinture qui lui répond, quand il existe.
+# events       : les jalons qui aident à dater une photo (une année chacun, toutes différentes).
+# photographers: les photographes qui ont leurs propres cartes (id = élément Wikidata), avec leur
+#                courant principal, leur pays et une anecdote.
+# styles       : les indices qui trahissent le regard de chaque photographe entraîné.
+# photos       : les photos célèbres (id = élément Wikidata de la photo elle-même, permanent), moitié
+#                art (kind: art), moitié histoire (kind: history). Titre français usuel, date, courant,
+#                contexte et « à retenir » sont éditoriaux, en français et en anglais ; le photographe
+#                et l'image viennent de Wikidata (make fetch), sauf photographer_name ou image.
+# training     : photos d'entraînement, moins connues, pour reconnaître un regard ; painter désigne
+#                le photographe ; image importée par make fetch.
+# pairs        : paires de photographes qu'on confond, chacune montrée avec une photo de chacun.
+level: 1
+movements:
+- id: pionniers
+  name:
+    fr: Les pionniers
+    en: The pioneers
+  period:
+  - 1826
+  - 1851
+  place:
+    fr: France et Angleterre
+    en: France and England
+  traits:
+    fr:
+    - Poses de plusieurs minutes, donc sujets immobiles
+    - Image unique (daguerréotype) ou négatif papier (calotype)
+    - Natures mortes, architecture, vues depuis une fenêtre
+    en:
+    - Exposures of several minutes, so motionless subjects
+    - One-off image (daguerreotype) or paper negative (calotype)
+    - Still lifes, architecture, views from a window
+  figures:
+  - fr: Nicéphore Niépce
+    en: Nicéphore Niépce
+  - fr: Louis Daguerre
+    en: Louis Daguerre
+  - fr: William Henry Fox Talbot
+    en: William Henry Fox Talbot
+  emblem: Q616159
+- id: ere-du-collodion
+  name:
+    fr: L'ère du collodion
+    en: The collodion era
+  period:
+  - 1851
+  - 1880
+  place:
+    fr: Europe et États-Unis
+    en: Europe and the United States
+  traits:
+    fr:
+    - Négatifs sur verre d'une grande netteté
+    - Portraits d'atelier devant un fond nu
+    - Premiers reportages de guerre et grands paysages
+    en:
+    - Very sharp glass-plate negatives
+    - Studio portraits against a bare backdrop
+    - First war reportage and grand landscapes
+  figures:
+  - fr: Nadar
+    en: Nadar
+  - fr: Gustave Le Gray
+    en: Gustave Le Gray
+  - fr: Julia Margaret Cameron
+    en: Julia Margaret Cameron
+  emblem: Q3209564
+  painting: realisme
+- id: pictorialisme
+  name:
+    fr: Pictorialisme
+    en: Pictorialism
+  period:
+  - 1885
+  - 1915
+  place:
+    fr: Europe et États-Unis
+    en: Europe and the United States
+  traits:
+    fr:
+    - Flou volontaire et lumière vaporeuse
+    - Tirages retravaillés à la main (gomme, platine)
+    - Sujets et cadrages empruntés à la peinture
+    en:
+    - Deliberate soft focus and hazy light
+    - Prints reworked by hand (gum, platinum)
+    - Subjects and framing borrowed from painting
+  figures:
+  - fr: Peter Henry Emerson
+    en: Peter Henry Emerson
+  - fr: Gertrude Käsebier
+    en: Gertrude Käsebier
+  - fr: Edward Steichen
+    en: Edward Steichen
+  emblem: Q1960268
+  painting: impressionnisme
+- id: documentaire
+  name:
+    fr: Photographie documentaire
+    en: Documentary photography
+  period:
+  - 1888
+  - 1945
+  place:
+    fr: États-Unis, France et Allemagne
+    en: United States, France and Germany
+  traits:
+    fr:
+    - Le sujet de face, sans effet
+    - Des séries qui inventorient une ville, un métier, une misère
+    - La légende compte autant que l'image
+    en:
+    - The subject face-on, without effects
+    - Series that catalogue a city, a trade, a hardship
+    - The caption matters as much as the picture
+  figures:
+  - fr: Eugène Atget
+    en: Eugène Atget
+  - fr: Lewis Hine
+    en: Lewis Hine
+  - fr: Dorothea Lange
+    en: Dorothea Lange
+  emblem: Q3332083
+- id: straight-photography
+  name:
+    fr: Straight photography
+    en: Straight photography
+  period:
+  - 1907
+  - 1950
+  place:
+    fr: États-Unis
+    en: United States
+  traits:
+    fr:
+    - Netteté totale, du premier plan au lointain
+    - Tirage pur, sans retouche
+    - 'Formes simplifiées : objets, nus, paysages'
+    en:
+    - Sharp throughout, from foreground to distance
+    - Pure, unretouched print
+    - 'Simplified forms: objects, nudes, landscapes'
+  figures:
+  - fr: Alfred Stieglitz
+    en: Alfred Stieglitz
+  - fr: Paul Strand
+    en: Paul Strand
+  - fr: Edward Weston
+    en: Edward Weston
+  emblem: Q431732
+  painting: precisionnisme
+- id: nouvelle-vision
+  name:
+    fr: Nouvelle Vision
+    en: New Vision
+  period:
+  - 1919
+  - 1939
+  place:
+    fr: Allemagne et URSS
+    en: Germany and the USSR
+  traits:
+    fr:
+    - Plongées et contre-plongées vertigineuses
+    - Diagonales, ombres portées et gros plans
+    - Photomontage, photogramme et miroirs
+    en:
+    - Dizzying high and low angles
+    - Diagonals, cast shadows and close-ups
+    - Photomontage, photograms and mirrors
+  figures:
+  - fr: László Moholy-Nagy
+    en: László Moholy-Nagy
+  - fr: Alexandre Rodtchenko
+    en: Alexander Rodchenko
+  - fr: El Lissitzky
+    en: El Lissitzky
+  emblem: Q3221739
+  painting: suprematisme-constructivisme
+- id: surrealisme-photographique
+  name:
+    fr: Surréalisme photographique
+    en: Surrealist photography
+  period:
+  - 1920
+  - 1950
+  place:
+    fr: Paris
+    en: Paris
+  traits:
+    fr:
+    - Corps morcelés, mannequins et objets détournés
+    - Rayogrammes et solarisations
+    - Le rêve et l'étrange au cœur du réel
+    en:
+    - Fragmented bodies, mannequins and diverted objects
+    - Rayographs and solarisations
+    - Dream and strangeness within the real
+  figures:
+  - fr: Man Ray
+    en: Man Ray
+  - fr: Dora Maar
+    en: Dora Maar
+  - fr: Claude Cahun
+    en: Claude Cahun
+  emblem: Q3228161
+  painting: surrealisme
+- id: photographie-humaniste
+  name:
+    fr: Photographie humaniste
+    en: Humanist photography
+  period:
+  - 1930
+  - 1965
+  place:
+    fr: Paris
+    en: Paris
+  traits:
+    fr:
+    - Scènes de rue saisies au vol
+    - Tendresse et humour envers les gens ordinaires
+    - Noir et blanc au petit format (Leica)
+    en:
+    - Street scenes caught on the fly
+    - Tenderness and humour toward ordinary people
+    - Black and white with a small camera (Leica)
+  figures:
+  - fr: Henri Cartier-Bresson
+    en: Henri Cartier-Bresson
+  - fr: Robert Doisneau
+    en: Robert Doisneau
+  - fr: Willy Ronis
+    en: Willy Ronis
+  emblem: Q3220202
+- id: photojournalisme
+  name:
+    fr: L'âge d'or du photojournalisme
+    en: The golden age of photojournalism
+  period:
+  - 1925
+  - 1975
+  place:
+    fr: Europe et États-Unis
+    en: Europe and the United States
+  traits:
+    fr:
+    - Le témoin au cœur de l'événement
+    - Des images faites pour les magazines (Life, Picture Post, Paris Match)
+    - L'instant qui résume une guerre ou une crise
+    en:
+    - The witness in the thick of the event
+    - Pictures made for magazines (Life, Picture Post, Paris Match)
+    - The instant that sums up a war or a crisis
+  figures:
+  - fr: Robert Capa
+    en: Robert Capa
+  - fr: Margaret Bourke-White
+    en: Margaret Bourke-White
+  - fr: Alfred Eisenstaedt
+    en: Alfred Eisenstaedt
+  emblem: Q469861
+- id: portrait-et-mode
+  name:
+    fr: Portrait et mode
+    en: Portrait and fashion
+  period:
+  - 1930
+  - 1990
+  place:
+    fr: Paris et New York
+    en: Paris and New York
+  traits:
+    fr:
+    - Studio, éclairage maîtrisé, fond uni
+    - Le modèle mis en scène comme une icône
+    - Des commandes de magazines (Vogue, Harper's Bazaar, Vanity Fair)
+    en:
+    - Studio, controlled lighting, plain backdrop
+    - The sitter staged as an icon
+    - Magazine commissions (Vogue, Harper's Bazaar, Vanity Fair)
+  figures:
+  - fr: Yousuf Karsh
+    en: Yousuf Karsh
+  - fr: Richard Avedon
+    en: Richard Avedon
+  - fr: Irving Penn
+    en: Irving Penn
+  emblem: Q3038278
+- id: photographie-de-rue
+  name:
+    fr: Photographie de rue
+    en: Street photography
+  period:
+  - 1940
+  - 1975
+  place:
+    fr: New York
+    en: New York
+  traits:
+    fr:
+    - Cadrages de biais, flou et grain assumés
+    - Passants anonymes, marginaux et foules
+    - Un regard critique sur l'Amérique
+    en:
+    - Tilted framing, accepted blur and grain
+    - Anonymous passers-by, outsiders and crowds
+    - A critical eye on America
+  figures:
+  - fr: Robert Frank
+    en: Robert Frank
+  - fr: Diane Arbus
+    en: Diane Arbus
+  - fr: Garry Winogrand
+    en: Garry Winogrand
+  emblem: Q5097937
+- id: nouvelle-couleur
+  name:
+    fr: Nouvelle couleur
+    en: New Color
+  period:
+  - 1970
+  - 1990
+  place:
+    fr: États-Unis et Grande-Bretagne
+    en: United States and Britain
+  traits:
+    fr:
+    - La couleur saturée, prise au sérieux
+    - 'Le banal : parkings, stations-service, intérieurs'
+    - Un détail ordinaire composé avec rigueur
+    en:
+    - Saturated colour, taken seriously
+    - 'The banal: car parks, petrol stations, interiors'
+    - An ordinary detail rigorously composed
+  figures:
+  - fr: William Eggleston
+    en: William Eggleston
+  - fr: Stephen Shore
+    en: Stephen Shore
+  - fr: Martin Parr
+    en: Martin Parr
+  emblem: Q7759850
+- id: ecole-de-dusseldorf
+  name:
+    fr: École de Düsseldorf
+    en: Düsseldorf School
+  period:
+  - 1976
+  - 2010
+  place:
+    fr: Düsseldorf
+    en: Düsseldorf
+  traits:
+    fr:
+    - Vues frontales et neutres, en séries
+    - Très grands formats
+    - Architecture, foules et paysages vus de loin
+    en:
+    - Frontal, neutral views, in series
+    - Very large formats
+    - Architecture, crowds and landscapes seen from afar
+  figures:
+  - fr: Bernd et Hilla Becher
+    en: Bernd and Hilla Becher
+  - fr: Andreas Gursky
+    en: Andreas Gursky
+  - fr: Thomas Struth
+    en: Thomas Struth
+  emblem: Q388850
+- id: photographie-plasticienne
+  name:
+    fr: Photographie plasticienne
+    en: Staged photography
+  period:
+  - 1975
+  - 2020
+  place:
+    fr: Amérique du Nord et Europe
+    en: North America and Europe
+  traits:
+    fr:
+    - Scènes construites ou rejouées
+    - L'artiste se met en scène ou détourne des images existantes
+    - Grands tirages couleur exposés comme des tableaux
+    en:
+    - Constructed or re-enacted scenes
+    - The artist poses or appropriates existing images
+    - Large colour prints hung like paintings
+  figures:
+  - fr: Cindy Sherman
+    en: Cindy Sherman
+  - fr: Jeff Wall
+    en: Jeff Wall
+  - fr: Hiroshi Sugimoto
+    en: Hiroshi Sugimoto
+  emblem: Q80218322
+- id: photojournalisme-contemporain
+  name:
+    fr: Photojournalisme contemporain
+    en: Contemporary photojournalism
+  period:
+  - 1975
+  - 2020
+  place:
+    fr: Le monde entier
+    en: Worldwide
+  traits:
+    fr:
+    - Couleur et téléobjectif
+    - Crises humanitaires, révolutions, migrations
+    - Diffusion mondiale immédiate, puis réseaux sociaux
+    en:
+    - Colour and long lenses
+    - Humanitarian crises, revolutions, migrations
+    - Instant worldwide spread, then social media
+  figures:
+  - fr: James Nachtwey
+    en: James Nachtwey
+  - fr: Steve McCurry
+    en: Steve McCurry
+  - fr: Sebastião Salgado
+    en: Sebastião Salgado
+  emblem: Q61775619
+events:
+- id: daguerreotype
+  year: 1839
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Arago présente le daguerréotype à l'Académie des sciences
+    en: Arago presents the daguerreotype to the Academy of Sciences
+  impact:
+    fr: 'La France offre le procédé au monde : la photographie devient publique.'
+    en: 'France gives the process to the world: photography goes public.'
+- id: calotype
+  year: 1841
+  place:
+    fr: Londres
+    en: London
+  name:
+    fr: Talbot brevète le calotype
+    en: Talbot patents the calotype
+  impact:
+    fr: Le négatif papier permet de tirer une même image en autant d'exemplaires qu'on veut.
+    en: The paper negative lets one picture be printed as many times as wanted.
+- id: collodion
+  year: 1851
+  place:
+    fr: Londres
+    en: London
+  name:
+    fr: Frederick Scott Archer publie le procédé au collodion humide
+    en: Frederick Scott Archer publishes the wet collodion process
+  impact:
+    fr: 'Le négatif sur verre allie netteté et pose courte : il règne trente ans.'
+    en: 'The glass negative combines sharpness and short exposure: it reigns for thirty years.'
+- id: carte-de-visite
+  year: 1854
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: Disdéri brevète la carte de visite
+    en: Disdéri patents the carte de visite
+  impact:
+    fr: 'Le portrait devient bon marché : chacun collectionne ceux des célébrités.'
+    en: 'Portraits become cheap: everyone collects those of celebrities.'
+- id: plaque-seche
+  year: 1871
+  place:
+    fr: Londres
+    en: London
+  name:
+    fr: Richard Leach Maddox invente la plaque sèche au gélatino-bromure
+    en: Richard Leach Maddox invents the gelatin dry plate
+  impact:
+    fr: 'Plus besoin de laboratoire sur place : l''instantané devient possible.'
+    en: 'No more darkroom on the spot: the snapshot becomes possible.'
+- id: kodak
+  year: 1888
+  place:
+    fr: Rochester (États-Unis)
+    en: Rochester (United States)
+  name:
+    fr: George Eastman lance le Kodak
+    en: George Eastman launches the Kodak
+  impact:
+    fr: '« Appuyez sur le bouton, nous faisons le reste » : la photo d''amateur est née.'
+    en: '''You press the button, we do the rest'': amateur photography is born.'
+- id: photo-secession
+  year: 1902
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Stieglitz fonde la Photo-Secession
+    en: Stieglitz founds the Photo-Secession
+  impact:
+    fr: La photographie réclame sa place dans les musées, à côté de la peinture.
+    en: Photography claims its place in museums, next to painting.
+- id: autochrome
+  year: 1907
+  place:
+    fr: Lyon et Paris
+    en: Lyon and Paris
+  name:
+    fr: Les frères Lumière commercialisent l'autochrome
+    en: The Lumière brothers put the autochrome on sale
+  impact:
+    fr: Première couleur facile à utiliser, aux teintes douces de pointillisme.
+    en: The first easy colour process, with soft, pointillist hues.
+- id: leica
+  year: 1925
+  place:
+    fr: Leipzig
+    en: Leipzig
+  name:
+    fr: Le Leica est présenté à la foire de Leipzig
+    en: The Leica is shown at the Leipzig fair
+  impact:
+    fr: 'Petit, rapide, au film 35 mm : il libère le reportage et la photo de rue.'
+    en: 'Small, fast, using 35 mm film: it frees reportage and street photography.'
+- id: kodachrome
+  year: 1935
+  place:
+    fr: Rochester (États-Unis)
+    en: Rochester (United States)
+  name:
+    fr: Kodak lance le Kodachrome
+    en: Kodak launches Kodachrome
+  impact:
+    fr: Une pellicule couleur durable, pour les amateurs comme pour les magazines.
+    en: A lasting colour film, for amateurs and magazines alike.
+- id: life
+  year: 1936
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Premier numéro du magazine Life
+    en: First issue of Life magazine
+  impact:
+    fr: 'L''actualité racontée en images : l''âge d''or du photojournalisme commence.'
+    en: 'The news told in pictures: the golden age of photojournalism begins.'
+- id: magnum
+  year: 1947
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Capa, Cartier-Bresson, Rodger et Seymour fondent l'agence Magnum
+    en: Capa, Cartier-Bresson, Rodger and Seymour found the Magnum agency
+  impact:
+    fr: Les photographes gardent leurs négatifs et choisissent leurs sujets.
+    en: Photographers keep their negatives and choose their own subjects.
+- id: polaroid
+  year: 1948
+  place:
+    fr: Boston
+    en: Boston
+  name:
+    fr: Le premier appareil Polaroid est mis en vente
+    en: The first Polaroid camera goes on sale
+  impact:
+    fr: La photo sort de l'appareil développée en une minute.
+    en: The picture comes out of the camera developed in a minute.
+- id: family-of-man
+  year: 1955
+  place:
+    fr: New York (MoMA)
+    en: New York (MoMA)
+  name:
+    fr: L'exposition The Family of Man
+    en: The Family of Man exhibition
+  impact:
+    fr: '503 photos de 68 pays font le tour du monde : l''apogée de la photo humaniste.'
+    en: '503 photographs from 68 countries tour the world: the peak of humanist photography.'
+- id: rencontres-arles
+  year: 1970
+  place:
+    fr: Arles
+    en: Arles
+  name:
+    fr: Premières Rencontres d'Arles
+    en: First Rencontres d'Arles
+  impact:
+    fr: 'Un grand festival consacré à la photo : elle entre dans la culture officielle.'
+    en: 'A major festival devoted to photography: it enters official culture.'
+- id: appareil-numerique
+  year: 1975
+  place:
+    fr: Rochester (États-Unis)
+    en: Rochester (United States)
+  name:
+    fr: Steven Sasson construit le premier appareil photo numérique chez Kodak
+    en: Steven Sasson builds the first digital camera at Kodak
+  impact:
+    fr: 'L''image devient un fichier : elle finira par remplacer la pellicule.'
+    en: 'The picture becomes a file: it will end up replacing film.'
+- id: iphone
+  year: 2007
+  place:
+    fr: San Francisco
+    en: San Francisco
+  name:
+    fr: Apple présente l'iPhone
+    en: Apple unveils the iPhone
+  impact:
+    fr: 'Le téléphone devient l''appareil photo le plus répandu : la photo devient un langage.'
+    en: 'The phone becomes the most common camera: photography becomes a language.'
+photographers:
+  Q188342:
+    name: Nicéphore Niépce
+    movement: pionniers
+    country: &id001
+      fr: France
+      en: France
+    anecdote:
+      fr: Il fixe la première image durable sur une plaque d'étain enduite de bitume, après une pose de plusieurs
+        heures.
+      en: He fixed the first lasting image on a bitumen-coated pewter plate, after an exposure of several hours.
+  Q131405:
+    name: Louis Daguerre
+    movement: pionniers
+    country: *id001
+    anecdote:
+      fr: Peintre de décors de théâtre, il dirigeait le Diorama, un spectacle de grandes toiles éclairées, avant
+        d'inventer son procédé.
+      en: A theatre scene painter, he ran the Diorama, a show of huge lit canvases, before inventing his process.
+  Q299565:
+    name: William Henry Fox Talbot
+    movement: pionniers
+    country: &id002
+      fr: Royaume-Uni
+      en: United Kingdom
+    anecdote:
+      fr: Il eut l'idée de fixer les images en 1833, parce qu'il dessinait mal le lac de Côme à la chambre claire.
+      en: He thought of fixing images in 1833 because he drew Lake Como badly with a camera lucida.
+  Q40116:
+    name: Nadar
+    movement: ere-du-collodion
+    country: *id001
+    anecdote:
+      fr: Il prit la première photo aérienne depuis un ballon en 1858 ; ses ateliers accueillirent la première exposition
+        impressionniste en 1874.
+      en: He took the first aerial photograph from a balloon in 1858; his studio hosted the first Impressionist
+        exhibition in 1874.
+  Q982549:
+    name: Gustave Le Gray
+    movement: ere-du-collodion
+    country: *id001
+    anecdote:
+      fr: Photographe de Napoléon III, il dut fuir ses créanciers en 1860 et finit professeur de dessin au Caire.
+      en: Photographer to Napoleon III, he fled his creditors in 1860 and ended his life teaching drawing in Cairo.
+  Q230120:
+    name: Julia Margaret Cameron
+    movement: ere-du-collodion
+    country:
+      fr: Royaume-Uni (née à Calcutta)
+      en: United Kingdom (born in Calcutta)
+    anecdote:
+      fr: Elle reçut son premier appareil à 48 ans, cadeau de sa fille, et fit poser ses voisins de l'île de Wight,
+        dont le poète Tennyson.
+      en: She was given her first camera at 48 by her daughter and posed her Isle of Wight neighbours, among them
+        the poet Tennyson.
+  Q345666:
+    name: Roger Fenton
+    movement: ere-du-collodion
+    country: *id002
+    anecdote:
+      fr: Envoyé en Crimée en 1855, il développait ses plaques dans une voiture-laboratoire et ne montra aucun cadavre.
+      en: Sent to the Crimea in 1855, he developed his plates in a horse-drawn darkroom and showed no corpses.
+  Q318352:
+    name: Felice Beato
+    movement: ere-du-collodion
+    country:
+      fr: Italie et Royaume-Uni
+      en: Italy and the United Kingdom
+    anecdote:
+      fr: Il fut l'un des premiers à photographier des morts sur un champ de bataille, en Inde en 1858 puis en Chine
+        en 1860.
+      en: He was among the first to photograph the dead on a battlefield, in India in 1858 and in China in 1860.
+  Q187850:
+    name: Mathew Brady
+    movement: ere-du-collodion
+    country: &id003
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Presque aveugle, il dirigeait des équipes de photographes pendant la guerre de Sécession, et mourut ruiné.
+      en: Almost blind, he ran teams of photographers during the Civil War, and died penniless.
+  Q2939083:
+    name: Carleton Watkins
+    movement: ere-du-collodion
+    country: *id003
+    anecdote:
+      fr: Ses vues géantes de Yosemite, sur des plaques de verre de 46 × 56 cm, aidèrent à faire protéger la vallée
+        dès 1864.
+      en: His huge views of Yosemite, on 18 × 22 inch glass plates, helped get the valley protected as early as
+        1864.
+  Q190568:
+    name: Eadweard Muybridge
+    movement: ere-du-collodion
+    country:
+      fr: Royaume-Uni et États-Unis
+      en: United Kingdom and United States
+    anecdote:
+      fr: Il tua l'amant de sa femme en 1874 et fut acquitté ; quatre ans plus tard, il décomposait le galop d'un
+        cheval.
+      en: He shot his wife's lover in 1874 and was acquitted; four years later he broke down a horse's gallop.
+  Q515839:
+    name: Peter Henry Emerson
+    movement: pictorialisme
+    country:
+      fr: Royaume-Uni (né à Cuba)
+      en: United Kingdom (born in Cuba)
+    anecdote:
+      fr: Après avoir défendu une photo « naturaliste », il renia ses idées en 1890 dans un pamphlet bordé de noir,
+        comme un faire-part de deuil.
+      en: Having championed 'naturalistic' photography, he renounced it in 1890 in a black-bordered pamphlet, like
+        a death notice.
+  Q271918:
+    name: Gertrude Käsebier
+    movement: pictorialisme
+    country: *id003
+    anecdote:
+      fr: Mère de trois enfants, elle n'étudia l'art qu'à 37 ans, puis ouvrit en 1897 un studio de portrait très
+        couru à New York.
+      en: A mother of three, she only began studying art at 37, then opened a sought-after portrait studio in New
+        York in 1897.
+  Q942472:
+    name: Clarence H. White
+    movement: pictorialisme
+    country: *id003
+    anecdote:
+      fr: Comptable dans l'Ohio, il photographiait à l'aube et le dimanche ; son école forma Dorothea Lange et Margaret
+        Bourke-White.
+      en: A bookkeeper in Ohio, he photographed at dawn and on Sundays; his school trained Dorothea Lange and Margaret
+        Bourke-White.
+  Q313899:
+    name: Edward Steichen
+    movement: pictorialisme
+    country:
+      fr: États-Unis (né au Luxembourg)
+      en: United States (born in Luxembourg)
+    anecdote:
+      fr: Peintre devenu photographe, il dirigea la photo aérienne de l'armée américaine en 1917, puis la mode chez
+        Vogue.
+      en: A painter turned photographer, he led US Army aerial photography in 1917, then fashion at Vogue.
+  Q313055:
+    name: Alfred Stieglitz
+    movement: straight-photography
+    country: *id003
+    anecdote:
+      fr: Sa galerie « 291 », à New York, montra Matisse et Picasso avant tout autre lieu américain ; il épousa
+        la peintre Georgia O'Keeffe.
+      en: His '291' gallery in New York showed Matisse and Picasso before anywhere else in America; he married the
+        painter Georgia O'Keeffe.
+  Q322030:
+    name: Eugène Atget
+    movement: documentaire
+    country: *id001
+    anecdote:
+      fr: Ancien comédien, il vendait ses vues du vieux Paris aux peintres, avec l'enseigne « Documents pour artistes
+        ».
+      en: A former actor, he sold his views of old Paris to painters under the sign 'Documents for artists'.
+  Q347194:
+    name: Lewis Hine
+    movement: documentaire
+    country: *id003
+    anecdote:
+      fr: Pour entrer dans les usines où travaillaient des enfants, il se faisait passer pour un vendeur de Bibles
+        ou un inspecteur des incendies.
+      en: To get into factories employing children, he posed as a Bible seller or a fire inspector.
+  Q230673:
+    name: Dorothea Lange
+    movement: documentaire
+    country: *id003
+    anecdote:
+      fr: Restée boiteuse après une polio à 7 ans, elle disait que cela la rendait inoffensive aux yeux de ceux
+        qu'elle photographiait.
+      en: Left with a limp by polio at 7, she said it made her seem harmless to the people she photographed.
+  Q61530:
+    name: August Sander
+    movement: documentaire
+    country:
+      fr: Allemagne
+      en: Germany
+    anecdote:
+      fr: Les nazis détruisirent les plaques de son livre Visage du temps ; son fils mourut en prison politique
+        en 1944.
+      en: The Nazis destroyed the plates of his book Face of Our Time; his son died as a political prisoner in 1944.
+  Q453839:
+    name: Paul Strand
+    movement: straight-photography
+    country: *id003
+    anecdote:
+      fr: Pour photographier les passants à leur insu, il fixait un faux objectif sur le côté de son appareil.
+      en: To photograph passers-by unawares, he fixed a dummy lens on the side of his camera.
+  Q346988:
+    name: Edward Weston
+    movement: straight-photography
+    country: *id003
+    anecdote:
+      fr: Pour son plus célèbre poivron, il essaya des dizaines de légumes et le posa au fond d'un entonnoir en
+        fer-blanc.
+      en: For his most famous pepper, he tried dozens of vegetables and set it inside a tin funnel.
+  Q60809:
+    name: Ansel Adams
+    movement: straight-photography
+    country: *id003
+    anecdote:
+      fr: Pianiste de formation, il comparait le négatif à la partition et le tirage à son interprétation ; il inventa
+        le « Zone System ».
+      en: Trained as a pianist, he likened the negative to the score and the print to the performance; he devised
+        the 'Zone System'.
+  Q152233:
+    name: El Lissitzky
+    movement: nouvelle-vision
+    country:
+      fr: Russie (URSS)
+      en: Russia (USSR)
+    anecdote:
+      fr: Architecte formé en Allemagne, proche de Malevitch, il inventa les « Prouns », entre peinture et architecture.
+      en: An architect trained in Germany and close to Malevich, he invented the 'Prouns', between painting and
+        architecture.
+  Q160448:
+    name: László Moholy-Nagy
+    movement: nouvelle-vision
+    country:
+      fr: Hongrie et Allemagne
+      en: Hungary and Germany
+    anecdote:
+      fr: Professeur au Bauhaus, il commanda par téléphone des tableaux en émail à une usine d'enseignes.
+      en: A Bauhaus teacher, he ordered enamel paintings from a sign factory by telephone.
+  Q46139:
+    name: Man Ray
+    movement: surrealisme-photographique
+    country:
+      fr: États-Unis et France
+      en: United States and France
+    anecdote:
+      fr: Il découvrit le « rayogramme » par accident, en posant des objets sur du papier sensible dans la chambre
+        noire.
+      en: He discovered the 'rayograph' by accident, laying objects on photographic paper in the darkroom.
+  Q156567:
+    name: Henri Cartier-Bresson
+    movement: photographie-humaniste
+    country: *id001
+    anecdote:
+      fr: Formé à la peinture chez André Lhote, prisonnier de guerre en 1940, il s'évada à sa troisième tentative,
+        en 1943.
+      en: Trained as a painter under André Lhote and taken prisoner in 1940, he escaped at his third attempt, in
+        1943.
+  Q154599:
+    name: Robert Doisneau
+    movement: photographie-humaniste
+    country: *id001
+    anecdote:
+      fr: Photographe industriel chez Renault, il fut renvoyé en 1939 pour des retards répétés qu'il cachait en
+        trafiquant sa carte de pointage.
+      en: An industrial photographer at Renault, he was fired in 1939 for repeated lateness, hidden by doctoring
+        his time card.
+  Q241754:
+    name: André Kertész
+    movement: photographie-humaniste
+    country:
+      fr: Hongrie, France et États-Unis
+      en: Hungary, France and United States
+    anecdote:
+      fr: 'Installé à New York en 1936, il se sentit méconnu : Life refusa ses photos parce qu''elles « en disaient
+        trop ».'
+      en: 'Settled in New York in 1936, he felt overlooked: Life turned down his pictures because they ''talked
+        too much''.'
+  Q152524:
+    name: Robert Capa
+    movement: photojournalisme
+    country:
+      fr: Hongrie, puis France et États-Unis
+      en: Hungary, then France and United States
+    anecdote:
+      fr: « Robert Capa » est un nom inventé avec sa compagne Gerda Taro pour vendre plus cher les photos d'Endre
+        Friedmann.
+      en: '''Robert Capa'' was a name made up with his partner Gerda Taro to sell Endre Friedmann''s pictures for
+        more.'
+  Q62081:
+    name: Alfred Eisenstaedt
+    movement: photojournalisme
+    country:
+      fr: Allemagne et États-Unis
+      en: Germany and United States
+    anecdote:
+      fr: L'un des quatre premiers photographes de Life, il en signa près de 90 couvertures.
+      en: One of Life's first four photographers, he shot nearly 90 of its covers.
+  Q238364:
+    name: Margaret Bourke-White
+    movement: photojournalisme
+    country: *id003
+    anecdote:
+      fr: Elle signa la toute première couverture de Life et fut la première femme photographe accréditée par l'armée
+        américaine.
+      en: She shot the very first cover of Life and was the first woman photographer accredited by the US Army.
+  Q352870:
+    name: Joe Rosenthal
+    movement: photojournalisme
+    country: *id003
+    anecdote:
+      fr: 'Accusé d''avoir posé sa scène la plus célèbre, il passa sa vie à démentir : c''était le second drapeau
+        du jour, mais pris sur le vif.'
+      en: 'Accused of staging his most famous scene, he spent his life denying it: it was the day''s second flag,
+        but caught live.'
+  Q215938:
+    name: Alberto Korda
+    movement: photojournalisme
+    country:
+      fr: Cuba
+      en: Cuba
+    anecdote:
+      fr: Photographe de mode avant la révolution, il ne réclama jamais de droits sur son portrait du Che, sauf
+        contre une publicité pour une vodka.
+      en: A fashion photographer before the revolution, he never claimed royalties on his portrait of Che, except
+        against a vodka advert.
+  Q551491:
+    name: W. Eugene Smith
+    movement: photojournalisme
+    country: *id003
+    anecdote:
+      fr: Grièvement blessé à Okinawa en 1945, il quitta Life parce qu'on lui imposait la mise en page de ses reportages.
+      en: Badly wounded at Okinawa in 1945, he left Life because the magazine controlled the layout of his stories.
+  Q312859:
+    name: Yousuf Karsh
+    movement: portrait-et-mode
+    country:
+      fr: Canada (né en Arménie ottomane)
+      en: Canada (born in Ottoman Armenia)
+    anecdote:
+      fr: Rescapé du génocide arménien, il arriva au Canada à 16 ans et apprit le métier chez son oncle photographe.
+      en: A survivor of the Armenian genocide, he reached Canada at 16 and learned the trade from his photographer
+        uncle.
+  Q305497:
+    name: Richard Avedon
+    movement: portrait-et-mode
+    country: *id003
+    anecdote:
+      fr: Photographe de Harper's Bazaar, il inspira le héros de la comédie musicale Funny Face, joué par Fred Astaire.
+      en: A Harper's Bazaar photographer, he inspired the hero of the musical Funny Face, played by Fred Astaire.
+  Q467574:
+    name: Robert Frank
+    movement: photographie-de-rue
+    country:
+      fr: Suisse et États-Unis
+      en: Switzerland and United States
+    anecdote:
+      fr: Pour son livre Les Américains, il prit environ 27 000 photos en traversant les États-Unis et n'en garda
+        que 83.
+      en: For his book The Americans he took about 27,000 pictures crossing the United States and kept only 83.
+  Q234608:
+    name: Diane Arbus
+    movement: photographie-de-rue
+    country: *id003
+    anecdote:
+      fr: Fille d'une riche famille de fourreurs new-yorkais, elle débuta dans la photo de mode avec son mari.
+      en: Daughter of a wealthy New York furrier family, she started out in fashion photography with her husband.
+  Q445857:
+    name: Weegee
+    movement: photographie-de-rue
+    country:
+      fr: États-Unis (né en Galicie)
+      en: United States (born in Galicia)
+    anecdote:
+      fr: 'Son surnom vient du Ouija : branché sur la radio de la police, il arrivait sur les crimes avant elle.'
+      en: 'His nickname comes from the Ouija board: tuned to the police radio, he reached crime scenes before the
+        police.'
+  Q389912:
+    name: William Eggleston
+    movement: nouvelle-couleur
+    country: *id003
+    anecdote:
+      fr: Sa première exposition en couleur au MoMA, en 1976, fut appelée par la critique « l'exposition la plus
+        détestée de l'année ».
+      en: His first colour show at MoMA, in 1976, was called by critics 'the most hated show of the year'.
+  Q497712:
+    name: Andreas Gursky
+    movement: ecole-de-dusseldorf
+    country:
+      fr: Allemagne
+      en: Germany
+    anecdote:
+      fr: Fils et petit-fils de photographes publicitaires, il retouche ses vues par ordinateur pour en effacer
+        ce qui gêne.
+      en: Son and grandson of advertising photographers, he retouches his views on a computer to remove what gets
+        in the way.
+  Q229455:
+    name: Cindy Sherman
+    movement: photographie-plasticienne
+    country: *id003
+    anecdote:
+      fr: Elle est le modèle de presque toutes ses photos, mais refuse qu'on les appelle des autoportraits.
+      en: She is the model in nearly all her pictures, yet refuses to call them self-portraits.
+  Q550428:
+    name: Jeff Wall
+    movement: photographie-plasticienne
+    country:
+      fr: Canada
+      en: Canada
+    anecdote:
+      fr: Il expose ses photos dans des caissons lumineux, comme des publicités, et peut passer des mois sur une
+        seule image.
+      en: He shows his pictures in lightboxes, like advertisements, and may spend months on a single image.
+  Q359815:
+    name: Steve McCurry
+    movement: photojournalisme-contemporain
+    country: *id003
+    anecdote:
+      fr: Il passa en Afghanistan en 1979 déguisé en habits locaux, ses pellicules cousues dans ses vêtements.
+      en: He crossed into Afghanistan in 1979 in local dress, with his film sewn into his clothes.
+  Q781717:
+    name: Malick Sidibé
+    movement: portrait-et-mode
+    country:
+      fr: Mali
+      en: Mali
+    anecdote:
+      fr: Premier photographe à recevoir un Lion d'or de la Biennale de Venise pour l'ensemble de son œuvre, en
+        2007.
+      en: The first photographer to receive a Venice Biennale Golden Lion for lifetime achievement, in 2007.
+styles:
+  Q230120:
+    fr: Gros plans flous à dessein, lumière latérale dramatique, modèles en costumes de légende ou d'allégorie.
+    en: Deliberately soft close-ups, dramatic side light, sitters dressed as figures of legend or allegory.
+  Q982549:
+    fr: Ciels lumineux et contrastés, mers et forêts de Fontainebleau, effets de soleil à contre-jour.
+    en: Luminous, contrasted skies, seascapes and Fontainebleau woods, sun effects against the light.
+  Q40116:
+    fr: 'Portrait en buste sur fond neutre, lumière douce venue d''en haut, aucun accessoire : tout est dans le
+      regard.'
+    en: 'Half-length portrait on a plain backdrop, soft light from above, no props: everything is in the gaze.'
+  Q322030:
+    fr: Rues, cours et vitrines de Paris vides, prises à l'aube à la chambre, coins un peu assombris.
+    en: Empty Paris streets, courtyards and shop windows, shot at dawn with a view camera, corners slightly darkened.
+  Q313055:
+    fr: 'New York vu en formes nettes : rails, fumées, fenêtres ; ou les mains et le corps de Georgia O''Keeffe
+      en gros plan.'
+    en: 'New York seen as crisp shapes: rails, smoke, windows; or Georgia O''Keeffe''s hands and body in close-up.'
+  Q313899:
+    fr: Silhouettes sombres dans la brume ou le clair de lune, tons bleutés ou bruns, effets de peinture tonaliste.
+    en: Dark silhouettes in mist or moonlight, bluish or brown tones, effects of tonalist painting.
+  Q271918:
+    fr: Mères et enfants, portraits doux en intérieur, lumière de fenêtre, tons crème du tirage au platine.
+    en: Mothers and children, gentle indoor portraits, window light, the creamy tones of platinum prints.
+  Q942472:
+    fr: Jeunes femmes et enfants dans des jardins ou des intérieurs clairs, contre-jour léger, compositions très
+      japonisantes.
+    en: Young women and children in gardens or light interiors, gentle backlight, strongly Japanese-inspired compositions.
+  Q347194:
+    fr: Enfants ouvriers ou ouvriers en pleine tâche, de face, fixant l'objectif ; légende précise (âge, lieu, heure).
+    en: Child workers or workers at their task, face-on, staring at the lens; a precise caption (age, place, time).
+  Q2939083:
+    fr: 'Immenses vues de l''Ouest américain sur plaque géante : falaises, cascades, lacs, ciel blanc sans nuages.'
+    en: 'Vast views of the American West on mammoth plates: cliffs, waterfalls, lakes, a blank white sky.'
+  Q299565:
+    fr: 'Tirages bruns et doux du négatif papier : objets alignés, dentelle, feuilles, façades de Lacock Abbey.'
+    en: 'Soft brown prints from paper negatives: rows of objects, lace, leaves, the façades of Lacock Abbey.'
+  Q345666:
+    fr: Campements et collines nues de Crimée, officiers posant ; ou scènes orientalistes posées en studio.
+    en: Camps and bare Crimean hills, officers posing; or orientalist scenes staged in the studio.
+  Q515839:
+    fr: 'Les marais du Norfolk : barques, roseaux, paysans au travail, net au centre et plus doux sur les bords.'
+    en: 'The Norfolk marshes: boats, reeds, country people at work, sharp in the centre and softer at the edges.'
+  Q60809:
+    fr: Montagnes et arbres de l'Ouest en noir et blanc profond, du blanc pur au noir dense, ciels très sombres.
+    en: Western mountains and trees in deep black and white, from pure white to dense black, very dark skies.
+  Q453839:
+    fr: Objets et ombres cadrés jusqu'à l'abstraction (bols, clôture, porche), lumière franche.
+    en: Objects and shadows framed to the point of abstraction (bowls, fence, porch), crisp light.
+  Q190568:
+    fr: 'Grilles de vues successives sur fond quadrillé : un corps ou un animal décomposé en mouvement.'
+    en: 'Grids of successive frames against a gridded backdrop: a body or animal broken down into motion.'
+  Q187850:
+    fr: Portraits officiels en pied ou en buste, pose solennelle, colonne ou fauteuil d'atelier ; généraux de la
+      guerre de Sécession.
+    en: Formal full- or half-length portraits, solemn pose, studio column or chair; Civil War generals.
+  Q318352:
+    fr: 'Asie des années 1860 : temples et palais de Chine, boutiques et personnages du Japon, tirages parfois coloriés.'
+    en: '1860s Asia: Chinese temples and palaces, Japanese shops and figures, prints sometimes hand-coloured.'
+photos:
+- id: Q616159
+  title:
+    fr: Point de vue du Gras
+    en: View from the Window at Le Gras
+  date: '1827'
+  circa: true
+  movement: pionniers
+  kind: history
+  context:
+    fr: Saint-Loup-de-Varennes (Bourgogne), depuis la fenêtre de Niépce
+    en: Saint-Loup-de-Varennes (Burgundy), from Niépce's window
+  note:
+    fr: 'La plus ancienne photographie conservée : une pose de plusieurs heures sur une plaque d''étain enduite
+      de bitume.'
+    en: 'The oldest surviving photograph: an exposure of several hours on a bitumen-coated pewter plate.'
+- id: Q848570
+  title:
+    fr: Boulevard du Temple
+    en: Boulevard du Temple
+  date: '1838'
+  movement: pionniers
+  kind: history
+  context:
+    fr: Paris, depuis l'atelier de Daguerre
+    en: Paris, from Daguerre's studio
+  note:
+    fr: 'Les passants, trop rapides, ont disparu : seul un homme qui se fait cirer les bottes est resté immobile,
+      premier humain photographié.'
+    en: 'Passers-by moved too fast and vanished: only a man having his boots shined stood still, the first person
+      ever photographed.'
+- id: Q12032120
+  title:
+    fr: Nature morte à la statue de Jupiter
+    en: Still Life with Statue of Jupiter
+  date: '1839'
+  movement: pionniers
+  kind: art
+  context:
+    fr: Paris, atelier de Daguerre
+    en: Paris, Daguerre's studio
+  note:
+    fr: Plâtres et objets immobiles, seuls sujets possibles avec une pose de plusieurs minutes.
+    en: Plaster casts and still objects, the only possible subjects with an exposure of several minutes.
+- id: Q141093060
+  title:
+    fr: Autoportrait en noyé
+    en: Self-Portrait as a Drowned Man
+  date: '1840'
+  movement: pionniers
+  kind: art
+  context:
+    fr: Paris, positif direct sur papier
+    en: Paris, direct positive on paper
+  note:
+    fr: 'La première photo mise en scène, et le premier canular : Bayard proteste contre la gloire faite à Daguerre.'
+    en: 'The first staged photograph, and the first hoax: Bayard protests against the glory given to Daguerre.'
+- id: Q104213310
+  title:
+    fr: La Porte ouverte
+    en: The Open Door
+  date: '1844'
+  movement: pionniers
+  kind: art
+  context:
+    fr: Lacock Abbey (Angleterre), planche du Crayon de la nature
+    en: Lacock Abbey (England), a plate from The Pencil of Nature
+  note:
+    fr: 'Un balai contre une porte : Talbot montre qu''une photo peut être composée comme un tableau hollandais.'
+    en: 'A broom against a doorway: Talbot shows that a photograph can be composed like a Dutch painting.'
+- id: Q29384101
+  title:
+    fr: Les Poissonnières de Newhaven
+    en: Newhaven Fishwives
+  date: '1845'
+  movement: pionniers
+  kind: art
+  context:
+    fr: Newhaven, près d'Édimbourg (Écosse)
+    en: Newhaven, near Edinburgh (Scotland)
+  note:
+    fr: Le peintre Hill et le chimiste Adamson font du calotype un art du portrait en plein air.
+    en: The painter Hill and the chemist Adamson make the calotype an art of open-air portraiture.
+- id: Q63930597
+  title:
+    fr: Le Stryge
+    en: Le Stryge
+  date: '1853'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Paris, en haut des tours de Notre-Dame
+    en: Paris, atop the towers of Notre-Dame
+  note:
+    fr: Le photographe Henri Le Secq pose à côté de la gargouille, au-dessus de Paris.
+    en: The photographer Henri Le Secq poses beside the gargoyle, high above Paris.
+- id: Q18688219
+  title:
+    fr: Pierrot photographe
+    en: Pierrot the Photographer
+  date: '1854'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Paris, le mime Charles Deburau
+    en: Paris, the mime Charles Deburau
+  note:
+    fr: 'Le mime en Pierrot fait mine de prendre une photo : une série réalisée avec son frère Adrien Tournachon.'
+    en: 'The mime dressed as Pierrot pretends to take a picture: a series made with his brother Adrien Tournachon.'
+- id: Q12404907
+  title:
+    fr: La Vallée de l'ombre de la mort
+    en: Valley of the Shadow of Death
+  date: '1855'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Guerre de Crimée, près de Sébastopol
+    en: Crimean War, near Sevastopol
+  note:
+    fr: 'Aucun mort, seulement des boulets sur une route : on discute encore pour savoir si Fenton les a déplacés.'
+    en: 'No dead, only cannonballs on a road: whether Fenton moved them is still debated.'
+- id: Q2925123
+  title:
+    fr: Brick au clair de lune
+    en: Brig upon the Water
+  date: '1856'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Côte normande
+    en: Normandy coast
+  note:
+    fr: 'Un triomphe à Londres : on croit voir la lune, mais c''est le soleil, pris à contre-jour.'
+    en: 'A sensation in London: it looks like moonlight, but it is the sun, shot against the light.'
+- id: Q101093591
+  title:
+    fr: Isambard Kingdom Brunel devant les chaînes de lancement
+    en: Isambard Kingdom Brunel Standing Before the Launching Chains
+  date: '1857'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Londres, chantier du paquebot Great Eastern
+    en: London, the Great Eastern shipyard
+  note:
+    fr: 'L''ingénieur, cigare et haut-de-forme, devant des chaînes géantes : l''un des premiers portraits pris sur
+      le lieu de travail.'
+    en: 'The engineer, cigar and top hat, before giant chains: one of the first portraits taken at the sitter''s
+      workplace.'
+- id: Q7485590
+  title:
+    fr: Les Deux Voies de la vie
+    en: The Two Ways of Life
+  date: '1857'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Angleterre, montrée à l'exposition de Manchester
+    en: England, shown at the Manchester exhibition
+  note:
+    fr: Une trentaine de négatifs assemblés en une allégorie morale ; la reine Victoria en achète un tirage.
+    en: About thirty negatives combined into a moral allegory; Queen Victoria bought a print.
+- id: Q3209564
+  title:
+    fr: La Grande Vague, Sète
+    en: The Great Wave, Sète
+  date: '1857'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Sète, côte méditerranéenne
+    en: Sète, Mediterranean coast
+  note:
+    fr: 'Le ciel et la mer viennent de deux négatifs : Le Gray contourne l''impossibilité de les exposer ensemble.'
+    en: 'Sky and sea come from two negatives: Le Gray works round the impossibility of exposing both at once.'
+- id: Q64147629
+  title:
+    fr: Les Pyramides de Dahchour vues de l'est
+    en: The Pyramids of Dahshoor from the East
+  date: '1857'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Égypte, voyage le long du Nil
+    en: Egypt, a journey along the Nile
+  note:
+    fr: 'Frith développe ses plaques au collodion sous la chaleur du désert : l''Orient s''expose dans les salons
+      victoriens.'
+    en: 'Frith developed his collodion plates in the desert heat: the East is shown in Victorian drawing rooms.'
+- id: Q7484731
+  title:
+    fr: Fading Away
+    en: Fading Away
+  date: '1858'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Angleterre
+    en: England
+  note:
+    fr: 'Une jeune mourante entourée des siens, composée de cinq négatifs : le public est choqué de voir la mort
+      « en vrai ».'
+    en: 'A dying girl surrounded by her family, made from five negatives: viewers were shocked to see death ''for
+      real''.'
+- id: Q29881716
+  title:
+    fr: Alice Liddell en petite mendiante
+    en: Alice Liddell as 'The Beggar Maid'
+  date: '1858'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Oxford, jardin du doyen de Christ Church
+    en: Oxford, the Christ Church deanery garden
+  note:
+    fr: Lewis Carroll photographie la fillette qui lui inspirera Alice au pays des merveilles.
+    en: Lewis Carroll photographs the little girl who would inspire Alice's Adventures in Wonderland.
+- id: Q80218434
+  title:
+    fr: Abraham Lincoln (portrait de la Cooper Union)
+    en: Abraham Lincoln (Cooper Union portrait)
+  date: '1860'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: New York, le jour de son discours à la Cooper Union
+    en: New York, the day of his Cooper Union speech
+  note:
+    fr: Lincoln dira que ce portrait, reproduit partout, et son discours l'ont fait élire président.
+    en: Lincoln said this widely reproduced portrait and his speech made him president.
+- id: Q64147555
+  title:
+    fr: Le Fort de Taku après sa prise
+    en: Interior of the North Fort Taku After Its Capture
+  date: '1860'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Chine, seconde guerre de l'opium
+    en: China, Second Opium War
+  note:
+    fr: 'Des soldats chinois morts dans le fort : Beato est l''un des premiers à montrer les cadavres d''une bataille.'
+    en: 'Dead Chinese soldiers inside the fort: Beato was among the first to show a battle''s corpses.'
+- id: Q4258626
+  title:
+    fr: Le Ruban de tartan
+    en: Tartan Ribbon
+  date: '1861'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Londres, conférence à la Royal Institution
+    en: London, a lecture at the Royal Institution
+  note:
+    fr: 'La première photographie en couleur : trois négatifs pris derrière des filtres rouge, vert et bleu, puis
+      superposés.'
+    en: 'The first colour photograph: three negatives shot through red, green and blue filters, then superimposed.'
+  photographer_name:
+    fr: James Clerk Maxwell (prise de vue de Thomas Sutton)
+    en: James Clerk Maxwell (taken by Thomas Sutton)
+- id: Q80218343
+  title:
+    fr: Cathedral Rock, Yosemite
+    en: Cathedral Rock, Yosemite
+  date: '1861'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Vallée de Yosemite (Californie)
+    en: Yosemite Valley (California)
+  note:
+    fr: 'Une falaise sur plaque géante : ces vues pousseront Lincoln à protéger la vallée en 1864.'
+    en: 'A cliff on a mammoth plate: such views led Lincoln to protect the valley in 1864.'
+- id: Q97580153
+  title:
+    fr: Une moisson de mort
+    en: A Harvest of Death
+  date: '1863'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Champ de bataille de Gettysburg, guerre de Sécession
+    en: Gettysburg battlefield, American Civil War
+  note:
+    fr: 'Des morts laissés sur le terrain : le public américain découvre une guerre sans héroïsme.'
+    en: 'The dead left on the field: the American public sees a war without heroism.'
+  photographer_name:
+    fr: Timothy O'Sullivan (publiée par Alexander Gardner)
+    en: Timothy O'Sullivan (published by Alexander Gardner)
+- id: Q15836205
+  title:
+    fr: Sarah Bernhardt
+    en: Sarah Bernhardt
+  date: '1864'
+  circa: true
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Paris, atelier de Nadar
+    en: Paris, Nadar's studio
+  note:
+    fr: 'La jeune actrice drapée devant un fond nu : Nadar cherche le caractère, pas le décor.'
+    en: 'The young actress draped against a bare backdrop: Nadar looks for character, not décor.'
+- id: Q96807091
+  title:
+    fr: Lewis Powell
+    en: Lewis Powell
+  date: '1865'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Washington, à bord d'un navire-prison, avant sa pendaison
+    en: Washington, aboard a prison ship, before his hanging
+  note:
+    fr: 'Le complice de l''assassin de Lincoln, d''une étonnante modernité : pour Roland Barthes, « il est mort
+      et il va mourir ».'
+    en: 'The accomplice of Lincoln''s assassin, strikingly modern: for Roland Barthes, ''he is dead and he is going
+      to die''.'
+- id: Q96760182
+  title:
+    fr: L'Exécution des conspirateurs
+    en: Execution of the Conspirators
+  date: '1865'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Washington, après l'assassinat de Lincoln
+    en: Washington, after Lincoln's assassination
+  note:
+    fr: 'Quatre complices pendus, photographiés pas à pas : l''une des premières exécutions suivies par l''objectif.'
+    en: 'Four accomplices hanged, photographed step by step: one of the first executions followed by the camera.'
+- id: Q96181758
+  title:
+    fr: Julia Jackson (Mrs Herbert Duckworth)
+    en: Julia Jackson (Mrs Herbert Duckworth)
+  date: '1867'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Freshwater, île de Wight
+    en: Freshwater, Isle of Wight
+  note:
+    fr: La nièce de Cameron, future mère de Virginia Woolf, de face et sans pose apprêtée.
+    en: Cameron's niece, the future mother of Virginia Woolf, face-on and without a contrived pose.
+- id: Q96181776
+  title:
+    fr: Sir John Herschel
+    en: Sir John Herschel
+  date: '1867'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Collingwood (Kent), chez le savant
+    en: Collingwood (Kent), at the scientist's home
+  note:
+    fr: 'Gros plan, flou et lumière dramatique : le vieux savant qui répandit le mot « photographie » devient un
+      prophète.'
+    en: 'Close-up, soft focus and dramatic light: the old scientist who spread the word ''photography'' becomes
+      a prophet.'
+- id: Q2865319
+  title:
+    fr: Portrait d'Arthur Rimbaud
+    en: Portrait of Arthur Rimbaud
+  date: '1871'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Paris, atelier d'Étienne Carjat
+    en: Paris, Étienne Carjat's studio
+  note:
+    fr: Le visage d'adolescent du poète, à 17 ans, devenu l'image même de Rimbaud.
+    en: The poet's adolescent face at 17, which became the very image of Rimbaud.
+- id: Q105787965
+  title:
+    fr: Communards dans leurs cercueils
+    en: Communards in Their Coffins
+  date: '1871'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Paris, fin de la Commune
+    en: Paris, end of the Commune
+  note:
+    fr: 'Des insurgés fusillés, alignés dans des cercueils numérotés : l''une des rares images de la répression
+      de la Commune.'
+    en: 'Executed insurgents laid out in numbered coffins: one of the few images of the crushing of the Commune.'
+- id: Q18685701
+  title:
+    fr: « Hookey Alf » de Whitechapel
+    en: '''Hookey Alf'' of Whitechapel'
+  date: '1877'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Londres, Street Life in London
+    en: London, Street Life in London
+  note:
+    fr: 'Un habitant de Whitechapel saisi devant un pub : l''un des premiers reportages sur les pauvres de Londres.'
+    en: 'A Whitechapel man caught outside a pub: one of the first photo stories on London''s poor.'
+- id: Q3924909
+  title:
+    fr: Sallie Gardner au galop
+    en: Sallie Gardner at a Gallop
+  date: '1878'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Palo Alto (Californie), ranch de Leland Stanford
+    en: Palo Alto (California), Leland Stanford's ranch
+  note:
+    fr: Douze appareils déclenchés par des fils prouvent qu'un cheval au galop quitte le sol des quatre sabots.
+    en: Twelve cameras tripped by wires prove that a galloping horse lifts all four hooves off the ground.
+- id: Q64158751
+  title:
+    fr: La Cueillette des nénuphars
+    en: Gathering Water-Lilies
+  date: '1886'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Les Broads du Norfolk (Angleterre)
+    en: The Norfolk Broads (England)
+  note:
+    fr: 'Emerson veut rendre la vision de l''œil : net au centre, plus doux sur les bords.'
+    en: 'Emerson wants to render the eye''s vision: sharp in the centre, softer at the edges.'
+- id: Q70804798
+  title:
+    fr: Les Rats d'eau
+    en: The Water Rats
+  date: '1886'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Whitby (Yorkshire)
+    en: Whitby (Yorkshire)
+  note:
+    fr: 'Des gamins nus jouant dans une barque : jugée immorale par le clergé, achetée par le prince de Galles.'
+    en: 'Naked boys playing in a boat: condemned by the clergy, bought by the Prince of Wales.'
+- id: Q50351176
+  title:
+    fr: Hiver, Cinquième Avenue
+    en: Winter, Fifth Avenue
+  date: '1893'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: New York, sous une tempête de neige
+    en: New York, in a snowstorm
+  note:
+    fr: Trois heures d'attente dans le blizzard pour l'instant où la diligence entre dans le cadre.
+    en: Three hours' wait in a blizzard for the moment the coach entered the frame.
+- id: Q80348462
+  title:
+    fr: Bénie sois-tu entre toutes les femmes
+    en: Blessed Art Thou among Women
+  date: '1899'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: New York, publiée dans Camera Work
+    en: New York, published in Camera Work
+  note:
+    fr: 'Une mère et sa fille dans une lumière douce : Käsebier donne à la photo la gravité d''un tableau religieux.'
+    en: 'A mother and daughter in soft light: Käsebier gives photography the gravity of a religious painting.'
+- id: Q115804429
+  title:
+    fr: Rodin, le Monument à Victor Hugo et Le Penseur
+    en: Rodin — The Thinker
+  date: '1902'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Meudon, atelier de Rodin
+    en: Meudon, Rodin's studio
+  note:
+    fr: 'Deux négatifs combinés : le sculpteur face à son Penseur, deux silhouettes sombres.'
+    en: 'Two negatives combined: the sculptor facing his Thinker, two dark silhouettes.'
+- id: Q1960268
+  title:
+    fr: L'Étang au clair de lune
+    en: The Pond—Moonlight
+  date: '1904'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Mamaroneck (État de New York)
+    en: Mamaroneck (New York State)
+  note:
+    fr: Des couleurs posées à la main sur un tirage à la gomme ; vendue 2,9 millions de dollars en 2006.
+    en: Colour laid by hand on a gum print; it sold for 2.9 million dollars in 2006.
+- id: Q80218317
+  title:
+    fr: La Race qui s'éteint
+    en: The Vanishing Race
+  date: '1904'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Pays navajo (Arizona)
+    en: Navajo country (Arizona)
+  note:
+    fr: Curtis veut garder trace des peuples amérindiens, quitte à arranger costumes et décors.
+    en: Curtis sets out to record Native American peoples, even if it means arranging costumes and settings.
+- id: Q16521953
+  title:
+    fr: Étude de mouvement
+    en: Movement Study
+  date: '1925'
+  movement: pictorialisme
+  kind: art
+  context:
+    fr: Vienne
+    en: Vienna
+  note:
+    fr: 'Une danseuse nue cambrée devant trois figures en noir : le pictorialisme viennois tardif, à l''heure de
+      l''Art déco.'
+    en: 'A nude dancer arching back before three figures in black: late Viennese pictorialism, in the Art Deco age.'
+- id: Q80218306
+  title:
+    fr: Bandit's Roost
+    en: Bandit's Roost
+  date: '1888'
+  movement: documentaire
+  kind: history
+  context:
+    fr: New York, 59½ Mulberry Street
+    en: New York, 59½ Mulberry Street
+  note:
+    fr: 'Riis éclaire les taudis à la poudre de magnésium : son livre Comment vit l''autre moitié fait réformer
+      les logements.'
+    en: 'Riis lit the slums with flash powder: his book How the Other Half Lives led to housing reform.'
+- id: Q79936329
+  title:
+    fr: Rue de la Montagne-Sainte-Geneviève
+    en: Rue de la Montagne-Sainte-Geneviève
+  date: '1898'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Paris, Quartier latin
+    en: Paris, Latin Quarter
+  note:
+    fr: 'Atget inventorie le vieux Paris avant les démolitions : des rues vides à l''aube, sans un passant.'
+    en: 'Atget catalogues old Paris before demolition: streets empty at dawn, without a passer-by.'
+- id: Q15418910
+  title:
+    fr: Nsala de Wala
+    en: Nsala of Wala
+  date: '1904'
+  movement: documentaire
+  kind: history
+  context:
+    fr: État indépendant du Congo, mission de Baringa
+    en: Congo Free State, Baringa mission
+  note:
+    fr: 'Un père regarde la main et le pied de sa fillette, tuée par les miliciens du caoutchouc : la photo fait
+      condamner le régime de Léopold II.'
+    en: 'A father looks at the hand and foot of his little daughter, killed by rubber militiamen: the photo helped
+      condemn Leopold II''s regime.'
+- id: Q6675290
+  title:
+    fr: Sacramento Street après le séisme
+    en: Looking Down Sacramento Street, San Francisco
+  date: '1906'
+  movement: documentaire
+  kind: history
+  context:
+    fr: San Francisco, 18 avril 1906
+    en: San Francisco, 18 April 1906
+  note:
+    fr: Des passants regardent l'incendie avancer vers eux après le séisme ; Genthe avait perdu son propre matériel.
+    en: Bystanders watch the fire move towards them after the earthquake; Genthe had lost his own equipment.
+- id: Q80218266
+  title:
+    fr: La Petite Fileuse
+    en: Cotton Mill Girl
+  date: '1908'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Caroline du Nord, filature de coton
+    en: North Carolina, a cotton mill
+  note:
+    fr: 'Hine photographie le travail des enfants : ses images feront voter les lois qui l''interdisent.'
+    en: 'Hine photographs child labour: his pictures helped pass the laws that banned it.'
+- id: Q131378022
+  title:
+    fr: Grotte dans un iceberg
+    en: An Iceberg Cave
+  date: '1911'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Antarctique, expédition de Scott
+    en: Antarctica, Scott's expedition
+  note:
+    fr: 'Deux savants vus depuis une grotte de glace : Ponting fait de l''expédition polaire un grand spectacle.'
+    en: 'Two scientists seen from inside an ice grotto: Ponting turns the polar expedition into a great spectacle.'
+- id: Q61986851
+  title:
+    fr: Jeunes Paysans
+    en: Young Farmers
+  date: '1914'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Westerwald (Allemagne), en route vers un bal
+    en: Westerwald (Germany), on the way to a dance
+  note:
+    fr: 'Trois paysans en costume du dimanche, canne et chapeau : une planche du grand inventaire Hommes du XXe
+      siècle.'
+    en: 'Three farmers in Sunday suits, canes and hats: a plate from the great inventory People of the 20th Century.'
+  image: en.wikipedia.org/Young Farmers.jpg
+- id: Q131423778
+  title:
+    fr: L'Endurance prise dans les glaces, de nuit
+    en: Shackleton's Ship Endurance Illuminated
+  date: '1915'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Mer de Weddell (Antarctique), expédition Shackleton
+    en: Weddell Sea (Antarctica), Shackleton's expedition
+  note:
+    fr: Le navire figé dans la banquise, éclairé au magnésium ; Hurley plonge dans l'eau glacée pour sauver ses
+      plaques.
+    en: The ship frozen in the pack ice, lit by flash; Hurley dived into icy water to save his plates.
+- id: Q23590398
+  title:
+    fr: Mécanicien à la centrale électrique
+    en: Power House Mechanic
+  date: '1920'
+  movement: documentaire
+  kind: art
+  context:
+    fr: États-Unis, série sur les travailleurs
+    en: United States, a series on workers
+  note:
+    fr: 'Un ouvrier courbé sur un écrou géant : Hine passe de la dénonciation à l''éloge du travail.'
+    en: 'A worker bent over a giant nut: Hine moves from exposing labour to praising it.'
+- id: Q79986402
+  title:
+    fr: Le Parc de Sceaux, avril 1925, 7 h du matin
+    en: The Park at Sceaux, April 1925, 7 a.m.
+  date: '1925'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Sceaux, près de Paris
+    en: Sceaux, near Paris
+  note:
+    fr: 'Statues et allées désertes dans la brume : les surréalistes y voient des rêves éveillés.'
+    en: 'Statues and deserted paths in the mist: the Surrealists saw waking dreams in them.'
+- id: Q64147389
+  title:
+    fr: Magasin, avenue des Gobelins
+    en: Shop, Avenue des Gobelins
+  date: '1925'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Paris, vitrine d'un tailleur
+    en: Paris, a tailor's window
+  note:
+    fr: 'Des mannequins mêlés aux reflets de la rue : Man Ray et les surréalistes adorent ces vitrines d''Atget.'
+    en: 'Mannequins mixed with the street''s reflections: Man Ray and the Surrealists loved Atget''s windows.'
+- id: Q80218230
+  title:
+    fr: Le Manœuvre
+    en: Bricklayer
+  date: '1928'
+  movement: documentaire
+  kind: art
+  context:
+    fr: Cologne
+    en: Cologne
+  note:
+    fr: 'Un ouvrier chargé de briques, face à l''objectif : chez Sander, chaque personne incarne un métier.'
+    en: 'A labourer loaded with bricks faces the lens: for Sander, each person embodies a trade.'
+- id: Q3332083
+  title:
+    fr: Mère migrante
+    en: Migrant Mother
+  date: '1936'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Nipomo (Californie), camp de cueilleurs de pois
+    en: Nipomo (California), a pea pickers' camp
+  note:
+    fr: Florence Owens Thompson et ses enfants deviennent le visage de la Grande Dépression.
+    en: Florence Owens Thompson and her children become the face of the Great Depression.
+- id: Q115801617
+  title:
+    fr: Fermier et ses fils dans une tempête de poussière
+    en: Fleeing a Dust Storm
+  date: '1936'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Comté de Cimarron (Oklahoma), Dust Bowl
+    en: Cimarron County (Oklahoma), Dust Bowl
+  note:
+    fr: 'Un père et deux enfants courbés contre le vent de poussière : l''image du Dust Bowl.'
+    en: 'A father and two children bent against the dust wind: the image of the Dust Bowl.'
+- id: Q134883036
+  title:
+    fr: Au moment de l'inondation de Louisville
+    en: At the Time of the Louisville Flood
+  date: '1937'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Louisville (Kentucky), file d'attente de sinistrés
+    en: Louisville (Kentucky), a queue of flood victims
+  note:
+    fr: 'Des Afro-Américains font la queue sous une affiche « Le plus haut niveau de vie du monde » : l''ironie
+      amère de l''Amérique.'
+    en: 'African Americans queue beneath a billboard boasting ''World''s highest standard of living'': America''s
+      bitter irony.'
+  photographer_name:
+    fr: Margaret Bourke-White
+    en: Margaret Bourke-White
+- id: Q17522178
+  title:
+    fr: American Gothic, Washington
+    en: American Gothic, Washington, D.C.
+  date: '1942'
+  movement: documentaire
+  kind: history
+  context:
+    fr: Washington, pour l'administration fédérale (FSA)
+    en: Washington, for the federal Farm Security Administration
+  note:
+    fr: 'Ella Watson, femme de ménage noire du gouvernement, pose comme dans le tableau de Grant Wood : une dénonciation
+      du racisme.'
+    en: 'Ella Watson, a Black government cleaner, poses as in Grant Wood''s painting: an indictment of racism.'
+- id: Q431732
+  title:
+    fr: L'Entrepont
+    en: The Steerage
+  date: '1907'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: À bord du paquebot Kaiser Wilhelm II, vers l'Europe
+    en: Aboard the liner Kaiser Wilhelm II, bound for Europe
+  note:
+    fr: 'Formes et classes sociales séparées par une passerelle : Stieglitz y voit sa première photo moderne.'
+    en: 'Shapes and social classes divided by a gangway: Stieglitz saw it as his first modern photograph.'
+- id: Q7962610
+  title:
+    fr: Wall Street
+    en: Wall Street
+  date: '1915'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: New York, devant la banque Morgan
+    en: New York, outside the Morgan bank
+  note:
+    fr: 'Des passants écrasés par les fenêtres noires de la banque : le capitalisme réduit à des formes.'
+    en: 'Passers-by dwarfed by the bank''s black windows: capitalism reduced to shapes.'
+- id: Q80218408
+  title:
+    fr: Aveugle
+    en: Blind
+  date: '1916'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: New York, Lower East Side
+    en: New York, Lower East Side
+  note:
+    fr: Une mendiante qui porte la pancarte « BLIND », prise à son insu ; Stieglitz la publie dans le dernier numéro
+      de Camera Work.
+    en: A beggar wearing a 'BLIND' sign, taken unawares; Stieglitz published it in the last issue of Camera Work.
+- id: Q6981512
+  title:
+    fr: Nautilus
+    en: Nautilus
+  date: '1927'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Glendale (Californie)
+    en: Glendale (California)
+  note:
+    fr: 'Un coquillage photographié en quatre heures de pose : sensuel comme un corps.'
+    en: 'A shell photographed in a four-hour exposure: as sensual as a body.'
+- id: Q131718673
+  title:
+    fr: Femme de Tehuantepec
+    en: Woman of Tehuantepec
+  date: '1929'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Isthme de Tehuantepec (Mexique)
+    en: Isthmus of Tehuantepec (Mexico)
+  note:
+    fr: 'Une femme portant une calebasse sur la tête, vue d''en bas : Tina Modotti, élève de Weston, mêle rigueur
+      moderne et engagement social.'
+    en: 'A woman carrying a gourd on her head, seen from below: Tina Modotti, Weston''s pupil, blends modern rigour
+      with social commitment.'
+- id: Q7166365
+  title:
+    fr: Poivron n° 30
+    en: Pepper No. 30
+  date: '1930'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Carmel (Californie)
+    en: Carmel (California)
+  note:
+    fr: 'Un simple poivron devient une sculpture de lumière : la straight photography à son sommet.'
+    en: 'A simple pepper becomes a sculpture of light: straight photography at its peak.'
+- id: Q7068329
+  title:
+    fr: Nu (Charis, Santa Monica)
+    en: Nude (Charis, Santa Monica)
+  date: '1936'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Santa Monica (Californie)
+    en: Santa Monica (California)
+  note:
+    fr: 'Charis Wilson, assise, la tête sur les genoux : un corps réduit à des formes pures et nettes.'
+    en: 'Charis Wilson seated, head on her knees: a body reduced to pure, sharp forms.'
+- id: Q17107995
+  title:
+    fr: Lever de lune sur Hernandez
+    en: Moonrise, Hernandez, New Mexico
+  date: '1941'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Hernandez (Nouveau-Mexique), au soleil couchant
+    en: Hernandez (New Mexico), at sunset
+  note:
+    fr: Prise en quelques secondes sans posemètre ; Adams en retravaillera le tirage pendant quarante ans.
+    en: Taken in seconds without a light meter; Adams kept reworking the print for forty years.
+- id: Q97353990
+  title:
+    fr: Les Tetons et la Snake River
+    en: The Tetons and the Snake River
+  date: '1942'
+  movement: straight-photography
+  kind: art
+  context:
+    fr: Parc national de Grand Teton (Wyoming)
+    en: Grand Teton National Park (Wyoming)
+  note:
+    fr: Commandée par le service des parcs nationaux, elle voyage dans l'espace sur le disque d'or des sondes Voyager.
+    en: Commissioned by the National Park Service, it travels through space on the Voyager Golden Record.
+- id: Q3221739
+  title:
+    fr: Le Constructeur
+    en: The Constructor
+  date: '1924'
+  movement: nouvelle-vision
+  kind: art
+  context:
+    fr: Autoportrait en photomontage, fait en Suisse
+    en: Self-portrait photomontage, made in Switzerland
+  note:
+    fr: 'Visage, main et compas superposés : l''artiste se montre en ingénieur d''un monde nouveau.'
+    en: 'Face, hand and compass superimposed: the artist as engineer of a new world.'
+- id: Q64156258
+  title:
+    fr: Depuis la tour de la radio, Berlin
+    en: From the Radio Tower, Berlin
+  date: '1928'
+  movement: nouvelle-vision
+  kind: art
+  context:
+    fr: Berlin, vue plongeante depuis la Funkturm
+    en: Berlin, looking straight down from the Funkturm
+  note:
+    fr: 'Une plongée verticale qui change une cour enneigée en composition abstraite : le manifeste de la Nouvelle
+      Vision.'
+    en: 'A vertical bird''s-eye view that turns a snowy courtyard into an abstract composition: the New Vision''s
+      manifesto.'
+  image: commons.wikimedia.org/From the Radio Tower, Berlin MET DP146680.jpg
+- id: Q64155175
+  title:
+    fr: Autoportrait au Leica
+    en: Self-Portrait with Leica
+  date: '1931'
+  movement: nouvelle-vision
+  kind: art
+  context:
+    fr: Paris, entre deux miroirs
+    en: Paris, between two mirrors
+  note:
+    fr: 'De face et de profil dans deux miroirs, l''appareil au centre : la « reine du Leica » se photographie en
+      train de photographier.'
+    en: 'Face-on and in profile in two mirrors, camera at the centre: the ''Queen of the Leica'' photographs herself
+      photographing.'
+  image: en.wikipedia.org/Ilse Bing self portrait 1931.jpg
+- id: Q7691119
+  title:
+    fr: Ballet de tasses
+    en: Teacup Ballet
+  date: '1935'
+  movement: nouvelle-vision
+  kind: art
+  context:
+    fr: Sydney (Australie)
+    en: Sydney (Australia)
+  note:
+    fr: 'Des tasses et leurs ombres alignées comme des danseuses : le modernisme gagne l''Australie.'
+    en: 'Teacups and their shadows lined up like dancers: modernism reaches Australia.'
+- id: Q3228161
+  title:
+    fr: Le Violon d'Ingres
+    en: Ingres's Violin
+  date: '1924'
+  movement: surrealisme-photographique
+  kind: art
+  context:
+    fr: Paris, Kiki de Montparnasse
+    en: Paris, Kiki de Montparnasse
+  note:
+    fr: 'Deux ouïes de violon peintes sur le dos nu de Kiki : un clin d''œil à Ingres et à l''expression « avoir
+      un violon d''Ingres ».'
+    en: 'Two violin f-holes painted on Kiki''s bare back: a nod to Ingres and to the French phrase for a hobby.'
+- id: Q3342747
+  title:
+    fr: Noire et Blanche
+    en: Noire et Blanche
+  date: '1926'
+  movement: surrealisme-photographique
+  kind: art
+  context:
+    fr: Paris, publiée dans Vogue
+    en: Paris, published in Vogue
+  note:
+    fr: 'Le visage pâle de Kiki contre un masque africain : deux idéaux de beauté face à face.'
+    en: 'Kiki''s pale face beside an African mask: two ideals of beauty face to face.'
+- id: Q24063772
+  title:
+    fr: Larmes
+    en: Glass Tears
+  date: '1932'
+  circa: true
+  movement: surrealisme-photographique
+  kind: art
+  context:
+    fr: Paris
+    en: Paris
+  note:
+    fr: 'Des perles de verre sur un visage de mannequin : des larmes fausses, comme au cinéma.'
+    en: 'Glass beads on a model''s face: fake tears, as in the movies.'
+- id: Q6809943
+  title:
+    fr: Dalí Atomicus
+    en: Dalí Atomicus
+  date: '1948'
+  movement: surrealisme-photographique
+  kind: art
+  context:
+    fr: New York, atelier de Philippe Halsman
+    en: New York, Philippe Halsman's studio
+  note:
+    fr: 'Chats lancés, seau d''eau et chevalet suspendu : 28 essais avant la bonne image, sans aucun trucage.'
+    en: 'Cats thrown, a bucket of water and a hanging easel: 28 attempts before the right shot, without any trickery.'
+- id: Q64074257
+  title:
+    fr: Les Lunettes et la pipe de Mondrian
+    en: Mondrian's Glasses and Pipe
+  date: '1926'
+  movement: photographie-humaniste
+  kind: art
+  context:
+    fr: Paris, atelier de Mondrian
+    en: Paris, Mondrian's studio
+  note:
+    fr: 'Un portrait sans le modèle : quelques objets sur une table suffisent à évoquer le peintre.'
+    en: 'A portrait without the sitter: a few objects on a table are enough to evoke the painter.'
+  image: en.wikipedia.org/Paris, Mondrian's Glasses and Pipe.jpeg
+- id: Q104856358
+  title:
+    fr: Derrière la gare Saint-Lazare
+    en: Behind the Gare Saint-Lazare
+  date: '1932'
+  movement: photographie-humaniste
+  kind: art
+  context:
+    fr: Paris, place de l'Europe
+    en: Paris, Place de l'Europe
+  note:
+    fr: 'Un homme saute au-dessus d''une flaque, suspendu en l''air : l''image même de l''« instant décisif ».'
+    en: 'A man leaps over a puddle, frozen in mid-air: the very image of the ''decisive moment''.'
+- id: Q3220202
+  title:
+    fr: Le Baiser de l'Hôtel de Ville
+    en: The Kiss by the Hôtel de Ville
+  date: '1950'
+  movement: photographie-humaniste
+  kind: art
+  context:
+    fr: Paris, reportage pour le magazine Life
+    en: Paris, a story for Life magazine
+  note:
+    fr: 'Le baiser était joué par deux jeunes comédiens : la photo la plus célèbre de Paris est une mise en scène.'
+    en: 'The kiss was posed by two young actors: Paris''s most famous photo was staged.'
+  image: ru.wikipedia.org/Поцелуй у Отель-де-Виль.jpg
+- id: Q104861855
+  title:
+    fr: Rue Mouffetard
+    en: Rue Mouffetard, Paris
+  date: '1954'
+  movement: photographie-humaniste
+  kind: art
+  context:
+    fr: Paris, Ve arrondissement
+    en: Paris, 5th arrondissement
+  note:
+    fr: 'Un garçon fier, une bouteille de vin sous chaque bras : la joie ordinaire saisie au vol.'
+    en: 'A proud boy with a bottle of wine under each arm: ordinary joy caught on the fly.'
+- id: Q80218202
+  title:
+    fr: Conférence de La Haye
+    en: The Hague Conference
+  date: '1930'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: La Haye, conférence sur les réparations de guerre, après minuit
+    en: The Hague, conference on war reparations, after midnight
+  note:
+    fr: 'Des ministres épuisés, pris à leur insu : Erich Salomon invente la photo « candide » des coulisses du pouvoir.'
+    en: 'Exhausted ministers caught unawares: Erich Salomon invents candid photography behind the scenes of power.'
+- id: Q7797346
+  title:
+    fr: Trois garçons au lac Tanganyika
+    en: Three Boys at Lake Tanganyika
+  date: '1930'
+  movement: photojournalisme
+  kind: art
+  context:
+    fr: Rive du lac Tanganyika (Afrique de l'Est)
+    en: Shore of Lake Tanganyika (East Africa)
+  note:
+    fr: 'Trois silhouettes qui courent dans les vagues : Cartier-Bresson dira que cette photo de Munkácsi l''a décidé
+      à photographier.'
+    en: 'Three silhouettes running into the waves: Cartier-Bresson said this Munkácsi photo made him take up photography.'
+- id: Q469861
+  title:
+    fr: Mort d'un soldat républicain
+    en: The Falling Soldier
+  date: '1936'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Front de Cordoue, guerre d'Espagne
+    en: Córdoba front, Spanish Civil War
+  note:
+    fr: L'instant où un milicien est fauché ; son authenticité est discutée depuis les années 1970.
+    en: The instant a militiaman is struck down; its authenticity has been debated since the 1970s.
+- id: Q120170030
+  title:
+    fr: Milicienne républicaine à l'entraînement
+    en: Woman Training for a Republican Militia
+  date: '1936'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Plage près de Barcelone, guerre d'Espagne
+    en: A beach near Barcelona, Spanish Civil War
+  note:
+    fr: Gerda Taro, compagne de Capa, sera en 1937 la première femme photographe tuée sur un front.
+    en: Gerda Taro, Capa's partner, became in 1937 the first woman photographer killed at the front.
+- id: Q80218342
+  title:
+    fr: La Catastrophe du Hindenburg
+    en: The Hindenburg Disaster
+  date: '1937'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Lakehurst (New Jersey), à l'atterrissage
+    en: Lakehurst (New Jersey), on landing
+  note:
+    fr: 'Le zeppelin s''embrase en une trentaine de secondes : la fin des dirigeables.'
+    en: 'The zeppelin burns up in about thirty seconds: the end of the airship age.'
+- id: Q701174
+  title:
+    fr: Samedi sanglant
+    en: Bloody Saturday
+  date: '1937'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Gare du Sud de Shanghai, bombardée par l'aviation japonaise
+    en: Shanghai South Station, bombed by Japanese aircraft
+  note:
+    fr: 'Un bébé seul qui pleure dans les ruines : vue par des millions de personnes, elle retourne l''opinion contre
+      le Japon.'
+    en: 'A lone baby crying in the ruins: seen by millions, it turned opinion against Japan.'
+- id: Q3276885
+  title:
+    fr: Attends-moi, papa !
+    en: Wait for Me, Daddy!
+  date: '1940'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: New Westminster (Canada), départ d'un régiment
+    en: New Westminster (Canada), a regiment marching off
+  note:
+    fr: Un petit garçon échappe à sa mère pour courir vers son père qui part à la guerre.
+    en: A small boy slips from his mother's hand to run to his father leaving for the war.
+- id: Q3496518
+  title:
+    fr: Kombat (Le Commandant)
+    en: Combat
+  date: '1942'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Front de l'Est, Ukraine
+    en: Eastern Front, Ukraine
+  note:
+    fr: Un officier soviétique lève son pistolet pour lancer l'attaque ; il est tué quelques minutes plus tard.
+    en: A Soviet officer raises his pistol to lead the attack; he was killed minutes later.
+- id: Q4143937
+  title:
+    fr: Le Chagrin
+    en: Grief
+  date: '1942'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Kertch (Crimée), après un massacre nazi
+    en: Kerch (Crimea), after a Nazi massacre
+  note:
+    fr: 'Des femmes cherchent les leurs parmi les corps : l''image soviétique du deuil.'
+    en: 'Women search for their own among the bodies: the Soviet image of mourning.'
+- id: Q55409478
+  title:
+    fr: Kozarčanka
+    en: Kozarčanka
+  date: '1943'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Mont Kozara (Bosnie), résistance yougoslave
+    en: Mount Kozara (Bosnia), Yugoslav resistance
+  note:
+    fr: 'Une jeune partisane souriante, fusil à l''épaule : l''icône de la résistance yougoslave.'
+    en: 'A smiling young partisan, rifle on her shoulder: the icon of the Yugoslav resistance.'
+- id: Q1191292
+  title:
+    fr: Les Onze Images du Débarquement
+    en: The Magnificent Eleven
+  date: '1944'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Omaha Beach (Normandie), 6 juin 1944
+    en: Omaha Beach (Normandy), 6 June 1944
+  note:
+    fr: 'Onze images floues sauvées : selon la légende, le laborantin de Life, trop pressé, a fait fondre les autres.'
+    en: 'Eleven blurred frames survived: legend says Life''s hurried darkroom assistant melted the rest.'
+- id: Q85808437
+  title:
+    fr: La Tondue de Chartres
+    en: The Shaved Woman of Chartres
+  date: '1944'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Chartres, à la Libération
+    en: Chartres, at the Liberation
+  note:
+    fr: 'Une femme rasée pour avoir eu un enfant d''un Allemand, huée par la foule : l''envers de la Libération.'
+    en: 'A woman shaved for having a child by a German, jeered by the crowd: the dark side of the Liberation.'
+- id: Q117693
+  title:
+    fr: Le Drapeau sur Iwo Jima
+    en: Raising the Flag on Iwo Jima
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Mont Suribachi, Iwo Jima (Japon)
+    en: Mount Suribachi, Iwo Jima (Japan)
+  note:
+    fr: 'Six marines plantent le second drapeau de la journée : prix Pulitzer, et l''une des photos les plus reproduites
+      de l''histoire.'
+    en: 'Six Marines raise the day''s second flag: a Pulitzer Prize, and one of the most reproduced photos in history.'
+- id: Q1108564
+  title:
+    fr: Dresde vue de la tour de l'hôtel de ville
+    en: View from Dresden City Hall Tower
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Dresde, après les bombardements de février 1945
+    en: Dresden, after the February 1945 bombing
+  note:
+    fr: Une statue de la Bonté semble pleurer sur la ville rasée.
+    en: A statue of Goodness seems to weep over the flattened city.
+- id: Q702665
+  title:
+    fr: Le Drapeau rouge sur le Reichstag
+    en: Raising a Flag over the Reichstag
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Berlin, 2 mai 1945
+    en: Berlin, 2 May 1945
+  note:
+    fr: 'Une scène rejouée pour l''objectif, puis retouchée : le symbole de la victoire soviétique.'
+    en: 'A scene re-enacted for the camera, then retouched: the symbol of Soviet victory.'
+- id: Q626926
+  title:
+    fr: Le Baiser de Times Square
+    en: V-J Day in Times Square
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: New York, annonce de la capitulation du Japon
+    en: New York, news of Japan's surrender
+  note:
+    fr: 'Un marin embrasse une inconnue en blanc : la joie de la fin de la guerre, mais un baiser sans consentement.'
+    en: 'A sailor kisses a stranger in white: the joy at the war''s end, but a kiss without consent.'
+- id: Q55437339
+  title:
+    fr: Le Champignon atomique de Nagasaki
+    en: Atomic Cloud Rises Over Nagasaki
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Depuis un avion américain, 9 août 1945
+    en: From an American aircraft, 9 August 1945
+  note:
+    fr: Le nuage s'élève à plus de 18 km au-dessus de la ville, trois jours après Hiroshima.
+    en: The cloud rises over 18 km above the city, three days after Hiroshima.
+- id: Q85882217
+  title:
+    fr: Le Garçon devant le crématorium
+    en: The Boy Standing by the Crematory
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Nagasaki, après la bombe
+    en: Nagasaki, after the bomb
+  note:
+    fr: Un garçon au garde-à-vous, son petit frère mort sur le dos, attend son tour au bûcher.
+    en: A boy stands at attention, his dead little brother on his back, waiting his turn at the pyre.
+- id: Q72734119
+  title:
+    fr: La Porte de Birkenau
+    en: Gatehouse of Auschwitz II
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Auschwitz-Birkenau (Pologne), après la libération du camp
+    en: Auschwitz-Birkenau (Poland), after the camp's liberation
+  note:
+    fr: 'Les rails qui entrent dans le camp sous le porche : l''image même de la Shoah.'
+    en: 'The rails running into the camp under the gatehouse: the very image of the Holocaust.'
+- id: Q80218194
+  title:
+    fr: Gandhi au rouet
+    en: Gandhi and the Spinning Wheel
+  date: '1946'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Poona (Inde)
+    en: Poona (India)
+  note:
+    fr: 'Le rouet, symbole d''une Inde qui se suffit à elle-même : Bourke-White dut apprendre à filer pour obtenir
+      la séance.'
+    en: 'The spinning wheel, symbol of a self-reliant India: Bourke-White had to learn to spin to get the sitting.'
+  image: en.wikipedia.org/Gandhi spinning wheel.jpeg
+- id: Q5459303
+  title:
+    fr: Réfugiés sur un pont détruit en Corée
+    en: Flight of Refugees Across Wrecked Bridge in Korea
+  date: '1950'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Pyongyang, fleuve Taedong, guerre de Corée
+    en: Pyongyang, Taedong River, Korean War
+  note:
+    fr: 'Des civils s''agrippent aux poutres tordues pour fuir vers le sud : prix Pulitzer 1951.'
+    en: 'Civilians cling to the twisted girders to flee south: 1951 Pulitzer Prize.'
+- id: Q131398667
+  title:
+    fr: Einstein tire la langue
+    en: Albert Einstein Sticking Out His Tongue
+  date: '1951'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Princeton, le soir de ses 72 ans
+    en: Princeton, on his 72nd birthday
+  note:
+    fr: Lassé des photographes, le savant fait une grimace ; il commandera lui-même des tirages de l'image.
+    en: Tired of photographers, the scientist pulls a face; he later ordered prints of it himself.
+- id: Q80218386
+  title:
+    fr: Emmett Till
+    en: Emmett Till
+  date: '1955'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Chicago, funérailles publiées par le magazine Jet
+    en: Chicago, the funeral published by Jet magazine
+  note:
+    fr: 'Sa mère exige un cercueil ouvert pour montrer le visage de son fils lynché : une étincelle du mouvement
+      des droits civiques.'
+    en: 'His mother demanded an open casket to show her lynched son''s face: a spark of the civil rights movement.'
+- id: Q498216
+  title:
+    fr: Guerrillero Heroico
+    en: Guerrillero Heroico
+  date: '1960'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: La Havane, funérailles des victimes du cargo La Coubre
+    en: Havana, funeral for the victims of the ship La Coubre
+  note:
+    fr: Un portrait du Che pris en quelques secondes, oublié sept ans, devenu l'une des images les plus reproduites
+      au monde.
+    en: A portrait of Che taken in seconds, forgotten for seven years, then one of the most reproduced images in
+      the world.
+- id: Q27235230
+  title:
+    fr: Le Saut vers la liberté
+    en: Leap into Freedom
+  date: '1961'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Berlin, Bernauer Straße, trois jours après la fermeture de la frontière
+    en: Berlin, Bernauer Straße, three days after the border closed
+  note:
+    fr: Le soldat est-allemand Conrad Schumann saute les barbelés vers l'Ouest.
+    en: East German soldier Conrad Schumann jumps the barbed wire into the West.
+  image: en.wikipedia.org/Leap into Freedom.jpeg
+- id: Q80218432
+  title:
+    fr: Le Moine en flammes
+    en: The Burning Monk
+  date: '1963'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Saïgon (Viêt Nam du Sud)
+    en: Saigon (South Vietnam)
+  note:
+    fr: Le bonze Thích Quảng Đức s'immole contre la persécution des bouddhistes ; Kennedy dira qu'aucune photo ne
+      l'a autant ému.
+    en: The monk Thích Quảng Đức burns himself to protest the persecution of Buddhists; Kennedy said no news photo
+      had moved him more.
+- id: Q22955145
+  title:
+    fr: La Jeune Fille à la fleur
+    en: The Ultimate Confrontation (Flower Girl)
+  date: '1967'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Washington, marche contre la guerre du Viêt Nam, devant le Pentagone
+    en: Washington, march against the Vietnam War, outside the Pentagon
+  note:
+    fr: 'Jan Rose Kasmir tend une fleur aux baïonnettes : le symbole du mouvement pacifiste.'
+    en: 'Jan Rose Kasmir holds out a flower to the bayonets: the emblem of the peace movement.'
+- id: Q30688535
+  title:
+    fr: Parachutistes au mur des Lamentations
+    en: Paratroopers at the Western Wall
+  date: '1967'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Jérusalem, guerre des Six Jours
+    en: Jerusalem, Six-Day War
+  note:
+    fr: 'Trois soldats émus lèvent les yeux vers le mur reconquis : une icône d''Israël.'
+    en: 'Three awed soldiers look up at the recaptured wall: an Israeli icon.'
+- id: Q27969799
+  title:
+    fr: L'Exécution de Saïgon
+    en: Saigon Execution
+  date: '1968'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Saïgon, offensive du Têt
+    en: Saigon, Tet Offensive
+  note:
+    fr: 'Le chef de la police abat à bout portant un prisonnier viêt-cong : la photo retourne l''opinion américaine.'
+    en: 'The police chief shoots a Viet Cong prisoner point-blank: the photo turned American opinion.'
+- id: Q843864
+  title:
+    fr: Lever de Terre
+    en: Earthrise
+  date: '1968'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: En orbite autour de la Lune, mission Apollo 8, 24 décembre 1968
+    en: In lunar orbit, Apollo 8 mission, 24 December 1968
+  note:
+    fr: 'La Terre se lève au-dessus de la Lune : la photo qu''on dit à l''origine du mouvement écologiste.'
+    en: 'Earth rising over the Moon: the photo said to have launched the environmental movement.'
+- id: Q80218435
+  title:
+    fr: Un homme sur la Lune
+    en: A Man on the Moon
+  date: '1969'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Mer de la Tranquillité, mission Apollo 11
+    en: Sea of Tranquillity, Apollo 11 mission
+  note:
+    fr: Neil Armstrong photographie Buzz Aldrin, dont la visière reflète le photographe et le module lunaire.
+    en: Neil Armstrong photographs Buzz Aldrin, whose visor reflects the photographer and the lunar module.
+- id: Q80218378
+  title:
+    fr: La Fusillade de Kent State
+    en: Kent State Shootings
+  date: '1970'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Université d'État de Kent (Ohio)
+    en: Kent State University (Ohio)
+  note:
+    fr: Une adolescente hurle au-dessus d'un étudiant tué par la Garde nationale lors d'une manifestation contre
+      la guerre.
+    en: A teenager screams over a student killed by the National Guard at an anti-war protest.
+  image: en.wikipedia.org/Mary Ann Vecchio Kent State May 4 1970 John Filo Photograph.jpg
+- id: Q17056137
+  title:
+    fr: Tomoko Uemura dans son bain
+    en: Tomoko Uemura in Her Bath
+  date: '1971'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Minamata (Japon), victimes d'une pollution au mercure
+    en: Minamata (Japan), victims of mercury poisoning
+  note:
+    fr: 'Une mère baigne sa fille déformée par le mercure d''une usine : une pietà qui fait condamner le pollueur.'
+    en: 'A mother bathes her daughter, deformed by a factory''s mercury: a pietà that helped convict the polluter.'
+  image: ru.wikipedia.org/Томоко Уэмура в ванне.webp
+- id: Q20184042
+  title:
+    fr: La Petite Fille au napalm
+    en: The Terror of War
+  date: '1972'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Trảng Bàng (Viêt Nam du Sud)
+    en: Trảng Bàng (South Vietnam)
+  note:
+    fr: 'Kim Phúc, 9 ans, fuit nue un bombardement au napalm : prix Pulitzer et tournant dans l''opinion.'
+    en: 'Kim Phúc, aged 9, runs naked from a napalm strike: a Pulitzer Prize and a turning point for opinion.'
+  photographer_name:
+    fr: Nick Ut (attribution contestée)
+    en: Nick Ut (disputed attribution)
+- id: Q80218277
+  title:
+    fr: Prise d'otages de Munich
+    en: Munich Massacre
+  date: '1972'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Munich, village olympique
+    en: Munich, Olympic Village
+  note:
+    fr: 'Un preneur d''otages cagoulé au balcon de l''équipe israélienne : le terrorisme en direct à la télévision.'
+    en: 'A hooded hostage-taker on the Israeli team''s balcony: terrorism live on television.'
+  image: en.wikipedia.org/Germany Israel Olympics Attack.jpg
+- id: Q202014
+  title:
+    fr: La Bille bleue
+    en: The Blue Marble
+  date: '1972'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: En route vers la Lune, mission Apollo 17
+    en: On the way to the Moon, Apollo 17 mission
+  note:
+    fr: 'La Terre entière, éclairée de face, à 29 000 km : l''une des photos les plus diffusées de l''histoire.'
+    en: 'The whole Earth, fully lit, from 29,000 km: one of the most widely shared photographs in history.'
+  photographer_name:
+    fr: L'équipage d'Apollo 17
+    en: The Apollo 17 crew
+- id: Q23636116
+  title:
+    fr: Le Corset Mainbocher
+    en: Mainbocher Corset
+  date: '1939'
+  movement: portrait-et-mode
+  kind: art
+  context:
+    fr: Paris, studio de Vogue, à la veille de la guerre
+    en: Paris, Vogue's studio, on the eve of the war
+  note:
+    fr: 'Un dos nu dans un corset délacé, lumière sculptée : la dernière image de mode du Paris d''avant-guerre.'
+    en: 'A bare back in an unlaced corset, sculpted light: the last fashion picture of pre-war Paris.'
+  image: ru.wikipedia.org/Корсет. Хорст П. Хорст.jpg
+- id: Q92731208
+  title:
+    fr: Le Lion rugissant
+    en: The Roaring Lion
+  date: '1941'
+  movement: portrait-et-mode
+  kind: history
+  context:
+    fr: Ottawa, Parlement du Canada
+    en: Ottawa, Parliament of Canada
+  note:
+    fr: 'Karsh arrache le cigare des lèvres de Churchill : son air furieux devient l''image de la Grande-Bretagne
+      qui résiste.'
+    en: 'Karsh plucked the cigar from Churchill''s lips: his scowl became the image of defiant Britain.'
+- id: Q115088812
+  title:
+    fr: Élisabeth II le jour du couronnement
+    en: Queen Elizabeth II on her Coronation Day
+  date: '1953'
+  movement: portrait-et-mode
+  kind: art
+  context:
+    fr: Londres, palais de Buckingham
+    en: London, Buckingham Palace
+  note:
+    fr: 'La jeune reine en manteau d''hermine devant un décor peint de Westminster : Beaton fait d''elle une icône
+      de conte.'
+    en: 'The young queen in ermine before a painted backdrop of Westminster: Beaton makes her a fairy-tale icon.'
+- id: Q3038278
+  title:
+    fr: Dovima et les éléphants
+    en: Dovima with Elephants
+  date: '1955'
+  movement: portrait-et-mode
+  kind: art
+  context:
+    fr: Paris, Cirque d'Hiver, pour Harper's Bazaar
+    en: Paris, Cirque d'Hiver, for Harper's Bazaar
+  note:
+    fr: 'Le mannequin en robe Dior entre deux éléphants enchaînés : l''élégance contre la force brute.'
+    en: 'The model in a Dior gown between two chained elephants: elegance against brute force.'
+- id: Q10544831
+  title:
+    fr: More Demi Moore
+    en: More Demi Moore
+  date: '1991'
+  movement: portrait-et-mode
+  kind: art
+  context:
+    fr: Couverture de Vanity Fair, août 1991
+    en: Vanity Fair cover, August 1991
+  note:
+    fr: 'L''actrice nue et enceinte de sept mois : une couverture d''abord vendue sous emballage.'
+    en: 'The actress nude and seven months pregnant: a cover first sold in a wrapper.'
+- id: Q80218410
+  title:
+    fr: La Critique
+    en: The Critic
+  date: '1943'
+  movement: photographie-de-rue
+  kind: art
+  context:
+    fr: New York, soirée d'ouverture du Metropolitan Opera
+    en: New York, opening night at the Metropolitan Opera
+  note:
+    fr: 'Deux dames couvertes de diamants toisées par une femme du peuple : une satire que Weegee aurait arrangée.'
+    en: 'Two bejewelled ladies glared at by a shabby woman: a satire Weegee may have set up.'
+- id: Q5097937
+  title:
+    fr: Enfant à la grenade, Central Park
+    en: Child with Toy Hand Grenade in Central Park
+  date: '1962'
+  movement: photographie-de-rue
+  kind: art
+  context:
+    fr: New York, Central Park
+    en: New York, Central Park
+  note:
+    fr: 'Un garçon maigre qui grimace, une grenade en plastique au poing : la tension de l''Amérique selon Arbus.'
+    en: 'A skinny grimacing boy clutching a toy grenade: America''s tension as Arbus saw it.'
+- id: Q2896045
+  title:
+    fr: Jumelles, Roselle, New Jersey
+    en: Identical Twins, Roselle, New Jersey
+  date: '1967'
+  movement: photographie-de-rue
+  kind: art
+  context:
+    fr: Roselle (New Jersey), une fête de Noël
+    en: Roselle (New Jersey), a Christmas party
+  note:
+    fr: 'Deux sœurs presque pareilles et pourtant différentes : Kubrick s''en souviendra dans Shining.'
+    en: 'Two near-identical sisters who are subtly different: Kubrick recalled them in The Shining.'
+- id: Q7759850
+  title:
+    fr: Le Plafond rouge
+    en: The Red Ceiling
+  date: '1973'
+  movement: nouvelle-couleur
+  kind: art
+  context:
+    fr: Greenwood (Mississippi), chez un ami
+    en: Greenwood (Mississippi), at a friend's house
+  note:
+    fr: 'Une ampoule nue sur un plafond rouge sang : Eggleston fait de la couleur le sujet même.'
+    en: 'A bare bulb on a blood-red ceiling: Eggleston makes colour the subject itself.'
+- id: Q388850
+  title:
+    fr: Rhein II
+    en: Rhein II
+  date: '1999'
+  movement: ecole-de-dusseldorf
+  kind: art
+  context:
+    fr: Le Rhin près de Düsseldorf, retouché par ordinateur
+    en: The Rhine near Düsseldorf, digitally retouched
+  note:
+    fr: Gursky efface une usine et des promeneurs ; vendue 4,3 millions de dollars en 2011, un record pour une photo.
+    en: Gursky erased a factory and walkers; it sold for 4.3 million dollars in 2011, a record for a photograph.
+- id: Q3600257
+  title:
+    fr: 99 Cent II Diptychon
+    en: 99 Cent II Diptychon
+  date: '2001'
+  movement: ecole-de-dusseldorf
+  kind: art
+  context:
+    fr: Un magasin à prix unique de Los Angeles
+    en: A 99-cent store in Los Angeles
+  note:
+    fr: 'Des rayons pleins à l''infini, couleurs poussées : la société de consommation vue comme un tableau abstrait.'
+    en: 'Endlessly crammed shelves, boosted colours: consumer society seen as an abstract painting.'
+- id: Q80218322
+  title:
+    fr: 'Untitled Film Still #21'
+    en: 'Untitled Film Still #21'
+  date: '1978'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: New York, série des Untitled Film Stills
+    en: New York, the Untitled Film Stills series
+  note:
+    fr: Sherman se met en scène en jeune citadine d'un film qui n'existe pas.
+    en: Sherman casts herself as a young city girl from a film that does not exist.
+  image: en.wikipedia.org/Untitled Film Still 21 (Cindy Sherman photograph).jpg
+- id: Q14939588
+  title:
+    fr: Picture for Women
+    en: Picture for Women
+  date: '1979'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: Vancouver, en studio
+    en: Vancouver, in the studio
+  note:
+    fr: Wall rejoue Un bar aux Folies Bergère de Manet face à un miroir, l'appareil au centre de l'image.
+    en: Wall restages Manet's A Bar at the Folies-Bergère in a mirror, with the camera at the centre of the picture.
+- id: Q1439445
+  title:
+    fr: Homme en costume de polyester
+    en: Man in Polyester Suit
+  date: '1980'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: New York
+    en: New York
+  note:
+    fr: 'Un buste en costume et un sexe : Mapplethorpe cadre le corps comme une statue classique.'
+    en: 'A suited torso and a penis: Mapplethorpe frames the body like a classical statue.'
+  image: en.wikipedia.org/Artwork, Man In Polyester Suit, Robert Mapplethorpe, 1980.webp
+- id: Q17126271
+  title:
+    fr: 'Untitled #96'
+    en: 'Untitled #96'
+  date: '1981'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: New York, série des Centerfolds
+    en: New York, the Centerfolds series
+  note:
+    fr: Une adolescente allongée, une petite annonce à la main ; vendue 3,9 millions de dollars en 2011.
+    en: A teenage girl lying down holding a classified ad; it sold for 3.9 million dollars in 2011.
+- id: Q2417715
+  title:
+    fr: Piss Christ
+    en: Piss Christ
+  date: '1987'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: New York
+    en: New York
+  note:
+    fr: 'Un crucifix plongé dans l''urine de l''artiste : une image somptueuse et un scandale, vandalisée à Avignon
+      en 2011.'
+    en: 'A crucifix immersed in the artist''s urine: a sumptuous image and a scandal, vandalised in Avignon in 2011.'
+- id: Q23047046
+  title:
+    fr: Dead Troops Talk
+    en: Dead Troops Talk
+  date: '1992'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: Studio de Vancouver, scène imaginée en Afghanistan
+    en: A Vancouver studio, a scene imagined in Afghanistan
+  note:
+    fr: 'Des soldats soviétiques morts se réveillent et bavardent : un tableau d''histoire entièrement construit.'
+    en: 'Dead Soviet soldiers wake up and chat: a history painting wholly constructed.'
+- id: Q104854332
+  title:
+    fr: Un coup de vent soudain (d'après Hokusai)
+    en: A Sudden Gust of Wind (after Hokusai)
+  date: '1993'
+  movement: photographie-plasticienne
+  kind: art
+  context:
+    fr: Colombie-Britannique, montage numérique
+    en: British Columbia, digital montage
+  note:
+    fr: 'Une estampe d''Hokusai rejouée par des figurants : une centaine de prises assemblées en une seule image.'
+    en: 'A Hokusai print re-enacted by extras: about a hundred shots combined into one picture.'
+  photographer_name:
+    fr: Jeff Wall
+    en: Jeff Wall
+- id: Q80218406
+  title:
+    fr: Hector Pieterson, Soweto
+    en: Soweto Uprising
+  date: '1976'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Soweto (Afrique du Sud), manifestation de lycéens
+    en: Soweto (South Africa), a student protest
+  note:
+    fr: 'Un lycéen porte Hector Pieterson, 12 ans, tué par la police : l''apartheid sous les yeux du monde.'
+    en: 'A schoolboy carries 12-year-old Hector Pieterson, shot by police: apartheid before the world''s eyes.'
+  image: en.wikipedia.org/Mbuyisa Makhubu carries Hector Pieterson at Soweto Uprising.jpg
+- id: Q80218199
+  title:
+    fr: Peloton d'exécution en Iran
+    en: Firing Squad in Iran
+  date: '1979'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Sanandaj (Kurdistan iranien)
+    en: Sanandaj (Iranian Kurdistan)
+  note:
+    fr: 'Des Kurdes fusillés après un procès expéditif : un prix Pulitzer resté anonyme jusqu''en 2006.'
+    en: 'Kurds shot after a summary trial: a Pulitzer Prize that stayed anonymous until 2006.'
+- id: Q80218436
+  title:
+    fr: Molotov Man
+    en: Molotov Man
+  date: '1979'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Estelí (Nicaragua), révolution sandiniste
+    en: Estelí (Nicaragua), Sandinista revolution
+  note:
+    fr: 'Un sandiniste lance un cocktail Molotov fait d''une bouteille de Pepsi : l''image devient l''affiche de
+      la révolution.'
+    en: 'A Sandinista hurls a Molotov cocktail made from a Pepsi bottle: the image became the revolution''s poster.'
+- id: Q19819228
+  title:
+    fr: La Jeune Afghane aux yeux verts
+    en: Afghan Girl
+  date: '1984'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Camp de réfugiés de Nasir Bagh (Pakistan), couverture de National Geographic
+    en: Nasir Bagh refugee camp (Pakistan), National Geographic cover
+  note:
+    fr: Sharbat Gula, réfugiée de la guerre d'Afghanistan, ne fut retrouvée qu'en 2002.
+    en: Sharbat Gula, a refugee from the Afghan war, was only found again in 2002.
+- id: Q18589712
+  title:
+    fr: La Femme au sac à main
+    en: The Woman with the Handbag
+  date: '1985'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Växjö (Suède), défilé néonazi
+    en: Växjö (Sweden), a neo-Nazi march
+  note:
+    fr: 'Danuta Danielsson frappe un néonazi avec son sac à main : un geste devenu symbole de résistance.'
+    en: 'Danuta Danielsson hits a neo-Nazi with her handbag: a gesture that became a symbol of resistance.'
+- id: Q61775619
+  title:
+    fr: L'Homme de Tian'anmen
+    en: Tank Man
+  date: '1989'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Pékin, avenue Chang'an, 5 juin 1989
+    en: Beijing, Chang'an Avenue, 5 June 1989
+  note:
+    fr: Un inconnu, sacs à la main, arrête une colonne de chars au lendemain du massacre.
+    en: An unknown man holding shopping bags stops a column of tanks the day after the massacre.
+  image: en.wikipedia.org/Tank Man (Tiananmen Square protester).jpg
+- id: Q5960325
+  title:
+    fr: La Fillette et le Vautour
+    en: The Vulture and the Little Girl
+  date: '1993'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Ayod (Soudan du Sud), pendant la famine
+    en: Ayod (South Sudan), during the famine
+  note:
+    fr: Prix Pulitzer 1994 ; l'enfant, un garçon, survécut, mais Kevin Carter se suicida quelques mois après le
+      prix.
+    en: 1994 Pulitzer Prize; the child, a boy, survived, but Kevin Carter took his own life months after the prize.
+- id: Q80218339
+  title:
+    fr: La Première Photo prise avec un téléphone
+    en: First Cell-Phone Picture
+  date: '1997'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Santa Cruz (Californie), une maternité
+    en: Santa Cruz (California), a maternity ward
+  note:
+    fr: Philippe Kahn bricole un téléphone pour envoyer à ses proches la photo de sa fille qui vient de naître.
+    en: Philippe Kahn rigged a phone to send relatives a picture of his newborn daughter.
+- id: Q1259460
+  title:
+    fr: The Falling Man
+    en: The Falling Man
+  date: '2001'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: New York, World Trade Center, 11 septembre 2001
+    en: New York, World Trade Center, 11 September 2001
+  note:
+    fr: 'Un homme tombe tête la première d''une des tours : les journaux retirent vite l''image.'
+    en: 'A man falls head first from one of the towers: newspapers quickly withdrew the picture.'
+- id: Q80218349
+  title:
+    fr: L'Homme à la cagoule
+    en: The Hooded Man
+  date: '2003'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Prison d'Abou Ghraib (Irak)
+    en: Abu Ghraib prison (Iraq)
+  note:
+    fr: 'Un détenu debout sur une caisse, relié à des fils : prise par un geôlier américain, elle révèle la torture.'
+    en: 'A prisoner standing on a box, wired up: taken by an American guard, it exposed the torture.'
+- id: Q2915674
+  title:
+    fr: The Situation Room
+    en: Situation Room
+  date: '2011'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Maison-Blanche, pendant le raid contre Ben Laden
+    en: The White House, during the raid on bin Laden
+  note:
+    fr: Obama et son équipe suivent l'assaut en direct ; Hillary Clinton porte la main à sa bouche.
+    en: Obama and his team follow the raid live; Hillary Clinton raises a hand to her mouth.
+- id: Q17064943
+  title:
+    fr: L'Étreinte finale
+    en: Final Embrace
+  date: '2013'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Savar (Bangladesh), effondrement du Rana Plaza
+    en: Savar (Bangladesh), the Rana Plaza collapse
+  note:
+    fr: Un homme et une femme enlacés dans les décombres de l'usine textile, où plus de 1 100 ouvriers sont morts.
+    en: A man and a woman embracing in the rubble of the garment factory, where over 1,100 workers died.
+- id: Q80218200
+  title:
+    fr: Le Selfie des Oscars
+    en: Oscars Selfie
+  date: '2014'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Hollywood, cérémonie des Oscars
+    en: Hollywood, the Academy Awards
+  note:
+    fr: 'Prise par Bradley Cooper pour Ellen DeGeneres : le message le plus partagé de son temps sur Twitter.'
+    en: 'Taken by Bradley Cooper for Ellen DeGeneres: the most shared post of its time on Twitter.'
+- id: Q20900456
+  title:
+    fr: Aylan Kurdi
+    en: Alan Kurdi
+  date: '2015'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Plage de Bodrum (Turquie)
+    en: A beach at Bodrum (Turkey)
+  note:
+    fr: 'Le corps d''un enfant syrien de 3 ans échoué sur une plage : l''Europe prend conscience de la crise des
+      réfugiés.'
+    en: 'The body of a 3-year-old Syrian boy washed up on a beach: Europe wakes up to the refugee crisis.'
+  image: en.wikipedia.org/Alan Kurdi lifeless body.jpg
+- id: Q115861635
+  title:
+    fr: Kandaka, la femme en blanc
+    en: Kandake of the Sudanese Revolution
+  date: '2019'
+  movement: photojournalisme-contemporain
+  kind: history
+  context:
+    fr: Khartoum (Soudan), sit-in contre Omar el-Béchir
+    en: Khartoum (Sudan), sit-in against Omar al-Bashir
+  note:
+    fr: 'Alaa Salah, en blanc sur le toit d''une voiture, harangue la foule : l''icône des femmes de la révolution.'
+    en: 'Alaa Salah, in white on a car roof, addresses the crowd: the icon of the revolution''s women.'
+  image: en.wikipedia.org/Alaa Salah by Lana H. Haroun.jpg
+training:
+- id: Q96181609
+  painter: Q230120
+  movement: ere-du-collodion
+  title:
+    fr: La Nymphe des montagnes, douce Liberté
+    en: The Mountain Nymph Sweet Liberty
+- id: Q96183228
+  painter: Q230120
+  movement: ere-du-collodion
+  title:
+    fr: Le Roi Lear partage son royaume
+    en: King Lear Allotting His Kingdom to His Three Daughters
+- id: Q96181763
+  painter: Q230120
+  movement: ere-du-collodion
+  title:
+    fr: Kate Keown
+    en: Kate Keown
+- id: Q96181749
+  painter: Q230120
+  movement: ere-du-collodion
+  title:
+    fr: La Reine Guenièvre
+    en: Queen Guinevere
+- id: Q2891158
+  painter: Q982549
+  movement: ere-du-collodion
+  title:
+    fr: Bateaux quittant le port du Havre
+    en: Boats Leaving the Harbour of Le Havre
+- id: Q64154685
+  painter: Q982549
+  movement: ere-du-collodion
+  title:
+    fr: Hêtre, forêt de Fontainebleau
+    en: Beech Tree, Forest of Fontainebleau
+- id: Q64154688
+  painter: Q982549
+  movement: ere-du-collodion
+  title:
+    fr: Manœuvres de cavalerie, camp de Châlons
+    en: Cavalry Maneuvers, Camp de Châlons
+- id: Q60757406
+  painter: Q982549
+  movement: ere-du-collodion
+  title:
+    fr: Effet de soleil, Normandie
+    en: An Effect of the Sun, Normandy
+- id: Q60780776
+  painter: Q40116
+  movement: ere-du-collodion
+  title:
+    fr: Alexandre Dumas père
+    en: Alexandre Dumas père
+- id: Q64158357
+  painter: Q40116
+  movement: ere-du-collodion
+  title:
+    fr: Honoré Daumier
+    en: Honoré Daumier
+- id: Q93995396
+  painter: Q40116
+  movement: ere-du-collodion
+  title:
+    fr: George Sand
+    en: George Sand
+- id: Q97009837
+  painter: Q40116
+  movement: ere-du-collodion
+  title:
+    fr: Gioachino Rossini
+    en: Gioachino Rossini
+- id: Q64147583
+  painter: Q318352
+  movement: ere-du-collodion
+  title:
+    fr: Boutique de curiosités
+    en: Curio Shop
+- id: Q64147572
+  painter: Q318352
+  movement: ere-du-collodion
+  title:
+    fr: Le Palais d'été avant l'incendie
+    en: Imperial Summer Palace Before the Burning
+- id: Q92312716
+  painter: Q318352
+  movement: ere-du-collodion
+  title:
+    fr: Le Prince Gong
+    en: Prince Kung
+- id: Q97580211
+  painter: Q187850
+  movement: ere-du-collodion
+  title:
+    fr: Le Général Robert E. Lee
+    en: General Robert E. Lee
+- id: Q97012700
+  painter: Q187850
+  movement: ere-du-collodion
+  title:
+    fr: Frederick Douglass
+    en: Frederick Douglass
+- id: Q92314278
+  painter: Q187850
+  movement: ere-du-collodion
+  title:
+    fr: Ralph Waldo Emerson
+    en: Ralph Waldo Emerson
+- id: Q76990838
+  painter: Q2939083
+  movement: ere-du-collodion
+  title:
+    fr: Les Chutes de Yosemite
+    en: The Yosemite Falls
+- id: Q96999452
+  painter: Q2939083
+  movement: ere-du-collodion
+  title:
+    fr: Cascade de Multnomah, Columbia
+    en: Multnomah Falls Cascade, Columbia River
+- id: Q76991025
+  painter: Q2939083
+  movement: ere-du-collodion
+  title:
+    fr: Le Lac Tahoe depuis Tahoe City
+    en: Lake Tahoe from Tahoe City
+- id: Q76990836
+  painter: Q2939083
+  movement: ere-du-collodion
+  title:
+    fr: La Vernal Fall, vallée de Yosemite
+    en: The Vernal Fall, Yosemite Valley
+- id: Q115913817
+  painter: Q345666
+  movement: ere-du-collodion
+  title:
+    fr: L'Entente cordiale
+    en: L'Entente Cordiale
+- id: Q115911159
+  painter: Q345666
+  movement: ere-du-collodion
+  title:
+    fr: Pacha et bayadère
+    en: Pasha and Bayadère
+- id: Q96995673
+  painter: Q345666
+  movement: ere-du-collodion
+  title:
+    fr: Sébastopol vue de la colline de Cathcart
+    en: Sebastopol from Cathcart's Hill
+- id: Q97009992
+  painter: Q345666
+  movement: ere-du-collodion
+  title:
+    fr: Les Chutes de la Llugwy
+    en: Falls of the Llugwy, at Pont-y-Pair
+- id: Q64169853
+  painter: Q299565
+  movement: pionniers
+  title:
+    fr: La Meule de foin
+    en: Haystack
+- id: Q97009722
+  painter: Q299565
+  movement: pionniers
+  title:
+    fr: Objets de verre
+    en: Articles of Glass
+- id: Q64171021
+  painter: Q299565
+  movement: pionniers
+  title:
+    fr: Dentelle
+    en: Lace
+- id: Q64169852
+  painter: Q299565
+  movement: pionniers
+  title:
+    fr: Arbres et reflets, Lacock Abbey
+    en: Trees and Reflections, Lacock Abbey
+- id: Q64147049
+  painter: Q190568
+  movement: ere-du-collodion
+  title:
+    fr: Monter et descendre un escalier
+    en: Ascending and Descending Stairs
+- id: Q64147046
+  painter: Q190568
+  movement: ere-du-collodion
+  title:
+    fr: Danse (fantaisie)
+    en: Dancing (Fancy)
+- id: Q64147044
+  painter: Q190568
+  movement: ere-du-collodion
+  title:
+    fr: La Locomotion animale, planche 733
+    en: Animal Locomotion, Plate 733
+- id: Q64158754
+  painter: Q515839
+  movement: pictorialisme
+  title:
+    fr: Un moulin à eau en ruine
+    en: A Ruined Water-Mill
+- id: Q64158810
+  painter: Q515839
+  movement: pictorialisme
+  title:
+    fr: Une fille des marais
+    en: A Daughter of the Marshland
+- id: Q64158803
+  painter: Q515839
+  movement: pictorialisme
+  title:
+    fr: Matin de givre à Coltishall
+    en: A Frosty Morning at Coltishall
+- id: Q64158799
+  painter: Q515839
+  movement: pictorialisme
+  title:
+    fr: Enfants des Broads
+    en: Children of the Broad
+- id: Q64154280
+  painter: Q271918
+  movement: pictorialisme
+  title:
+    fr: La Crèche
+    en: The Manger
+- id: Q64154277
+  painter: Q271918
+  movement: pictorialisme
+  title:
+    fr: La Chauve-souris
+    en: The Bat
+- id: Q109972666
+  painter: Q271918
+  movement: pictorialisme
+  title:
+    fr: Zitkála-Šá
+    en: Zitkala-Sa
+- id: Q64154278
+  painter: Q271918
+  movement: pictorialisme
+  title:
+    fr: Groupe de famille
+    en: Family Group
+- id: Q29384069
+  painter: Q942472
+  movement: pictorialisme
+  title:
+    fr: Le Jeu d'anneaux
+    en: The Ring Toss
+- id: Q64145874
+  painter: Q942472
+  movement: pictorialisme
+  title:
+    fr: Printemps
+    en: Spring
+- id: Q64145892
+  painter: Q942472
+  movement: pictorialisme
+  title:
+    fr: Matin
+    en: Morning
+- id: Q60781033
+  painter: Q942472
+  movement: pictorialisme
+  title:
+    fr: Les Liseuses
+    en: The Readers
+- id: Q115707903
+  painter: Q313899
+  movement: pictorialisme
+  title:
+    fr: Balzac, le ciel ouvert
+    en: Balzac, the Open Sky
+- id: Q20427908
+  painter: Q313899
+  movement: pictorialisme
+  title:
+    fr: Isadora Duncan au Parthénon
+    en: Isadora Duncan in the Parthenon
+- id: Q111822108
+  painter: Q313899
+  movement: pictorialisme
+  title:
+    fr: Route dans la vallée, lever de lune
+    en: Road into the Valley, Moonrise
+- id: Q104846931
+  painter: Q313055
+  movement: pictorialisme
+  title:
+    fr: Le Terminus
+    en: The Terminal
+- id: Q106910965
+  painter: Q313055
+  movement: straight-photography
+  title:
+    fr: La Main de l'homme
+    en: The Hand of Man
+- id: Q104856052
+  painter: Q313055
+  movement: straight-photography
+  title:
+    fr: Depuis la fenêtre de derrière, 291
+    en: From the Back Window, 291
+- id: Q106623519
+  painter: Q313055
+  movement: straight-photography
+  title:
+    fr: Georgia O'Keeffe, torse
+    en: Georgia O'Keeffe, Torso
+- id: Q104850540
+  painter: Q313055
+  movement: pictorialisme
+  title:
+    fr: Averse de printemps, la diligence
+    en: Spring Showers, the Coach
+- id: Q64147453
+  painter: Q322030
+  movement: documentaire
+  title:
+    fr: Saint-Cloud
+    en: Saint-Cloud
+- id: Q64147438
+  painter: Q322030
+  movement: documentaire
+  title:
+    fr: À la Grappe d'or, place d'Aligre
+    en: A la Grappe d'Or, Place d'Aligre
+- id: Q64147450
+  painter: Q322030
+  movement: documentaire
+  title:
+    fr: Intérieur ouvrier, rue de Romainville
+    en: Interior of a Working-Class Home, Rue de Romainville
+- id: Q79936333
+  painter: Q322030
+  movement: documentaire
+  title:
+    fr: Versailles, bassin d'Encelade
+    en: Versailles, Fountain of Enceladus
+- id: Q28584657
+  painter: Q347194
+  movement: documentaire
+  title:
+    fr: Icare, Empire State Building
+    en: Icarus, Empire State Building
+- id: Q64157447
+  painter: Q347194
+  movement: documentaire
+  title:
+    fr: Addie Card, 12 ans, fileuse
+    en: Addie Card, 12 Years Old, Spinner
+- id: Q64157444
+  painter: Q347194
+  movement: documentaire
+  title:
+    fr: Les Crieurs de journaux de Hartford
+    en: Hartford Newsboys
+- id: Q110561936
+  painter: Q347194
+  movement: documentaire
+  title:
+    fr: Enfants de la filature de Macon
+    en: Mill Children in Macon
+- id: Q64158644
+  painter: Q453839
+  movement: straight-photography
+  title:
+    fr: Bols
+    en: Bowls
+- id: Q64158612
+  painter: Q453839
+  movement: straight-photography
+  title:
+    fr: La Clôture blanche
+    en: The White Fence
+- id: Q112182539
+  painter: Q453839
+  movement: straight-photography
+  title:
+    fr: Abstraction, ombres sur une véranda
+    en: Abstraction, Porch Shadows
+- id: Q97356851
+  painter: Q60809
+  movement: straight-photography
+  title:
+    fr: Pins de Lodgepole, Lyell Fork
+    en: Lodgepole Pines, Lyell Fork of the Merced River
+- id: Q85786138
+  painter: Q60809
+  movement: straight-photography
+  title:
+    fr: Monolithe, la face du Half Dome
+    en: Monolith, the Face of Half Dome
+- id: Q97163778
+  painter: Q60809
+  movement: straight-photography
+  title:
+    fr: Soir, lac McDonald, Glacier
+    en: Evening, McDonald Lake, Glacier National Park
+pairs:
+- id: stieglitz-steichen
+  works:
+  - Q104846931
+  - Q111822108
+  clue:
+    fr: Stieglitz saisit la ville réelle, ses chevaux et sa vapeur ; Steichen noie un paysage dans la brume et le
+      clair de lune.
+    en: Stieglitz catches the real city, its horses and steam; Steichen drowns a landscape in mist and moonlight.
+- id: kasebier-white
+  works:
+  - Q64154280
+  - Q29384069
+  clue:
+    fr: Käsebier fait des mères et des enfants des scènes presque sacrées ; White dispose des jeunes filles en jeux
+      légers, très japonisants.
+    en: Käsebier makes mothers and children into near-sacred scenes; White arranges girls in light, Japanese-inspired
+      games.
+- id: cameron-nadar
+  works:
+  - Q96181763
+  - Q60780776
+  clue:
+    fr: Cameron cadre serré, flou, éclairé de côté ; Nadar laisse le buste entier, net, devant un fond neutre.
+    en: Cameron crops tight, soft and side-lit; Nadar keeps the whole bust, sharp, against a plain backdrop.
+- id: nadar-brady
+  works:
+  - Q93995396
+  - Q97012700
+  clue:
+    fr: Nadar cherche le caractère avec une lumière douce et sans décor ; Brady pose ses modèles en notables, dans
+      une raideur officielle.
+    en: Nadar looks for character with soft light and no décor; Brady poses his sitters as dignitaries, in official
+      stiffness.
+- id: watkins-adams
+  works:
+  - Q76990838
+  - Q85786138
+  clue:
+    fr: Watkins décrit Yosemite au XIXe siècle, ciel blanc et tons bruns ; Adams pousse les contrastes jusqu'au
+      ciel presque noir.
+    en: Watkins describes Yosemite in the 19th century, with a blank sky and brown tones; Adams pushes contrast
+      to a near-black sky.
+- id: strand-stieglitz
+  works:
+  - Q112182539
+  - Q104856052
+  clue:
+    fr: Strand réduit l'objet à un motif abstrait d'ombres ; Stieglitz garde la vue de la ville, toits et façades
+      reconnaissables.
+    en: Strand reduces the object to an abstract pattern of shadows; Stieglitz keeps the city view, with recognisable
+      roofs and façades.

@@ -524,3 +524,22 @@ def test_fetch_reads_the_photographer_property(monkeypatch, tmp_path):
     result = catalog_module.fetch([validate(PHOTO_BRANCH)], tmp_path, tmp_path, report=print)
     assert asked["P14574"] == asked["P170"] == "creator"
     assert result.works["Q1"].painters == ["Q10"]
+
+
+def test_photo_selection_is_balanced():
+    """The real selection (data/photo-1.yml) keeps the volumes and balances of the spec (5.4)."""
+    root = Path(__file__).resolve().parents[1]
+    levels = load_levels(root)
+    photo = load_photo(root, {m.id for level in levels for m in level.movements})
+    assert photo is not None
+    assert 140 <= len(photo.photos) <= 170
+    for kind in ("art", "history"):
+        share = sum(p.kind == kind for p in photo.photos) / len(photo.photos)
+        assert 0.45 <= share <= 0.55, kind
+    assert len(photo.photographers) >= 35
+    assert all(p.country for p in photo.photographers.values())
+    assert len(photo.training) >= 50
+    complete = [m for m in photo.movements if m.traits and m.figures and m.emblem]
+    assert len(complete) >= 10
+    assert len(photo.events) >= 12
+    assert all(p.start >= 1826 for p in photo.photos)
