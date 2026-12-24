@@ -155,9 +155,20 @@ class Pair(Strict):
     clue: Label  # How to tell them apart.
 
 
+class SceneWork(Strict):
+    """A version of a scene that no level lists among its works: only its scene card shows it,
+    so the card does not repeat a painting-title card."""
+
+    id: QID
+    title: Label
+    painter_name: Label | None = None  # Overrides Wikidata's painter(s).
+    image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
+
+
 class Scene(Strict):
-    """A biblical or mythological scene (step 1.5), shown through a work of any level; when the
-    level already shows that work, the scene is only asked through its clues."""
+    """A biblical or mythological scene (step 1.5), shown through a work of any level or one of
+    the `scene_works`; when the level already shows that work, the scene is only asked through
+    its clues."""
 
     id: str
     kind: str  # "bible" or "myth".
@@ -218,6 +229,7 @@ class Level(Strict):
     relations: list[Relation] = []
     styles: dict[QID, Label] = {}  # Hints that give away each trained painter's style.
     scenes: list[Scene] = []
+    scene_works: list[SceneWork] = []  # Versions shown only by a scene card.
     saints: list[Saint] = []
     genres: list[Genre] = []  # From the noblest.
     genre_hierarchy: Label | None = None  # Why the genres are ranked this way.
@@ -302,6 +314,8 @@ class Level(Strict):
         for scene in self.scenes:
             if scene.kind not in ("bible", "myth"):
                 raise ValueError(f"{scene.id}: kind is bible or myth")
+        if {x.id for x in self.scene_works} - {scene.work for scene in self.scenes}:
+            raise ValueError("a scene work is shown by no scene of its level")
         for genre in self.genres:
             if genre.example not in shown:
                 raise ValueError(f"{genre.id}: example {genre.example} is not in the level")
@@ -325,7 +339,7 @@ class Level(Strict):
     @property
     def all_works(self) -> list:
         """Every work whose facts and image come from Wikidata."""
-        return [*self.works, *self.training, *self.self_portraits]
+        return [*self.works, *self.training, *self.self_portraits, *self.scene_works]
 
     def museum_of(self, work: Work) -> Museum | None:
         museums = self._museums or self.museums
@@ -342,10 +356,12 @@ class Level(Strict):
     _styles: dict[str, Label] = PrivateAttr(default_factory=dict)
     _ranks: dict[str, int] = PrivateAttr(default_factory=dict)
     _known_museums: list[Museum] = PrivateAttr(default_factory=list)
-    _scene_works: dict = PrivateAttr(default_factory=dict)  # Works and training of all levels.
+    _scene_works: dict = PrivateAttr(default_factory=dict)  # Works, training, scene works.
 
-    def scene_work(self, key: str) -> Work | TrainingWork:
-        works = self._scene_works or {x.id: x for x in [*self.works, *self.training]}
+    def scene_work(self, key: str) -> Work | TrainingWork | SceneWork:
+        works = self._scene_works or {
+            x.id: x for x in [*self.works, *self.training, *self.scene_works]
+        }
         return works[key]
 
     def known_museums(self) -> list[Museum]:
@@ -397,7 +413,9 @@ def load_levels(root: Path) -> list[Level]:
     works = [w.id for level in levels for w in level.all_works]
     if len(works) != len(set(works)):
         raise ValueError("a work appears in two levels")
-    scene_works = {x.id: x for level in levels for x in [*level.works, *level.training]}
+    scene_works = {
+        x.id: x for level in levels for x in [*level.works, *level.training, *level.scene_works]
+    }
     for level in levels:
         level._scene_works = scene_works
         for scene in level.scenes:

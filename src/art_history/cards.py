@@ -45,7 +45,7 @@ from dataclasses import dataclass
 from art_history import media
 from art_history.catalog import Catalog
 from art_history.locales import Edition
-from art_history.selection import Level, TrainingWork, Work
+from art_history.selection import Level, SceneWork, TrainingWork, Work
 
 WIKIDATA = "https://www.wikidata.org/wiki/"
 
@@ -95,7 +95,7 @@ class Writer:
         """The painter's name: the selection's correction, else Wikidata's."""
         return (self.names.get(painter) or self.catalog.painters[painter].name)[self.lang]
 
-    def painter(self, work: Work | TrainingWork) -> str:
+    def painter(self, work: Work | TrainingWork | SceneWork) -> str:
         if isinstance(work, TrainingWork):
             return self.name(work.painter)
         if work.painter_name:

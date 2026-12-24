@@ -842,6 +842,21 @@ def test_scene_image_needs_a_work_from_another_level(tmp_path):
         load(tmp_path)
 
 
+def test_a_scene_work_is_shown_only_by_its_scene():
+    scene = {**READING_LEVEL["scenes"][0], "work": "Q8"}
+    version = {"id": "Q8", "title": {"fr": "Version", "en": "Version"}}
+    level = {**READING_LEVEL, "scenes": [scene], "scene_works": [version]}
+    catalog = {**STYLE_CATALOG, "works": {**STYLE_CATALOG["works"], "Q8": CATALOG["works"]["Q1"]}}
+    built = cards(level=level, catalog=catalog)
+    assert built["scene-image::annonciation"].details == [
+        "Un ange et Marie.",
+        "« Version » — Peintre",
+    ]
+    assert not [c for c in built if c.endswith("::Q8") and not c.startswith("scene")]
+    with pytest.raises(ValueError, match="no scene"):
+        Level.model_validate({**level, "scenes": []})
+
+
 def test_a_key_painter_without_work_in_the_level_has_no_card():
     painter = {**PAINTER_LEVEL["key_painters"]["Q2"]}
     level = {**LEVEL, "key_painters": {"Q2": painter, "Q3": {**painter, "name": "Autre"}}}
