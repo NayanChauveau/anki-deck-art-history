@@ -178,17 +178,25 @@ def page_url(source: str) -> str:
     return f"https://{host}/wiki/File:{urllib.parse.quote(file.replace(' ', '_'))}"
 
 
-def missing_online(files: list[str]) -> list[str]:
-    """Hosted files that GitHub Pages does not serve (yet)."""
-    missing = []
-    for file in files:
-        request = urllib.request.Request(
-            url(file), method="HEAD", headers={"User-Agent": USER_AGENT}
-        )
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                if response.status != 200:
-                    missing.append(file)
-        except urllib.error.URLError:
-            missing.append(file)
+def missing_online(files: list[str], rounds: int = 4, pause: float = 20.0) -> list[str]:
+    """Hosted files that GitHub Pages does not serve (yet).
+
+    Checking some 1 900 files one after the other from CI loses a few requests to transient
+    errors, so a file counts as missing only if it still fails after `rounds` checks.
+    """
+    missing = [file for file in files if not served(file)]
+    for _ in range(rounds - 1):
+        if not missing:
+            break
+        time.sleep(pause)
+        missing = [file for file in missing if not served(file)]
     return missing
+
+
+def served(file: str) -> bool:
+    request = urllib.request.Request(url(file), method="HEAD", headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return response.status == 200
+    except (urllib.error.URLError, OSError):
+        return False
