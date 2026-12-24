@@ -77,3 +77,12 @@ def test_new_note_needs_photo_branch_tag():
     assert any("c3" in p for p in compare(OLD, new, ""))
     new["notes"][-1]["tags"].append("branch::photo")
     assert compare(OLD, new, "") == []
+
+
+def test_duplicate_guid_fails():
+    new = copy.deepcopy(OLD)
+    new["notes"].append(copy.deepcopy(new["notes"][0]))
+    assert any("a1" in p and "duplicate" in p for p in compare(OLD, new, ""))
+    old = copy.deepcopy(OLD)
+    old["notes"].append(copy.deepcopy(old["notes"][0]))
+    assert any("a1" in p and "duplicate" in p for p in compare(old, OLD, ""))

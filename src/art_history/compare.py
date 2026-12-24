@@ -10,6 +10,10 @@ def compare(old: dict, new: dict, prefix: str) -> list[str]:
         problems.append(f"deck id changed: {old['deck']['id']} -> {new['deck']['id']}")
     if json.dumps(old["notetypes"], sort_keys=True) != json.dumps(new["notetypes"], sort_keys=True):
         problems.append("notetypes changed")
+    for label, deck in (("old", old), ("new", new)):
+        guids = [note["guid"] for note in deck["notes"]]
+        for guid in sorted({g for g in guids if guids.count(g) > 1}):
+            problems.append(f"{guid}: duplicate guid in {label}")
     new_notes = {note["guid"]: note for note in new["notes"]}
     old_guids = set()
     for note in old["notes"]:
