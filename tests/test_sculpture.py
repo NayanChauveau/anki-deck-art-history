@@ -232,3 +232,272 @@ def test_traits_in_both_languages():
     data["movements"][0]["traits"] = {"fr": ["a", "b", "c"], "en": ["a", "b", "c", "d"]}
     with pytest.raises(ValidationError, match="same|three traits|as many"):
         validate(data)
+
+
+# --- cards ---------------------------------------------------------------------------------
+
+CATALOG = {
+    "works": {
+        "Q1": {"title": L("Athéna"), "painters": ["Q10"], "file": "sc-1.jpg"},
+        "Q2": {"title": L("Scribe"), "painters": [], "file": "sc-2.jpg"},
+        "Q3": {"title": L("Frise"), "painters": ["Q10"], "file": "sc-3.jpg"},
+        "Q4": {"title": L("Torse"), "painters": ["Q11"], "file": "sc-4.jpg"},
+        "Q5": {"title": L("Zeus"), "painters": ["Q10"], "file": "sc-5.jpg"},
+        "Q6": {"title": L("Hermès"), "painters": ["Q11"], "file": "sc-6.jpg"},
+        "Q7": {"title": L("Aphrodite"), "painters": ["Q11"], "file": "sc-7.jpg"},
+        "Q8": {"title": L("Nike"), "painters": [], "file": "sc-8.jpg"},
+    },
+    "painters": {
+        "Q10": {"name": L("Phidias"), "born": -480, "died": -430},
+        "Q11": {"name": L("Praxitèle"), "born": -400, "died": -330},
+    },
+}
+
+PAINTING = {
+    "level": 1,
+    "movements": [
+        {
+            "id": "renaissance",
+            "name": L("Renaissance"),
+            "period": [1400, 1600],
+            "place": L("Italie"),
+        }
+    ],
+    "key_painters": {"Q11": {"name": "Praxitèle", "movement": "renaissance"}},
+    "works": [],
+}
+
+
+def card_branch():
+    data = build()
+    data["sculptors"]["Q10"].update(country=L("Grèce", "Greece"), anecdote=L("Il fit l'Athéna"))
+    data["sculptors"]["Q11"].update(country=L("Grèce", "Greece"), anecdote=L("Il fit l'Hermès"))
+    data["sculptures"] += [
+        {
+            "id": "Q5",
+            "title": L("Zeus d'Olympie"),
+            "year": -435,
+            "movement": "grece-classique",
+            "region": "west",
+            "place": L("Olympie"),
+            "note": L("Une merveille"),
+            "attributed": True,
+        },
+        {
+            "id": "Q6",
+            "title": L("Hermès portant Dionysos"),
+            "year": -340,
+            "circa": True,
+            "movement": "grece-classique",
+            "region": "west",
+            "place": L("Olympie"),
+            "note": L("n"),
+        },
+        {
+            "id": "Q7",
+            "title": L("Aphrodite de Cnide"),
+            "year": -350,
+            "movement": "grece-classique",
+            "region": "west",
+            "copy_of": L("copie romaine", "Roman copy"),
+            "place": L("Rome"),
+            "note": L("n"),
+            "title_on_image": True,
+        },
+        {
+            "id": "Q8",
+            "title": L("Victoire de Samothrace"),
+            "year": -190,
+            "circa": True,
+            "movement": "egypte",
+            "region": "west",
+            "origin": L("Grèce hellénistique"),
+            "anonymous": True,
+            "place": L("Paris"),
+            "note": L("n"),
+        },
+    ]
+    return data
+
+
+def sculpture_cards_of(data=None, lang="fr", painting=True):
+    from art_history.catalog import Catalog
+    from art_history.locales import EDITIONS
+    from art_history.sculpture import sculpture_cards
+    from art_history.selection import Level
+
+    levels = [Level.model_validate(PAINTING)] if painting else []
+    branch = validate(data or card_branch())
+    return sculpture_cards(branch, Catalog.model_validate(CATALOG), EDITIONS[lang], levels, None)
+
+
+def by_id(data=None, lang="fr", painting=True):
+    return {c.id: c for c in sculpture_cards_of(data, lang, painting)}
+
+
+def test_known_author_gets_who_card_only():
+    c = by_id()
+    assert c["sculpture-sculptor::Q1"].answer == "Phidias"
+    assert "sculpture-origin::Q1" not in c
+    assert c["sculpture-sculptor::Q1"].branch == "sculpture"
+    assert c["sculpture-sculptor::Q1"].module == "sculptures"
+
+
+def test_anonymous_gets_origin_card_only():
+    c = by_id()
+    assert "sculpture-sculptor::Q2" not in c
+    assert c["sculpture-origin::Q2"].answer == "Égypte antique · v. 2600 av. J.-C."
+    for cid in c:
+        kind, key = cid.split("::")
+        if kind == "sculpture-sculptor":
+            assert f"sculpture-origin::{key}" not in c
+
+
+def test_attributed_shows_attribue_a():
+    assert by_id()["sculpture-sculptor::Q5"].answer == "attribué à Phidias"
+    assert by_id(lang="en")["sculpture-sculptor::Q5"].answer == "attributed to Phidias"
+
+
+def test_bc_date_on_card():
+    data = card_branch()
+    data["sculptures"][3].update(year=-190, circa=True)  # Q6
+    assert by_id(data)["sculpture-date::Q6"].answer == "v. 190 av. J.-C."
+    assert by_id(data, "en")["sculpture-date::Q6"].answer == "c. 190 BC"
+
+
+def test_copy_on_date_card():
+    assert by_id()["sculpture-date::Q7"].answer == "original 350 av. J.-C., copie romaine"
+    assert by_id(lang="en")["sculpture-date::Q7"].answer == "original 350 BC, Roman copy"
+
+
+def test_painter_sculptor_has_no_origin_or_anecdote():
+    c = by_id()
+    assert "sculptor-origin::Q11" not in c
+    assert "sculptor-anecdote::Q11" not in c
+    assert "sculptor-works::Q11" in c
+    assert c["sculptor-origin::Q10"].answer == "Grèce · 480–430 av. J.-C. · Grèce classique"
+    assert c["sculptor-anecdote::Q10"].answer == "Phidias"
+    # Without the painting level, Q11 is a sculptor like any other.
+    assert "sculptor-origin::Q11" in by_id(painting=False)
+
+
+def test_painting_work_creator_is_a_painting_creator():
+    from art_history.catalog import Catalog
+    from art_history.locales import EDITIONS
+    from art_history.sculpture import sculpture_cards
+    from art_history.selection import Level
+
+    painting = copy.deepcopy(PAINTING)
+    painting["key_painters"] = {"Q12": {"name": "X", "movement": "renaissance"}}
+    painting["works"] = [
+        {
+            "id": "Q60",
+            "title": L("Un tableau"),
+            "date": "1500",
+            "movement": "renaissance",
+            "place": L("Florence"),
+            "note": L("n"),
+        }
+    ]
+    cat = copy.deepcopy(CATALOG)
+    cat["works"]["Q60"] = {"title": L("t"), "painters": ["Q11"], "file": "p.jpg"}
+    cat["painters"]["Q12"] = {"name": L("X")}
+    built = sculpture_cards(
+        validate(card_branch()),
+        Catalog.model_validate(cat),
+        EDITIONS["fr"],
+        [Level.model_validate(painting)],
+        None,
+    )
+    ids = {c.id for c in built}
+    assert "sculptor-origin::Q11" not in ids and "sculptor-origin::Q10" in ids
+
+
+def test_sculptor_works_highlights_first():
+    c = by_id()
+    works = c["sculptor-works::Q10"]
+    assert works.answer.startswith("« Athéna Parthénos »")
+    assert 2 <= len(works.back_images) <= 3
+    assert works.back_images[0].endswith("sc-1.jpg")
+    assert works.question == "Phidias : quelles sculptures phares ?"
+    assert len(works.sources) == len(set(works.sources))
+
+
+def test_feminine_sculptor():
+    data = card_branch()
+    data["sculptors"]["Q10"].update(feminine=True, living=True, born=1954)
+    c = by_id(data)
+    assert c["sculptor-origin::Q10"].answer.startswith("Grèce · née en 1954")
+    assert c["sculptor-anecdote::Q10"].question.startswith("Quelle sculptrice ?")
+
+
+def test_recall_answer_is_the_image():
+    from art_history.deck import fields
+
+    recall = by_id()["sculpture-recall::Q1"]
+    assert recall.question == "« Athéna Parthénos » — Phidias : à quoi ressemble cette œuvre ?"
+    assert recall.image is None and recall.answer == ""
+    assert recall.answer_image.endswith("sc-1.jpg")
+    assert "sc-1.jpg" in fields(recall)[3]
+    origin = by_id()["sculpture-recall::Q2"]
+    assert "— Égypte antique :" in origin.question
+    assert "Civilisation : Égypte antique" in origin.details
+    assert "Mouvement : Grèce classique" in recall.details
+
+
+def test_title_on_image_skips_title_card():
+    c = by_id()
+    assert "sculpture-title::Q7" not in c
+    assert "sculpture-title::Q1" in c
+    assert c["sculpture-title::Q1"].answer == "« Athéna Parthénos »"
+    assert c["sculpture-title::Q1"].details == ["Une note"]
+
+
+def test_no_card_and_reverse_adjacent():
+    ids = [c.id for c in sculpture_cards_of()]
+    for i, cid in enumerate(ids[:-1]):
+        if cid.startswith("sculpture-title::"):
+            assert ids[i + 1] != "sculpture-recall::" + cid.split("::")[1]
+    titles = [i for i, c in enumerate(ids) if c.startswith("sculpture-title::")]
+    recalls = [i for i, c in enumerate(ids) if c.startswith("sculpture-recall::")]
+    assert max(titles) < min(recalls)
+    modules = [c.module for c in sculpture_cards_of()]
+    assert modules == sorted(modules, key=["sculptures", "sculptors"].index)
+
+
+def test_no_image_twice_with_same_answer():
+    for lang in ("fr", "en"):
+        shown = [c for c in sculpture_cards_of(lang=lang) if c.image and not c.second_image]
+        for i, a in enumerate(shown):
+            for b in shown[i + 1 :]:
+                if a.image == b.image:
+                    assert a.answer not in b.answer and b.answer not in a.answer, (a.id, b.id)
+
+
+def test_anonymous_has_no_separate_date_card():
+    # Its origin card already asks « de quand ».
+    assert "sculpture-date::Q2" not in by_id()
+
+
+def test_style_and_pair_cards():
+    c = by_id()
+    style = c["sculpture-style::Q3"]
+    assert style.question == "Autre œuvre : qui l'a sculptée ?"
+    assert style.answer == "Phidias" and "Majesté" in style.details
+    assert style.module == "sculptors"
+    pair = c["sculpture-pair::p1"]
+    assert pair.image and pair.second_image and pair.module == "sculptors"
+    assert pair.answer == "À gauche : Phidias · À droite : Praxitèle"
+    assert "Un indice" in pair.details
+
+
+def test_sculpture_tags_and_languages():
+    c = by_id()
+    assert "movement::grece-classique" in c["sculpture-title::Q1"].tags
+    assert "sculpture-region::africa" in c["sculpture-origin::Q2"].tags
+    assert [x.id for x in sculpture_cards_of(lang="fr")] == [
+        x.id for x in sculpture_cards_of(lang="en")
+    ]
+    en = by_id(lang="en")
+    assert en["sculpture-sculptor::Q1"].question == "Who sculpted this work?"
+    assert en["sculpture-origin::Q2"].answer == "Égypte antique · c. 2600 BC"

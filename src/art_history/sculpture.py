@@ -7,21 +7,28 @@ sculptures and training sculptures.
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Literal
+from typing import TYPE_CHECKING, Literal
 
 import yaml
 from pydantic import ValidationInfo, model_validator
 
+from art_history.cards import WIKIDATA, Card, Writer, image_of
+from art_history.catalog import Catalog
+from art_history.locales import Edition
 from art_history.selection import (
     QID,
     Event,
     Label,
     Labels,
+    Level,
     Pair,
     Person,
     Strict,
     TrainingWork,
 )
+
+if TYPE_CHECKING:
+    from art_history.photo import PhotoBranch
 
 
 class SculptureMovement(Strict):
@@ -237,3 +244,289 @@ def format_date(year: int, end: int | None, circa: bool, century: bool, lang: st
     if year < 0:
         return f"{prefix}{abs(year)} {bc}–{end} {ad}"
     return f"{prefix}{year}–{end}"
+
+
+def sculpture_card(kind: str, key: str, **fields) -> Card:
+    return Card(id=f"{kind}::{key}", level=1, kind=kind, branch="sculpture", **fields)
+
+
+def painting_creators(levels: list[Level], catalog: Catalog) -> set[str]:
+    """The key painters of every painting level and the creators of every painting work: their
+    country, dates and anecdote are already learnt in the painting branch."""
+    creators = {key for level in levels for key in level.key_painters}
+    for level in levels:
+        for work in level.all_works:
+            if work.id in catalog.works:
+                creators |= set(catalog.works[work.id].painters)
+    return creators
+
+
+def sculpture_cards(
+    branch: SculptureBranch,
+    catalog: Catalog,
+    edition: Edition,
+    painting_levels: list[Level],
+    photo: PhotoBranch | None,
+) -> list[Card]:
+    """The cards of the branch, module by module; a card and its reverse are never neighbours."""
+    w = Writer(catalog, edition, painting_levels)
+    w.names = {**w.names, **branch.creator_names}
+    w.people = {**w.people, **branch.sculptors}
+    return [
+        *sculptures_cards(branch, w),
+        *sculptors_cards(branch, w, painting_creators(painting_levels, catalog)),
+    ]
+
+
+def sculptor_of(s: Sculpture, w: Writer) -> str:
+    if s.sculptor_name:
+        name = s.sculptor_name[w.lang]
+    else:
+        name = w.text["and"].join(w.name(p) for p in w.catalog.works[s.id].painters)
+    return w.text["attributed"].format(name=name) if s.attributed else name
+
+
+def sculpture_date(s: Sculpture, lang: str, text: dict[str, str]) -> str:
+    """« v. 190 av. J.-C. »; a copy reads « original v. 450 av. J.-C., copie romaine »."""
+    date = format_date(s.year, s.year_end, s.circa, s.century, lang)
+    if s.copy_of:
+        return text["copy_date"].format(date=date, copy=s.copy_of[lang])
+    return date
+
+
+def lifespan(w: Writer, key: str) -> str:
+    """`Writer.lifespan`, with years before the Common Era: « v. 480–430 av. J.-C. »."""
+    facts = w.catalog.painters[key]
+    person = w.people.get(key)
+    born, died = facts.born, facts.died
+    circa_born = circa_died = feminine = False
+    if person is not None:
+        born = facts.born if person.born is None else person.born
+        died = None if person.living else (facts.died if person.died is None else person.died)
+        circa_born, circa_died, feminine = person.circa_born, person.circa_died, person.feminine
+    if not any(year is not None and year < 0 for year in (born, died)):
+        return w.lifespan(key)
+    suffix = "_f" if feminine else ""
+    if born is not None and died is not None:
+        return format_date(born, died, circa_born or circa_died, False, w.lang)
+    if born is not None:
+        shown = format_date(born, None, circa_born, False, w.lang)
+        return w.text["born" + suffix].format(year=shown)
+    return w.text["died" + suffix].format(year=format_date(died, None, circa_died, False, w.lang))
+
+
+def _ordered(branch: SculptureBranch) -> list[Sculpture]:
+    rank = {m.id: i for i, m in enumerate(branch.movements)}
+    return sorted(branch.sculptures, key=lambda s: (rank[s.movement], s.year))
+
+
+def sculptures_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
+    """Author (or origin), title, date, then (last) the work recalled from its title.
+
+    An anonymous work has no date card: its origin card already asks « de quand », and the same
+    image would come back with nearly the same answer."""
+    lang = w.lang
+    movements = {m.id: m for m in branch.movements}
+    groups: dict[str, list[Card]] = {
+        k: []
+        for k in (
+            "sculpture-sculptor",
+            "sculpture-origin",
+            "sculpture-title",
+            "sculpture-date",
+            "sculpture-recall",
+        )
+    }
+    for s in _ordered(branch):
+        title = w.quoted(s.title[lang])
+        date = sculpture_date(s, lang, w.text)
+        place = w.text["sculpture_place"].format(value=s.place[lang])
+        group = movements[s.movement]
+        movement = w.text[group.kind].format(value=group.name[lang])
+        who = s.origin[lang] if s.anonymous else sculptor_of(s, w)
+        image, sources = image_of(w, s)
+        tags = (f"sculpture-region::{s.region}", f"movement::{s.movement}")
+        common = dict(module="sculptures", key=s.id, sources=sources, tags=tags)
+        if s.anonymous:
+            groups["sculpture-origin"].append(
+                sculpture_card(
+                    kind="sculpture-origin",
+                    question=w.text["sculpture_origin"],
+                    answer=f"{who} · {date}",
+                    details=[title, place],
+                    image=image,
+                    **common,
+                )
+            )
+        else:
+            groups["sculpture-sculptor"].append(
+                sculpture_card(
+                    kind="sculpture-sculptor",
+                    question=w.text["who_sculpted"],
+                    answer=who,
+                    details=[title, date, place],
+                    image=image,
+                    **common,
+                )
+            )
+        if not s.title_on_image:
+            groups["sculpture-title"].append(
+                sculpture_card(
+                    kind="sculpture-title",
+                    question=w.text["what_sculpture"],
+                    answer=title,
+                    details=[s.note[lang]],
+                    image=image,
+                    **common,
+                )
+            )
+        if not s.anonymous:
+            groups["sculpture-date"].append(
+                sculpture_card(
+                    kind="sculpture-date",
+                    question=w.text["sculpture_date"],
+                    answer=date,
+                    details=[title, who],
+                    image=image,
+                    **common,
+                )
+            )
+        groups["sculpture-recall"].append(
+            sculpture_card(
+                kind="sculpture-recall",
+                question=w.text["sculpture_recall"].format(title=title, sculptor=who),
+                answer="",
+                answer_image=image,
+                details=[date, movement, place],
+                image=None,
+                **common,
+            )
+        )
+    return [c for group in groups.values() for c in group]
+
+
+def sculptors_cards(branch: SculptureBranch, w: Writer, painters: set[str]) -> list[Card]:
+    """Country and dates, major works, anecdote; a painter of the painting branch keeps only his
+    major sculptures. A work counts for sculptor X when X is among its catalog creators."""
+    lang = w.lang
+    rank = {m.id: i for i, m in enumerate(branch.movements)}
+    movements = {m.id: m for m in branch.movements}
+    people = sorted(
+        branch.sculptors.items(),
+        key=lambda item: (rank[item[1].movement], w.catalog.painters[item[0]].born or 0),
+    )
+    works = _ordered(branch)
+    by_id = {s.id: s for s in works}
+    kinds: dict[str, list[Card]] = {
+        k: [] for k in ("sculptor-origin", "sculptor-works", "sculptor-anecdote")
+    }
+    for key, person in people:
+        name = w.name(key)
+        movement = movements[person.movement].name[lang]
+        own = [s for s in works if key in w.catalog.works[s.id].painters]
+        # The highlights first, then the other works in order; two or three in all.
+        first = [*person.highlights, *(s.id for s in own)]
+        chosen = [by_id[i] for i in dict.fromkeys(first)][:3]
+        common = dict(
+            module="sculptors",
+            key=key,
+            image=None,
+            sources=[WIKIDATA + key],
+            tags=(f"movement::{person.movement}",),
+        )
+        known = key in painters
+        if person.country and not known:
+            kinds["sculptor-origin"].append(
+                sculpture_card(
+                    kind="sculptor-origin",
+                    question=w.text["sculptor_origin"].format(name=name),
+                    answer=" · ".join(
+                        x for x in (person.country[lang], lifespan(w, key), movement) if x
+                    ),
+                    details=[],
+                    **common,
+                )
+            )
+        if len(chosen) >= 2:
+            shown = [(s, image_of(w, s)) for s in chosen]
+            sources = list(dict.fromkeys(src for _, (_, ss) in shown for src in ss))
+            kinds["sculptor-works"].append(
+                sculpture_card(
+                    kind="sculptor-works",
+                    question=w.text["sculptor_works"].format(name=name),
+                    answer=" · ".join(w.quoted(s.title[lang]) for s, _ in shown),
+                    details=[movement],
+                    back_images=tuple(i for _, (i, _) in shown),
+                    **{**common, "sources": sources},
+                )
+            )
+        if person.anecdote and not known:
+            suffix = "_f" if person.feminine else ""
+            kinds["sculptor-anecdote"].append(
+                sculpture_card(
+                    kind="sculptor-anecdote",
+                    question=w.text["sculptor_anecdote" + suffix].format(
+                        text=person.anecdote[lang]
+                    ),
+                    answer=name,
+                    details=[movement],
+                    **common,
+                )
+            )
+    return [c for group in kinds.values() for c in group] + style_sculpture_cards(branch, w)
+
+
+def style_sculpture_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
+    """Training sculptures in rounds (one per sculptor), then the confusable pairs."""
+    lang = w.lang
+    movements = {m.id: m for m in branch.movements}
+    by_person: dict[str, list[TrainingWork]] = {}
+    for t in branch.training:
+        by_person.setdefault(t.painter, []).append(t)
+    rounds = max((len(v) for v in by_person.values()), default=0)
+    ordered = [v[i] for i in range(rounds) for v in by_person.values() if i < len(v)]
+    cards = []
+    for t in ordered:
+        image, sources = image_of(w, t)
+        cards.append(
+            sculpture_card(
+                module="sculptors",
+                kind="sculpture-style",
+                key=t.id,
+                question=w.text["sculpture_style"],
+                answer=w.name(t.painter),
+                details=[
+                    w.quoted(t.title[lang]),
+                    w.text["movement"].format(value=movements[t.movement].name[lang]),
+                    branch.styles[t.painter][lang],
+                ],
+                image=image,
+                sources=sources,
+                tags=(f"movement::{t.movement}",),
+            )
+        )
+    training = {t.id: t for t in branch.training}
+    for pair in branch.pairs:
+        left, right = (training[i] for i in pair.works)
+        names = sorted([w.name(left.painter), w.name(right.painter)])
+        left_image, left_sources = image_of(w, left)
+        right_image, right_sources = image_of(w, right)
+        cards.append(
+            sculpture_card(
+                module="sculptors",
+                kind="sculpture-pair",
+                key=pair.id,
+                question=w.text["sculpture_pair"].format(a=names[0], b=names[1]),
+                answer=w.text["left_right"].format(
+                    left=w.name(left.painter), right=w.name(right.painter)
+                ),
+                details=[
+                    w.quoted(left.title[lang]) + " · " + w.quoted(right.title[lang]),
+                    pair.clue[lang],
+                ],
+                image=left_image,
+                second_image=right_image,
+                sources=left_sources + right_sources,
+            )
+        )
+    return cards
