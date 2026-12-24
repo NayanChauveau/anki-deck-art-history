@@ -295,7 +295,8 @@ def sculpture_date(s: Sculpture, lang: str, text: dict[str, str]) -> str:
 
 
 def lifespan(w: Writer, key: str) -> str:
-    """`Writer.lifespan`, with years before the Common Era: « v. 480–430 av. J.-C. »."""
+    """`Writer.lifespan`, with years before the Common Era: « 480–430 av. J.-C. », and « v. »
+    on the uncertain bound only: « v. 480–430 av. J.-C. », « 480–v. 430 av. J.-C. »."""
     facts = w.catalog.painters[key]
     person = w.people.get(key)
     born, died = facts.born, facts.died
@@ -306,13 +307,19 @@ def lifespan(w: Writer, key: str) -> str:
         circa_born, circa_died, feminine = person.circa_born, person.circa_died, person.feminine
     if not any(year is not None and year < 0 for year in (born, died)):
         return w.lifespan(key)
+    bc, ad = ("av. J.-C.", "apr. J.-C.") if w.lang == "fr" else ("BC", "AD")
+
+    def shown(year: int, circa: bool) -> str:
+        return w.text["circa"].format(date=abs(year)) if circa else str(abs(year))
+
     suffix = "_f" if feminine else ""
     if born is not None and died is not None:
-        return format_date(born, died, circa_born or circa_died, False, w.lang)
+        if died < 0:
+            return f"{shown(born, circa_born)}–{shown(died, circa_died)} {bc}"
+        return f"{shown(born, circa_born)} {bc}–{shown(died, circa_died)} {ad}"
     if born is not None:
-        shown = format_date(born, None, circa_born, False, w.lang)
-        return w.text["born" + suffix].format(year=shown)
-    return w.text["died" + suffix].format(year=format_date(died, None, circa_died, False, w.lang))
+        return w.text["born" + suffix].format(year=f"{shown(born, circa_born)} {bc}")
+    return w.text["died" + suffix].format(year=f"{shown(died, circa_died)} {bc}")
 
 
 def _ordered(branch: SculptureBranch) -> list[Sculpture]:
@@ -497,7 +504,9 @@ def style_sculpture_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
                 answer=w.name(t.painter),
                 details=[
                     w.quoted(t.title[lang]),
-                    w.text["movement"].format(value=movements[t.movement].name[lang]),
+                    w.text[movements[t.movement].kind].format(
+                        value=movements[t.movement].name[lang]
+                    ),
                     branch.styles[t.painter][lang],
                 ],
                 image=image,

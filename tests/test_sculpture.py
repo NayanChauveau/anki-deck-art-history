@@ -501,3 +501,27 @@ def test_sculpture_tags_and_languages():
     en = by_id(lang="en")
     assert en["sculpture-sculptor::Q1"].question == "Who sculpted this work?"
     assert en["sculpture-origin::Q2"].answer == "Égypte antique · c. 2600 BC"
+
+
+def test_lifespan_circa_on_its_own_bound():
+    for change, fr, en in (
+        ({"circa_born": True}, "v. 480–430 av. J.-C.", "c. 480–430 BC"),
+        ({"circa_died": True}, "480–v. 430 av. J.-C.", "480–c. 430 BC"),
+        ({"circa_born": True, "circa_died": True}, "v. 480–v. 430 av. J.-C.", "c. 480–c. 430 BC"),
+        ({"died": 14, "circa_died": True}, "480 av. J.-C.–v. 14 apr. J.-C.", "480 BC–c. 14 AD"),
+    ):
+        data = card_branch()
+        data["sculptors"]["Q10"].update(change)
+        assert by_id(data)["sculptor-origin::Q10"].answer == f"Grèce · {fr} · Grèce classique"
+        assert by_id(data, "en")["sculptor-origin::Q10"].answer == (
+            f"Greece · {en} · Grèce classique"
+        )
+
+
+def test_style_card_of_a_civilisation_training_work():
+    data = card_branch()
+    data["training"][0]["movement"] = "egypte"
+    style = by_id(data)["sculpture-style::Q3"]
+    assert "Civilisation : Égypte antique" in style.details
+    assert not any(d.startswith("Mouvement") for d in style.details)
+    assert "Mouvement : Grèce classique" in by_id()["sculpture-style::Q3"].details
