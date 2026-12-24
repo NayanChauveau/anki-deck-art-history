@@ -215,7 +215,7 @@ vocabulaire technique complet.
 
 ## Branches
 
-Le deck se divise en **branches**, chacune avec ses niveaux et ses modules. Dans Anki :
+Le deck se divise en **branches** (Peinture, Photographie, Sculpture), chacune avec ses niveaux et ses modules. Dans Anki :
 `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`. Tout ce qui précède décrit la
 branche Peinture.
 
@@ -234,6 +234,17 @@ peinture qui leur répond, quand il existe. Les modules « Lire une image », Vo
 servent pas les deux objectifs de la branche (reconnaître les photos célèbres et leurs
 photographes). Un seul niveau pour l'instant, aucun autre n'est prévu.
 
+### Sculpture ✅
+
+Un niveau, **1 · Incontournables** ([liste](sculpture-1.md)), avec quatre modules :
+Sculptures célèbres, Sculpteurs, Courants et civilisations, Chronologie. Fait : 151 sculptures
+(81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
+16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations, 15 jalons,
+38 œuvres d'entraînement et 5 paires, soit 752 cartes par édition ; 8 260 avec la peinture et la
+photographie. Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et
+de quand ? ». Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents,
+comme pour la photographie. Un seul niveau pour l'instant, aucun autre n'est prévu.
+
 ### Architecture — un deck à part (prévu)
 
 Conçue comme un deck séparé, pas comme une branche de celui-ci : voir
@@ -241,7 +252,6 @@ Conçue comme un deck séparé, pas comme une branche de celui-ci : voir
 
 ### Plus tard
 
-- **Sculpture** : mêmes modules (reconnaître, situer, lire, vocabulaire).
 - **Art après 1970** : conceptuel, minimalisme, street art, art contemporain.
 - **Arts non occidentaux**, en commençant par ceux qui dialoguent avec la peinture européenne :
   l'estampe japonaise (ukiyo-e) et le japonisme, les arts africains et le primitivisme.

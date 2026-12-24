@@ -4,8 +4,8 @@ Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto a
 la photographie. Le deck se suit par branches et par niveaux, comme un cursus ; la vision
 complète est dans [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui, en français et en anglais (installables côte à côte), deux branches :
-**Peinture** (trois niveaux) et **Photographie** (un niveau).
+Aujourd'hui, en français et en anglais (installables côte à côte), trois branches :
+**Peinture** (trois niveaux), **Photographie** (un niveau) et **Sculpture** (un niveau).
 
 ### Peinture
 
@@ -31,7 +31,17 @@ Aujourd'hui, en français et en anglais (installables côte à côte), deux bran
   d'entraînement au regard et 6 paires de photographes qu'on confond : 851 cartes par édition.
   Les courants renvoient au mouvement de peinture qui leur répond, quand il existe.
 
-Les deux branches font **7 508 cartes** par édition. L'architecture est prévue comme un deck à
+### Sculpture
+
+- **Niveau 1 · Incontournables** ([liste](docs/sculpture-1.md)) — 151 sculptures célèbres
+  (81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
+  16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations (de la
+  préhistoire à la sculpture contemporaine), 15 jalons, 38 œuvres d'entraînement à la main du
+  sculpteur et 5 paires de sculpteurs qu'on confond : 752 cartes par édition.
+  Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et de
+  quand ? », jamais les deux.
+
+Les trois branches font **8 260 cartes** par édition. L'architecture est prévue comme un deck à
 part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
 
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
@@ -89,6 +99,23 @@ Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) et ses tags `br
 | Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant et sa période |
 | Chronologie | « Paris, 1839 : quel événement marque la photographie ? », et l'inverse | l'événement, ou l'année, et ce que cela change |
 
+La sculpture a ses modules (`Histoire de l'art › Sculpture › 1 · Incontournables › Sculptures
+célèbres`, `Sculpteurs`, `Courants et civilisations`, `Chronologie`) et ses tags
+`branch::sculpture`, `level::sculpture-1`, `kind::…`, `movement::…` et
+`sculpture-region::west|africa|asia|americas` :
+
+| Module | Recto | Verso |
+| --- | --- | --- |
+| Sculptures célèbres | l'image : « Qui a sculpté cette œuvre ? » (auteur connu) · « D'où et de quand vient cette œuvre ? » (anonyme) | le sculpteur, puis le titre, la date et le lieu · la civilisation, la région et l'époque, puis le titre et le lieu |
+| Sculptures célèbres | l'image : « Quelle est cette œuvre ? » · « De quand date cette œuvre ? » (auteur connu) | le titre, puis un « à retenir » · la date, puis le titre et le sculpteur |
+| Sculptures célèbres | titre et sculpteur (ou civilisation) : « à quoi ressemble cette œuvre ? » | l'image, puis la date, le courant et le lieu |
+| Sculpteurs | « Rodin : de quel pays, et quand ? » · « Quel sculpteur ? Il… » | le pays, les dates et le courant · le sculpteur |
+| Sculpteurs | « Rodin : quelles sculptures phares ? » | deux ou trois titres, et autant de sculptures en images |
+| Sculpteurs | une autre œuvre : « Qui l'a sculptée ? » · « Canova ou Thorvaldsen : qui a sculpté chacune ? » | le sculpteur, puis le titre, le courant et les indices de sa main · qui est à gauche, qui est à droite, et comment les distinguer |
+| Courants et civilisations | « Art gothique : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, et le mouvement de peinture qui lui répond s'il existe · trois traits · ses figures, trois au plus (courants seulement) |
+| Courants et civilisations | une sculpture emblématique : « À quel courant ou civilisation appartient cette œuvre ? » | le courant ou la civilisation |
+| Chronologie | « Le David de Michel-Ange est dressé devant le Palazzo Vecchio : en quelle année ? », « Florence, 1504 : quel événement marque la sculpture ? » | l'année, le lieu et ce que cela change · l'événement |
+
 **Les images ne sont pas dans le deck** : les cartes contiennent des liens vers
 [notre site d'images](https://github.com/NayanChauveau/anki-deck-art-history-media), servi par
 GitHub Pages. Le deck reste léger (environ 300 Ko), mais il faut Internet pour voir les images.
@@ -96,12 +123,13 @@ GitHub Pages. Le deck reste léger (environ 300 Ko), mais il faut Internet pour 
 ## Fonctionnement
 
 ```text
-data/level-*.yml ─┐
-data/photo-1.yml ─┤
-  (éditorial)     ├─make fetch──▶ data/catalog.yml ─┐
-Wikidata (QLever)─┘   (faits)       (versionné)     ├─make build──▶ dist/art-history-{fr,en}.apkg
-                                                    │               dist/engrami/{fr,en}/deck.json
-data/level-*.yml, photo-1.yml ──────────────────────┘               build/preview/{fr,en}/index.html
+data/level-*.yml ────┐
+data/photo-1.yml ────┤
+data/sculpture-1.yml ┤
+  (éditorial)        ├─make fetch──▶ data/catalog.yml ─┐
+Wikidata (QLever) ───┘   (faits)       (versionné)     ├─make build──▶ dist/art-history-{fr,en}.apkg
+                                                       │               dist/engrami/{fr,en}/deck.json
+data/level-*.yml, photo-1.yml, sculpture-1.yml ────────┘               build/preview/{fr,en}/index.html
 ```
 
 - **`data/level-<n>.yml` est écrit à la main** : les mouvements et leur période, les grands
@@ -112,6 +140,11 @@ data/level-*.yml, photo-1.yml ────────────────�
   les courants, les événements, les photographes, les photos célèbres, celles d'entraînement
   et les paires. Le photographe d'une photo (propriété P14574) et l'image
   viennent de Wikidata.
+- **`data/sculpture-1.yml`** est la sélection de la branche sculpture, écrite à la main aussi :
+  les courants et les civilisations, les jalons, les sculpteurs, les sculptures célèbres,
+  celles d'entraînement et les paires. Le sculpteur d'une œuvre et l'image viennent de Wikidata ;
+  une œuvre anonyme porte à la place sa civilisation et sa région (`origin`), et une
+  surcharge `image:` remplace la vue de Wikidata quand une autre montre mieux l'œuvre.
 - **`make fetch`** complète les œuvres **nouvelles** depuis Wikidata, via [QLever](https://qlever.dev) :
   peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de Wikimedia
   Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir, c'est
@@ -127,7 +160,7 @@ data/level-*.yml, photo-1.yml ────────────────�
 
 Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
 (requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
-`photo.py` (la branche photographie), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami,
+`photo.py` (la branche photographie), `sculpture.py` (la branche sculpture), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami,
 aperçu).
 
 ## Développer
