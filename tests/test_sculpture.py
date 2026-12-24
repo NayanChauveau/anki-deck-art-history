@@ -809,3 +809,47 @@ def test_fetch_keeps_sculptures(monkeypatch, tmp_path):
     assert result.painters["Q2"] == previous.painters["Q2"]
     assert {"Q1", "Q2", "Q3", "Q4"} <= result.works.keys()
     assert {"Q10", "Q11"} <= result.painters.keys()
+
+
+def test_sculpture_selection_is_balanced():
+    """The real selection (data/sculpture-1.yml) keeps the spec's volumes and balances (5.3)."""
+    from collections import Counter
+    from pathlib import Path
+
+    from art_history.catalog import load
+    from art_history.selection import load_levels
+
+    root = Path(__file__).resolve().parents[1]
+    levels = load_levels(root)
+    branch = load_sculpture(root, {m.id for level in levels for m in level.movements})
+    assert branch is not None
+    works = branch.sculptures
+    assert 140 <= len(works) <= 160
+    regions = Counter(s.region for s in works)
+    assert 90 <= regions["west"] <= 110
+    assert all(regions[r] >= 12 for r in ("africa", "asia", "americas")), regions
+    assert 30 <= len(branch.sculptors) <= 40
+    assert sum(p.feminine for p in branch.sculptors.values()) >= 4
+    catalog = load(root / "data/catalog.yml")
+    named = [s for s in works if not s.anonymous and s.id in catalog.works]
+    authors = Counter(p for s in named for p in catalog.works[s.id].painters)
+    assert max(authors.values()) <= 4, authors.most_common(3)
+    assert 35 <= len(branch.training) <= 55
+    trained = Counter(t.painter for t in branch.training)
+    assert all(3 <= n <= 4 for n in trained.values()), trained
+    assert 4 <= len(branch.pairs) <= 6
+    assert 15 <= len(branch.movements) <= 25
+    assert 12 <= len(branch.events) <= 18
+    movements = {s.movement for s in works}
+    eras = {
+        "Égypte": "egypte-ancienne" in movements,
+        "Grèce": bool({"grece-archaique-classique", "grece-hellenistique"} & movements),
+        "Rome": "rome-antique" in movements,
+        "Moyen Âge": bool({"art-roman", "art-gothique"} & movements),
+        "Renaissance": "sculpture-renaissance" in movements,
+        "baroque": "sculpture-baroque" in movements,
+        "XIXe": any(1800 <= s.year <= 1899 for s in works),
+        "XXe": any(1900 <= s.year <= 1999 for s in works),
+        "XXIe": any(s.year >= 2000 for s in works),
+    }
+    assert all(eras.values()), eras

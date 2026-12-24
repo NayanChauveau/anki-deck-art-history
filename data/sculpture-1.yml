@@ -1,0 +1,4100 @@
+# Sculpture · 1 — Les incontournables. Sélection éditoriale, écrite à la main.
+#
+# movements    : les courants (kind: movement, avec trois figures) et les civilisations (kind: civilisation,
+#                sans figures, pour les œuvres anonymes), dans l'ordre chronologique ; id permanent, jamais
+#                celui d'un mouvement de peinture ou de photo ; emblem : une sculpture de la période, jamais
+#                une œuvre anonyme dont la carte « D'où et de quand ? » répondrait presque pareil ; painting
+#                renvoie au mouvement de peinture qui lui répond.
+# events       : les jalons de l'histoire de la sculpture (une année chacun, jamais la même année et le même
+#                lieu qu'un jalon de la peinture).
+# sculptors    : les sculpteurs qui ont leurs propres cartes (id = élément Wikidata), avec leur courant, leur
+#                pays et une anecdote ; un peintre de la branche peinture (Michel-Ange) ne garde que ses œuvres.
+# creator_names: corrections des noms de sculpteurs venus de Wikidata (jamais un peintre).
+# styles       : les indices qui trahissent la main de chaque sculpteur entraîné.
+# sculptures   : les œuvres célèbres (id = élément Wikidata de l'œuvre, ou de sa copie la plus célèbre avec
+#                copy_of). Les siècles s'écrivent x00-x99 : 1300-1499 donne « XIVe–XVe s. ». region suit la
+#                géographie : west = Europe, Grèce et Rome, Amérique du Nord moderne ; africa = Égypte comprise ;
+#                asia = Proche-Orient compris ; americas = Amériques précolombiennes, Amérique latine, peuples
+#                autochtones et Rapa Nui (territoire chilien). Une œuvre anonyme a une origin et une civilisation ;
+#                sculptor_name ne nomme jamais d'autres personnes que les créateurs de Wikidata (il les remet en
+#                ordre, ou écarte une fonderie).
+# training     : œuvres d'entraînement, pour reconnaître une main ; painter désigne le sculpteur.
+# pairs        : paires de sculpteurs qu'on confond, chacune montrée avec une œuvre d'entraînement de chacun.
+level: 1
+movements:
+- id: prehistoire
+  kind: civilisation
+  name:
+    fr: Préhistoire
+    en: Prehistory
+  period:
+  - -40000
+  - -10000
+  place:
+    fr: Europe, du Danube aux Pyrénées
+    en: Europe, from the Danube to the Pyrenees
+  traits:
+    fr:
+    - Petites figures à tenir en main, en ivoire, pierre ou os
+    - Corps de femme aux hanches et aux seins amplifiés, visage sans traits
+    - Animaux et créatures mi-humaines, mi-animales
+    en:
+    - Small hand-held figures in ivory, stone or bone
+    - Female bodies with enlarged hips and breasts, featureless faces
+    - Animals and creatures half human, half animal
+- id: egypte-ancienne
+  kind: civilisation
+  name:
+    fr: Égypte ancienne
+    en: Ancient Egypt
+  period:
+  - -3100
+  - -30
+  place:
+    fr: Vallée du Nil
+    en: The Nile valley
+  traits:
+    fr:
+    - Pose de face, jambe gauche avancée, bras collés au corps
+    - Le bloc de pierre reste visible, adossé à un pilier dorsal
+    - Visages idéalisés et sereins, fixés pour l'éternité
+    en:
+    - Frontal pose, left leg forward, arms against the body
+    - The stone block stays visible, backed by a back pillar
+    - Idealised, serene faces, fixed for eternity
+  emblem: Q582172
+- id: proche-orient-ancien
+  kind: civilisation
+  name:
+    fr: Proche-Orient ancien
+    en: Ancient Near East
+  period:
+  - -3000
+  - -539
+  place:
+    fr: Mésopotamie (Irak actuel) et Iran
+    en: Mesopotamia (today's Iraq) and Iran
+  traits:
+    fr:
+    - Orants aux mains jointes et aux grands yeux incrustés
+    - Stèles de rois vainqueurs, couvertes d'écriture cunéiforme
+    - Taureaux ailés et reliefs de chasse à la musculature détaillée
+    en:
+    - Worshippers with clasped hands and large inlaid eyes
+    - Stelae of victorious kings, covered in cuneiform writing
+    - Winged bulls and hunting reliefs with detailed musculature
+- id: grece-archaique-classique
+  kind: civilisation
+  name:
+    fr: Grèce archaïque et classique
+    en: Archaic and Classical Greece
+  period:
+  - -650
+  - -323
+  place:
+    fr: Grèce et colonies grecques
+    en: Greece and the Greek colonies
+  traits:
+    fr:
+    - Du kouros raide au sourire archaïque au déhanché (contrapposto)
+    - Nus idéaux aux proportions calculées (le canon)
+    - Draperies mouillées qui laissent voir le corps
+    en:
+    - From the stiff kouros with its archaic smile to the relaxed contrapposto
+    - Ideal nudes with calculated proportions (the canon)
+    - Wet-look drapery that reveals the body
+  emblem: Q125810715
+- id: grece-hellenistique
+  kind: civilisation
+  name:
+    fr: Grèce hellénistique
+    en: Hellenistic Greece
+  period:
+  - -323
+  - -31
+  place:
+    fr: Monde grec, d'Alexandrie à Pergame et Rhodes
+    en: The Greek world, from Alexandria to Pergamon and Rhodes
+  traits:
+    fr:
+    - Mouvement dramatique, corps tordus, drapés qui claquent
+    - Pathos et réalisme (vieillesse, souffrance, vaincus)
+    - Compositions en spirale, à voir sous tous les angles
+    en:
+    - Dramatic movement, twisting bodies, billowing drapery
+    - Pathos and realism (old age, suffering, the defeated)
+    - Spiralling compositions, to be seen from every side
+  emblem: Q465762
+- id: rome-antique
+  kind: civilisation
+  name:
+    fr: Rome antique
+    en: Ancient Rome
+  period:
+  - -100
+  - 400
+  place:
+    fr: Empire romain
+    en: The Roman Empire
+  traits:
+    fr:
+    - Portraits réalistes, rides et verrues comprises
+    - L'empereur en armure ou en toge, image de propagande
+    - Copies en marbre des bronzes grecs
+    en:
+    - Realistic portraits, wrinkles and warts included
+    - The emperor in armour or toga, an image of propaganda
+    - Marble copies of Greek bronzes
+- id: inde
+  kind: civilisation
+  name:
+    fr: Inde ancienne et médiévale
+    en: Ancient and medieval India
+  period:
+  - -2600
+  - 1300
+  place:
+    fr: Sous-continent indien
+    en: The Indian subcontinent
+  traits:
+    fr:
+    - Corps pleins et souples, hanchés, aux bijoux nombreux
+    - Dieux aux bras multiples tenant leurs attributs
+    - Bouddha à la protubérance crânienne, aux lobes allongés, mains en gestes codés
+    en:
+    - Full, supple bodies, swaying at the hips, heavily jewelled
+    - Many-armed gods holding their attributes
+    - Buddha with the cranial bump, long earlobes and hands in coded gestures
+- id: chine-ancienne
+  kind: civilisation
+  name:
+    fr: Chine ancienne
+    en: Ancient China
+  period:
+  - -1200
+  - 900
+  place:
+    fr: Chine
+    en: China
+  traits:
+    fr:
+    - Bronzes coulés dans des moules, d'une grande finesse
+    - Armées et serviteurs de tombe pour accompagner le mort
+    - Bouddhas colossaux taillés dans les falaises
+    en:
+    - Finely detailed bronzes cast in moulds
+    - Tomb armies and servants to accompany the dead
+    - Colossal Buddhas carved into cliffs
+- id: olmeques
+  kind: civilisation
+  name:
+    fr: Olmèques
+    en: The Olmecs
+  period:
+  - -1500
+  - -400
+  place:
+    fr: Côte du golfe du Mexique
+    en: The Gulf Coast of Mexico
+  traits:
+    fr:
+    - Têtes colossales de basalte coiffées d'un casque
+    - Visages joufflus aux lèvres épaisses et tombantes
+    - Jade poli, figures d'enfants-jaguars
+    en:
+    - Colossal basalt heads wearing helmets
+    - Chubby faces with thick, downturned lips
+    - Polished jade, were-jaguar babies
+- id: andes
+  kind: civilisation
+  name:
+    fr: Andes précolombiennes
+    en: The pre-Columbian Andes
+  period:
+  - -900
+  - 1000
+  place:
+    fr: Pérou et Bolivie
+    en: Peru and Bolivia
+  traits:
+    fr:
+    - Monolithes de pierre dressés au cœur des temples
+    - Dieux aux crocs de félin et aux serpents en guise de cheveux
+    - Corps raides couverts de motifs gravés, à lire comme des textes
+    en:
+    - Stone monoliths standing at the heart of temples
+    - Gods with feline fangs and serpents for hair
+    - Stiff bodies covered in incised patterns, to be read like texts
+- id: mayas
+  kind: civilisation
+  name:
+    fr: Mayas
+    en: The Maya
+  period:
+  - 250
+  - 900
+  place:
+    fr: Yucatán, Chiapas et Guatemala
+    en: Yucatán, Chiapas and Guatemala
+  traits:
+    fr:
+    - Reliefs de rois et de reines aux costumes surchargés
+    - Glyphes gravés qui donnent noms et dates
+    - Jade et stuc pour les visages des souverains
+    en:
+    - Reliefs of kings and queens in elaborate costumes
+    - Carved glyphs giving names and dates
+    - Jade and stucco for the faces of rulers
+- id: japon-bouddhique
+  kind: civilisation
+  name:
+    fr: Japon bouddhique
+    en: Buddhist Japan
+  period:
+  - 600
+  - 1333
+  place:
+    fr: Nara et Kamakura (Japon)
+    en: Nara and Kamakura (Japan)
+  traits:
+    fr:
+    - Bouddhas de bronze colossaux, assis en méditation
+    - Laque sèche et bois assemblé, peints ou dorés
+    - Gardiens musclés aux yeux de cristal, d'un réalisme saisissant
+    en:
+    - Colossal bronze Buddhas seated in meditation
+    - Dry lacquer and joined wood, painted or gilded
+    - Muscular guardians with crystal eyes, strikingly realistic
+- id: afrique-de-l-ouest
+  kind: civilisation
+  name:
+    fr: Afrique de l'Ouest (Nok, Ife, Bénin)
+    en: West Africa (Nok, Ife, Benin)
+  period:
+  - -900
+  - 1897
+  place:
+    fr: Nigeria actuel
+    en: Today's Nigeria
+  traits:
+    fr:
+    - Terres cuites nok aux yeux percés et aux coiffures travaillées
+    - Têtes de rois d'Ife d'un naturalisme serein, aux visages striés
+    - Art de cour du Bénin en laiton et en ivoire, pour l'oba
+    en:
+    - Nok terracottas with pierced eyes and elaborate hairstyles
+    - Serenely naturalistic royal heads of Ife, with striated faces
+    - Court art of Benin in brass and ivory, for the oba
+- id: afrique-centrale-australe
+  kind: civilisation
+  name:
+    fr: Afrique centrale et australe
+    en: Central and southern Africa
+  period:
+  - 500
+  - 1900
+  place:
+    fr: Du bassin du Congo au Limpopo
+    en: From the Congo basin to the Limpopo
+  traits:
+    fr:
+    - Figures de bois chargées de pouvoir (clous, miroirs, remèdes)
+    - Grosses têtes et jambes courtes, proportions symboliques
+    - Or et terre cuite des royaumes du sud
+    en:
+    - Wooden figures charged with power (nails, mirrors, medicines)
+    - Big heads and short legs, symbolic proportions
+    - Gold and terracotta of the southern kingdoms
+- id: rapa-nui
+  kind: civilisation
+  name:
+    fr: Rapa Nui
+    en: Rapa Nui
+  period:
+  - 1000
+  - 1700
+  place:
+    fr: Île de Pâques (Polynésie, Chili)
+    en: Easter Island (Polynesia, Chile)
+  traits:
+    fr:
+    - Bustes géants de tuf ou de basalte, les moai
+    - Têtes allongées, front lourd, oreilles longues, lèvres serrées
+    - Dressés sur des plateformes (ahu), dos à la mer
+    en:
+    - Giant busts of tuff or basalt, the moai
+    - Elongated heads, heavy brows, long ears, pursed lips
+    - Raised on platforms (ahu), with their backs to the sea
+- id: azteques
+  kind: civilisation
+  name:
+    fr: Aztèques
+    en: The Aztecs
+  period:
+  - 1325
+  - 1521
+  place:
+    fr: Tenochtitlan (Mexico)
+    en: Tenochtitlan (Mexico City)
+  traits:
+    fr:
+    - Monolithes massifs de basalte ou d'andésite
+    - Dieux couverts de crânes, de serpents et de cœurs
+    - Symboles à lire (dates, glyphes) sur toute la surface
+    en:
+    - Massive monoliths of basalt or andesite
+    - Gods covered in skulls, serpents and hearts
+    - Symbols to be read (dates, glyphs) over the whole surface
+- id: art-roman
+  kind: civilisation
+  name:
+    fr: Art préroman et roman
+    en: Pre-Romanesque and Romanesque art
+  period:
+  - 800
+  - 1200
+  place:
+    fr: Europe occidentale
+    en: Western Europe
+  traits:
+    fr:
+    - Figures massives, frontales, aux yeux fixes
+    - Reliquaires d'or et de pierreries, crucifix de bois peint
+    - Corps étirés ou tassés pour épouser le cadre (chapiteau, linteau)
+    en:
+    - Massive, frontal figures with staring eyes
+    - Reliquaries of gold and gems, painted wooden crucifixes
+    - Bodies stretched or squeezed to fit their frame (capital, lintel)
+- id: art-gothique
+  kind: civilisation
+  name:
+    fr: Art gothique
+    en: Gothic art
+  period:
+  - 1140
+  - 1500
+  place:
+    fr: Europe, à partir de l'Île-de-France
+    en: Europe, spreading from the Île-de-France
+  traits:
+    fr:
+    - Statues qui se détachent de la colonne et sourient
+    - Silhouettes élancées, déhanchées en S, drapés profonds
+    - Douleur expressive (Pietà, Christ souffrant) à la fin du Moyen Âge
+    en:
+    - Statues that break away from the column and smile
+    - Slender figures swaying in an S-curve, deep drapery
+    - Expressive grief (Pietà, suffering Christ) in the late Middle Ages
+- id: sculpture-renaissance
+  kind: movement
+  name:
+    fr: Renaissance
+    en: Renaissance
+  period:
+  - 1400
+  - 1600
+  place:
+    fr: Italie, Florence d'abord
+    en: Italy, Florence first
+  traits:
+    fr:
+    - Le nu antique retrouvé, avec son contrapposto
+    - Statues isolées et statues équestres en bronze
+    - Perspective et anatomie étudiées jusque dans le relief
+    en:
+    - The antique nude recovered, with its contrapposto
+    - Free-standing statues and bronze equestrian statues
+    - Perspective and anatomy studied, even in relief
+  figures:
+  - fr: Donatello
+    en: Donatello
+  - fr: Michel-Ange
+    en: Michelangelo
+  - fr: Jean Bologne
+    en: Giambologna
+  emblem: Q2480856
+  painting: premiere-renaissance
+- id: sculpture-baroque
+  kind: movement
+  name:
+    fr: Sculpture baroque
+    en: Baroque sculpture
+  period:
+  - 1600
+  - 1760
+  place:
+    fr: Rome, puis toute l'Europe catholique
+    en: Rome, then all of Catholic Europe
+  traits:
+    fr:
+    - Un instant d'action figé, en pleine diagonale
+    - Le marbre devient chair, étoffe ou feuillage
+    - Mise en scène théâtrale, avec lumière cachée et décor
+    en:
+    - A moment of action frozen, on a sweeping diagonal
+    - Marble turned into flesh, cloth or leaves
+    - Theatrical staging, with hidden light and setting
+  figures:
+  - fr: Le Bernin
+    en: Gian Lorenzo Bernini
+  - fr: Pierre Puget
+    en: Pierre Puget
+  - fr: Giuseppe Sanmartino
+    en: Giuseppe Sanmartino
+  emblem: Q1333433
+  painting: baroque
+- id: sculpture-neoclassique
+  kind: movement
+  name:
+    fr: Néoclassicisme
+    en: Neoclassicism
+  period:
+  - 1760
+  - 1840
+  place:
+    fr: Rome, Paris, Copenhague et toute l'Europe
+    en: Rome, Paris, Copenhagen and all of Europe
+  traits:
+    fr:
+    - Marbre blanc, lisse, presque sans ombre
+    - Sujets antiques et nus idéaux au calme parfait
+    - Contours nets, pensés pour une vue principale
+    en:
+    - Smooth white marble, almost without shadow
+    - Antique subjects and ideal nudes in perfect calm
+    - Crisp outlines, designed for one main view
+  figures:
+  - fr: Jean-Antoine Houdon
+    en: Jean-Antoine Houdon
+  - fr: Antonio Canova
+    en: Antonio Canova
+  - fr: Bertel Thorvaldsen
+    en: Bertel Thorvaldsen
+  emblem: Q517408
+  painting: neoclassicisme
+- id: statuaire-publique
+  kind: movement
+  name:
+    fr: Statuaire publique
+    en: Public statuary
+  period:
+  - 1830
+  - 1945
+  place:
+    fr: Europe et Amériques
+    en: Europe and the Americas
+  traits:
+    fr:
+    - Allégories et grands hommes dressés sur des socles
+    - Bronze ou pierre à l'échelle colossale
+    - Élan romantique et fini académique soigné
+    en:
+    - Allegories and great men raised on pedestals
+    - Bronze or stone on a colossal scale
+    - Romantic energy and a careful academic finish
+  figures:
+  - fr: François Rude
+    en: François Rude
+  - fr: Jean-Baptiste Carpeaux
+    en: Jean-Baptiste Carpeaux
+  - fr: Auguste Bartholdi
+    en: Frédéric Auguste Bartholdi
+  emblem: Q3208129
+  painting: romantisme
+- id: rodin-modernite
+  kind: movement
+  name:
+    fr: Rodin et le tournant moderne
+    en: Rodin and the modern turn
+  period:
+  - 1875
+  - 1918
+  place:
+    fr: Paris
+    en: Paris
+  traits:
+    fr:
+    - Surface modelée laissée vibrante, qui accroche la lumière
+    - Fragments et inachevé présentés comme œuvres finies
+    - L'émotion intérieure plutôt que l'idéal lisse
+    en:
+    - A modelled surface left alive, catching the light
+    - Fragments and the unfinished shown as finished works
+    - Inner emotion rather than the smooth ideal
+  figures:
+  - fr: Auguste Rodin
+    en: Auguste Rodin
+  - fr: Camille Claudel
+    en: Camille Claudel
+  - fr: Edgar Degas
+    en: Edgar Degas
+  emblem: Q2003287
+  painting: impressionnisme
+- id: avant-gardes-modernite
+  kind: movement
+  name:
+    fr: Avant-gardes et modernité
+    en: Avant-gardes and modernism
+  period:
+  - 1905
+  - 1975
+  place:
+    fr: Paris, puis Londres et New York
+    en: Paris, then London and New York
+  traits:
+    fr:
+    - Formes simplifiées jusqu'à l'abstraction
+    - Objets trouvés, assemblages, métal soudé, mobiles
+    - Le vide et le trou deviennent sculpture
+    en:
+    - Forms simplified to the point of abstraction
+    - Found objects, assemblages, welded metal, mobiles
+    - The void and the hole become sculpture
+  figures:
+  - fr: Constantin Brâncuși
+    en: Constantin Brâncuși
+  - fr: Alberto Giacometti
+    en: Alberto Giacometti
+  - fr: Henry Moore
+    en: Henry Moore
+  emblem: Q2381632
+  painting: cubisme-futurisme
+- id: sculpture-contemporaine
+  kind: movement
+  name:
+    fr: Sculpture contemporaine
+    en: Contemporary sculpture
+  period:
+  - 1960
+  - 2026
+  place:
+    fr: Le monde entier
+    en: The whole world
+  traits:
+    fr:
+    - Échelle géante et matériaux industriels (acier poli, résine)
+    - Objets du quotidien, images populaires, humour
+    - Œuvres à parcourir, dans l'espace public ou le musée
+    en:
+    - Giant scale and industrial materials (polished steel, resin)
+    - Everyday objects, popular imagery, humour
+    - Works to walk around or through, in public space or the museum
+  figures:
+  - fr: Louise Bourgeois
+    en: Louise Bourgeois
+  - fr: Jeff Koons
+    en: Jeff Koons
+  - fr: Niki de Saint Phalle
+    en: Niki de Saint Phalle
+  emblem: Q180887
+  painting: pop-art
+events:
+- id: david-installe
+  year: 1504
+  place:
+    fr: Florence
+    en: Florence
+  name:
+    fr: Le David de Michel-Ange est dressé devant le Palazzo Vecchio
+    en: Michelangelo's David is set up outside the Palazzo Vecchio
+  impact:
+    fr: 'Un comité d''artistes choisit l''emplacement : la sculpture devient un manifeste politique en pleine
+      ville.'
+    en: 'A committee of artists chooses the site: sculpture becomes a political statement in the heart of the
+      city.'
+- id: coatlicue-decouverte
+  year: 1790
+  place:
+    fr: Mexico
+    en: Mexico City
+  name:
+    fr: On déterre la Coatlicue et la Pierre du Soleil sur la grand-place
+    en: The Coatlicue and the Sun Stone are unearthed in the main square
+  impact:
+    fr: 'Les premières grandes sculptures aztèques étudiées : la Pierre du Soleil est exposée, la Coatlicue,
+      jugée trop païenne, est réenterrée.'
+    en: 'The first great Aztec sculptures to be studied: the Sun Stone is put on show, while the Coatlicue,
+      thought too pagan, is buried again.'
+- id: tolentino
+  year: 1797
+  place:
+    fr: Tolentino
+    en: Tolentino
+  name:
+    fr: Le traité de Tolentino livre à Bonaparte les antiques du Vatican
+    en: The Treaty of Tolentino hands the Vatican's antiquities to Bonaparte
+  impact:
+    fr: 'Le Laocoon et l''Apollon du Belvédère partent pour le Louvre ; ils reviennent à Rome après 1815.'
+    en: 'The Laocoön and the Apollo Belvedere leave for the Louvre; they return to Rome after 1815.'
+- id: marbres-elgin
+  year: 1816
+  place:
+    fr: Londres
+    en: London
+  name:
+    fr: Le Parlement achète les marbres du Parthénon rapportés par lord Elgin
+    en: Parliament buys the Parthenon marbles brought back by Lord Elgin
+  impact:
+    fr: 'Les sculptures de Phidias entrent au British Museum : la Grèce en demande le retour depuis.'
+    en: 'The sculptures of Phidias enter the British Museum: Greece has asked for their return ever since.'
+- id: venus-milo
+  year: 1820
+  place:
+    fr: Milos
+    en: Milos
+  name:
+    fr: Un paysan découvre la Vénus de Milo
+    en: A farmer discovers the Venus de Milo
+  impact:
+    fr: 'Achetée par l''ambassadeur de France, offerte à Louis XVIII : la France a son grand antique pour répondre
+      aux marbres d''Elgin.'
+    en: 'Bought by the French ambassador and given to Louis XVIII: France has its great antique to answer the
+      Elgin marbles.'
+- id: victoire-samothrace
+  year: 1863
+  place:
+    fr: Samothrace
+    en: Samothrace
+  name:
+    fr: Le consul Champoiseau découvre la Victoire de Samothrace
+    en: The consul Champoiseau discovers the Winged Victory of Samothrace
+  impact:
+    fr: 'Envoyée en morceaux au Louvre, la statue est reconstituée avec la proue de navire retrouvée plus tard.'
+    en: 'Sent to the Louvre in pieces, the statue is reassembled with the ship''s prow found later.'
+- id: age-d-airain
+  year: 1877
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: L'Âge d'airain de Rodin, accusé d'être moulé sur le modèle
+    en: Rodin's The Age of Bronze is accused of being cast from life
+  impact:
+    fr: 'Le scandale du Salon fait connaître Rodin, qui exécutera désormais ses figures plus grandes que nature.'
+    en: 'The Salon scandal makes Rodin known; from then on he makes his figures larger than life.'
+- id: liberte-inauguree
+  year: 1886
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Inauguration de la statue de la Liberté
+    en: The Statue of Liberty is dedicated
+  impact:
+    fr: 'Le plus grand monument de cuivre jamais construit : la statue devient le symbole des immigrants.'
+    en: 'The largest copper monument ever built: the statue becomes the symbol of immigrants.'
+- id: benin-1897
+  year: 1897
+  place:
+    fr: Benin City
+    en: Benin City
+  name:
+    fr: Une expédition britannique pille le palais de l'oba du Bénin
+    en: A British expedition loots the palace of the oba of Benin
+  impact:
+    fr: 'Des milliers de bronzes et d''ivoires dispersés dans les musées d''Europe révèlent l''art africain ; leur
+      restitution est en cours.'
+    en: 'Thousands of bronzes and ivories scattered among Europe''s museums reveal African art; their return
+      is under way.'
+- id: balzac-refuse
+  year: 1898
+  place:
+    fr: Paris
+    en: Paris
+  name:
+    fr: La Société des gens de lettres refuse le Balzac de Rodin
+    en: The Société des Gens de Lettres rejects Rodin's Balzac
+  impact:
+    fr: 'Un écrivain réduit à une masse enveloppée dans sa robe de chambre : la sculpture moderne choque le public.'
+    en: 'A writer reduced to a mass wrapped in his dressing gown: modern sculpture shocks the public.'
+- id: nefertiti-decouverte
+  year: 1912
+  place:
+    fr: Amarna
+    en: Amarna
+  name:
+    fr: L'équipe de Ludwig Borchardt découvre le buste de Néfertiti
+    en: Ludwig Borchardt's team finds the bust of Nefertiti
+  impact:
+    fr: 'Partagé à l''Allemagne, le buste devient une icône mondiale ; l''Égypte en réclame le retour.'
+    en: 'Allotted to Germany, the bust becomes a world icon; Egypt calls for its return.'
+- id: fontaine-refusee
+  year: 1917
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Un urinoir signé « R. Mutt » est refusé à l'exposition des Indépendants
+    en: A urinal signed "R. Mutt" is rejected by the Independents' exhibition
+  impact:
+    fr: 'Avec le ready-made, c''est le choix de l''artiste, et non plus sa main, qui fait l''œuvre.'
+    en: 'With the readymade, it is the artist''s choice, no longer his hand, that makes the work.'
+- id: proces-brancusi
+  year: 1928
+  place:
+    fr: New York
+    en: New York
+  name:
+    fr: Brâncuși gagne son procès contre les douanes américaines
+    en: Brâncuși wins his case against US Customs
+  impact:
+    fr: 'Taxé comme un objet de métal, l''Oiseau dans l''espace est reconnu comme œuvre d''art : l''abstraction
+      devient de la sculpture aux yeux de la loi.'
+    en: 'Taxed as a piece of metal, Bird in Space is recognised as a work of art: in the eyes of the law, abstraction
+      becomes sculpture.'
+- id: pieta-attaquee
+  year: 1972
+  place:
+    fr: Rome
+    en: Rome
+  name:
+    fr: Un déséquilibré frappe la Pietà de Michel-Ange à coups de marteau
+    en: A disturbed man attacks Michelangelo's Pietà with a hammer
+  impact:
+    fr: 'Restaurée, la Pietà est désormais protégée par une vitre : les chefs-d''œuvre se mettent sous verre.'
+    en: 'Once restored, the Pietà is kept behind glass: masterpieces go behind protective screens.'
+- id: armee-terre-cuite
+  year: 1974
+  place:
+    fr: Lintong (Xi'an)
+    en: Lintong (Xi'an)
+  name:
+    fr: Des paysans qui creusent un puits trouvent l'armée de terre cuite
+    en: Farmers digging a well find the Terracotta Army
+  impact:
+    fr: 'La plus grande découverte archéologique du siècle : la sculpture chinoise entre dans l''histoire mondiale
+      de l''art.'
+    en: 'The greatest archaeological find of the century: Chinese sculpture enters world art history.'
+sculptors:
+  Q281100:
+    name: Thoutmôsis
+    movement: egypte-ancienne
+    anecdote:
+      fr: Son nom n'est connu que par une œillère de cheval en ivoire trouvée chez lui, qui le dit « chef des travaux
+        et sculpteur ».
+      en: His name is known only from an ivory horse blinker found in his house, which calls him "chief of works
+        and sculptor".
+  Q192211:
+    name: Myron
+    movement: grece-archaique-classique
+    anecdote:
+      fr: Les poètes grecs vantaient sa génisse de bronze, si vraie, disait-on, que les taureaux s'y trompaient.
+      en: Greek poets praised his bronze heifer, so lifelike, they said, that bulls were fooled by it.
+  Q193422:
+    name: Polyclète
+    movement: grece-archaique-classique
+    anecdote:
+      fr: Selon Pline, il l'emporta sur Phidias dans un concours de statues d'Amazones pour le temple d'Éphèse.
+      en: According to Pliny, he beat Phidias in a competition of Amazon statues for the temple at Ephesus.
+  Q105290:
+    name: Praxitèle
+    movement: grece-archaique-classique
+    country: &grece
+      fr: Grèce antique (Athènes)
+      en: Ancient Greece (Athens)
+    born: -400
+    circa_born: true
+    died: -330
+    circa_died: true
+    anecdote:
+      fr: La courtisane Phryné, sa maîtresse, l'aurait fait courir hors de chez lui en criant au feu, pour savoir
+        quelle statue il tenait pour la plus belle.
+      en: The courtesan Phryne, his mistress, is said to have sent him running from his house with a cry of fire,
+        to find out which statue he held to be his finest.
+  Q192222:
+    name: Lysippe
+    movement: grece-archaique-classique
+    country:
+      fr: Grèce antique (Sicyone)
+      en: Ancient Greece (Sicyon)
+    born: -390
+    circa_born: true
+    died: -300
+    circa_died: true
+    anecdote:
+      fr: Seul sculpteur autorisé à faire le portrait d'Alexandre le Grand, il aurait produit quelque 1 500 bronzes.
+      en: The only sculptor allowed to portray Alexander the Great, he is said to have made some 1,500 bronzes.
+  Q2006048:
+    name: Unkei
+    movement: japon-bouddhique
+    country:
+      fr: Japon
+      en: Japan
+    circa_born: true
+    anecdote:
+      fr: Il donnait vie à ses statues de bois en leur posant des yeux de cristal, insérés par l'intérieur de la
+        tête.
+      en: He brought his wooden statues to life with crystal eyes, inserted from inside the head.
+  Q372367:
+    name: Claus Sluter
+    movement: art-gothique
+    country:
+      fr: Duché de Bourgogne (né à Haarlem)
+      en: Duchy of Burgundy (born in Haarlem)
+    circa_born: true
+    anecdote:
+      fr: Sculpteur du duc de Bourgogne Philippe le Hardi, il commença son tombeau, aux pleurants encapuchonnés,
+        achevé après sa mort.
+      en: Sculptor to Philip the Bold, Duke of Burgundy, he began the duke's tomb with its hooded mourners, finished
+        after his death.
+  Q208125:
+    name: Lorenzo Ghiberti
+    movement: sculpture-renaissance
+    country: &italie
+      fr: Italie (Florence)
+      en: Italy (Florence)
+    anecdote:
+      fr: À 23 ans, en 1401, il gagna contre Brunelleschi le concours de la porte nord du baptistère ; le perdant
+        se tourna vers l'architecture.
+      en: At 23, in 1401, he beat Brunelleschi in the competition for the Baptistery's north doors; the loser
+        turned to architecture.
+  Q37562:
+    name: Donatello
+    movement: sculpture-renaissance
+    country: *italie
+    circa_born: true
+    anecdote:
+      fr: Selon Vasari, il gardait son argent dans un panier pendu au plafond de l'atelier, où ses aides se servaient
+        librement.
+      en: According to Vasari, he kept his money in a basket hanging from the workshop ceiling, from which his
+        assistants helped themselves freely.
+  Q5592:
+    name: Michel-Ange
+    movement: sculpture-renaissance
+    highlights:
+    - Q179900
+    - Q235242
+    - Q1989744
+  Q190116:
+    name: Benvenuto Cellini
+    movement: sculpture-renaissance
+    country: *italie
+    anecdote:
+      fr: Orfèvre et bagarreur, il raconte avoir défendu le château Saint-Ange pendant le sac de Rome, puis s'en
+        être évadé avec des draps noués.
+      en: A goldsmith and brawler, he tells how he defended Castel Sant'Angelo during the Sack of Rome, then escaped
+        from it on knotted sheets.
+  Q220136:
+    name: Jean Bologne
+    movement: sculpture-renaissance
+    country:
+      fr: Italie (né à Douai, en Flandre)
+      en: Italy (born in Douai, Flanders)
+    anecdote:
+      fr: Venu de Flandre étudier à Rome, il s'arrêta à Florence sur le chemin du retour et devint pour cinquante
+        ans le sculpteur des Médicis.
+      en: Having come from Flanders to study in Rome, he stopped in Florence on the way home and became the Medici's
+        sculptor for fifty years.
+  Q160538:
+    name: Le Bernin
+    movement: sculpture-baroque
+    country:
+      fr: Italie (Rome)
+      en: Italy (Rome)
+    highlights:
+    - Q945850
+    - Q1333433
+    - Q2352789
+    anecdote:
+      fr: Architecte aussi, il dessina la colonnade de la place Saint-Pierre, deux bras ouverts pour accueillir
+        les fidèles.
+      en: Also an architect, he designed the colonnade of St Peter's Square, two open arms to welcome the faithful.
+  Q289246:
+    name: Étienne Maurice Falconet
+    movement: sculpture-neoclassique
+    country: &france
+      fr: France
+      en: France
+    anecdote:
+      fr: Protégé de Madame de Pompadour, il dirigea l'atelier de sculpture de la manufacture de porcelaine de
+        Sèvres.
+      en: A protégé of Madame de Pompadour, he ran the sculpture workshop of the Sèvres porcelain factory.
+  Q318741:
+    name: Jean-Antoine Houdon
+    movement: sculpture-neoclassique
+    country: *france
+    anecdote:
+      fr: Pensionnaire à Rome, il étudia les cadavres à l'hôpital et en tira un écorché qui servit aux élèves
+        des académies pendant plus d'un siècle.
+      en: As a student in Rome he studied corpses in the hospital and made from them a flayed figure that art
+        students used for over a century.
+  Q5547:
+    name: Antonio Canova
+    movement: sculpture-neoclassique
+    country:
+      fr: Italie (Venise, puis Rome)
+      en: Italy (Venice, then Rome)
+    highlights:
+    - Q517408
+    - Q1093113
+    - Q1058055
+    anecdote:
+      fr: En 1815, le pape l'envoya à Paris récupérer les œuvres d'art prises par Napoléon.
+      en: In 1815 the Pope sent him to Paris to recover the works of art taken by Napoleon.
+  Q47812:
+    name: Bertel Thorvaldsen
+    movement: sculpture-neoclassique
+    country:
+      fr: Danemark (actif à Rome)
+      en: Denmark (active in Rome)
+    anecdote:
+      fr: Il fêta toute sa vie son « anniversaire romain », le 8 mars, jour de son arrivée à Rome en 1797.
+      en: All his life he celebrated his "Roman birthday" on 8 March, the day he arrived in Rome in 1797.
+  Q346491:
+    name: François Rude
+    movement: statuaire-publique
+    country: *france
+    anecdote:
+      fr: Bonapartiste, il s'exila à Bruxelles après Waterloo, comme le peintre Jacques-Louis David, pour qui
+        il travailla.
+      en: A Bonapartist, he went into exile in Brussels after Waterloo, like the painter Jacques-Louis David,
+        for whom he worked.
+  Q182791:
+    name: Jean-Baptiste Carpeaux
+    movement: statuaire-publique
+    country: *france
+    anecdote:
+      fr: Il donna des leçons de dessin au prince impérial, fils de Napoléon III, qu'il sculpta avec son chien
+        Néro.
+      en: He gave drawing lessons to the Prince Imperial, son of Napoleon III, whom he sculpted with his dog Nero.
+  Q223274:
+    name: Auguste Bartholdi
+    movement: statuaire-publique
+    country:
+      fr: France (né à Colmar)
+      en: France (born in Colmar)
+    anecdote:
+      fr: Il aurait donné à la statue de la Liberté le visage de sa mère, Charlotte.
+      en: He is said to have given the Statue of Liberty the face of his mother, Charlotte.
+  Q512065:
+    name: Edmonia Lewis
+    movement: statuaire-publique
+    feminine: true
+    country:
+      fr: États-Unis (installée à Rome)
+      en: United States (settled in Rome)
+    anecdote:
+      fr: D'ascendance africaine et ojibwée, elle partit pour Rome, où elle taillait elle-même ses marbres, contre
+        l'usage.
+      en: Of African and Ojibwe descent, she moved to Rome, where she carved her marbles herself, against custom.
+  Q30755:
+    name: Auguste Rodin
+    movement: rodin-modernite
+    country: *france
+    highlights:
+    - Q18003128
+    - Q2418237
+    - Q2003287
+    anecdote:
+      fr: Refusé trois fois à l'École des beaux-arts, il gagna longtemps sa vie comme ornemaniste.
+      en: Turned down three times by the École des Beaux-Arts, he long earned his living as an ornamental carver.
+  Q120582:
+    name: Camille Claudel
+    movement: rodin-modernite
+    feminine: true
+    country: *france
+    anecdote:
+      fr: Internée par sa famille en 1913, elle passa ses trente dernières années en asile, sans plus jamais sculpter.
+      en: Committed by her family in 1913, she spent her last thirty years in an asylum and never sculpted again.
+  Q153048:
+    name: Constantin Brâncuși
+    movement: avant-gardes-modernite
+    country:
+      fr: France (né en Roumanie)
+      en: France (born in Romania)
+    anecdote:
+      fr: 'Arrivé à Paris en partie à pied, il quitta l''atelier de Rodin au bout de quelques semaines : « Rien
+        ne pousse à l''ombre des grands arbres. »'
+      en: 'Having reached Paris partly on foot, he left Rodin''s studio after a few weeks: "Nothing grows in the
+        shade of great trees."'
+  Q153739:
+    name: Jean Arp
+    movement: avant-gardes-modernite
+    country:
+      fr: France et Suisse (né à Strasbourg)
+      en: France and Switzerland (born in Strasbourg)
+    anecdote:
+      fr: Pour échapper à l'armée allemande, il se fit passer pour fou au consulat, puis cofonda Dada à Zurich.
+      en: To escape the German army he feigned madness at the consulate, then co-founded Dada in Zurich.
+  Q157194:
+    name: Alberto Giacometti
+    movement: avant-gardes-modernite
+    country:
+      fr: Suisse (installé à Paris)
+      en: Switzerland (settled in Paris)
+    anecdote:
+      fr: Pendant quarante ans, il travailla dans un minuscule atelier de Montparnasse, avec son frère Diego pour
+        modèle et assistant.
+      en: For forty years he worked in a tiny Montparnasse studio, with his brother Diego as model and assistant.
+  Q151097:
+    name: Henry Moore
+    movement: avant-gardes-modernite
+    country: &uk
+      fr: Royaume-Uni
+      en: United Kingdom
+    anecdote:
+      fr: Fils de mineur, il dessina pendant le Blitz les Londoniens réfugiés la nuit dans le métro.
+      en: A miner's son, during the Blitz he drew the Londoners sheltering at night in the Underground.
+  Q234109:
+    name: Barbara Hepworth
+    movement: avant-gardes-modernite
+    feminine: true
+    country: *uk
+    anecdote:
+      fr: Elle mourut en 1975 dans l'incendie de son atelier de St Ives, en Cornouailles, devenu un musée.
+      en: She died in 1975 in a fire at her studio in St Ives, Cornwall, which is now a museum.
+  Q151580:
+    name: Alexander Calder
+    movement: avant-gardes-modernite
+    country:
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Ingénieur de formation, il animait un petit cirque de fil de fer ; Marcel Duchamp baptisa « mobiles »
+        ses sculptures qui bougent.
+      en: Trained as an engineer, he ran a little wire circus; Marcel Duchamp named his moving sculptures "mobiles".
+  Q234601:
+    name: Vera Moukhina
+    movement: statuaire-publique
+    feminine: true
+    country:
+      fr: URSS
+      en: USSR
+    anecdote:
+      fr: Élève de Bourdelle à Paris avant la Révolution, elle devint la grande sculptrice du réalisme socialiste.
+      en: A pupil of Bourdelle in Paris before the Revolution, she became the leading sculptor of Socialist Realism.
+  Q159409:
+    name: Louise Bourgeois
+    movement: sculpture-contemporaine
+    feminine: true
+    country:
+      fr: États-Unis (née à Paris)
+      en: United States (born in Paris)
+    anecdote:
+      fr: Elle n'eut sa première rétrospective, au MoMA, qu'en 1982, à soixante-dix ans passés.
+      en: She had her first retrospective, at MoMA, only in 1982, when she was over seventy.
+  Q168704:
+    name: Niki de Saint Phalle
+    movement: sculpture-contemporaine
+    feminine: true
+    country: *france
+    anecdote:
+      fr: Elle se fit connaître par ses « Tirs », des œuvres où elle tirait à la carabine sur des poches de peinture.
+      en: She made her name with her "Shooting Paintings", works in which she fired a rifle at pockets of paint.
+  Q297525:
+    name: Jeff Koons
+    movement: sculpture-contemporaine
+    living: true
+    country:
+      fr: États-Unis
+      en: United States
+    anecdote:
+      fr: Ancien courtier en matières premières à Wall Street, il fait exécuter ses œuvres par des dizaines d'assistants.
+      en: A former commodities broker on Wall Street, he has his works made by dozens of assistants.
+  Q360371:
+    name: Antony Gormley
+    movement: sculpture-contemporaine
+    living: true
+    country: *uk
+    anecdote:
+      fr: Presque toutes ses figures humaines sont moulées sur son propre corps.
+      en: Almost all his human figures are cast from his own body.
+creator_names:
+  Q208125:
+    fr: Lorenzo Ghiberti
+    en: Lorenzo Ghiberti
+  Q234109:
+    fr: Barbara Hepworth
+    en: Barbara Hepworth
+  Q638870:
+    fr: Jérôme Duquesnoy l'Ancien
+    en: Jérôme Duquesnoy the Elder
+  Q458878:
+    fr: Maître de Naumbourg
+    en: Naumburg Master
+  Q779347:
+    fr: Gislebertus
+    en: Gislebertus
+styles:
+  Q37562:
+    fr: Visages vrais jusqu'à la laideur, corps tendus, regard intense ; bronze ou marbre travaillé comme une
+      matière vivante.
+    en: Faces true to the point of ugliness, tense bodies, an intense gaze; bronze or marble worked like a living
+      material.
+  Q5592:
+    fr: Corps puissants et tordus, musculature héroïque, figures qui semblent prisonnières du bloc, parfois
+      laissées inachevées.
+    en: Powerful, twisting bodies, heroic musculature, figures that seem trapped in the block, sometimes left
+      unfinished.
+  Q160538:
+    fr: Marbre poli jusqu'à la chair, drapés en tourbillon, un instant d'émotion ou d'extase saisi en pleine
+      action.
+    en: Marble polished into flesh, swirling drapery, a moment of emotion or ecstasy caught in full action.
+  Q318741:
+    fr: 'Bustes d''une ressemblance saisissante : pupilles creusées qui font briller le regard, sourire à peine
+      esquissé.'
+    en: 'Strikingly lifelike busts: hollowed pupils that make the eyes sparkle, a barely hinted smile.'
+  Q5547:
+    fr: Marbre lisse et lumineux, poses gracieuses et calmes, peau polie à la cire, sujets antiques idéalisés.
+    en: Smooth, luminous marble, graceful and calm poses, skin polished with wax, idealised antique subjects.
+  Q47812:
+    fr: Figures plus sévères et plus frontales que celles de Canova, gestes posés, beauté grave à la grecque.
+    en: Figures more severe and frontal than Canova's, measured gestures, a grave Greek beauty.
+  Q30755:
+    fr: Surface modelée, bosselée, où la lumière vibre ; corps en tension, fragments et morceaux laissés bruts.
+    en: A modelled, lumpy surface where light quivers; bodies under tension, fragments and parts left rough.
+  Q120582:
+    fr: Figures souples, presque dansantes, emportées dans un même élan ; émotion intime, parfois onyx et bronze
+      mêlés.
+    en: Supple, almost dancing figures swept along in one movement; intimate emotion, sometimes onyx and bronze
+      combined.
+  Q153739:
+    fr: Formes molles et arrondies, comme des galets ou des bourgeons, nées du hasard et de la nature.
+    en: Soft, rounded forms, like pebbles or buds, born of chance and nature.
+  Q151097:
+    fr: Figures couchées, massives, percées de trous et divisées en blocs, comme un paysage de collines et de
+      rochers.
+    en: Massive reclining figures, pierced with holes and split into blocks, like a landscape of hills and rocks.
+  Q234109:
+    fr: Formes abstraites pures, ovales ou sphères, percées et creusées, parfois tendues de fils, peintes à l'intérieur.
+    en: Pure abstract forms, ovals or spheres, pierced and hollowed, sometimes strung with wires, painted inside.
+training:
+- id: Q1636061
+  painter: Q37562
+  movement: sculpture-renaissance
+  title:
+    fr: Le Zuccone
+    en: Zuccone
+- id: Q1246440
+  painter: Q37562
+  movement: sculpture-renaissance
+  title:
+    fr: Judith et Holopherne
+    en: Judith and Holofernes
+- id: Q1626816
+  painter: Q37562
+  movement: sculpture-renaissance
+  title:
+    fr: Saint Marc
+    en: Saint Mark
+- id: Q1144620
+  painter: Q5592
+  movement: sculpture-renaissance
+  title:
+    fr: Bacchus
+    en: Bacchus
+- id: Q1878666
+  painter: Q5592
+  movement: sculpture-renaissance
+  title:
+    fr: Pietà Rondanini
+    en: Rondanini Pietà
+- id: Q567833
+  painter: Q5592
+  movement: sculpture-renaissance
+  title:
+    fr: Madone de Bruges
+    en: Madonna of Bruges
+- id: Q3203231
+  painter: Q5592
+  movement: sculpture-renaissance
+  title:
+    fr: L'Esclave rebelle
+    en: Rebellious Slave
+- id: Q3733361
+  painter: Q160538
+  movement: sculpture-baroque
+  title:
+    fr: La Bienheureuse Ludovica Albertoni
+    en: Blessed Ludovica Albertoni
+- id: Q5002064
+  painter: Q160538
+  movement: sculpture-baroque
+  title:
+    fr: Buste de Costanza Bonarelli
+    en: Bust of Costanza Bonarelli
+- id: Q7848306
+  painter: Q160538
+  movement: sculpture-baroque
+  title:
+    fr: La Vérité dévoilée par le Temps
+    en: Truth Unveiled by Time
+- id: Q2928781
+  painter: Q160538
+  movement: sculpture-baroque
+  title:
+    fr: Buste de Louis XIV
+    en: Bust of Louis XIV
+- id: Q28812786
+  painter: Q318741
+  movement: sculpture-neoclassique
+  title:
+    fr: Buste de Benjamin Franklin
+    en: Bust of Benjamin Franklin
+- id: Q51724469
+  painter: Q318741
+  movement: sculpture-neoclassique
+  title:
+    fr: Sabine Houdon
+    en: Sabine Houdon
+- id: Q63809772
+  painter: Q318741
+  movement: sculpture-neoclassique
+  title:
+    fr: Buste de Voltaire
+    en: Bust of Voltaire
+- id: Q3984954
+  painter: Q5547
+  movement: sculpture-neoclassique
+  title:
+    fr: Thésée et le Minotaure
+    en: Theseus and the Minotaur
+- id: Q3717843
+  painter: Q5547
+  movement: sculpture-neoclassique
+  title:
+    fr: Hébé
+    en: Hebe
+- id: Q29383614
+  painter: Q5547
+  movement: sculpture-neoclassique
+  title:
+    fr: Persée triomphant
+    en: Perseus Triumphant
+- id: Q117521579
+  painter: Q47812
+  movement: sculpture-neoclassique
+  title:
+    fr: Ganymède et l'aigle de Jupiter
+    en: Ganymede with Jupiter's Eagle
+- id: Q87490351
+  painter: Q47812
+  movement: sculpture-neoclassique
+  title:
+    fr: Vénus à la pomme
+    en: Venus with the Apple
+- id: Q5113613
+  painter: Q47812
+  movement: sculpture-neoclassique
+  title:
+    fr: Christus
+    en: Christus
+- id: Q526178
+  painter: Q30755
+  movement: rodin-modernite
+  title:
+    fr: L'Âge d'airain
+    en: The Age of Bronze
+- id: Q2770535
+  painter: Q30755
+  movement: rodin-modernite
+  title:
+    fr: Monument à Balzac
+    en: Monument to Balzac
+- id: Q3205458
+  painter: Q30755
+  movement: rodin-modernite
+  title:
+    fr: L'Éternel Printemps
+    en: Eternal Springtime
+- id: Q11855751
+  painter: Q30755
+  movement: rodin-modernite
+  title:
+    fr: La Danaïde
+    en: The Danaid
+- id: Q31842466
+  painter: Q120582
+  movement: rodin-modernite
+  title:
+    fr: Sakountala
+    en: Sakuntala
+- id: Q106265262
+  painter: Q120582
+  movement: rodin-modernite
+  title:
+    fr: La Vague
+    en: The Wave
+- id: Q106314799
+  painter: Q120582
+  movement: rodin-modernite
+  title:
+    fr: Clotho
+    en: Clotho
+- id: Q87736909
+  painter: Q120582
+  movement: rodin-modernite
+  title:
+    fr: Les Causeuses
+    en: The Gossips
+- id: Q90602935
+  painter: Q153739
+  movement: avant-gardes-modernite
+  title:
+    fr: Berger des nuages
+    en: Cloud Shepherd
+- id: Q110826366
+  painter: Q153739
+  movement: avant-gardes-modernite
+  title:
+    fr: Scrutant l'horizon
+    en: Scanning the Horizon
+- id: Q5418545
+  painter: Q153739
+  movement: avant-gardes-modernite
+  title:
+    fr: Évocation d'une forme humaine, lunaire, spectrale
+    en: 'Evocation of a Form: Human, Lunar, Spectral'
+- id: Q19766366
+  painter: Q151097
+  movement: avant-gardes-modernite
+  title:
+    fr: Groupe familial
+    en: Family Group
+- id: Q19759502
+  painter: Q151097
+  movement: avant-gardes-modernite
+  title:
+    fr: Figure couchée en deux parties n° 5
+    en: Two Piece Reclining Figure No. 5
+- id: Q19759536
+  painter: Q151097
+  movement: avant-gardes-modernite
+  title:
+    fr: Motif vertical n° 1 (croix de Glenkiln)
+    en: 'Upright Motive No. 1: Glenkiln Cross'
+- id: Q19759382
+  painter: Q151097
+  movement: avant-gardes-modernite
+  title:
+    fr: Sheep Piece
+    en: Sheep Piece
+- id: Q99203688
+  painter: Q234109
+  movement: avant-gardes-modernite
+  title:
+    fr: Forme ovale (Trezion)
+    en: Oval Form (Trezion)
+- id: Q99203694
+  painter: Q234109
+  movement: avant-gardes-modernite
+  title:
+    fr: Sphère avec forme intérieure
+    en: Sphere with Inner Form
+- id: Q99203696
+  painter: Q234109
+  movement: avant-gardes-modernite
+  title:
+    fr: Carrés à deux cercles
+    en: Squares with Two Circles
+pairs:
+- id: canova-thorvaldsen
+  works:
+  - Q3717843
+  - Q87490351
+  clue:
+    fr: Canova fait avancer sa déesse dans un drapé qui vole, peau lustrée ; Thorvaldsen la tient immobile et
+      frontale, d'une beauté plus sévère.
+    en: Canova moves his goddess forward in flying drapery, her skin glossy; Thorvaldsen keeps his still and
+      frontal, with a sterner beauty.
+- id: rodin-claudel
+  works:
+  - Q3205458
+  - Q31842466
+  clue:
+    fr: Rodin jette les amants l'un sur l'autre dans un élan sensuel ; Claudel montre un abandon plus tendre,
+      la femme qui s'incline vers l'homme à genoux.
+    en: Rodin throws the lovers at each other in a sensual surge; Claudel shows a tenderer surrender, the woman
+      leaning towards the kneeling man.
+- id: arp-hepworth
+  works:
+  - Q5418545
+  - Q99203696
+  clue:
+    fr: Arp laisse pousser des formes molles et gonflées, comme des galets ou des bourgeons ; Hepworth part de
+      formes géométriques nettes, carré ou cercle, qu'elle perce.
+    en: Arp lets soft, swelling forms grow, like pebbles or buds; Hepworth starts from crisp geometric shapes,
+      a square or circle, which she pierces.
+- id: moore-hepworth
+  works:
+  - Q19759502
+  - Q99203694
+  clue:
+    fr: Moore garde toujours un corps couché, devenu paysage ; Hepworth part de formes géométriques pures, sphère
+      ou ovale, qu'elle creuse.
+    en: Moore always keeps a reclining body, turned into landscape; Hepworth starts from pure geometric forms,
+      a sphere or oval, which she hollows out.
+- id: michel-ange-bernin
+  works:
+  - Q3203231
+  - Q7848306
+  clue:
+    fr: Michel-Ange enferme un corps tordu dans le bloc, à peine dégagé ; Le Bernin ouvre la figure dans l'espace,
+      polie, drapée et en plein mouvement.
+    en: Michelangelo locks a twisting body inside the block, barely freed; Bernini opens the figure into space,
+      polished, draped and in full movement.
+sculptures:
+- id: Q702658
+  title:
+    fr: L'Homme-lion
+    en: The Lion-Man
+  year: -38000
+  year_end: -35000
+  circa: true
+  movement: prehistoire
+  region: west
+  origin:
+    fr: Paléolithique supérieur (aurignacien), Jura souabe (Allemagne)
+    en: Upper Palaeolithic (Aurignacian), Swabian Jura (Germany)
+  anonymous: true
+  place:
+    fr: Musée d'Ulm
+    en: Museum Ulm
+  note:
+    fr: 'Une des plus anciennes sculptures figuratives connues : un corps humain à tête de lion, taillé dans
+      une défense de mammouth.'
+    en: 'One of the oldest known figurative sculptures: a human body with a lion''s head, carved from a mammoth
+      tusk.'
+- id: Q131397
+  title:
+    fr: Vénus de Willendorf
+    en: Venus of Willendorf
+  year: -28000
+  year_end: -25000
+  circa: true
+  movement: prehistoire
+  region: west
+  origin:
+    fr: Paléolithique supérieur (gravettien), vallée du Danube (Autriche)
+    en: Upper Palaeolithic (Gravettian), Danube valley (Austria)
+  anonymous: true
+  place:
+    fr: Muséum d'histoire naturelle de Vienne
+    en: Natural History Museum, Vienna
+  note:
+    fr: 'Onze centimètres de calcaire peint à l''ocre : hanches et seins énormes, visage caché par une coiffe
+      en spirale.'
+    en: 'Eleven centimetres of limestone painted with ochre: huge hips and breasts, the face hidden under a
+      spiralling headdress.'
+- id: Q849063
+  title:
+    fr: Dame de Brassempouy
+    en: Venus of Brassempouy
+  year: -23000
+  circa: true
+  movement: prehistoire
+  region: west
+  origin:
+    fr: Paléolithique supérieur (gravettien), Landes (France)
+    en: Upper Palaeolithic (Gravettian), Landes (France)
+  anonymous: true
+  place:
+    fr: Musée d'Archéologie nationale, Saint-Germain-en-Laye
+    en: National Archaeological Museum, Saint-Germain-en-Laye
+  note:
+    fr: 'Une tête d''ivoire de trois centimètres, coiffée d''un quadrillage : l''un des plus anciens visages
+      humains sculptés.'
+    en: 'A three-centimetre ivory head with a grid-patterned hood: one of the oldest carved human faces.'
+- id: Q775405
+  title:
+    fr: Kouros de Kroisos
+    en: Kroisos Kouros
+  year: -530
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  origin:
+    fr: Grèce archaïque, Attique
+    en: Archaic Greece, Attica
+  anonymous: true
+  place:
+    fr: Musée national archéologique d'Athènes
+    en: National Archaeological Museum, Athens
+  note:
+    fr: 'Jeune homme nu, de face, un pied en avant, au sourire archaïque : il marquait la tombe d''un guerrier
+      tombé au combat.'
+    en: 'A naked youth, frontal, one foot forward, with the archaic smile: he marked the grave of a warrior
+      killed in battle.'
+- id: Q492894
+  title:
+    fr: Korè au péplos
+    en: Peplos Kore
+  year: -530
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  origin:
+    fr: Grèce archaïque, Acropole d'Athènes
+    en: Archaic Greece, Acropolis of Athens
+  anonymous: true
+  place:
+    fr: Musée de l'Acropole, Athènes
+    en: Acropolis Museum, Athens
+  note:
+    fr: 'Jeune fille offerte à la déesse, au sourire archaïque : des traces de peinture rappellent que les statues
+      grecques étaient colorées.'
+    en: 'A maiden offered to the goddess, with the archaic smile: traces of paint recall that Greek statues were
+      coloured.'
+- id: Q1230882
+  title:
+    fr: L'Aurige de Delphes
+    en: The Charioteer of Delphi
+  year: -474
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  origin:
+    fr: Grèce classique (style sévère), sanctuaire de Delphes
+    en: Classical Greece (Severe style), sanctuary of Delphi
+  anonymous: true
+  place:
+    fr: Musée archéologique de Delphes
+    en: Delphi Archaeological Museum
+  note:
+    fr: 'Rescapé d''un groupe de bronze offert pour une victoire de course de chars : yeux incrustés, tunique
+      aux plis droits comme une colonne.'
+    en: 'The survivor of a bronze group offered for a chariot-race victory: inlaid eyes, a tunic with folds as
+      straight as a column''s fluting.'
+- id: Q1573003
+  title:
+    fr: Dieu de l'Artémision
+    en: Artemision Bronze
+  year: -460
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  origin:
+    fr: Grèce classique (style sévère)
+    en: Classical Greece (Severe style)
+  anonymous: true
+  place:
+    fr: Musée national archéologique d'Athènes
+    en: National Archaeological Museum, Athens
+  note:
+    fr: 'Zeus ou Poséidon, bras tendus pour lancer une arme disparue : un rare grand bronze grec, repêché en
+      mer au cap Artémision.'
+    en: 'Zeus or Poseidon, arms outstretched to hurl a lost weapon: a rare large Greek bronze, recovered from
+      the sea off Cape Artemision.'
+- id: Q113686714
+  title:
+    fr: Guerrier A de Riace
+    en: Riace Warrior A
+  year: -460
+  year_end: -450
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  origin:
+    fr: Grèce classique, trouvé en mer en Calabre
+    en: Classical Greece, found in the sea off Calabria
+  anonymous: true
+  place:
+    fr: Musée national de la Grande-Grèce, Reggio de Calabre
+    en: National Museum of Magna Graecia, Reggio Calabria
+  note:
+    fr: 'Un des deux guerriers de bronze repêchés en 1972 : lèvres et tétons de cuivre, dents d''argent, yeux
+      de pierre.'
+    en: 'One of the two bronze warriors recovered from the sea in 1972: copper lips and nipples, silver teeth,
+      stone eyes.'
+- id: Q125810715
+  title:
+    fr: Le Discobole
+    en: Discobolus
+  year: -450
+  circa: true
+  copy_of:
+    fr: copie romaine du IIe s.
+    en: 2nd-century Roman copy
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Myron
+    en: Myron
+  place:
+    fr: Musée national romain (palais Massimo), Rome
+    en: National Roman Museum (Palazzo Massimo), Rome
+  note:
+    fr: 'L''athlète saisi à l''instant où il va lancer le disque : le bronze original est perdu, on le connaît
+      par cette copie en marbre dite Lancellotti.'
+    en: 'The athlete caught at the instant before he throws the discus: the bronze original is lost, known through
+      this marble copy called the Lancellotti.'
+- id: Q1518432
+  title:
+    fr: Hermès portant Dionysos enfant
+    en: Hermes and the Infant Dionysus
+  year: -340
+  circa: true
+  movement: grece-archaique-classique
+  region: west
+  attributed: true
+  place:
+    fr: Musée archéologique d'Olympie
+    en: Archaeological Museum of Olympia
+  note:
+    fr: 'Trouvé en 1877 dans le temple d''Héra à Olympie : le dieu s''appuie, déhanché, et tendait une grappe
+      au petit Dionysos.'
+    en: 'Found in 1877 in the Temple of Hera at Olympia: the god leans in a relaxed sway and once held out grapes
+      to the infant Dionysus.'
+- id: Q5148457
+  title:
+    fr: Aphrodite de Cnide
+    en: Aphrodite of Knidos
+  year: -350
+  circa: true
+  copy_of:
+    fr: copie romaine (Vénus Colonna)
+    en: Roman copy (the Colonna Venus)
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Praxitèle
+    en: Praxiteles
+  place:
+    fr: Musées du Vatican (musée Pio-Clementino)
+    en: Vatican Museums (Museo Pio-Clementino)
+  note:
+    fr: 'Le premier grand nu féminin de la sculpture grecque : la déesse surprise au bain, posant sa robe sur
+      une jarre.'
+    en: 'The first great female nude of Greek sculpture: the goddess surprised at her bath, laying her robe
+      on a jar.'
+- id: Q10856712
+  title:
+    fr: L'Apoxyomène
+    en: Apoxyomenos
+  year: -330
+  circa: true
+  copy_of:
+    fr: copie romaine du Ier s.
+    en: 1st-century Roman copy
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Lysippe
+    en: Lysippos
+  place:
+    fr: Musées du Vatican (musée Pio-Clementino)
+    en: Vatican Museums (Museo Pio-Clementino)
+  note:
+    fr: 'Un athlète qui racle sa peau au strigile : petite tête, corps élancé, bras tendu vers nous, le nouveau
+      canon de Lysippe.'
+    en: 'An athlete scraping his skin with a strigil: small head, slender body, arm stretched towards us, Lysippos''s
+      new canon.'
+- id: Q216402
+  title:
+    fr: Victoire de Samothrace
+    en: Winged Victory of Samothrace
+  year: -190
+  circa: true
+  movement: grece-hellenistique
+  region: west
+  origin:
+    fr: Grèce hellénistique, île de Samothrace
+    en: Hellenistic Greece, island of Samothrace
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'La déesse se pose sur une proue de navire, le vent plaque sa robe : elle domine l''escalier Daru du
+      Louvre depuis 1884.'
+    en: 'The goddess alights on a ship''s prow, the wind pressing her robe against her: she has crowned the
+      Louvre''s Daru staircase since 1884.'
+- id: Q151952
+  title:
+    fr: Vénus de Milo
+    en: Venus de Milo
+  year: -150
+  year_end: -125
+  circa: true
+  movement: grece-hellenistique
+  region: west
+  origin:
+    fr: Grèce hellénistique, île de Milos
+    en: Hellenistic Greece, island of Milos
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Aphrodite au drapé qui glisse sur les hanches, sans ses bras, perdus : la plus célèbre statue antique
+      du Louvre.'
+    en: 'Aphrodite with drapery slipping down her hips, her arms lost: the most famous ancient statue in the
+      Louvre.'
+- id: Q465762
+  title:
+    fr: Laocoon et ses fils
+    en: Laocoön and His Sons
+  year: -100
+  year_end: -31
+  century: true
+  movement: grece-hellenistique
+  region: west
+  sculptor_name:
+    fr: Agésandros, Athénodoros et Polydoros de Rhodes
+    en: Agesander, Athenodoros and Polydorus of Rhodes
+  place:
+    fr: Musées du Vatican (musée Pio-Clementino)
+    en: Vatican Museums (Museo Pio-Clementino)
+  note:
+    fr: 'Le prêtre troyen et ses fils étouffés par des serpents : un cri de pierre qui a bouleversé Michel-Ange.'
+    en: 'The Trojan priest and his sons crushed by serpents: a scream in stone that overwhelmed Michelangelo.'
+- id: Q848790
+  title:
+    fr: Galate mourant
+    en: Dying Gaul
+  year: -230
+  year_end: -220
+  circa: true
+  copy_of:
+    fr: copie romaine en marbre
+    en: Roman marble copy
+  movement: grece-hellenistique
+  region: west
+  origin:
+    fr: Grèce hellénistique, royaume de Pergame (Asie Mineure)
+    en: Hellenistic Greece, kingdom of Pergamon (Asia Minor)
+  anonymous: true
+  place:
+    fr: Musées du Capitole, Rome
+    en: Capitoline Museums, Rome
+  note:
+    fr: 'Un guerrier gaulois nu, torque au cou, qui s''effondre sur son bouclier : Pergame honore la bravoure
+      du vaincu.'
+    en: 'A naked Gaulish warrior, torc at his neck, collapsing onto his shield: Pergamon honours the courage
+      of the defeated.'
+- id: Q1398760
+  title:
+    fr: Pugiliste au repos
+    en: Boxer at Rest
+  year: -330
+  year_end: -50
+  circa: true
+  movement: grece-hellenistique
+  region: west
+  origin:
+    fr: Grèce hellénistique
+    en: Hellenistic Greece
+  anonymous: true
+  place:
+    fr: Musée national romain (palais Massimo), Rome
+    en: National Roman Museum (Palazzo Massimo), Rome
+  note:
+    fr: 'Un boxeur épuisé, nez cassé, oreilles tuméfiées, plaies de cuivre qui saignent : le réalisme hellénistique
+      à son comble.'
+    en: 'An exhausted boxer, broken nose, swollen ears, copper wounds that bleed: Hellenistic realism at its peak.'
+- id: Q681431
+  title:
+    fr: Faune Barberini
+    en: Barberini Faun
+  year: -220
+  circa: true
+  movement: grece-hellenistique
+  region: west
+  origin:
+    fr: Grèce hellénistique
+    en: Hellenistic Greece
+  anonymous: true
+  place:
+    fr: Glyptothèque de Munich
+    en: Glyptothek, Munich
+  note:
+    fr: 'Un satyre ivre endormi, jambes écartées, tête renversée : un abandon sensuel inédit dans la sculpture.'
+    en: 'A drunken satyr asleep, legs apart, head thrown back: a sensual abandon new to sculpture.'
+- id: Q619135
+  title:
+    fr: Apollon du Belvédère
+    en: Apollo Belvedere
+  year: -330
+  circa: true
+  copy_of:
+    fr: copie romaine du IIe s.
+    en: 2nd-century Roman copy
+  movement: grece-archaique-classique
+  region: west
+  attributed: true
+  place:
+    fr: Musées du Vatican (cour Octogone)
+    en: Vatican Museums (Octagonal Court)
+  note:
+    fr: 'Le dieu archer vient de tirer sa flèche : pour Winckelmann et les néoclassiques, l''idéal même de la
+      beauté.'
+    en: 'The archer god has just loosed his arrow: for Winckelmann and the Neoclassicists, the very ideal of
+      beauty.'
+- id: Q374591
+  title:
+    fr: Hercule Farnèse
+    en: Farnese Hercules
+  year: -320
+  circa: true
+  copy_of:
+    fr: copie romaine du IIIe s.
+    en: 3rd-century Roman copy
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Glycon d'Athènes, d'après Lysippe
+    en: Glykon of Athens, after Lysippos
+  place:
+    fr: Musée archéologique national de Naples
+    en: National Archaeological Museum, Naples
+  note:
+    fr: 'Le héros épuisé s''appuie sur sa massue et cache dans son dos les pommes des Hespérides, son dernier
+      exploit.'
+    en: 'The weary hero leans on his club and hides behind his back the apples of the Hesperides, his last labour.'
+- id: Q667124
+  title:
+    fr: Auguste de Prima Porta
+    en: Augustus of Prima Porta
+  year: -20
+  year_end: 20
+  circa: true
+  movement: rome-antique
+  region: west
+  origin:
+    fr: Rome antique, début de l'Empire
+    en: Ancient Rome, early Empire
+  anonymous: true
+  place:
+    fr: Musées du Vatican (Braccio Nuovo)
+    en: Vatican Museums (Braccio Nuovo)
+  note:
+    fr: 'L''empereur pieds nus comme un dieu, bras levé pour haranguer : sa cuirasse raconte la paix retrouvée
+      avec les Parthes.'
+    en: 'The emperor barefoot like a god, arm raised to address his troops: his breastplate tells of peace regained
+      with the Parthians.'
+- id: Q907387
+  title:
+    fr: Statue équestre de Marc Aurèle
+    en: Equestrian Statue of Marcus Aurelius
+  year: 175
+  circa: true
+  movement: rome-antique
+  region: west
+  origin:
+    fr: Rome antique, IIe siècle
+    en: Ancient Rome, 2nd century
+  anonymous: true
+  place:
+    fr: Musées du Capitole, Rome (copie sur la place)
+    en: Capitoline Museums, Rome (a copy stands in the square)
+  note:
+    fr: 'Seule grande statue équestre antique conservée : on la croyait celle de Constantin, l''empereur chrétien,
+      et on ne l''a pas fondue.'
+    en: 'The only large ancient equestrian statue to survive: it was taken for Constantine, the Christian emperor,
+      and so was not melted down.'
+- id: Q1289781
+  title:
+    fr: Colosse de Constantin
+    en: Colossus of Constantine
+  year: 312
+  year_end: 315
+  circa: true
+  movement: rome-antique
+  region: west
+  origin:
+    fr: Rome antique, Bas-Empire
+    en: Ancient Rome, late Empire
+  anonymous: true
+  place:
+    fr: Musées du Capitole (cour du palais des Conservateurs), Rome
+    en: Capitoline Museums (courtyard of the Palazzo dei Conservatori), Rome
+  note:
+    fr: 'Restes d''une statue assise de douze mètres : tête de 2,5 m aux yeux levés vers le ciel, main à l''index
+      dressé.'
+    en: 'The remains of a seated statue twelve metres high: a 2.5 m head with eyes raised to heaven, a hand with
+      its index finger pointing up.'
+- id: Q2570221
+  title:
+    fr: Les Tétrarques
+    en: Portrait of the Four Tetrarchs
+  year: 300
+  circa: true
+  movement: rome-antique
+  region: west
+  origin:
+    fr: Rome antique, Bas-Empire (Orient romain)
+    en: Ancient Rome, late Empire (Roman East)
+  anonymous: true
+  place:
+    fr: Basilique Saint-Marc, Venise
+    en: St Mark's Basilica, Venice
+  note:
+    fr: 'Quatre empereurs en porphyre qui s''étreignent, tous pareils : l''unité du pouvoir compte plus que le
+      portrait. Pillés à Constantinople en 1204.'
+    en: 'Four porphyry emperors embracing, all alike: the unity of power matters more than the likeness. Looted
+      from Constantinople in 1204.'
+- id: Q16864946
+  title:
+    fr: Le Doryphore
+    en: Doryphoros
+  year: -440
+  circa: true
+  copy_of:
+    fr: copie romaine de Pompéi
+    en: Roman copy from Pompeii
+  movement: grece-archaique-classique
+  region: west
+  sculptor_name:
+    fr: Polyclète
+    en: Polykleitos
+  place:
+    fr: Musée archéologique national de Naples
+    en: National Archaeological Museum, Naples
+  note:
+    fr: 'Le porteur de lance qui illustrait le « Canon » de Polyclète : chaque partie du corps mesurée sur
+      les autres, poids sur une jambe.'
+    en: 'The spear-bearer that illustrated Polykleitos''s "Canon": each part of the body measured against the
+      others, weight on one leg.'
+- id: Q368138
+  title:
+    fr: Palette de Narmer
+    en: Narmer Palette
+  year: -3100
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, époque de l'unification
+    en: Egypt, at the time of unification
+  anonymous: true
+  image: 'commons.wikimedia.org/Narmer Palette.jpg'
+  place:
+    fr: Musée égyptien du Caire
+    en: Egyptian Museum, Cairo
+  note:
+    fr: 'Le roi Narmer frappe un ennemi, coiffé de la couronne de Haute-Égypte, et défile de l''autre côté avec
+      celle de Basse-Égypte : l''unification du pays.'
+    en: 'King Narmer smites an enemy wearing the crown of Upper Egypt, and parades on the other side in that
+      of Lower Egypt: the unification of the country.'
+- id: Q130958
+  title:
+    fr: Le Grand Sphinx de Gizeh
+    en: The Great Sphinx of Giza
+  year: -2550
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Ancien Empire (IVe dynastie)
+    en: Egypt, Old Kingdom (4th Dynasty)
+  anonymous: true
+  place:
+    fr: Plateau de Gizeh (Égypte)
+    en: Giza plateau (Egypt)
+  note:
+    fr: 'Un lion à tête de roi taillé dans la roche du plateau, sans doute à l''image de Khéphren : le nez a
+      disparu depuis des siècles.'
+    en: 'A lion with a king''s head carved from the bedrock of the plateau, probably in the likeness of Khafre:
+      the nose has been gone for centuries.'
+- id: Q971646
+  title:
+    fr: Khéphren trônant
+    en: Khafre Enthroned
+  year: -2550
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Ancien Empire (IVe dynastie)
+    en: Egypt, Old Kingdom (4th Dynasty)
+  anonymous: true
+  place:
+    fr: Musée égyptien du Caire
+    en: Egyptian Museum, Cairo
+  note:
+    fr: 'Le pharaon assis, immobile pour l''éternité, protégé par le faucon Horus qui déploie ses ailes derrière
+      sa tête.'
+    en: 'The pharaoh seated, motionless for eternity, protected by the falcon Horus spreading its wings behind
+      his head.'
+- id: Q90568358
+  title:
+    fr: Mykérinos et la reine
+    en: Menkaure and His Queen
+  year: -2490
+  year_end: -2472
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Ancien Empire (IVe dynastie)
+    en: Egypt, Old Kingdom (4th Dynasty)
+  anonymous: true
+  place:
+    fr: Museum of Fine Arts, Boston
+    en: Museum of Fine Arts, Boston
+  note:
+    fr: 'Le roi, pied gauche en avant, et la reine qui l''enlace : le modèle du couple royal égyptien, laissé
+      inachevé.'
+    en: 'The king, left foot forward, and the queen embracing him: the model of the Egyptian royal couple, left
+      unfinished.'
+- id: Q378034
+  title:
+    fr: Le Scribe accroupi
+    en: The Seated Scribe
+  year: -2600
+  year_end: -2350
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Ancien Empire (Saqqarah)
+    en: Egypt, Old Kingdom (Saqqara)
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Un fonctionnaire en tailleur, papyrus déroulé sur les genoux : ses yeux de cristal de roche et de cuivre
+      semblent suivre le visiteur.'
+    en: 'An official sitting cross-legged, a papyrus unrolled on his knees: his eyes of rock crystal and copper
+      seem to follow the visitor.'
+- id: Q582172
+  title:
+    fr: Buste de Néfertiti
+    en: Bust of Nefertiti
+  year: -1345
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  attributed: true
+  place:
+    fr: Neues Museum, Berlin
+    en: Neues Museum, Berlin
+  note:
+    fr: 'La reine au long cou et à la haute couronne bleue, un œil resté sans incrustation : le
+      modèle de l''atelier, laissé inachevé.'
+    en: 'The queen with a long neck and tall blue crown, one eye never inlaid: a workshop model, left
+      unfinished.'
+- id: Q116275119
+  title:
+    fr: Hatchepsout assise
+    en: Seated Statue of Hatshepsut
+  year: -1479
+  year_end: -1458
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Nouvel Empire (XVIIIe dynastie)
+    en: Egypt, New Kingdom (18th Dynasty)
+  anonymous: true
+  place:
+    fr: Metropolitan Museum of Art, New York
+    en: Metropolitan Museum of Art, New York
+  note:
+    fr: 'Une femme pharaon, coiffe royale et pagne d''homme : son successeur fit briser ses statues, retrouvées
+      en morceaux à Deir el-Bahari.'
+    en: 'A woman pharaoh in the royal headdress and a man''s kilt: her successor had her statues smashed, found
+      in pieces at Deir el-Bahari.'
+- id: Q5149114
+  title:
+    fr: Colosses d'Akhenaton
+    en: Colossal Statues of Akhenaten
+  year: -1350
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Nouvel Empire (période amarnienne), Karnak
+    en: Egypt, New Kingdom (Amarna period), Karnak
+  anonymous: true
+  place:
+    fr: Musée égyptien du Caire
+    en: Egyptian Museum, Cairo
+  note:
+    fr: 'Visage allongé, lèvres épaisses, hanches larges : le pharaon de la révolution amarnienne rompt avec
+      l''idéal.'
+    en: 'An elongated face, thick lips, wide hips: the pharaoh of the Amarna revolution breaks with the ideal.'
+- id: Q131141
+  title:
+    fr: Le Jeune Memnon
+    en: Younger Memnon
+  year: -1250
+  circa: true
+  movement: egypte-ancienne
+  region: africa
+  origin:
+    fr: Égypte, Nouvel Empire (XIXe dynastie), Ramesseum de Thèbes
+    en: Egypt, New Kingdom (19th Dynasty), the Ramesseum at Thebes
+  anonymous: true
+  place:
+    fr: British Museum, Londres
+    en: British Museum, London
+  note:
+    fr: 'Le buste colossal de Ramsès II, arraché au Ramesseum en 1816 par Belzoni : il inspira à Shelley son poème
+      Ozymandias.'
+    en: 'The colossal bust of Ramesses II, removed from the Ramesseum in 1816 by Belzoni: it inspired Shelley''s
+      poem Ozymandias.'
+- id: Q112063813
+  title:
+    fr: Tête nok
+    en: Nok Head
+  year: -900
+  year_end: 200
+  circa: true
+  movement: afrique-de-l-ouest
+  region: africa
+  origin:
+    fr: Culture nok, Nigeria
+    en: Nok culture, Nigeria
+  anonymous: true
+  place:
+    fr: Musée du quai Branly – Jacques Chirac, exposée au Louvre (pavillon des Sessions)
+    en: Musée du quai Branly – Jacques Chirac, shown at the Louvre (Pavillon des Sessions)
+  note:
+    fr: 'Terre cuite aux yeux en amande à pupilles percées et à la coiffure travaillée : l''une des plus anciennes
+      sculptures d''Afrique subsaharienne.'
+    en: 'Terracotta with almond eyes, pierced pupils and an elaborate hairstyle: among the oldest sculptures of
+      sub-Saharan Africa.'
+- id: Q15409979
+  title:
+    fr: Tête d'Ife
+    en: Ife Head
+  year: 1300
+  year_end: 1499
+  century: true
+  movement: afrique-de-l-ouest
+  region: africa
+  origin:
+    fr: Royaume d'Ife (Yoruba), Nigeria
+    en: Kingdom of Ife (Yoruba), Nigeria
+  anonymous: true
+  place:
+    fr: British Museum, Londres
+    en: British Museum, London
+  note:
+    fr: 'Un roi coulé en laiton, visage strié de fines lignes : son naturalisme fit croire aux Européens qu''il
+      venait de Grèce.'
+    en: 'A king cast in brass, his face striated with fine lines: its naturalism made Europeans believe it came
+      from Greece.'
+- id: Q56398229
+  title:
+    fr: Masque de la reine mère Idia
+    en: Queen Mother Idia Mask
+  year: 1500
+  year_end: 1599
+  century: true
+  movement: afrique-de-l-ouest
+  region: africa
+  origin:
+    fr: Royaume du Bénin (Edo), Nigeria
+    en: Kingdom of Benin (Edo), Nigeria
+  anonymous: true
+  image: commons.wikimedia.org/Idia mask BM Af1910 5-13 1.jpg
+  place:
+    fr: British Museum, Londres
+    en: British Museum, London
+  note:
+    fr: 'Masque-pendentif d''ivoire porté par l''oba en l''honneur de sa mère : il est devenu l''emblème du
+      Festac, le festival des arts africains de Lagos en 1977.'
+    en: 'An ivory pendant mask worn by the oba in honour of his mother: it became the emblem of Festac, the
+      festival of African arts in Lagos in 1977.'
+- id: Q81384323
+  title:
+    fr: Figure de pouvoir mangaaka
+    en: Mangaaka Power Figure
+  year: 1850
+  year_end: 1875
+  circa: true
+  movement: afrique-centrale-australe
+  region: africa
+  origin:
+    fr: Kongo (Yombe), Afrique centrale
+    en: Kongo (Yombe), Central Africa
+  anonymous: true
+  place:
+    fr: Metropolitan Museum of Art, New York
+    en: Metropolitan Museum of Art, New York
+  note:
+    fr: 'Une figure de bois hérissée de clous et de lames : chaque clou planté scellait un serment ou un appel
+      à la justice.'
+    en: 'A wooden figure bristling with nails and blades: each nail driven in sealed an oath or an appeal for
+      justice.'
+- id: Q28223155
+  title:
+    fr: Rhinocéros d'or de Mapungubwe
+    en: Golden Rhinoceros of Mapungubwe
+  year: 1220
+  year_end: 1290
+  circa: true
+  movement: afrique-centrale-australe
+  region: africa
+  origin:
+    fr: Royaume de Mapungubwe, Afrique du Sud
+    en: Kingdom of Mapungubwe, South Africa
+  anonymous: true
+  place:
+    fr: Musée Mapungubwe, université de Pretoria
+    en: Mapungubwe Museum, University of Pretoria
+  note:
+    fr: 'Un petit rhinocéros de bois couvert de feuilles d''or, trouvé dans une tombe royale en 1933 : symbole
+      du pouvoir des rois.'
+    en: 'A small wooden rhinoceros covered in gold foil, found in a royal grave in 1933: a symbol of the kings''
+      power.'
+- id: Q24233915
+  title:
+    fr: Têtes de Lydenburg
+    en: Lydenburg Heads
+  year: 500
+  circa: true
+  movement: afrique-centrale-australe
+  region: africa
+  origin:
+    fr: Âge du fer, Mpumalanga (Afrique du Sud)
+    en: Iron Age, Mpumalanga (South Africa)
+  anonymous: true
+  place:
+    fr: Iziko South African Museum, Le Cap
+    en: Iziko South African Museum, Cape Town
+  note:
+    fr: 'Sept têtes de terre cuite aux yeux fendus, les plus anciennes sculptures d''Afrique australe : trouvées
+      dans les années 1950 par un adolescent.'
+    en: 'Seven terracotta heads with slit eyes, the oldest sculptures of southern Africa: found in the 1950s by a
+      teenage boy.'
+- id: Q25401986
+  title:
+    fr: Taureaux ailés de Khorsabad
+    en: Winged Bulls of Khorsabad
+  year: -713
+  year_end: -706
+  circa: true
+  movement: proche-orient-ancien
+  region: asia
+  origin:
+    fr: Assyrie, palais de Sargon II à Khorsabad (Irak)
+    en: Assyria, palace of Sargon II at Khorsabad (Iraq)
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris (cour Khorsabad)
+    en: Louvre, Paris (Cour Khorsabad)
+  note:
+    fr: 'Des génies protecteurs à tête d''homme, corps de taureau et ailes d''aigle : ils ont cinq pattes, pour
+      être complets de face comme de profil.'
+    en: 'Guardian spirits with a man''s head, a bull''s body and an eagle''s wings: they have five legs, to look
+      complete from the front and from the side.'
+- id: Q12397781
+  title:
+    fr: Code de Hammurabi
+    en: Code of Hammurabi
+  year: -1792
+  year_end: -1750
+  circa: true
+  movement: proche-orient-ancien
+  region: asia
+  origin:
+    fr: Babylonie (Mésopotamie)
+    en: Babylonia (Mesopotamia)
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Une stèle de basalte où le roi reçoit ses pouvoirs du dieu Shamash, au-dessus de 282 lois gravées.'
+    en: 'A basalt stele on which the king receives his powers from the god Shamash, above 282 engraved laws.'
+- id: Q897474
+  title:
+    fr: Stèle de victoire de Naram-Sin
+    en: Victory Stele of Naram-Sin
+  year: -2250
+  circa: true
+  movement: proche-orient-ancien
+  region: asia
+  origin:
+    fr: Empire d'Akkad (Mésopotamie)
+    en: Akkadian Empire (Mesopotamia)
+  anonymous: true
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Le roi coiffé de cornes divines gravit une montagne au-dessus de ses ennemis : emportée en Iran comme
+      butin, mille ans plus tard.'
+    en: 'The king, wearing a god''s horned helmet, climbs a mountain above his enemies: carried off to Iran as
+      booty a thousand years later.'
+- id: Q2915613
+  title:
+    fr: Bélier dans un fourré
+    en: Ram in a Thicket
+  year: -2600
+  circa: true
+  movement: proche-orient-ancien
+  region: asia
+  origin:
+    fr: Sumer, cimetière royal d'Ur (Irak)
+    en: Sumer, Royal Cemetery of Ur (Iraq)
+  anonymous: true
+  image: commons.wikimedia.org/Ram in a thicket - British.jpg
+  place:
+    fr: British Museum, Londres (son jumeau est à Philadelphie)
+    en: British Museum, London (its twin is in Philadelphia)
+  note:
+    fr: 'Un bouc dressé contre un arbuste d''or, toison de coquillage et de lapis-lazuli : trouvé écrasé dans
+      une tombe royale.'
+    en: 'A goat rearing against a golden bush, its fleece of shell and lapis lazuli: found crushed in a royal
+      grave.'
+- id: Q17008494
+  title:
+    fr: Danseuse de Mohenjo-daro
+    en: Dancing Girl of Mohenjo-daro
+  year: -2500
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Civilisation de l'Indus, Mohenjo-daro (Pakistan)
+    en: Indus civilisation, Mohenjo-daro (Pakistan)
+  anonymous: true
+  place:
+    fr: Musée national, New Delhi
+    en: National Museum, New Delhi
+  note:
+    fr: 'Une jeune femme de bronze de dix centimètres, main sur la hanche, bras chargé de bracelets : l''assurance
+      d''une civilisation urbaine.'
+    en: 'A ten-centimetre bronze young woman, hand on hip, arm loaded with bangles: the confidence of an urban
+      civilisation.'
+- id: Q60847016
+  title:
+    fr: Le Roi-Prêtre de Mohenjo-daro
+    en: The Priest-King of Mohenjo-daro
+  year: -2000
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Civilisation de l'Indus, Mohenjo-daro (Pakistan)
+    en: Indus civilisation, Mohenjo-daro (Pakistan)
+  anonymous: true
+  place:
+    fr: Musée national du Pakistan, Karachi
+    en: National Museum of Pakistan, Karachi
+  note:
+    fr: 'Un buste de stéatite à la barbe courte, au manteau orné de trèfles et aux yeux mi-clos : on ignore
+      qui il était.'
+    en: 'A steatite bust with a short beard, a cloak decorated with trefoils and half-closed eyes: no one knows
+      who he was.'
+- id: Q3595955
+  title:
+    fr: Chapiteau aux lions d'Ashoka
+    en: Lion Capital of Ashoka
+  year: -250
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Empire maurya, Sarnath (Inde)
+    en: Maurya Empire, Sarnath (India)
+  anonymous: true
+  place:
+    fr: Musée de Sarnath (Inde)
+    en: Sarnath Museum (India)
+  note:
+    fr: 'Quatre lions adossés qui rugissent aux quatre vents, au sommet d''un pilier de l''empereur bouddhiste :
+      l''emblème de l''Inde.'
+    en: 'Four lions back to back, roaring to the four winds, on top of the Buddhist emperor''s pillar: the emblem
+      of India.'
+- id: Q5274083
+  title:
+    fr: Yakshi de Didarganj
+    en: Didarganj Yakshi
+  year: -300
+  year_end: 200
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Inde ancienne, Pataliputra (Bihar)
+    en: Ancient India, Pataliputra (Bihar)
+  anonymous: true
+  place:
+    fr: Bihar Museum, Patna
+    en: Bihar Museum, Patna
+  note:
+    fr: 'Un esprit féminin de la fertilité, chasse-mouches à la main, en grès poli comme un miroir : retrouvée
+      en 1917 sur une berge du Gange.'
+    en: 'A female fertility spirit holding a fly whisk, in sandstone polished like a mirror: found in 1917 on a
+      bank of the Ganges.'
+- id: Q6580598
+  title:
+    fr: Bouddha debout du Gandhara
+    en: Standing Buddha from Gandhara
+  year: 100
+  year_end: 299
+  century: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Art du Gandhara (Pakistan actuel), Empire kouchan
+    en: Gandhara art (today's Pakistan), Kushan Empire
+  anonymous: true
+  place:
+    fr: Musée national de Tokyo
+    en: Tokyo National Museum
+  note:
+    fr: 'Un Bouddha drapé comme un Apollon grec, cheveux ondulés et toge à plis profonds : l''Inde rencontre l''art
+      grec venu avec Alexandre.'
+    en: 'A Buddha draped like a Greek Apollo, wavy hair and a deeply pleated robe: India meets the Greek art that
+      came with Alexander.'
+- id: Q104830278
+  title:
+    fr: Bouddha de Sarnath prêchant
+    en: Sarnath Buddha Preaching
+  year: 475
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Inde, Empire gupta, Sarnath
+    en: India, Gupta Empire, Sarnath
+  anonymous: true
+  place:
+    fr: Musée de Sarnath (Inde)
+    en: Sarnath Museum (India)
+  note:
+    fr: 'Le Bouddha assis fait tourner la roue de la Loi de ses doigts : corps lisse, yeux baissés, le sommet
+      de l''art gupta.'
+    en: 'The seated Buddha turns the Wheel of the Law with his fingers: smooth body, lowered eyes, the summit of
+      Gupta art.'
+- id: Q60762150
+  title:
+    fr: Shiva Nataraja
+    en: Shiva Nataraja
+  year: 1000
+  circa: true
+  movement: inde
+  region: asia
+  origin:
+    fr: Inde du Sud, dynastie Chola (Tamil Nadu)
+    en: South India, Chola dynasty (Tamil Nadu)
+  anonymous: true
+  place:
+    fr: Cleveland Museum of Art
+    en: Cleveland Museum of Art
+  note:
+    fr: 'Shiva danse la destruction et la recréation du monde dans un cercle de flammes, écrasant le nain de
+      l''ignorance.'
+    en: 'Shiva dances the destruction and re-creation of the world in a ring of flames, trampling the dwarf
+      of ignorance.'
+- id: Q10565984
+  title:
+    fr: Grand personnage debout de Sanxingdui
+    en: Sanxingdui Bronze Standing Figure
+  year: -1200
+  year_end: -1100
+  circa: true
+  movement: chine-ancienne
+  region: asia
+  origin:
+    fr: Culture de Sanxingdui, Sichuan (Chine)
+    en: Sanxingdui culture, Sichuan (China)
+  anonymous: true
+  place:
+    fr: Musée de Sanxingdui, Guanghan
+    en: Sanxingdui Museum, Guanghan
+  note:
+    fr: 'Un personnage de bronze de 2,6 m aux mains énormes refermées sur un objet disparu : une culture révélée
+      par les fosses découvertes en 1986.'
+    en: 'A 2.6 m bronze figure with huge hands closed around a lost object: a culture revealed by the pits found in
+      1986.'
+- id: Q47672
+  title:
+    fr: L'Armée de terre cuite
+    en: The Terracotta Army
+  year: -210
+  circa: true
+  movement: chine-ancienne
+  region: asia
+  origin:
+    fr: Chine, dynastie Qin
+    en: China, Qin dynasty
+  anonymous: true
+  place:
+    fr: Mausolée de Qin Shi Huang, près de Xi'an
+    en: Mausoleum of Qin Shi Huang, near Xi'an
+  note:
+    fr: 'Près de huit mille soldats grandeur nature, tous différents, enterrés pour garder le premier empereur
+      dans la mort.'
+    en: 'Some eight thousand life-size soldiers, all different, buried to guard the first emperor in death.'
+- id: Q15914818
+  title:
+    fr: Cheval volant de Gansu
+    en: Flying Horse of Gansu
+  year: 100
+  year_end: 199
+  century: true
+  movement: chine-ancienne
+  region: asia
+  origin:
+    fr: Chine, dynastie des Han orientaux
+    en: China, Eastern Han dynasty
+  anonymous: true
+  place:
+    fr: Musée provincial du Gansu, Lanzhou
+    en: Gansu Provincial Museum, Lanzhou
+  note:
+    fr: 'Un cheval au galop dont un seul sabot touche terre, posé sur une hirondelle en vol : l''emblème du tourisme
+      chinois.'
+    en: 'A galloping horse with only one hoof touching the ground, resting on a swallow in flight: the emblem of
+      Chinese tourism.'
+- id: Q205131
+  title:
+    fr: Grand Bouddha de Leshan
+    en: Leshan Giant Buddha
+  year: 713
+  year_end: 803
+  movement: chine-ancienne
+  region: asia
+  origin:
+    fr: Chine, dynastie Tang (Sichuan)
+    en: China, Tang dynasty (Sichuan)
+  anonymous: true
+  place:
+    fr: Leshan, au confluent de trois rivières (Sichuan)
+    en: Leshan, where three rivers meet (Sichuan)
+  note:
+    fr: 'Soixante et onze mètres taillés dans la falaise : le plus grand Bouddha de pierre du monde, censé calmer
+      les eaux.'
+    en: 'Seventy-one metres carved into the cliff: the largest stone Buddha in the world, meant to calm the waters.'
+- id: Q11526469
+  title:
+    fr: Grand Bouddha de Nara
+    en: Great Buddha of Nara
+  year: 752
+  movement: japon-bouddhique
+  region: asia
+  origin:
+    fr: Japon, époque de Nara
+    en: Japan, Nara period
+  anonymous: true
+  place:
+    fr: Temple Tōdai-ji, Nara
+    en: Tōdai-ji temple, Nara
+  note:
+    fr: 'Un Bouddha cosmique de bronze de quinze mètres, consacré en 752 : la tête et les mains ont été refondues
+      après des incendies.'
+    en: 'A fifteen-metre bronze cosmic Buddha, consecrated in 752: the head and hands were recast after fires.'
+- id: Q123247717
+  title:
+    fr: Ashura du Kōfuku-ji
+    en: Ashura of Kōfuku-ji
+  year: 734
+  movement: japon-bouddhique
+  region: asia
+  origin:
+    fr: Japon, époque de Nara
+    en: Japan, Nara period
+  anonymous: true
+  place:
+    fr: Pavillon des trésors nationaux du Kōfuku-ji, Nara
+    en: National Treasure Hall of Kōfuku-ji, Nara
+  note:
+    fr: 'Un dieu guerrier à trois visages et six bras, au regard d''adolescent inquiet, en laque sèche : la statue
+      la plus aimée du Japon.'
+    en: 'A warrior god with three faces and six arms, with the anxious look of a teenager, in dry lacquer: Japan''s
+      best-loved statue.'
+- id: Q17635755
+  title:
+    fr: Les Niō du Tōdai-ji
+    en: The Niō of Tōdai-ji
+  year: 1203
+  movement: japon-bouddhique
+  region: asia
+  sculptor_name:
+    fr: Unkei et Kaikei, avec Jōkaku et Tankei
+    en: Unkei and Kaikei, with Jōkaku and Tankei
+  place:
+    fr: Grande porte du Sud (Nandaimon), temple Tōdai-ji, Nara
+    en: Great South Gate (Nandaimon), Tōdai-ji temple, Nara
+  note:
+    fr: 'Deux gardiens de bois de plus de huit mètres, muscles saillants, bouche ouverte et fermée : sculptés
+      en soixante-neuf jours.'
+    en: 'Two wooden guardians over eight metres tall, bulging muscles, one mouth open and one closed: carved in
+      sixty-nine days.'
+- id: Q12366269
+  title:
+    fr: Grand Bouddha de Kamakura
+    en: Great Buddha of Kamakura
+  year: 1252
+  circa: true
+  movement: japon-bouddhique
+  region: asia
+  origin:
+    fr: Japon, époque de Kamakura
+    en: Japan, Kamakura period
+  anonymous: true
+  place:
+    fr: Temple Kōtoku-in, Kamakura
+    en: Kōtoku-in temple, Kamakura
+  note:
+    fr: 'Un Bouddha Amida de bronze de plus de onze mètres, assis en plein air depuis qu''un raz-de-marée emporta
+      son pavillon en 1498.'
+    en: 'A bronze Amida Buddha over eleven metres high, sitting in the open air since a tsunami washed away its
+      hall in 1498.'
+- id: Q16681579
+  title:
+    fr: Tête colossale olmèque
+    en: Olmec Colossal Head
+  year: -1200
+  year_end: -900
+  circa: true
+  movement: olmeques
+  region: americas
+  origin:
+    fr: Civilisation olmèque, San Lorenzo (golfe du Mexique)
+    en: Olmec civilisation, San Lorenzo (Gulf of Mexico)
+  anonymous: true
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'Un souverain casqué taillé dans un bloc de basalte de plusieurs tonnes, traîné sur des dizaines de
+      kilomètres.'
+    en: 'A helmeted ruler carved from a basalt boulder weighing several tonnes, dragged for dozens of kilometres.'
+- id: Q3241673
+  title:
+    fr: Linteau 24 de Yaxchilan
+    en: Yaxchilan Lintel 24
+  year: 725
+  circa: true
+  movement: mayas
+  region: americas
+  origin:
+    fr: Civilisation maya, Yaxchilan (Chiapas, Mexique)
+    en: Maya civilisation, Yaxchilan (Chiapas, Mexico)
+  anonymous: true
+  place:
+    fr: British Museum, Londres
+    en: British Museum, London
+  note:
+    fr: 'La reine Dame Xoc passe une corde garnie d''épines à travers sa langue, devant le roi qui tient une
+      torche : un sacrifice de sang.'
+    en: 'Lady Xoc pulls a thorned rope through her tongue before the king, who holds a torch: a blood sacrifice.'
+- id: Q54690126
+  title:
+    fr: Masque funéraire de Pakal
+    en: Death Mask of Pakal
+  year: 683
+  movement: mayas
+  region: americas
+  origin:
+    fr: Civilisation maya, Palenque (Chiapas, Mexique)
+    en: Maya civilisation, Palenque (Chiapas, Mexico)
+  anonymous: true
+  image: commons.wikimedia.org/Jade Mask of Pakal - National Museum of Antropology - Mexico 2024.jpg
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'Une mosaïque de jade, yeux de coquillage et d''obsidienne, posée sur le visage du roi dans son tombeau
+      du temple des Inscriptions.'
+    en: 'A jade mosaic with shell and obsidian eyes, laid on the king''s face in his tomb in the Temple of the
+      Inscriptions.'
+- id: Q1622223
+  title:
+    fr: Coatlicue
+    en: Coatlicue
+  year: 1487
+  year_end: 1521
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Mexicas), Tenochtitlan
+    en: Aztecs (Mexica), Tenochtitlan
+  anonymous: true
+  place:
+    fr: Musée national d'anthropologie, Mexico
+    en: National Museum of Anthropology, Mexico City
+  note:
+    fr: 'La mère des dieux, décapitée : deux serpents forment sa tête, et elle porte un collier de cœurs et de
+      mains.'
+    en: 'The mother of the gods, beheaded: two serpents form her head, and she wears a necklace of hearts and
+      hands.'
+- id: Q3321161
+  title:
+    fr: Monolithe de Tlaltecuhtli
+    en: Tlaltecuhtli Monolith
+  year: 1500
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Mexicas), Templo Mayor de Tenochtitlan
+    en: Aztecs (Mexica), Templo Mayor of Tenochtitlan
+  anonymous: true
+  place:
+    fr: Musée du Templo Mayor, Mexico
+    en: Templo Mayor Museum, Mexico City
+  note:
+    fr: 'La déesse de la terre accroupie pour enfanter et dévorer, encore peinte : le plus grand monolithe aztèque,
+      découvert en 2006.'
+    en: 'The earth goddess squatting to give birth and to devour, still painted: the largest Aztec monolith, discovered
+      in 2006.'
+- id: Q109929993
+  title:
+    fr: Guerrier aigle
+    en: Eagle Warrior
+  year: 1440
+  year_end: 1469
+  circa: true
+  movement: azteques
+  region: americas
+  origin:
+    fr: Aztèques (Mexicas), Templo Mayor de Tenochtitlan
+    en: Aztecs (Mexica), Templo Mayor of Tenochtitlan
+  anonymous: true
+  place:
+    fr: Musée du Templo Mayor, Mexico
+    en: Templo Mayor Museum, Mexico City
+  note:
+    fr: 'Un guerrier d''élite en terre cuite grandeur nature, le visage dans un bec d''aigle, bras prêts à
+      battre comme des ailes.'
+    en: 'A life-size terracotta elite warrior, his face inside an eagle''s beak, arms ready to beat like wings.'
+- id: Q1444526
+  title:
+    fr: Le Lanzón
+    en: The Lanzón
+  year: -900
+  year_end: -500
+  circa: true
+  movement: andes
+  region: americas
+  origin:
+    fr: Culture chavín, Chavín de Huántar (Pérou)
+    en: Chavín culture, Chavín de Huántar (Peru)
+  anonymous: true
+  place:
+    fr: Galerie souterraine du temple de Chavín de Huántar (Pérou)
+    en: Underground gallery of the temple of Chavín de Huántar (Peru)
+  note:
+    fr: 'Un monolithe en forme de lance, au dieu aux crocs de félin, dressé au carrefour de couloirs obscurs
+      du temple.'
+    en: 'A lance-shaped monolith with a fanged feline god, standing where the dark passages of the temple cross.'
+- id: Q3972841
+  title:
+    fr: Stèle Raimondi
+    en: Raimondi Stela
+  year: -900
+  year_end: -200
+  circa: true
+  movement: andes
+  region: americas
+  origin:
+    fr: Culture chavín, Chavín de Huántar (Pérou)
+    en: Chavín culture, Chavín de Huántar (Peru)
+  anonymous: true
+  image: commons.wikimedia.org/Estela Raimondi.JPG
+  place:
+    fr: Musée national d'archéologie, d'anthropologie et d'histoire du Pérou, Lima
+    en: National Museum of Archaeology, Anthropology and History of Peru, Lima
+  note:
+    fr: 'Un dieu aux bâtons, coiffé d''une cascade de crocs et de serpents : retournée, l''image montre d''autres
+      visages.'
+    en: 'A staff god topped by a cascade of fangs and serpents: turned upside down, the image reveals other faces.'
+- id: Q9034613
+  title:
+    fr: Monolithe Ponce
+    en: Ponce Monolith
+  year: 500
+  year_end: 800
+  circa: true
+  movement: andes
+  region: americas
+  origin:
+    fr: Culture de Tiwanaku, lac Titicaca (Bolivie)
+    en: Tiwanaku culture, Lake Titicaca (Bolivia)
+  anonymous: true
+  place:
+    fr: Temple de Kalasasaya, Tiwanaku (Bolivie)
+    en: Kalasasaya temple, Tiwanaku (Bolivia)
+  note:
+    fr: 'Un dignitaire de pierre raide comme un pilier, un vase et un sceptre en main, le corps couvert de motifs
+      gravés.'
+    en: 'A stone dignitary as stiff as a pillar, holding a vessel and a sceptre, his body covered in incised
+      patterns.'
+- id: Q2040958
+  title:
+    fr: Hoa Hakananai'a
+    en: Hoa Hakananai'a
+  year: 1000
+  year_end: 1200
+  circa: true
+  movement: rapa-nui
+  region: americas
+  origin:
+    fr: Rapa Nui (île de Pâques, Chili)
+    en: Rapa Nui (Easter Island, Chile)
+  anonymous: true
+  place:
+    fr: British Museum, Londres
+    en: British Museum, London
+  note:
+    fr: 'Un moai de basalte dont le dos est gravé d''hommes-oiseaux : emporté en 1868, Rapa Nui en demande le
+      retour.'
+    en: 'A basalt moai whose back is carved with birdmen: taken away in 1868, Rapa Nui asks for its return.'
+- id: Q3448354
+  title:
+    fr: Ahu Tongariki
+    en: Ahu Tongariki
+  year: 1250
+  year_end: 1500
+  circa: true
+  movement: rapa-nui
+  region: americas
+  origin:
+    fr: Rapa Nui (île de Pâques, Chili)
+    en: Rapa Nui (Easter Island, Chile)
+  anonymous: true
+  place:
+    fr: Côte sud-est de Rapa Nui (île de Pâques)
+    en: South-east coast of Rapa Nui (Easter Island)
+  note:
+    fr: 'Quinze moai alignés sur leur plateforme, dos à la mer : renversés au XIXe siècle et par un tsunami en
+      1960, relevés dans les années 1990.'
+    en: 'Fifteen moai lined up on their platform with their backs to the sea: toppled in the 19th century and by
+      a tsunami in 1960, raised again in the 1990s.'
+- id: Q79961
+  title:
+    fr: Christ Rédempteur
+    en: Christ the Redeemer
+  year: 1922
+  year_end: 1931
+  movement: statuaire-publique
+  region: americas
+  sculptor_name:
+    fr: Paul Landowski (d'après un dessin de Carlos Oswald)
+    en: Paul Landowski (after a design by Carlos Oswald)
+  place:
+    fr: Mont Corcovado, Rio de Janeiro
+    en: Corcovado mountain, Rio de Janeiro
+  note:
+    fr: 'Trente mètres de béton couvert de mosaïque de stéatite, bras ouverts au-dessus de la baie : la tête et
+      les mains ont été modelées à Paris.'
+    en: 'Thirty metres of concrete covered in soapstone mosaic, arms open above the bay: the head and hands were
+      modelled in Paris.'
+- id: Q103425693
+  title:
+    fr: Le Corbeau et les premiers hommes
+    en: The Raven and the First Men
+  year: 1978
+  year_end: 1980
+  movement: sculpture-contemporaine
+  region: americas
+  sculptor_name:
+    fr: Bill Reid
+    en: Bill Reid
+  place:
+    fr: Musée d'anthropologie de l'université de la Colombie-Britannique, Vancouver
+    en: Museum of Anthropology at the University of British Columbia, Vancouver
+  note:
+    fr: 'Le Corbeau du mythe haïda ouvre une coquille d''où sortent les premiers humains : un bloc de cèdre jaune
+      sculpté par un artiste haïda.'
+    en: 'The Raven of Haida myth prises open a clam shell from which the first humans emerge: a block of yellow
+      cedar carved by a Haida artist.'
+- id: Q3497606
+  title:
+    fr: Majesté de sainte Foy
+    en: Reliquary Statue of Saint Foy
+  year: 800
+  year_end: 999
+  century: true
+  movement: art-roman
+  region: west
+  origin:
+    fr: Art préroman et roman, Rouergue (France)
+    en: Pre-Romanesque and Romanesque art, Rouergue (France)
+  anonymous: true
+  place:
+    fr: Trésor de l'abbatiale Sainte-Foy de Conques
+    en: Treasury of the abbey church of Sainte-Foy, Conques
+  note:
+    fr: 'Une statue-reliquaire d''or et de pierreries, au regard fixe : elle attirait les pèlerins de Compostelle
+      à Conques.'
+    en: 'A reliquary statue of gold and gems with a staring gaze: it drew pilgrims on the way to Compostela to
+      Conques.'
+- id: Q653601
+  title:
+    fr: Croix de Géron
+    en: Gero Cross
+  year: 965
+  year_end: 970
+  circa: true
+  movement: art-roman
+  region: west
+  origin:
+    fr: Art ottonien, Cologne (Allemagne)
+    en: Ottonian art, Cologne (Germany)
+  anonymous: true
+  place:
+    fr: Cathédrale de Cologne
+    en: Cologne Cathedral
+  note:
+    fr: 'Le plus ancien grand crucifix sculpté d''Occident : un Christ mort, ventre affaissé, tête tombée sur
+      l''épaule.'
+    en: 'The oldest large carved crucifix in the West: a dead Christ, belly sagging, head fallen onto his
+      shoulder.'
+- id: Q3213092
+  title:
+    fr: La Tentation d'Ève
+    en: The Temptation of Eve
+  year: 1130
+  circa: true
+  movement: art-roman
+  region: west
+  attributed: true
+  place:
+    fr: Musée Rolin, Autun
+    en: Musée Rolin, Autun
+  note:
+    fr: 'Ève allongée, comme rampant, cueille le fruit en chuchotant : fragment du linteau de la cathédrale
+      d''Autun.'
+    en: 'Eve lying down, as if crawling, picks the fruit as she whispers: a fragment of the lintel of Autun Cathedral.'
+- id: Q217796
+  title:
+    fr: Pièces d'échecs de Lewis
+    en: Lewis Chessmen
+  year: 1150
+  year_end: 1200
+  circa: true
+  movement: art-roman
+  region: west
+  origin:
+    fr: Art roman, Scandinavie (Norvège ?)
+    en: Romanesque art, Scandinavia (Norway?)
+  anonymous: true
+  place:
+    fr: British Museum, Londres, et National Museum of Scotland, Édimbourg
+    en: British Museum, London, and National Museum of Scotland, Edinburgh
+  note:
+    fr: 'Rois, reines, évêques et guerriers mordant leur bouclier, en ivoire de morse : trouvés en 1831 sur
+      l''île de Lewis, en Écosse.'
+    en: 'Kings, queens, bishops and warriors biting their shields, in walrus ivory: found in 1831 on the
+      Isle of Lewis, in Scotland.'
+- id: Q680156
+  title:
+    fr: Le Cavalier de Bamberg
+    en: The Bamberg Horseman
+  year: 1225
+  year_end: 1237
+  circa: true
+  movement: art-gothique
+  region: west
+  origin:
+    fr: Art gothique, Franconie (Allemagne)
+    en: Gothic art, Franconia (Germany)
+  anonymous: true
+  place:
+    fr: Cathédrale de Bamberg
+    en: Bamberg Cathedral
+  note:
+    fr: 'Premier cavalier grandeur nature depuis l''Antiquité : un roi inconnu, idéal du chevalier, sur une console
+      feuillagée.'
+    en: 'The first life-size horseman since antiquity: an unknown king, the ideal knight, on a leafy bracket.'
+- id: Q186494
+  title:
+    fr: Uta de Naumbourg
+    en: Uta of Naumburg
+  year: 1245
+  year_end: 1260
+  circa: true
+  movement: art-gothique
+  region: west
+  place:
+    fr: Cathédrale de Naumbourg
+    en: Naumburg Cathedral
+  note:
+    fr: 'Une fondatrice de la cathédrale, col du manteau relevé contre la joue : un portrait si vivant qu''elle
+      est devenue l''icône du Moyen Âge allemand.'
+    en: 'A founder of the cathedral, her cloak collar drawn up to her cheek: a portrait so alive that she became
+      the icon of the German Middle Ages.'
+- id: Q3201978
+  title:
+    fr: L'Ange au sourire
+    en: The Smiling Angel
+  year: 1240
+  circa: true
+  movement: art-gothique
+  region: west
+  origin:
+    fr: Art gothique, Champagne (France)
+    en: Gothic art, Champagne (France)
+  anonymous: true
+  place:
+    fr: Cathédrale Notre-Dame de Reims (portail nord de la façade)
+    en: Reims Cathedral (north portal of the west front)
+  note:
+    fr: 'Le sourire qui illumine le gothique : décapité par un obus en 1914, l''ange a été restauré et remis
+      en place en 1926.'
+    en: 'The smile that lights up the Gothic: beheaded by a shell in 1914, the angel was restored and put back
+      in 1926.'
+- id: Q2094562
+  title:
+    fr: Pietà Röttgen
+    en: Röttgen Pietà
+  year: 1300
+  year_end: 1325
+  circa: true
+  movement: art-gothique
+  region: west
+  origin:
+    fr: Art gothique tardif, Rhénanie (Allemagne)
+    en: Late Gothic art, Rhineland (Germany)
+  anonymous: true
+  place:
+    fr: LVR-LandesMuseum, Bonn
+    en: LVR-LandesMuseum, Bonn
+  note:
+    fr: 'Un Christ décharné aux plaies en grappes sur les genoux de sa mère : une image de douleur faite pour
+      la dévotion privée.'
+    en: 'An emaciated Christ, wounds like clusters of grapes, across his mother''s knees: an image of grief made
+      for private devotion.'
+- id: Q1541884
+  title:
+    fr: Le Puits de Moïse
+    en: The Well of Moses
+  year: 1395
+  year_end: 1405
+  movement: art-gothique
+  region: west
+  sculptor_name:
+    fr: Claus Sluter, avec Claus de Werve (peint par Jean Malouel)
+    en: Claus Sluter, with Claus de Werve (painted by Jean Malouel)
+  place:
+    fr: Chartreuse de Champmol, Dijon
+    en: Chartreuse de Champmol, Dijon
+  note:
+    fr: 'Six prophètes grandeur nature autour du socle d''un calvaire disparu : Moïse, cornu et barbu, ouvre
+      le réalisme bourguignon.'
+    en: 'Six life-size prophets around the base of a lost Calvary: horned, bearded Moses opens Burgundian realism.'
+- id: Q963460
+  title:
+    fr: Retable de Veit Stoss
+    en: Veit Stoss Altarpiece
+  year: 1477
+  year_end: 1489
+  movement: art-gothique
+  region: west
+  place:
+    fr: Basilique Notre-Dame, Cracovie
+    en: St Mary's Basilica, Kraków
+  note:
+    fr: 'Le plus grand retable gothique d''Europe, en bois de tilleul peint et doré : la Dormition de la Vierge
+      au centre, apôtres de près de trois mètres.'
+    en: 'The largest Gothic altarpiece in Europe, in painted and gilded limewood: the Dormition of the Virgin
+      at its centre, with apostles nearly three metres tall.'
+- id: Q2480856
+  title:
+    fr: La Porte du Paradis
+    en: The Gates of Paradise
+  year: 1425
+  year_end: 1452
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Museo dell'Opera del Duomo, Florence (copie au baptistère)
+    en: Museo dell'Opera del Duomo, Florence (a copy is on the Baptistery)
+  note:
+    fr: 'Dix panneaux de bronze doré où la perspective creuse l''espace : Michel-Ange les jugea dignes d''être
+      les portes du paradis.'
+    en: 'Ten gilt bronze panels in which perspective opens up space: Michelangelo judged them worthy to be the
+      gates of Paradise.'
+- id: Q735085
+  title:
+    fr: David de bronze
+    en: Bronze David
+  year: 1440
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Musée national du Bargello, Florence
+    en: Bargello National Museum, Florence
+  note:
+    fr: 'Le premier nu masculin en bronze, isolé, depuis l''Antiquité : un adolescent au chapeau fleuri, le pied
+      sur la tête de Goliath.'
+    en: 'The first free-standing bronze male nude since antiquity: a youth in a garlanded hat, his foot on Goliath''s
+      head.'
+- id: Q771017
+  title:
+    fr: Le Gattamelata
+    en: Gattamelata
+  year: 1445
+  year_end: 1453
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Piazza del Santo, Padoue
+    en: Piazza del Santo, Padua
+  note:
+    fr: 'Un condottiere en armure sur son cheval de guerre : la première grande statue équestre de bronze depuis
+      Marc Aurèle.'
+    en: 'A condottiere in armour on his warhorse: the first large bronze equestrian statue since Marcus Aurelius.'
+- id: Q3275776
+  title:
+    fr: Marie-Madeleine pénitente
+    en: Penitent Magdalene
+  year: 1453
+  year_end: 1455
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Museo dell'Opera del Duomo, Florence
+    en: Museo dell'Opera del Duomo, Florence
+  note:
+    fr: 'Une sainte décharnée, couverte de ses seuls cheveux, mains presque jointes : du bois peint qui montre
+      la vieillesse sans pitié.'
+    en: 'An emaciated saint, clothed only in her hair, hands almost joined: painted wood that shows old age without
+      mercy.'
+- id: Q3947208
+  title:
+    fr: Saint Georges
+    en: Saint George
+  year: 1415
+  year_end: 1417
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Musée national du Bargello, Florence
+    en: Bargello National Museum, Florence
+  note:
+    fr: 'Le jeune chevalier, campé sur ses deux jambes, regard tendu : fait pour une niche d''Orsanmichele, où
+      une copie le remplace.'
+    en: 'The young knight, firmly planted on both legs, his gaze tense: made for a niche of Orsanmichele, where
+      a copy now stands.'
+- id: Q2415504
+  title:
+    fr: David et la tête de Goliath
+    en: David with the Head of Goliath
+  year: 1466
+  year_end: 1469
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Musée national du Bargello, Florence
+    en: Bargello National Museum, Florence
+  note:
+    fr: 'Un David élégant en tunique courte, main sur la hanche : on y a longtemps vu les traits du jeune Léonard,
+      élève de l''atelier.'
+    en: 'An elegant David in a short tunic, hand on hip: people long saw in him the features of the young Leonardo,
+      a pupil in the workshop.'
+- id: Q473237
+  title:
+    fr: Statue équestre du Colleone
+    en: Equestrian Statue of Bartolomeo Colleoni
+  year: 1480
+  year_end: 1496
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Campo Santi Giovanni e Paolo, Venise
+    en: Campo Santi Giovanni e Paolo, Venice
+  note:
+    fr: 'Un condottiere au visage farouche, dressé sur ses étriers : le modèle est de Verrocchio, la fonte achevée
+      après sa mort par Alessandro Leopardi.'
+    en: 'A fierce-faced condottiere rising in his stirrups: Verrocchio made the model, and Alessandro Leopardi
+      finished the casting after his death.'
+- id: Q235242
+  title:
+    fr: La Pietà
+    en: Pietà
+  year: 1498
+  year_end: 1499
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Basilique Saint-Pierre, Vatican
+    en: St Peter's Basilica, Vatican City
+  note:
+    fr: 'Une Vierge très jeune tient son fils mort sur ses genoux : la seule œuvre que Michel-Ange ait signée,
+      sur la bande qui barre sa poitrine.'
+    en: 'A very young Virgin holds her dead son on her lap: the only work Michelangelo ever signed, on the sash
+      across her breast.'
+- id: Q179900
+  title:
+    fr: David
+    en: David
+  year: 1501
+  year_end: 1504
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Galleria dell'Accademia, Florence (copie sur la place de la Seigneurie)
+    en: Galleria dell'Accademia, Florence (a copy stands in Piazza della Signoria)
+  note:
+    fr: 'Plus de cinq mètres de marbre : David avant le combat, regard tendu vers Goliath, devenu l''emblème
+      de la république florentine.'
+    en: 'More than five metres of marble: David before the fight, his gaze fixed on Goliath, became the emblem
+      of the Florentine republic.'
+- id: Q1989744
+  title:
+    fr: Moïse
+    en: Moses
+  year: 1513
+  year_end: 1515
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Église Saint-Pierre-aux-Liens, Rome
+    en: San Pietro in Vincoli, Rome
+  note:
+    fr: 'Le prophète assis, cornu, la main dans sa barbe, prêt à se lever de colère : pièce centrale du tombeau
+      de Jules II.'
+    en: 'The prophet seated, horned, his hand in his beard, ready to rise in anger: the centrepiece of the tomb
+      of Julius II.'
+- id: Q83862
+  title:
+    fr: L'Esclave mourant
+    en: Dying Slave
+  year: 1513
+  year_end: 1516
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Un jeune homme qui s''abandonne, comme endormi, un singe ébauché derrière lui : prévu pour le tombeau
+      de Jules II, jamais livré.'
+    en: 'A young man who gives way as if falling asleep, a roughed-out ape behind him: made for the tomb of Julius
+      II, never delivered.'
+- id: Q599034
+  title:
+    fr: Persée tenant la tête de Méduse
+    en: Perseus with the Head of Medusa
+  year: 1545
+  year_end: 1554
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Loggia dei Lanzi, Florence
+    en: Loggia dei Lanzi, Florence
+  note:
+    fr: 'Le héros brandit la tête tranchée, le sang jaillit en bronze : Cellini raconte dans ses mémoires une
+      fonte presque ratée.'
+    en: 'The hero holds up the severed head as bronze blood gushes: Cellini''s memoirs tell of a casting that
+      nearly failed.'
+- id: Q697208
+  title:
+    fr: La Salière de François Ier
+    en: The Salt Cellar of Francis I
+  year: 1540
+  year_end: 1543
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Kunsthistorisches Museum, Vienne
+    en: Kunsthistorisches Museum, Vienna
+  note:
+    fr: 'Neptune et la Terre, en or émaillé, se font face au-dessus du sel et du poivre : volée en 2003, retrouvée
+      enterrée en 2006.'
+    en: 'Neptune and Earth, in enamelled gold, face each other above the salt and pepper: stolen in 2003, found
+      buried in 2006.'
+- id: Q3545179
+  title:
+    fr: L'Enlèvement des Sabines
+    en: The Rape of the Sabine Women
+  year: 1579
+  year_end: 1583
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Loggia dei Lanzi, Florence
+    en: Loggia dei Lanzi, Florence
+  note:
+    fr: 'Trois corps enlacés en une spirale ascendante, d''un seul bloc : à voir en tournant autour, le sujet
+      n''a été nommé qu''après coup.'
+    en: 'Three bodies entwined in a rising spiral, from a single block: meant to be seen by walking around it,
+      the subject was named only afterwards.'
+- id: Q42192886
+  title:
+    fr: Mercure volant
+    en: Flying Mercury
+  year: 1580
+  circa: true
+  movement: sculpture-renaissance
+  region: west
+  place:
+    fr: Musée national du Bargello, Florence
+    en: Bargello National Museum, Florence
+  note:
+    fr: 'Le messager des dieux en équilibre sur un pied, posé sur le souffle de Zéphyr : un bronze qui semble
+      s''envoler.'
+    en: 'The messenger of the gods balanced on one foot, resting on the breath of Zephyr: a bronze that seems
+      to take flight.'
+- id: Q945850
+  title:
+    fr: Apollon et Daphné
+    en: Apollo and Daphne
+  year: 1622
+  year_end: 1625
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Galerie Borghèse, Rome
+    en: Galleria Borghese, Rome
+  note:
+    fr: 'Apollon rattrape la nymphe à l''instant où elle devient laurier : des doigts naissent les feuilles,
+      des pieds les racines.'
+    en: 'Apollo catches the nymph at the very moment she turns into a laurel: leaves sprout from her fingers,
+      roots from her feet.'
+- id: Q2352789
+  title:
+    fr: L'Enlèvement de Proserpine
+    en: The Rape of Proserpina
+  year: 1621
+  year_end: 1622
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Galerie Borghèse, Rome
+    en: Galleria Borghese, Rome
+  note:
+    fr: 'Pluton emporte Proserpine, et ses doigts s''enfoncent dans une cuisse de marbre comme dans de la chair.'
+    en: 'Pluto carries off Proserpina, and his fingers sink into a marble thigh as if into flesh.'
+- id: Q766487
+  title:
+    fr: David à la fronde
+    en: David with the Sling
+  year: 1623
+  year_end: 1624
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Galerie Borghèse, Rome
+    en: Galleria Borghese, Rome
+  note:
+    fr: 'David pris en plein mouvement, lèvres mordues, sur le point de lancer sa pierre : l''opposé du David
+      immobile de Michel-Ange.'
+    en: 'David caught mid-movement, biting his lip, about to sling his stone: the opposite of Michelangelo''s
+      motionless David.'
+- id: Q1333433
+  title:
+    fr: L'Extase de sainte Thérèse
+    en: The Ecstasy of Saint Teresa
+  year: 1647
+  year_end: 1652
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Chapelle Cornaro, église Santa Maria della Vittoria, Rome
+    en: Cornaro Chapel, Santa Maria della Vittoria, Rome
+  note:
+    fr: 'Un ange va percer de sa flèche la sainte pâmée, sous des rayons de bronze doré éclairés par une fenêtre
+      cachée : la chapelle est un théâtre.'
+    en: 'An angel is about to pierce the swooning saint with his arrow, under gilt bronze rays lit by a hidden
+      window: the chapel is a theatre.'
+- id: Q152072
+  title:
+    fr: Manneken-Pis
+    en: Manneken Pis
+  year: 1619
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Bruxelles (l'original est à la Maison du Roi, musée de la Ville)
+    en: Brussels (the original is in the King's House, Brussels City Museum)
+  note:
+    fr: 'Un petit garçon de bronze de soixante centimètres qui fait pipi dans une fontaine : il possède plus de
+      mille costumes.'
+    en: 'A sixty-centimetre bronze boy peeing into a fountain: he owns more than a thousand costumes.'
+- id: Q1401615
+  title:
+    fr: Sainte Cécile
+    en: Saint Cecilia
+  year: 1600
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Basilique Sainte-Cécile-du-Trastevere, Rome
+    en: Santa Cecilia in Trastevere, Rome
+  note:
+    fr: 'La martyre couchée sur le flanc, le visage détourné, une entaille au cou : Maderno dit l''avoir sculptée
+      telle qu''on retrouva son corps en 1599.'
+    en: 'The martyr lying on her side, face turned away, a cut in her neck: Maderno claimed to carve her as her
+      body was found in 1599.'
+- id: Q19753109
+  title:
+    fr: Milon de Crotone
+    en: Milo of Croton
+  year: 1671
+  year_end: 1682
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'L''athlète vieilli, la main prise dans un tronc fendu, dévoré par un lion : la douleur baroque dans
+      les jardins de Versailles.'
+    en: 'The ageing athlete, his hand caught in a split tree trunk, devoured by a lion: Baroque agony in the
+      gardens of Versailles.'
+- id: Q3697674
+  title:
+    fr: Le Christ voilé
+    en: The Veiled Christ
+  year: 1753
+  movement: sculpture-baroque
+  region: west
+  place:
+    fr: Chapelle Sansevero, Naples
+    en: Cappella Sansevero, Naples
+  note:
+    fr: 'Le Christ mort sous un linceul si fin qu''on voit ses traits au travers : tout, voile compris, est
+      taillé dans un seul bloc de marbre.'
+    en: 'The dead Christ under a shroud so thin that his features show through: everything, veil included, is
+      carved from a single block of marble.'
+- id: Q137944340
+  title:
+    fr: L'Homme contrarié
+    en: The Vexed Man
+  year: 1771
+  year_end: 1783
+  circa: true
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Getty Center, Los Angeles
+    en: Getty Center, Los Angeles
+  note:
+    fr: 'Une des « têtes de caractère » de Messerschmidt, grimaces qu''il étudiait sur lui-même au miroir.'
+    en: 'One of Messerschmidt''s "character heads", grimaces he studied on himself in a mirror.'
+- id: Q672444
+  title:
+    fr: Le Cavalier de bronze
+    en: The Bronze Horseman
+  year: 1768
+  year_end: 1782
+  movement: sculpture-neoclassique
+  region: west
+  image: commons.wikimedia.org/The Bronze Horseman (St. Petersburg, Russia).jpg
+  place:
+    fr: Place du Sénat, Saint-Pétersbourg
+    en: Senate Square, Saint Petersburg
+  note:
+    fr: 'Pierre le Grand cabre son cheval au sommet d''un rocher, un serpent écrasé sous les sabots : un bloc de
+      granit de plus de mille tonnes sert de socle.'
+    en: 'Peter the Great rears his horse on top of a rock, a serpent crushed under its hooves: a granite block
+      of over a thousand tonnes serves as the base.'
+- id: Q5545910
+  title:
+    fr: George Washington
+    en: George Washington
+  year: 1785
+  year_end: 1791
+  movement: sculpture-neoclassique
+  region: west
+  title_on_image: true
+  place:
+    fr: Capitole de l'État de Virginie, Richmond
+    en: Virginia State Capitol, Richmond
+  note:
+    fr: 'Washington en uniforme, appuyé sur un faisceau, l''épée raccrochée : Houdon avait traversé l''Atlantique
+      pour mouler son visage.'
+    en: 'Washington in uniform, leaning on a fasces, his sword hung up: Houdon crossed the Atlantic to take a
+      cast of his face.'
+- id: Q19753091
+  title:
+    fr: Diane chasseresse
+    en: Diana the Huntress
+  year: 1790
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'La déesse court sur la pointe d''un pied, nue, arc à la main : sa nudité réaliste fit scandale.'
+    en: 'The goddess runs on the tip of one foot, naked, bow in hand: her realistic nudity caused a scandal.'
+- id: Q517408
+  title:
+    fr: Psyché ranimée par le baiser de l'Amour
+    en: Psyche Revived by Cupid's Kiss
+  year: 1787
+  year_end: 1793
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Musée du Louvre, Paris
+    en: Louvre, Paris
+  note:
+    fr: 'Deux corps qui forment un X, les bras de Psyché en cercle autour du visage de l''Amour : un baiser suspendu,
+      à un souffle.'
+    en: 'Two bodies forming an X, Psyche''s arms circling Cupid''s face: a kiss held back, a breath away.'
+- id: Q1093113
+  title:
+    fr: Pauline Borghèse en Vénus victorieuse
+    en: Pauline Bonaparte as Venus Victrix
+  year: 1805
+  year_end: 1808
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Galerie Borghèse, Rome
+    en: Galleria Borghese, Rome
+  note:
+    fr: 'La sœur de Napoléon à demi nue sur un lit de repos, la pomme de Pâris à la main : le prince Borghèse
+      ne la montrait qu''à la lueur d''une torche.'
+    en: 'Napoleon''s sister half naked on a daybed, Paris''s apple in her hand: Prince Borghese showed
+      it only by torchlight.'
+- id: Q1058055
+  title:
+    fr: Les Trois Grâces
+    en: The Three Graces
+  year: 1813
+  year_end: 1816
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Musée de l'Ermitage, Saint-Pétersbourg (seconde version à Londres et Édimbourg)
+    en: Hermitage Museum, Saint Petersburg (second version in London and Edinburgh)
+  note:
+    fr: 'Les trois filles de Zeus enlacées, un voile pour seul lien : la seconde version, commandée par le duc
+      de Bedford, a failli partir pour le musée Getty.'
+    en: 'The three daughters of Zeus entwined, a veil their only link: the second version, made for the Duke
+      of Bedford, nearly went to the Getty Museum.'
+- id: Q1439502
+  title:
+    fr: Napoléon en Mars pacificateur
+    en: Napoleon as Mars the Peacemaker
+  year: 1802
+  year_end: 1806
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Apsley House, Londres
+    en: Apsley House, London
+  note:
+    fr: 'L''empereur en dieu nu de plus de trois mètres : Napoléon le trouva trop athlétique, et Wellington, son
+      vainqueur, finit par l''acquérir.'
+    en: 'The emperor as a naked god over three metres tall: Napoleon found it too athletic, and Wellington, who
+      defeated him, ended up owning it.'
+- id: Q4563532
+  title:
+    fr: Jason et la Toison d'or
+    en: Jason with the Golden Fleece
+  year: 1802
+  year_end: 1803
+  movement: sculpture-neoclassique
+  region: west
+  place:
+    fr: Musée Thorvaldsen, Copenhague
+    en: Thorvaldsens Museum, Copenhagen
+  note:
+    fr: 'Le héros nu, lance sur l''épaule, la toison au bras : le modèle qui fit la gloire de Thorvaldsen à Rome,
+      un marbre livré vingt-cinq ans plus tard.'
+    en: 'The naked hero, spear on his shoulder, the fleece over his arm: the model that made Thorvaldsen famous
+      in Rome, its marble delivered twenty-five years later.'
+- id: Q688214
+  title:
+    fr: Le Lion de Lucerne
+    en: The Lion Monument
+  year: 1820
+  year_end: 1821
+  movement: sculpture-neoclassique
+  region: west
+  sculptor_name:
+    fr: Bertel Thorvaldsen (taillé par Lukas Ahorn)
+    en: Bertel Thorvaldsen (carved by Lukas Ahorn)
+  place:
+    fr: Lucerne (Suisse)
+    en: Lucerne (Switzerland)
+  note:
+    fr: 'Un lion mourant, une lance dans le flanc, taillé dans la falaise : il honore les gardes suisses tués
+      aux Tuileries en 1792.'
+    en: 'A dying lion, a spear in its side, carved into the cliff: it honours the Swiss Guards killed at the
+      Tuileries in 1792.'
+- id: Q28061748
+  title:
+    fr: La Marseillaise
+    en: La Marseillaise
+  year: 1833
+  year_end: 1836
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Arc de triomphe de l'Étoile, Paris
+    en: Arc de Triomphe, Paris
+  note:
+    fr: 'Le Départ des volontaires de 1792 : au-dessus des soldats, le génie ailé de la Liberté hurle l''appel
+      aux armes.'
+    en: 'The Departure of the Volunteers of 1792: above the soldiers, the winged spirit of Liberty screams the
+      call to arms.'
+- id: Q3208129
+  title:
+    fr: La Danse
+    en: The Dance
+  year: 1865
+  year_end: 1869
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Musée d'Orsay, Paris (copie sur la façade de l'Opéra Garnier)
+    en: Musée d'Orsay, Paris (a copy is on the façade of the Palais Garnier)
+  note:
+    fr: 'Une ronde de bacchantes nues autour d''un génie ailé : jugée indécente, on y jeta une bouteille d''encre
+      en 1869.'
+    en: 'A ring of naked bacchantes around a winged spirit: thought indecent, it had a bottle of ink thrown at
+      it in 1869.'
+- id: Q28810842
+  title:
+    fr: Ugolin et ses fils
+    en: Ugolino and His Sons
+  year: 1865
+  year_end: 1867
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Metropolitan Museum of Art, New York
+    en: Metropolitan Museum of Art, New York
+  note:
+    fr: 'Le comte de Dante, emmuré avec ses enfants, se mord les doigts de faim : un drame de Michel-Ange revu
+      par le romantisme.'
+    en: 'Dante''s count, walled up with his children, bites his fingers in hunger: a Michelangelesque drama seen
+      through Romanticism.'
+- id: Q9202
+  title:
+    fr: La Liberté éclairant le monde
+    en: Liberty Enlightening the World
+  year: 1876
+  year_end: 1886
+  movement: statuaire-publique
+  region: west
+  sculptor_name:
+    fr: Auguste Bartholdi (structure de Gustave Eiffel, socle de Richard Morris Hunt)
+    en: Frédéric Auguste Bartholdi (framework by Gustave Eiffel, pedestal by Richard Morris Hunt)
+  place:
+    fr: Liberty Island, New York
+    en: Liberty Island, New York
+  note:
+    fr: 'Un cadeau de la France aux États-Unis : des plaques de cuivre martelé sur une charpente de fer, la torche
+      levée à l''entrée du port.'
+    en: 'A gift from France to the United States: hammered copper sheets on an iron framework, the torch raised
+      at the entrance to the harbour.'
+- id: Q106397116
+  title:
+    fr: La Mort de Cléopâtre
+    en: The Death of Cleopatra
+  year: 1876
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Smithsonian American Art Museum, Washington
+    en: Smithsonian American Art Museum, Washington
+  note:
+    fr: 'La reine affalée sur son trône, juste après la morsure de l''aspic : un réalisme qui choqua à l''Exposition
+      du centenaire de Philadelphie.'
+    en: 'The queen slumped on her throne just after the asp''s bite: a realism that shocked visitors at the
+      Philadelphia Centennial Exhibition.'
+- id: Q214619
+  title:
+    fr: La Petite Sirène
+    en: The Little Mermaid
+  year: 1913
+  movement: statuaire-publique
+  region: west
+  image: 'en.wikipedia.org/Copenhagen - the little mermaid statue - 2013.jpg'
+  place:
+    fr: Langelinie, Copenhague
+    en: Langelinie, Copenhagen
+  note:
+    fr: 'L''héroïne d''Andersen assise sur un rocher du port : plusieurs fois décapitée ou peinte par des vandales.'
+    en: 'Andersen''s heroine sitting on a rock in the harbour: beheaded or painted by vandals several times.'
+- id: Q4669005
+  title:
+    fr: Abraham Lincoln
+    en: Abraham Lincoln
+  year: 1915
+  year_end: 1920
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Lincoln Memorial, Washington
+    en: Lincoln Memorial, Washington
+  note:
+    fr: 'Le président assis, géant de marbre de près de six mètres, regarde le Capitole : vingt-huit blocs taillés
+      par les frères Piccirilli.'
+    en: 'The seated president, a marble giant nearly six metres tall, looks towards the Capitol: twenty-eight
+      blocks carved by the Piccirilli brothers.'
+- id: Q627114
+  title:
+    fr: L'Ouvrier et la Kolkhozienne
+    en: Worker and Kolkhoz Woman
+  year: 1937
+  movement: statuaire-publique
+  region: west
+  place:
+    fr: Parc VDNKh, Moscou
+    en: VDNKh park, Moscow
+  note:
+    fr: 'Un ouvrier au marteau et une paysanne à la faucille, en acier inoxydable : ils couronnaient le pavillon
+      soviétique de l''Exposition de Paris, face à celui de l''Allemagne nazie.'
+    en: 'A worker with a hammer and a farm girl with a sickle, in stainless steel: they crowned the Soviet pavilion
+      at the Paris Exposition, facing Nazi Germany''s.'
+- id: Q18003128
+  title:
+    fr: Le Penseur
+    en: The Thinker
+  year: 1880
+  year_end: 1882
+  movement: rodin-modernite
+  region: west
+  sculptor_name:
+    fr: Auguste Rodin
+    en: Auguste Rodin
+  image: commons.wikimedia.org/Auguste Rodin, The Thinker (Le Penseur), model 1880, cast 1901, NGA 1005.jpg
+  place:
+    fr: Fontes au musée Rodin (Paris), à la National Gallery of Art (Washington) et ailleurs
+    en: Casts at the Musée Rodin (Paris), the National Gallery of Art (Washington) and elsewhere
+  note:
+    fr: 'D''abord Dante méditant au sommet de La Porte de l''Enfer, agrandi en 1903 : un corps tout entier tendu
+      par la pensée.'
+    en: 'First Dante brooding at the top of The Gates of Hell, enlarged in 1903: a whole body tensed by thought.'
+- id: Q2418237
+  title:
+    fr: Le Baiser
+    en: The Kiss
+  year: 1882
+  year_end: 1898
+  movement: rodin-modernite
+  region: west
+  place:
+    fr: Musée Rodin, Paris
+    en: Musée Rodin, Paris
+  note:
+    fr: 'Paolo et Francesca, amants de Dante, au moment où ils sont surpris : leurs lèvres se touchent à peine.'
+    en: 'Paolo and Francesca, Dante''s lovers, at the moment they are discovered: their lips barely touch.'
+- id: Q2003287
+  title:
+    fr: La Porte de l'Enfer
+    en: The Gates of Hell
+  year: 1880
+  year_end: 1917
+  movement: rodin-modernite
+  region: west
+  place:
+    fr: Musée Rodin, Paris (plâtre au musée d'Orsay)
+    en: Musée Rodin, Paris (plaster at the Musée d'Orsay)
+  note:
+    fr: 'Une porte jamais livrée pour un musée jamais bâti : près de deux cents corps tirés de Dante, où Rodin
+      a puisé toute sa vie.'
+    en: 'A door never delivered for a museum never built: some two hundred bodies taken from Dante, which Rodin
+      drew on all his life.'
+- id: Q978987
+  title:
+    fr: Les Bourgeois de Calais
+    en: The Burghers of Calais
+  year: 1884
+  year_end: 1889
+  movement: rodin-modernite
+  region: west
+  image: commons.wikimedia.org/Les Bourgeois de Calais July 2012.jpg
+  place:
+    fr: Calais (et d'autres fontes, dont Londres et Paris)
+    en: Calais (and other casts, including London and Paris)
+  note:
+    fr: 'Six notables, corde au cou, livrent les clés de la ville au roi d''Angleterre : Rodin les veut à hauteur
+      de passant, sans piédestal héroïque.'
+    en: 'Six leading citizens, ropes round their necks, surrender the city''s keys to the English king: Rodin
+      wanted them at passers-by''s level, with no heroic pedestal.'
+- id: Q3205060
+  title:
+    fr: L'Âge mûr
+    en: The Mature Age
+  year: 1899
+  movement: rodin-modernite
+  region: west
+  sculptor_name:
+    fr: Camille Claudel
+    en: Camille Claudel
+  image: 'commons.wikimedia.org/L''Âge Mûr.jpg'
+  place:
+    fr: Musée d'Orsay, Paris
+    en: Musée d'Orsay, Paris
+  note:
+    fr: 'Un homme vieillissant entraîné par une vieille femme, tandis qu''une jeune femme à genoux le supplie :
+      on y lit la rupture avec Rodin.'
+    en: 'An ageing man drawn away by an old woman while a young woman on her knees implores him: it is read as
+      the break with Rodin.'
+- id: Q19945289
+  title:
+    fr: La Valse
+    en: The Waltz
+  year: 1889
+  year_end: 1905
+  movement: rodin-modernite
+  region: west
+  place:
+    fr: Musée Rodin, Paris
+    en: Musée Rodin, Paris
+  note:
+    fr: 'Un couple qui tourne, penché au bord de la chute, la robe en spirale : on avait d''abord exigé de l''artiste
+      qu''elle les habille.'
+    en: 'A couple turning, leaning on the edge of a fall, the dress in a spiral: the artist was first required
+      to clothe them.'
+- id: Q2734209
+  title:
+    fr: La Petite Danseuse de quatorze ans
+    en: Little Dancer Aged Fourteen
+  year: 1878
+  year_end: 1881
+  movement: rodin-modernite
+  region: west
+  place:
+    fr: Cire à la National Gallery of Art, Washington ; bronzes posthumes au musée d'Orsay et ailleurs
+    en: Wax at the National Gallery of Art, Washington; posthumous bronzes at the Musée d'Orsay and elsewhere
+  note:
+    fr: 'Une petite danseuse en cire, vrais cheveux, tutu de tulle et ruban de satin : au Salon des impressionnistes
+      de 1881, on la trouva laide.'
+    en: 'A young dancer in wax with real hair, a tulle tutu and a satin ribbon: at the 1881 Impressionist exhibition,
+      she was thought ugly.'
+- id: Q933665
+  title:
+    fr: Formes uniques de la continuité dans l'espace
+    en: Unique Forms of Continuity in Space
+  year: 1913
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Fontes posthumes, dont le MoMA et le Met (New York) et le Museo del Novecento (Milan)
+    en: Posthumous casts, including MoMA and the Met (New York) and the Museo del Novecento (Milan)
+  note:
+    fr: 'Un homme en marche dont les muscles s''étirent comme des flammes : le futurisme sculpte la vitesse.
+      Il figure sur la pièce italienne de 20 centimes.'
+    en: 'A striding man whose muscles stream out like flames: Futurism sculpts speed. It appears on the Italian
+      20-cent coin.'
+- id: Q1206847
+  title:
+    fr: Fontaine
+    en: Fountain
+  year: 1917
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Original perdu ; répliques de 1964 au Centre Pompidou, à la Tate et ailleurs
+    en: Original lost; 1964 replicas at the Centre Pompidou, Tate and elsewhere
+  note:
+    fr: 'Un urinoir couché, signé « R. Mutt » : l''original est perdu, on le connaît par une photo d''Alfred
+      Stieglitz.'
+    en: 'A urinal laid on its back, signed "R. Mutt": the original is lost, known from a photograph by Alfred
+      Stieglitz.'
+- id: Q2381632
+  title:
+    fr: L'Oiseau dans l'espace
+    en: Bird in Space
+  year: 1923
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Metropolitan Museum of Art, New York (et d'autres versions, dont le MoMA)
+    en: Metropolitan Museum of Art, New York (and other versions, including MoMA)
+  note:
+    fr: 'Plus d''ailes ni de plumes : un fuseau de bronze poli qui ne montre que l''élan du vol.'
+    en: 'No wings or feathers left: a spindle of polished bronze that shows only the surge of flight.'
+- id: Q2628659
+  title:
+    fr: La Colonne sans fin
+    en: The Endless Column
+  year: 1937
+  year_end: 1938
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Târgu Jiu (Roumanie)
+    en: Târgu Jiu (Romania)
+  note:
+    fr: 'Près de trente mètres de modules de fonte empilés, pour les soldats roumains de 1916 : la colonne semble
+      pouvoir monter à l''infini.'
+    en: 'Nearly thirty metres of stacked cast-iron modules, for the Romanian soldiers of 1916: the column seems
+      able to rise for ever.'
+- id: Q4996526
+  title:
+    fr: Tête de taureau
+    en: Bull's Head
+  year: 1942
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Musée national Picasso-Paris
+    en: Musée national Picasso-Paris
+  note:
+    fr: 'Une selle et un guidon de vélo assemblés : il suffit de les voir pour qu''ils deviennent un taureau.'
+    en: 'A bicycle saddle and handlebars put together: seeing them is enough to turn them into a bull.'
+- id: Q5095736
+  title:
+    fr: Le Picasso de Chicago
+    en: The Chicago Picasso
+  year: 1967
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Daley Plaza, Chicago
+    en: Daley Plaza, Chicago
+  note:
+    fr: 'Quinze mètres d''acier qui se lit à la fois comme une tête de femme et comme un chien afghan : Picasso
+      refusa d''être payé.'
+    en: 'Fifteen metres of steel that reads both as a woman''s head and as an Afghan hound: Picasso refused to
+      be paid.'
+- id: Q19904229
+  title:
+    fr: L'Homme au doigt
+    en: Pointing Man
+  year: 1947
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Fontes à la Tate (Londres) et au MoMA (New York), entre autres
+    en: Casts at Tate (London) and MoMA (New York), among others
+  note:
+    fr: 'Un corps étiré jusqu''à n''être qu''une ligne, bras tendu : Giacometti l''a modelé en une nuit.'
+    en: 'A body stretched until it is only a line, one arm outstretched: Giacometti modelled it in a single night.'
+- id: Q16980945
+  title:
+    fr: Le Roi et la Reine
+    en: King and Queen
+  year: 1952
+  year_end: 1953
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Fontes au Hirshhorn Museum (Washington), à la Tate (Londres) et au Middelheim (Anvers), entre autres
+    en: Casts at the Hirshhorn Museum (Washington), Tate (London) and Middelheim (Antwerp), among others
+  note:
+    fr: 'Un couple royal assis côte à côte, corps aplatis et têtes réduites à des signes : Moore y voyait un
+      roi de conte.'
+    en: 'A royal couple seated side by side, flattened bodies and heads reduced to signs: Moore saw in it a
+      fairy-tale king.'
+- id: Q6422110
+  title:
+    fr: Knife Edge Two Piece
+    en: Knife Edge Two Piece
+  year: 1962
+  year_end: 1965
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Abingdon Street Gardens, en face du palais de Westminster, Londres
+    en: Abingdon Street Gardens, opposite the Palace of Westminster, London
+  note:
+    fr: 'Deux masses de bronze aux arêtes tranchantes, comme des os ou des falaises, entre lesquelles on circule.'
+    en: 'Two bronze masses with knife-sharp edges, like bones or cliffs, between which one can walk.'
+- id: Q16903550
+  title:
+    fr: Figure ailée
+    en: Winged Figure
+  year: 1961
+  year_end: 1963
+  movement: avant-gardes-modernite
+  region: west
+  image: 'commons.wikimedia.org/Barbara Hepworth sculpture, Winged Figure 1963, on John Lewis Building, London.jpg'
+  place:
+    fr: Façade du grand magasin John Lewis, Oxford Street, Londres
+    en: John Lewis department store façade, Oxford Street, London
+  note:
+    fr: 'Une aile d''aluminium de près de six mètres, tendue de câbles, accrochée au-dessus des passants.'
+    en: 'An aluminium wing nearly six metres high, strung with cables, hung above the passers-by.'
+- id: Q24263264
+  title:
+    fr: Forme unique
+    en: Single Form
+  year: 1961
+  year_end: 1962
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Battersea Park, Londres (autre exemplaire au siège de l'ONU, New York)
+    en: Battersea Park, London (another cast at UN Headquarters, New York)
+  note:
+    fr: 'Une haute dalle de bronze percée d''un trou rond : Hepworth la conçut en hommage à Dag Hammarskjöld,
+      ami et secrétaire général de l''ONU.'
+    en: 'A tall slab of bronze pierced with a round hole: Hepworth designed it in memory of Dag Hammarskjöld,
+      her friend and UN Secretary-General.'
+- id: Q3073296
+  title:
+    fr: Flamingo
+    en: Flamingo
+  year: 1973
+  year_end: 1974
+  movement: avant-gardes-modernite
+  region: west
+  place:
+    fr: Federal Plaza, Chicago
+    en: Federal Plaza, Chicago
+  note:
+    fr: 'Un « stabile » d''acier rouge de seize mètres : la couleur vive réchauffe une place de gratte-ciel noirs.'
+    en: 'A sixteen-metre red steel "stabile": its bright colour warms a square of black skyscrapers.'
+- id: Q589099
+  title:
+    fr: Cloud Gate
+    en: Cloud Gate
+  year: 2004
+  year_end: 2006
+  movement: sculpture-contemporaine
+  region: west
+  image: 'en.wikipedia.org/Cloud Gate (The Bean) from east''.jpg'
+  place:
+    fr: Millennium Park, Chicago
+    en: Millennium Park, Chicago
+  note:
+    fr: 'Un haricot géant d''acier poli miroir, sans soudure visible, qui reflète la ville et le ciel : on passe
+      dessous.'
+    en: 'A giant bean of mirror-polished steel with no visible seams, reflecting the city and the sky: you can
+      walk beneath it.'
+- id: Q180887
+  title:
+    fr: Maman
+    en: Maman
+  year: 1999
+  movement: sculpture-contemporaine
+  region: west
+  place:
+    fr: Fontes au musée Guggenheim de Bilbao, au Musée des beaux-arts du Canada (Ottawa) et ailleurs
+    en: Casts at the Guggenheim Museum Bilbao, the National Gallery of Canada (Ottawa) and elsewhere
+  note:
+    fr: 'Une araignée géante qui porte un sac d''œufs de marbre : un hommage à sa mère, restauratrice de tapisseries.'
+    en: 'A giant spider carrying a sac of marble eggs: a tribute to the artist''s mother, a tapestry restorer.'
+- id: Q281309
+  title:
+    fr: La Fontaine Stravinsky
+    en: The Stravinsky Fountain
+  year: 1983
+  movement: sculpture-contemporaine
+  region: west
+  place:
+    fr: Place Igor-Stravinsky, à côté du Centre Pompidou, Paris
+    en: Place Igor-Stravinsky, next to the Centre Pompidou, Paris
+  note:
+    fr: 'Seize automates qui crachent de l''eau, inspirés des œuvres de Stravinsky : machines noires de l''un,
+      formes colorées de l''autre.'
+    en: 'Sixteen water-spouting automata inspired by Stravinsky''s works: black machines by one artist, colourful
+      shapes by the other.'
+- id: Q6093292
+  title:
+    fr: Puppy
+    en: Puppy
+  year: 1992
+  movement: sculpture-contemporaine
+  region: west
+  place:
+    fr: Musée Guggenheim de Bilbao
+    en: Guggenheim Museum Bilbao
+  note:
+    fr: 'Un chiot de douze mètres couvert de dizaines de milliers de fleurs vivantes, replantées deux fois par
+      an.'
+    en: 'A twelve-metre puppy covered in tens of thousands of living flowers, replanted twice a year.'
+- id: Q1325290
+  title:
+    fr: L'Ange du Nord
+    en: Angel of the North
+  year: 1998
+  movement: sculpture-contemporaine
+  region: west
+  place:
+    fr: Gateshead (Angleterre)
+    en: Gateshead (England)
+  note:
+    fr: 'Un ange d''acier de vingt mètres aux ailes d''avion, sur une colline qui domine l''autoroute : un ancien
+      site minier.'
+    en: 'A twenty-metre steel angel with aeroplane wings, on a hill above the motorway: a former colliery site.'
