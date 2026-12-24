@@ -73,11 +73,12 @@ def fields(card: Card) -> list[str]:
 
 def tags(card: Card, edition: Edition) -> list[str]:
     photo = card.branch == "photo"
+    sculpture = card.branch == "sculpture"
     return [
         "art-history",
         f"language::{edition.language}",
-        f"level::photo-{card.level}" if photo else f"level::{card.level}",
-        *(["branch::photo"] if photo else []),
+        f"level::{card.branch}-{card.level}" if photo or sculpture else f"level::{card.level}",
+        *([f"branch::{card.branch}"] if photo or sculpture else []),
         f"kind::{card.kind}",
         *card.tags,
         f"id::{card.id}",
@@ -96,7 +97,7 @@ def css(root: Path) -> str:
 
 
 def deck_key(card: Card) -> str:
-    prefix = "photo-" if card.branch == "photo" else ""
+    prefix = f"{card.branch}-" if card.branch in ("photo", "sculpture") else ""
     return f"{prefix}{card.level}/{card.module}"
 
 
@@ -110,6 +111,9 @@ def subdeck_name(key: str, edition: Edition) -> str:
     if level.startswith("photo-"):
         number = level.removeprefix("photo-")
         return f"{text['branch_photo']}::{text['photo_level_' + number]}::{text[module]}"
+    if level.startswith("sculpture-"):
+        number = level.removeprefix("sculpture-")
+        return f"{text['branch_sculpture']}::{text['sculpture_level_' + number]}::{text[module]}"
     return f"{text['branch_painting']}::{text['level_' + level]}::{text[module]}"
 
 

@@ -11,6 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 PHOTO_MODULES = ("photos", "photographers", "movements", "chronology")
+SCULPTURE_MODULES = ("sculptures", "sculptors", "civilisations", "chronology")
 
 MODULES = (
     "works",
@@ -69,6 +70,10 @@ EDITIONS = {
             "photo-1/photographers": 1917015188,
             "photo-1/movements": 2133962236,
             "photo-1/chronology": 1665800945,
+            "sculpture-1/sculptures": 1447629664,
+            "sculpture-1/sculptors": 1502018095,
+            "sculpture-1/civilisations": 1605233675,
+            "sculpture-1/chronology": 1721234074,
         },
         text={
             "root_deck": "Histoire de l'art",
@@ -77,6 +82,11 @@ EDITIONS = {
             "photo_level_1": "1 · Incontournables",
             "photos": "Photos célèbres",
             "photographers": "Photographes",
+            "branch_sculpture": "Sculpture",
+            "sculpture_level_1": "1 · Incontournables",
+            "sculptures": "Sculptures célèbres",
+            "sculptors": "Sculpteurs",
+            "civilisations": "Courants et civilisations",
             "level_1": "1 · Incontournables",
             "level_2": "2 · Amateur",
             "level_3": "3 · Amateur éclairé",
@@ -94,7 +104,8 @@ EDITIONS = {
             "template_name": "Carte",
             "description": "Histoire de l'art par branches et par niveaux : la peinture, "
             "des incontournables à l'amateur éclairé, de Giotto au pop art ; "
-            "la photographie, ses photos célèbres et ses photographes.",
+            "la photographie, ses photos célèbres et ses photographes ; "
+            "la sculpture, ses œuvres célèbres et ses sculpteurs.",
             "who_painted": "Qui a peint cette œuvre ?",
             "what_title": "Quel est le titre de cette œuvre ?",
             "work_answer": "{title} — {painter}",
@@ -199,6 +210,10 @@ EDITIONS = {
             "photo-1/photographers": 1745689145,
             "photo-1/movements": 1438216669,
             "photo-1/chronology": 1081810601,
+            "sculpture-1/sculptures": 1795560007,
+            "sculpture-1/sculptors": 1982671216,
+            "sculpture-1/civilisations": 2083317977,
+            "sculpture-1/chronology": 2128590118,
         },
         text={
             "root_deck": "Art history",
@@ -207,6 +222,11 @@ EDITIONS = {
             "photo_level_1": "1 · Essentials",
             "photos": "Famous photographs",
             "photographers": "Photographers",
+            "branch_sculpture": "Sculpture",
+            "sculpture_level_1": "1 · Essentials",
+            "sculptures": "Famous sculptures",
+            "sculptors": "Sculptors",
+            "civilisations": "Movements and civilisations",
             "level_1": "1 · Essentials",
             "level_2": "2 · Enthusiast",
             "level_3": "3 · Connoisseur",
@@ -224,7 +244,8 @@ EDITIONS = {
             "template_name": "Card",
             "description": "Art history by branches and levels: painting, from the essentials "
             "to the connoisseur, from Giotto to Pop Art; photography, its famous "
-            "photographs and its photographers.",
+            "photographs and its photographers; sculpture, its famous works "
+            "and its sculptors.",
             "who_painted": "Who painted this work?",
             "what_title": "What is the title of this work?",
             "work_answer": "{title} — {painter}",

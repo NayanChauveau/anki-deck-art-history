@@ -64,7 +64,7 @@ class Card:
     tags: tuple[str, ...] = ()
     second_image: str | None = None  # Shown to the right of `image` (confusable pairs).
     back_images: tuple[str, ...] = ()  # Shown on the back only (a painter's major works).
-    branch: str = "painting"  # "painting" or "photo".
+    branch: str = "painting"  # "painting", "photo" or "sculpture".
     answer_image: str | None = None  # The answer is this image (a photo recalled from its title).
 
 

@@ -5,7 +5,7 @@ import pytest
 from art_history.cards import Card, generate
 from art_history.catalog import Catalog, load, year
 from art_history.deck import deck_key, fields, guid, subdeck_name, tags
-from art_history.locales import EDITIONS
+from art_history.locales import EDITIONS, SCULPTURE_MODULES
 from art_history.media import reduce
 from art_history.selection import Level, load_levels
 
@@ -175,7 +175,7 @@ def test_painting_decks_match_nayans_anki():
     names = {
         "Histoire de l'art::" + subdeck_name(key, fr)
         for key in fr.deck_ids
-        if not key.startswith("photo-")
+        if not key.startswith(("photo-", "sculpture-"))
     }
     assert names == INSTALLED
     assert subdeck_name("1/movements", EDITIONS["en"]) == "Painting::1 · Essentials::Movements"
@@ -194,6 +194,35 @@ def test_photo_subdecks():
         "Photographie::1 · Incontournables::Chronologie"
     )
     assert subdeck_name("photo-1/photos", en) == "Photography::1 · Essentials::Famous photographs"
+
+
+def test_sculpture_deck_names():
+    fr, en = EDITIONS["fr"], EDITIONS["en"]
+    for module, name_fr, name_en in (
+        ("sculptures", "Sculptures célèbres", "Famous sculptures"),
+        ("sculptors", "Sculpteurs", "Sculptors"),
+        ("civilisations", "Courants et civilisations", "Movements and civilisations"),
+        ("chronology", "Chronologie", "Chronology"),
+    ):
+        assert subdeck_name(f"sculpture-1/{module}", fr) == (
+            f"Sculpture::1 · Incontournables::{name_fr}"
+        )
+        assert subdeck_name(f"sculpture-1/{module}", en) == (
+            f"Sculpture::1 · Essentials::{name_en}"
+        )
+    assert subdeck_name("photo-1/movements", fr).endswith("::Mouvements")
+
+
+def test_sculpture_modules_have_deck_ids():
+    for edition in EDITIONS.values():
+        keys = {k for k in edition.deck_ids if k.startswith("sculpture-1/")}
+        assert keys == {f"sculpture-1/{m}" for m in SCULPTURE_MODULES}
+
+
+def test_all_deck_ids_distinct():
+    ids = [i for e in EDITIONS.values() for i in e.deck_ids.values()]
+    assert len(ids) == len(set(ids))
+    assert len(ids) == 2 * (24 + 4 + 4)
 
 
 def _card(**changes):
@@ -232,6 +261,31 @@ def test_painting_tags_unchanged():
         "id::x",
     ]
     assert deck_key(card) == "1/works"
+
+
+def test_sculpture_tags():
+    card = _card(branch="sculpture", module="sculptures")
+    result = tags(card, EDITIONS["fr"])
+    assert deck_key(card) == "sculpture-1/sculptures"
+    assert "level::sculpture-1" in result
+    assert "branch::sculpture" in result
+    assert "level::1" not in result
+    assert "branch::photo" not in result
+    assert result.index("branch::sculpture") == result.index("level::sculpture-1") + 1
+
+
+def test_painting_and_photo_tags_unchanged():
+    photo = _card(branch="photo", kind="photo-who", tags=("movement::x",))
+    assert tags(photo, EDITIONS["en"]) == [
+        "art-history",
+        "language::en",
+        "level::photo-1",
+        "branch::photo",
+        "kind::photo-who",
+        "movement::x",
+        "id::x",
+    ]
+    assert deck_key(_card()) == "1/photos"
 
 
 def test_guids_differ_between_editions():
