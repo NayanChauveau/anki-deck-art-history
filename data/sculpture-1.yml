@@ -621,8 +621,8 @@ events:
     fr: Tolentino
     en: Tolentino
   name:
-    fr: Le traité de Tolentino livre à Bonaparte les antiques du Vatican
-    en: The Treaty of Tolentino hands the Vatican's antiquities to Bonaparte
+    fr: Un traité livre à Bonaparte les antiques du Vatican
+    en: A treaty hands the Vatican's antiquities to Bonaparte
   impact:
     fr: 'Le Laocoon et l''Apollon du Belvédère partent pour le Louvre ; ils reviennent à Rome après 1815.'
     en: 'The Laocoön and the Apollo Belvedere leave for the Louvre; they return to Rome after 1815.'
@@ -656,11 +656,11 @@ events:
     fr: Samothrace
     en: Samothrace
   name:
-    fr: Le consul Champoiseau découvre la Victoire de Samothrace
-    en: The consul Champoiseau discovers the Winged Victory of Samothrace
+    fr: Le consul Champoiseau découvre une Victoire ailée en morceaux
+    en: The consul Champoiseau finds a winged Victory in pieces
   impact:
-    fr: 'Envoyée en morceaux au Louvre, la statue est reconstituée avec la proue de navire retrouvée plus tard.'
-    en: 'Sent to the Louvre in pieces, the statue is reassembled with the ship''s prow found later.'
+    fr: 'Envoyée au Louvre, la Victoire de Samothrace est reconstituée avec la proue de navire retrouvée plus tard.'
+    en: 'Sent to the Louvre, the Winged Victory of Samothrace is reassembled with the ship''s prow found later.'
 - id: age-d-airain
   year: 1877
   place:
@@ -689,8 +689,8 @@ events:
     fr: Benin City
     en: Benin City
   name:
-    fr: Une expédition britannique pille le palais de l'oba du Bénin
-    en: A British expedition loots the palace of the oba of Benin
+    fr: Une expédition britannique pille le palais de l'oba
+    en: A British expedition loots the oba's palace
   impact:
     fr: 'Des milliers de bronzes et d''ivoires dispersés dans les musées d''Europe révèlent l''art africain ; leur
       restitution est en cours.'
@@ -785,10 +785,10 @@ sculptors:
     died: -430
     circa_died: true
     anecdote:
-      fr: À Olympie, on a retrouvé son atelier, où il fit le Zeus d'or et d'ivoire, et une coupe gravée « J'appartiens
-        à Phidias ».
+      fr: À Olympie, on a retrouvé son atelier, où il fit le Zeus d'or et d'ivoire, et une coupe gravée à
+        son nom.
       en: At Olympia, archaeologists found his workshop, where he made the gold and ivory Zeus, and a cup inscribed
-        "I belong to Pheidias".
+        with his name.
   Q192211:
     name: Myron
     movement: grece-archaique-classique
@@ -1982,7 +1982,7 @@ sculptures:
   note:
     fr: 'Cent soixante mètres de relief qui couraient autour du temple : cavaliers, sacrifiants et dieux de la
       procession des Panathénées.'
-    en: 'A hundred and sixty metres of relief that ran around the temple: horsemen, sacrifice-bearers and gods
+    en: 'A hundred and sixty metres of relief that ran around the temple: horsemen, offering-bearers and gods
       of the Panathenaic procession.'
 - id: Q368138
   title:
