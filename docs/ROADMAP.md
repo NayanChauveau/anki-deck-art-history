@@ -36,7 +36,7 @@ Un niveau terminé est un palier complet ; le suivant élargit et approfondit, s
 | 3. L'amateur éclairé | écoles régionales, peintres secondaires | 1 500 et plus | 400 et plus | 60 et plus |
 
 Dans Anki, chaque niveau est un sous-deck qui contient les sous-decks des modules
-(`Histoire de l'art::1 · Incontournables::Chefs-d'œuvre`) : on suit le niveau 1 seul, puis on
+(`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`) : on suit le niveau 1 seul, puis on
 ouvre le suivant quand on est prêt. Chaque carte porte aussi un tag `level::1`, `level::2`…
 
 L'équilibre entre les époques est voulu : de Giotto au pop art, chaque mouvement du niveau a
@@ -213,11 +213,35 @@ Le plan d'origine :
 Écoles régionales et peintres secondaires, ≈ 60 mouvements et plus, iconographie rare,
 vocabulaire technique complet.
 
-### Plus tard, au-delà de la peinture
+## Branches
 
-- **Sculpture**, puis **architecture** : mêmes modules (reconnaître, situer, lire, vocabulaire).
-- **Photographie** et **art après 1970** : conceptuel, minimalisme, street art, art
-  contemporain.
+Le deck se divise en **branches**, chacune avec ses niveaux et ses modules. Dans Anki :
+`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`. Tout ce qui précède décrit la
+branche Peinture.
+
+### Peinture ✅
+
+Les trois niveaux ci-dessus : 6 670 cartes par édition. Les identifiants de cartes, de
+mouvements et de decks n'ont pas changé quand le deck a été rangé sous `Peinture`.
+
+### Photographie ✅
+
+Un niveau, **1 · Incontournables** ([liste](photo-1.md)), avec quatre modules :
+Photos célèbres, Photographes, Mouvements, Chronologie. Fait : 145 photographies (73 photos
+d'art, 72 photos d'histoire), 43 photographes, 15 courants, 17 événements, 66 photos
+d'entraînement et 6 paires, soit 851 cartes par édition. Les courants renvoient au mouvement de
+peinture qui leur répond. Pas encore de modules « Lire une photo », vocabulaire ni musées ; les
+niveaux 2 et 3 restent à faire.
+
+### Architecture — un deck à part (prévu)
+
+Conçue comme un deck séparé, pas comme une branche de celui-ci : voir
+[la conception](superpowers/specs/2026-12-24-architecture-branch-design.md) (statut : à venir).
+
+### Plus tard
+
+- **Sculpture** : mêmes modules (reconnaître, situer, lire, vocabulaire).
+- **Art après 1970** : conceptuel, minimalisme, street art, art contemporain.
 - **Arts non occidentaux**, en commençant par ceux qui dialoguent avec la peinture européenne :
   l'estampe japonaise (ukiyo-e) et le japonisme, les arts africains et le primitivisme.
 

@@ -1,10 +1,13 @@
 # Histoire de l'art — Anki et Engrami
 
-Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto au pop art. Le
-deck se suit par niveaux, comme un cursus ; la vision complète est dans
-[la feuille de route](docs/ROADMAP.md).
+Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto au pop art, puis
+la photographie. Le deck se suit par branches et par niveaux, comme un cursus ; la vision
+complète est dans [la feuille de route](docs/ROADMAP.md).
 
-Aujourd'hui, en français et en anglais (installables côte à côte) :
+Aujourd'hui, en français et en anglais (installables côte à côte), deux branches :
+**Peinture** (trois niveaux) et **Photographie** (un niveau).
+
+### Peinture
 
 - **Niveau 1 · Incontournables** ([liste](docs/niveau-1.md)) — 174 chefs-d'œuvre, 55 grands
   peintres et 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés,
@@ -20,14 +23,25 @@ Aujourd'hui, en français et en anglais (installables côte à côte) :
   10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et 12 musées de plus :
   3 211 cartes, 6 670 au total par édition.
 
+### Photographie
+
+- **Niveau 1 · Incontournables** ([liste](docs/photo-1.md)) — 145 photographies célèbres
+  (73 photos d'art, 72 photos d'histoire), 43 photographes, 15 courants (des pionniers à la
+  photographie plasticienne et au photojournalisme contemporain), 17 événements, 66 photos
+  d'entraînement au regard et 6 paires de photographes qu'on confond : 851 cartes par édition.
+  Les courants renvoient au mouvement de peinture qui leur répond, quand il existe.
+
+Les deux branches font **7 521 cartes** par édition. L'architecture est prévue comme un deck à
+part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
+
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
 n'importe quel niveau, et le tag `museum::…` réunit toutes les œuvres d'un musée, quel que soit
 leur niveau.
 
 ## Les cartes
 
-Chaque niveau est un sous-deck, qui contient un sous-deck par module :
-`Histoire de l'art › 1 · Incontournables › Chefs-d'œuvre`.
+Chaque branche est un sous-deck, qui contient un sous-deck par niveau, puis un par module :
+`Histoire de l'art › Peinture › 1 · Incontournables › Chefs-d'œuvre`.
 
 | Module | Recto | Verso |
 | --- | --- | --- |
@@ -56,9 +70,24 @@ Chaque niveau est un sous-deck, qui contient un sous-deck par module :
 | Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
 | Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 
-Chaque carte porte les tags `level::1`, `kind::…` et, selon le cas, `movement::…`,
+Chaque carte de peinture porte les tags `level::1`, `kind::…` et, selon le cas, `movement::…`,
 `painter::…` ou `museum::…` : le tag d'un musée réunit toutes les cartes des œuvres qu'on y
 voit, pour réviser avant une visite.
+
+La photographie a ses modules (`Histoire de l'art › Photographie › 1 · Incontournables ›
+Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) et ses tags `branch::photo`,
+`level::photo-1`, `kind::…` et `movement::…` :
+
+| Module | Recto | Verso |
+| --- | --- | --- |
+| Photos célèbres | l'image : « Qui a pris cette photo ? » · « Quelle est cette photo ? » | le photographe · le titre, puis le photographe, la date et le courant |
+| Photos célèbres | l'image : « De quand date cette photo ? » · titre et photographe : « à quoi ressemble cette photo ? » | la date, le courant · l'image |
+| Photographes | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | le pays et les dates · le photographe |
+| Photographes | « Nadar : quelles photos phares ? » | trois titres, et deux photos en images |
+| Photographes | une photo moins connue : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, et les indices de son regard · qui est qui, et comment les distinguer |
+| Mouvements | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, trois traits · trois figures |
+| Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant |
+| Chronologie | « Paris, 1839 : quel événement marque la photographie ? », et l'inverse | l'événement, ou l'année, et ce que cela change |
 
 **Les images ne sont pas dans le deck** : les cartes contiennent des liens vers
 [notre site d'images](https://github.com/NayanChauveau/anki-deck-art-history-media), servi par
@@ -67,17 +96,22 @@ GitHub Pages. Le deck reste léger (environ 300 Ko), mais il faut Internet pour 
 ## Fonctionnement
 
 ```text
-data/level-1.yml ─┐
+data/level-*.yml ─┐
+data/photo-1.yml ─┤
   (éditorial)     ├─make fetch──▶ data/catalog.yml ─┐
 Wikidata (QLever)─┘   (faits)       (versionné)     ├─make build──▶ dist/art-history-{fr,en}.apkg
                                                     │               dist/engrami/{fr,en}/deck.json
-data/level-1.yml ───────────────────────────────────┘               build/preview/{fr,en}/index.html
+data/level-*.yml, photo-1.yml ──────────────────────┘               build/preview/{fr,en}/index.html
 ```
 
 - **`data/level-<n>.yml` est écrit à la main** : les mouvements et leur période, les grands
   peintres et leur mouvement principal, et pour chaque œuvre son identifiant Wikidata, son
   titre français, sa date, son mouvement, son lieu de conservation et son « à retenir », en
   français et en anglais. C'est là qu'on corrige ou qu'on ajoute.
+- **`data/photo-1.yml`** est la sélection de la branche photographie, écrite à la main aussi :
+  les courants, les événements, les photographes, les photos célèbres, celles d'entraînement
+  et les paires. Le photographe d'une photo (propriété P14574) et l'image
+  viennent de Wikidata.
 - **`make fetch`** complète les œuvres **nouvelles** depuis Wikidata, via [QLever](https://qlever.dev) :
   peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de Wikimedia
   Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir, c'est
@@ -93,7 +127,7 @@ data/level-1.yml ─────────────────────
 
 Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
 (requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
-`cards.py` (les types de cartes), `deck.py` (Anki, Engrami, aperçu).
+`photo.py` (la branche photographie), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami, aperçu).
 
 ## Développer
 
