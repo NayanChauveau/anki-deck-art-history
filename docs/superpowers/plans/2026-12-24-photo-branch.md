@@ -84,8 +84,16 @@ récupération des données, les images, le build et la publication.
 - [ ] **Step 1: Write the failing test** `test_painting_decks_match_nayans_anki` : pour chaque clé de `EDITIONS["fr"].deck_ids` sans `photo-`, `"Histoire de l'art::" + subdeck_name(key, fr)` appartient à cet ensemble exact (copié de son Anki le 2026-12-24) :
   ```python
   LEVELS = ["1 · Incontournables", "2 · Amateur", "3 · Amateur éclairé"]
-  MODULES = ["Chefs-d'œuvre", "Peintres", "Mouvements", "Chronologie", "Style",
-             "Lire un tableau", "Vocabulaire", "Musées"]
+  MODULES = [
+      "Chefs-d'œuvre",
+      "Peintres",
+      "Mouvements",
+      "Chronologie",
+      "Style",
+      "Lire un tableau",
+      "Vocabulaire",
+      "Musées",
+  ]
   INSTALLED = {f"Histoire de l'art::Peinture::{l}::{m}" for l in LEVELS for m in MODULES}
   ```
   et l'ensemble produit est égal à `INSTALLED` (24 noms). Plus : `subdeck_name("1/movements", EDITIONS["en"]) == "Painting::1 · Essentials::Movements"`.
