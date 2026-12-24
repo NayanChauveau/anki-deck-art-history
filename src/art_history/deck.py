@@ -91,9 +91,13 @@ def deck_key(card: Card) -> str:
 
 
 def subdeck_name(key: str, edition: Edition) -> str:
-    """`<level>::<module>`, below the root deck, e.g. `1 · Incontournables::Chefs-d'œuvre`."""
+    """`<branch>::<level>::<module>`, below the root deck.
+
+    E.g. `Peinture::1 · Incontournables::Chefs-d'œuvre`.
+    """
     level, module = key.split("/")
-    return f"{edition.text['level_' + level]}::{edition.text[module]}"
+    text = edition.text
+    return f"{text['branch_painting']}::{text['level_' + level]}::{text[module]}"
 
 
 def build_apkg(cards: list[Card], root: Path, out: Path, edition: Edition) -> Path:

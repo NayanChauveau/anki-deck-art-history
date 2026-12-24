@@ -66,6 +66,7 @@ EDITIONS = {
         },
         text={
             "root_deck": "Histoire de l'art",
+            "branch_painting": "Peinture",
             "level_1": "1 · Incontournables",
             "level_2": "2 · Amateur",
             "level_3": "3 · Amateur éclairé",
@@ -81,9 +82,9 @@ EDITIONS = {
             "sources": "Sources",
             "model_name": "Histoire de l'art",
             "template_name": "Carte",
-            "description": "Histoire de l'art par niveaux, des incontournables à l'amateur : "
-            "reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, "
-            "de Giotto au pop art.",
+            "description": "Histoire de l'art par branches et par niveaux : la peinture, "
+            "des incontournables à l'amateur éclairé, de Giotto au pop art ; "
+            "la photographie, ses photos célèbres et ses photographes.",
             "who_painted": "Qui a peint cette œuvre ?",
             "what_title": "Quel est le titre de cette œuvre ?",
             "work_answer": "{title} — {painter}",
@@ -167,6 +168,7 @@ EDITIONS = {
         },
         text={
             "root_deck": "Art history",
+            "branch_painting": "Painting",
             "level_1": "1 · Essentials",
             "level_2": "2 · Enthusiast",
             "level_3": "3 · Connoisseur",
@@ -182,8 +184,9 @@ EDITIONS = {
             "sources": "Sources",
             "model_name": "Art history",
             "template_name": "Card",
-            "description": "Art history by levels, from the essentials to the enthusiast: "
-            "recognize masterpieces, their painters and their movements, from Giotto to Pop Art.",
+            "description": "Art history by branches and levels: painting, from the essentials "
+            "to the connoisseur, from Giotto to Pop Art; photography, its famous "
+            "photographs and its photographers.",
             "who_painted": "Who painted this work?",
             "what_title": "What is the title of this work?",
             "work_answer": "{title} — {painter}",

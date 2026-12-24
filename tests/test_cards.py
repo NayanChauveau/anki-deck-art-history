@@ -156,9 +156,29 @@ def test_editions_have_distinct_identities():
     assert all(e.deck_ids.keys() == EDITIONS["fr"].deck_ids.keys() for e in EDITIONS.values())
 
 
-def test_subdecks_nest_module_in_level():
-    assert subdeck_name("1/works", EDITIONS["fr"]) == "1 · Incontournables::Chefs-d'œuvre"
-    assert subdeck_name("1/movements", EDITIONS["en"]) == "1 · Essentials::Movements"
+LEVELS = ["1 · Incontournables", "2 · Amateur", "3 · Amateur éclairé"]
+MODULES = [
+    "Chefs-d'œuvre",
+    "Peintres",
+    "Mouvements",
+    "Chronologie",
+    "Style",
+    "Lire un tableau",
+    "Vocabulaire",
+    "Musées",
+]
+INSTALLED = {f"Histoire de l'art::Peinture::{lvl}::{m}" for lvl in LEVELS for m in MODULES}
+
+
+def test_painting_decks_match_nayans_anki():
+    fr = EDITIONS["fr"]
+    names = {
+        "Histoire de l'art::" + subdeck_name(key, fr)
+        for key in fr.deck_ids
+        if not key.startswith("photo-")
+    }
+    assert names == INSTALLED
+    assert subdeck_name("1/movements", EDITIONS["en"]) == "Painting::1 · Essentials::Movements"
 
 
 def test_guids_differ_between_editions():
