@@ -906,3 +906,60 @@ def test_named_work_of_a_civilisation_shows_its_period_not_civilisation():
     assert "Époque : Égypte antique" in fr["sculpture-recall::Q6"].details
     assert "Period: Égypte antique" in en["sculpture-recall::Q6"].details
     assert "Civilisation : Égypte antique" in fr["sculpture-recall::Q8"].details
+
+
+@pytest.mark.parametrize("lang", ["fr", "en"])
+def test_no_front_shared_across_branches(lang):
+    """No two branches build the same front (question and image, or no image): a learner studying
+    the whole deck would meet one question with two answers (« Néoclassicisme : quand et où ? »)."""
+    from collections import defaultdict
+    from pathlib import Path
+
+    from art_history.cards import generate
+    from art_history.catalog import load
+    from art_history.locales import EDITIONS
+    from art_history.photo import load_photo, photo_cards
+    from art_history.sculpture import painting_event_keys, sculpture_cards
+    from art_history.selection import load_levels
+
+    root = Path(__file__).resolve().parents[1]
+    levels = load_levels(root)
+    catalog = load(root / "data/catalog.yml")
+    painting_ids = {m.id for level in levels for m in level.movements}
+    photo = load_photo(root, painting_ids)
+    branch = load_sculpture(
+        root,
+        painting_ids | {m.id for m in photo.movements},
+        painting_event_keys(levels),
+        painting_ids,
+    )
+    edition = EDITIONS[lang]
+    cards = generate(levels, catalog, edition)
+    cards += photo_cards(photo, catalog, edition, levels)
+    cards += sculpture_cards(branch, catalog, edition, levels, photo)
+    fronts = defaultdict(set)
+    for card in cards:
+        fronts[(card.question, card.image, card.second_image)].add(card.branch)
+    shared = sorted(front[0] for front, branches in fronts.items() if len(branches) > 1)
+    assert not shared, shared
+
+
+def test_painting_link_must_name_a_painting_movement():
+    """A photo movement id would validate, then give no link on the cards."""
+    context = {"other_movements": OTHER | {"pictorialisme"}, "painting_movements": OTHER}
+    data = build()
+    data["movements"][0]["painting"] = "pictorialisme"
+    with pytest.raises(ValidationError, match="unknown painting movement"):
+        SculptureBranch.model_validate(data, context=context)
+    SculptureBranch.model_validate(build(), context=context)
+
+
+def test_emblem_named_after_its_own_sculptor_is_refused():
+    """« Rodin et le tournant moderne » shown with a Rodin repeats the « Qui ? » card's answer."""
+    from art_history.sculpture import check_sculpture_creators
+
+    data = build()
+    data["movements"][0]["name"] = L("Phidias et son temps")
+    with pytest.raises(ValueError, match="emblem"):
+        check_sculpture_creators([], None, validate(data), _cat())
+    check_sculpture_creators([], None, validate(build()), _cat())

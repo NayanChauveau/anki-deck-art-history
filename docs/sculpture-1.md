@@ -260,7 +260,7 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 258 cartes
 | Milon de Crotone | Pierre Puget | 1671–1682 | Musée du Louvre, Paris |
 | Le Christ voilé | Giuseppe Sanmartino | 1753 | Chapelle Sansevero, Naples |
 
-## Néoclassicisme — 1760–1880, Rome, Paris, Copenhague et toute l'Europe
+## Sculpture néoclassique — 1760–1880, Rome, Paris, Copenhague et toute l'Europe
 
 | Sculpture | Sculpteur | Date | Lieu |
 | --- | --- | --- | --- |
@@ -347,11 +347,11 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 258 cartes
 | Benvenuto Cellini | Renaissance | Italie (Florence) |
 | Jean Bologne | Renaissance | Italie (né à Douai, en Flandre) |
 | Le Bernin | Sculpture baroque | Italie (né à Naples, actif à Rome) |
-| Étienne Maurice Falconet | Néoclassicisme | France |
-| Jean-Antoine Houdon | Néoclassicisme | France |
-| Antonio Canova | Néoclassicisme | Italie (Venise, puis Rome) |
-| Bertel Thorvaldsen | Néoclassicisme | Danemark (actif à Rome) |
-| Edmonia Lewis | Néoclassicisme | États-Unis (installée à Rome) |
+| Étienne Maurice Falconet | Sculpture néoclassique | France |
+| Jean-Antoine Houdon | Sculpture néoclassique | France |
+| Antonio Canova | Sculpture néoclassique | Italie (Venise, puis Rome) |
+| Bertel Thorvaldsen | Sculpture néoclassique | Danemark (actif à Rome) |
+| Edmonia Lewis | Sculpture néoclassique | États-Unis (installée à Rome) |
 | François Rude | Statuaire publique | France |
 | Jean-Baptiste Carpeaux | Statuaire publique | France |
 | Auguste Bartholdi | Statuaire publique | France (né à Colmar) |

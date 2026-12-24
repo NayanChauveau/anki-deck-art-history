@@ -84,6 +84,7 @@ def main():
             {m.id for level in levels for m in level.movements}
             | {m.id for m in (photo.movements if photo else [])},
             painting_event_keys(levels),
+            {m.id for level in levels for m in level.movements},
         )
         if sculpture:
             check_distinct_works_across([*levels, *filter(None, [photo]), sculpture])

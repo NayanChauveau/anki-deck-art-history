@@ -111,6 +111,7 @@ class SculptureBranch(Strict):
     def references_resolve(self, info: ValidationInfo):
         context = (info.context or {}) if info else {}
         others = context.get("other_movements", set())
+        painting_ids = context.get("painting_movements", others)
         painting_events = context.get("painting_events", set())
         ids = [m.id for m in self.movements]
         if len(ids) != len(set(ids)):
@@ -120,7 +121,7 @@ class SculptureBranch(Strict):
         if clash := own & others:
             raise ValueError(f"movements reuse other branches' movement ids: {sorted(clash)}")
         for m in self.movements:
-            if m.painting is not None and m.painting not in others:
+            if m.painting is not None and m.painting not in painting_ids:
                 raise ValueError(f"{m.id}: unknown painting movement {m.painting}")
             if m.kind == "civilisation" and m.figures:
                 raise ValueError(f"{m.id}: a civilisation has no figures")
@@ -206,12 +207,21 @@ def load_sculpture(
     root: Path,
     other_movements: set[str],
     painting_events: Collection[tuple[int, str]] = frozenset(),
+    painting_movements: Collection[str] | None = None,
 ) -> SculptureBranch | None:
+    """`other_movements`: every painting and photo id (never reused); `painting_movements`: the
+    ids a `painting:` link may name (by default, all of them)."""
     path = root / "data" / "sculpture-1.yml"
     if not path.exists():
         return None
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
-    context = {"other_movements": set(other_movements), "painting_events": set(painting_events)}
+    context = {
+        "other_movements": set(other_movements),
+        "painting_events": set(painting_events),
+        "painting_movements": set(
+            other_movements if painting_movements is None else painting_movements
+        ),
+    }
     return SculptureBranch.model_validate(data, context=context)
 
 
@@ -310,6 +320,25 @@ def check_sculpture_creators(
             raise ValueError(f"{s.id}: anonymous work has a creator in the catalog")
         if not s.anonymous and not entry.painters and s.sculptor_name is None:
             raise ValueError(f"{s.id}: sculpture without a known sculptor")
+    works = {s.id: s for s in branch.sculptures}
+    for m in branch.movements:
+        emblem = works.get(m.emblem) if m.emblem else None
+        if emblem is None or emblem.anonymous or emblem.id not in catalog.works:
+            continue
+        # The emblem card shows the image of the work's « Qui ? » card: its answer must not name
+        # the same sculptor (« Rodin et le tournant moderne » for a Rodin).
+        for key in catalog.works[emblem.id].painters:
+            surnames = {
+                w for lang in ("fr", "en") for w in catalog.painters[key].name[lang].split()
+            }
+            if any(
+                len(w) > 3 and w.lower() in m.name[lang].lower()
+                for w in surnames
+                for lang in ("fr", "en")
+            ):
+                raise ValueError(
+                    f"{m.id}: emblem {m.emblem} is by the sculptor the movement is named after"
+                )
     for t in branch.training:
         entry = catalog.works.get(t.id)
         if entry and t.painter not in entry.painters:

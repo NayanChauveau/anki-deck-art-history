@@ -160,8 +160,8 @@ data/level-*.yml, photo-1.yml, sculpture-1.yml ────────┘      
 
 Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
 (requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
-`photo.py` (la branche photographie), `sculpture.py` (la branche sculpture), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami,
-aperçu).
+`photo.py` (la branche photographie), `sculpture.py` (la branche sculpture), `cards.py` (les
+types de cartes), `deck.py` (Anki, Engrami, aperçu).
 
 ## Développer
 
@@ -185,7 +185,8 @@ make compare         # échoue si une note publiée disparaît sans être retir�
 `make compare` classe chaque note publiée : inchangée, modifiée (mêmes guid et modèle, champs ou
 tags différents : Engrami les met à jour et garde les révisions) ou retirée (son id doit être dans
 `data/retired-cards.txt`). Il écrit le détail des notes modifiées dans `build/compare-changes.md`.
-Pour cette publication (la peinture passe sous « Peinture », la photographie arrive) :
+Pour la publication de la photographie (la peinture passait sous « Peinture », la photographie
+arrivait) :
 
 ```sh
 make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"

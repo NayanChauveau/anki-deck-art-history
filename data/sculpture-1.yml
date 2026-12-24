@@ -446,8 +446,8 @@ movements:
 - id: sculpture-neoclassique
   kind: movement
   name:
-    fr: Néoclassicisme
-    en: Neoclassicism
+    fr: Sculpture néoclassique
+    en: Neoclassical sculpture
   period:
   - 1760
   - 1880
@@ -528,7 +528,7 @@ movements:
     en: Camille Claudel
   - fr: Edgar Degas
     en: Edgar Degas
-  emblem: Q2003287
+  emblem: Q3205060
   painting: impressionnisme
 - id: avant-gardes-modernite
   kind: movement

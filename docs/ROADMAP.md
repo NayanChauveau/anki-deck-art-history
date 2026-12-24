@@ -215,8 +215,8 @@ vocabulaire technique complet.
 
 ## Branches
 
-Le deck se divise en **branches** (Peinture, Photographie, Sculpture), chacune avec ses niveaux et ses modules. Dans Anki :
-`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`. Tout ce qui précède décrit la
+Le deck se divise en **branches** (Peinture, Photographie, Sculpture), chacune avec ses niveaux
+et ses modules. Dans Anki : `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`. Tout ce qui précède décrit la
 branche Peinture.
 
 ### Peinture ✅
