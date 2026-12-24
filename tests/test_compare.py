@@ -138,3 +138,21 @@ def test_cli_compare_needs_a_baseline(tmp_path, capsys):
     assert run.returncode != 0
     assert "--baseline" in run.stderr
     assert "Traceback" not in run.stderr
+
+
+def test_identity_change_fails():
+    new = copy.deepcopy(OLD)
+    new["notes"][0]["fields"]["NoteId"] = "painting-title::Q9"
+    assert any("NoteId" in p for p in compare(OLD, new).problems)
+    for tag in ("id::painting-title::Q1", "level::1", "kind::painting-title"):
+        old = copy.deepcopy(OLD)
+        old["notes"][0]["tags"].append(tag)
+        assert any("identity tags" in p for p in compare(old, OLD).problems), tag
+        assert compare(old, old).problems == []
+
+
+def test_listed_new_notes_need_no_tag():
+    new = copy.deepcopy(OLD)
+    new["notes"].append({**NOTE_A, "guid": "c3", "fields": {**NOTE_A["fields"], "NoteId": "x::1"}})
+    assert compare(OLD, new, new_tag="branch::photo").problems
+    assert compare(OLD, new, new_tag="branch::photo", allow_new={"x::1"}).problems == []

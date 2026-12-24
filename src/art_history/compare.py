@@ -2,7 +2,8 @@
 
 Every published note is unchanged, changed (same guid and notetype, expected deck; its fields or
 tags differ: Engrami updates them and keeps the reviews) or retired (gone from the new build,
-allowed only when its card id is listed in data/retired-cards.txt). Anything else is a problem.
+allowed only when its card id is listed in data/retired-cards.txt). Anything else is a problem,
+including a change of the NoteId field or of the identity tags (id::, level::, kind::).
 """
 
 from __future__ import annotations
@@ -14,6 +15,7 @@ from dataclasses import dataclass, field
 
 DECK_KEYS = ("id", "name", "edition", "language")  # The root deck's identity.
 CONTEXT = 30  # Characters kept around a change in the report.
+IDENTITY_TAGS = ("id::", "level::", "kind::")  # Tags that name the card: they never change.
 
 
 @dataclass
@@ -41,6 +43,7 @@ def compare(
     prefix: str = "",
     retired: set[str] = frozenset(),
     new_tag: str | None = None,
+    allow_new: set[str] = frozenset(),
 ) -> Comparison:
     """Classify every published note; `problems` is empty when the new build is safe."""
     result = Comparison()
@@ -82,6 +85,14 @@ def compare(
             for name, value in other["fields"].items()
             if name not in note["fields"]
         ]
+        if note["fields"].get("NoteId") != other["fields"].get("NoteId"):
+            problems.append(f"{guid}: NoteId {note_id(note)!r} -> {note_id(other)!r}")
+        identity = [
+            sorted(t for t in tags if t.startswith(IDENTITY_TAGS))
+            for tags in (note["tags"], other["tags"])
+        ]
+        if identity[0] != identity[1]:
+            problems.append(f"{guid} {note_id(note)}: identity tags {identity[0]} -> {identity[1]}")
         if note["tags"] != other["tags"]:
             diffs.append(("tags", " ".join(note["tags"]), " ".join(other["tags"])))
         if diffs:
@@ -92,7 +103,7 @@ def compare(
         if guid in old_guids:
             continue
         result.added += 1
-        if new_tag and new_tag not in note["tags"]:
+        if new_tag and new_tag not in note["tags"] and note_id(note) not in allow_new:
             problems.append(f"{guid}: new note without the {new_tag} tag")
     return result
 

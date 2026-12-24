@@ -4,7 +4,9 @@ painting-painter::Q154469
 # 2026-12-24: a scene is no longer shown through a work its level already shows (the
 # painting-title card shows it). Pointing the scene at a work of another level or at one of its
 # scene_works brings the card back: delete its line here while this batch is unpublished.
+scene-image::atalante-hippomene
 scene-image::creation-adam
+scene-image::denombrement-bethleem
 scene-image::jupiter-thetis
 scene-image::leucippe
 # 2026-12-24: Martial Raysse has no work in level 2 (a key painter with no work gets no card).

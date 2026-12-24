@@ -33,7 +33,8 @@ def run_compare(root: Path, args) -> None:
     for lang in EDITIONS:
         old = json.loads((args.baseline / lang / "deck.json").read_text(encoding="utf-8"))
         new = json.loads((root / "dist/engrami" / lang / "deck.json").read_text(encoding="utf-8"))
-        result = compare(old, new, prefixes[lang], retired, args.new_tag)
+        allowed = set(filter(None, (args.allow_new or "").split(",")))
+        result = compare(old, new, prefixes[lang], retired, args.new_tag, allowed)
         problems += [f"({lang}) {problem}" for problem in result.problems]
         results[lang] = result
     path = root / CHANGES
@@ -58,6 +59,9 @@ def main():
     parser.add_argument("--prefix-fr", default="", help="compare: expected deck prefix (fr)")
     parser.add_argument("--prefix-en", default="", help="compare: expected deck prefix (en)")
     parser.add_argument("--new-tag", help="compare: a tag every new note must carry")
+    parser.add_argument(
+        "--allow-new", help="compare: card ids, comma-separated, exempt from --new-tag"
+    )
     args = parser.parse_args()
     root = args.root.resolve()
     try:

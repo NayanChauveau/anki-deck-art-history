@@ -21,7 +21,7 @@ Aujourd'hui, en français et en anglais (installables côte à côte), deux bran
   mouvements (école du Danube, nazaréens, Hudson River School, Ambulants, macchiaioli, Color
   Field…), 86 nouveaux grands peintres et 15 autoportraits, 101 œuvres d'entraînement et
   10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et 12 musées de plus :
-  3 211 cartes, 6 659 au total par édition.
+  3 210 cartes, 6 657 au total par édition.
 
 ### Photographie
 
@@ -31,7 +31,7 @@ Aujourd'hui, en français et en anglais (installables côte à côte), deux bran
   d'entraînement au regard et 6 paires de photographes qu'on confond : 851 cartes par édition.
   Les courants renvoient au mouvement de peinture qui leur répond, quand il existe.
 
-Les deux branches font **7 510 cartes** par édition. L'architecture est prévue comme un deck à
+Les deux branches font **7 508 cartes** par édition. L'architecture est prévue comme un deck à
 part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
 
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
@@ -50,7 +50,7 @@ Chaque branche est un sous-deck, qui contient un sous-deck par niveau, puis un p
 | Peintres | « À quel mouvement rattache-t-on Vermeer ? » | le mouvement principal, les dates, ses œuvres du deck |
 | Peintres | « Van Gogh : de quel pays, et quand ? » | le pays et les dates |
 | Peintres | « Quel peintre ? Il jouait du violon… » | le peintre |
-| Peintres | « Monet : quelles œuvres phares ? » | trois titres, et deux œuvres en images |
+| Peintres | « Monet : quelles œuvres phares ? » | deux ou trois titres, et deux œuvres en images |
 | Peintres | un autoportrait : « Qui s'est représenté ici ? » | le peintre |
 | Peintres | « Qui fut le maître de Raphaël ? » | le maître, l'élève ou le rival |
 | Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
@@ -84,7 +84,7 @@ Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) et ses tags `br
 | Photos célèbres | l'image : « De quand date cette photo ? » · titre et photographe : « à quoi ressemble cette photo ? » | la date, puis le titre et le photographe · l'image, puis la date, le courant et le contexte |
 | Photographes | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | le pays, les dates et le courant · le photographe et son courant |
 | Photographes | « Nadar : quelles photos phares ? » | deux ou trois titres, et autant de photos en images |
-| Photographes | une photo moins connue : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, puis le titre, le courant et les indices de son regard · qui est à gauche, qui est à droite, et comment les distinguer |
+| Photographes | une autre photo du photographe : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, puis le titre, le courant et les indices de son regard · qui est à gauche, qui est à droite, et comment les distinguer |
 | Mouvements | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, et le mouvement de peinture qui lui répond s'il existe · trois traits · ses figures, trois au plus |
 | Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant et sa période |
 | Chronologie | « Paris, 1839 : quel événement marque la photographie ? », et l'inverse | l'événement, ou l'année, et ce que cela change |
@@ -155,7 +155,7 @@ tags différents : Engrami les met à jour et garde les révisions) ou retirée 
 Pour cette publication (la peinture passe sous « Peinture », la photographie arrive) :
 
 ```sh
-make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo"
+make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"
 ```
 
 Les identifiants de cartes (`<type>::<id>`), les espaces de noms, les identifiants de modèle

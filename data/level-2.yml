@@ -2002,7 +2002,7 @@ scenes:
   name:
     fr: Atalante et Hippomène
     en: Atalanta and Hippomenes
-  work: Q117832067
+  work: Q16327457
   clues:
     fr: Pendant une course, une jeune femme se penche pour ramasser une pomme d'or que son rival a lancée pour la
       ralentir.
@@ -2012,12 +2012,12 @@ scenes:
   name:
     fr: Apollon et Marsyas
     en: Apollo and Marsyas
-  work: Q5701552
+  work: Q134621376
   clues:
-    fr: Un dieu couronné de laurier écorche vif un satyre renversé qui hurle, puni pour l'avoir défié dans un concours
-      de musique.
-    en: A laurel-crowned god flays alive a screaming satyr lying upside down, punished for challenging him to a
-      music contest.
+    fr: Un dieu, souvent couronné de laurier, écorche vif un satyre renversé qui hurle, puni pour l'avoir défié dans
+      un concours de musique.
+    en: A god, often crowned with laurel, flays alive a screaming satyr thrown to the ground, punished for challenging
+      him to a music contest.
 - id: jupiter-thetis
   kind: myth
   name:
@@ -2034,12 +2034,12 @@ scenes:
   name:
     fr: Œdipe et le Sphinx
     en: Oedipus and the Sphinx
-  work: Q26689523
+  work: Q101030740
   clues:
-    fr: Un jeune homme nu, armé de lances, répond à l'énigme d'un monstre à tête de femme et corps de lion, devant
-      une grotte jonchée d'os.
-    en: A naked young man with spears answers the riddle of a monster with a woman's head and a lion's body, at
-      a cave strewn with bones.
+    fr: Un jeune homme, souvent nu et armé de lances, répond à l'énigme d'un monstre à tête de femme et corps de lion,
+      perché sur un rocher, parfois parmi des ossements.
+    en: A young man, often naked and carrying spears, answers the riddle of a monster with a woman's head and a lion's
+      body, perched on a rock, sometimes among bones.
 - id: psyche-amour
   kind: myth
   name:
@@ -2148,15 +2148,11 @@ scene_works:
   title:
     fr: Paysage avec Jupiter et Io
     en: Landscape with Jupiter and Io
-- id: Q117832067
+- id: Q134621376
   title:
-    fr: Hippomène et Atalante
-    en: Hippomenes and Atalanta
-- id: Q5701552
-  title:
-    fr: Apollon écorchant Marsyas
-    en: Apollo Flaying Marsyas
-- id: Q26689523
+    fr: Apollon et Marsyas
+    en: Apollo and Marsyas
+- id: Q101030740
   title:
     fr: Œdipe et le Sphinx
     en: Oedipus and the Sphinx

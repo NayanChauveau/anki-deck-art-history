@@ -2020,9 +2020,9 @@ styles:
       clear skies.
   Q155626:
     fr: 'Portraits mondains virtuoses : longues touches fluides et sûres, robes et satins éclatants, poses élégantes
-      sur fond sombre.'
+      sur fond sombre ou doré.'
     en: 'Virtuoso society portraits: long, fluid, assured strokes, gleaming gowns and satins, elegant poses against
-      dark backgrounds.'
+      dark or golden backgrounds.'
   Q365068:
     fr: Plages scandinaves à l'heure bleue, mer et ciel fondus dans un même bleu pâle, silhouettes en blanc marchant
       sur le sable.
@@ -2240,7 +2240,7 @@ scenes:
   name:
     fr: Le Recensement de Bethléem
     en: The Census at Bethlehem
-  work: Q68809896
+  work: Q375216
   clues:
     fr: Marie sur un âne et Joseph, une scie sur l'épaule, arrivent à Bethléem où la foule se presse pour se faire
       recenser.
@@ -2389,11 +2389,11 @@ scenes:
   name:
     fr: Médée
     en: Medea
-  work: Q5573243
+  work: Q29352307
   clues:
-    fr: 'Une mère au regard affolé serre ses deux enfants contre elle, un poignard à la main : Médée trahie par
-      Jason.'
-    en: 'A wild-eyed mother clutches her two children, a dagger in her hand: Medea, betrayed by Jason.'
+    fr: 'Une mère, un poignard à la main, s''en prend à ses propres enfants : Médée, trahie par Jason, se venge de
+      lui.'
+    en: 'A mother, dagger in hand, turns on her own children: Medea, betrayed by Jason, takes her revenge on him.'
 - id: hylas-nymphes
   kind: myth
   name:
@@ -2473,10 +2473,6 @@ scene_works:
   title:
     fr: La Naissance de la Voie lactée
     en: The Origin of the Milky Way
-- id: Q68809896
-  title:
-    fr: Le Dénombrement de Bethléem
-    en: The Census at Bethlehem
 - id: Q20890710
   title:
     fr: Moïse défendant les filles de Jethro
@@ -2537,10 +2533,10 @@ scene_works:
   title:
     fr: Le Jugement de Pâris
     en: The Judgement of Paris
-- id: Q5573243
+- id: Q29352307
   title:
-    fr: Médée furieuse
-    en: Medea about to Kill her Children
+    fr: Médée
+    en: Medea
 - id: Q113513113
   title:
     fr: Hylas et la nymphe

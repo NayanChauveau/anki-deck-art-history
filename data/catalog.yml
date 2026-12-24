@@ -14899,31 +14899,6 @@ works:
     source: commons.wikimedia.org/Andrea Schiavone (Andrea Meldolla) - Landscape with Jupiter and Io -
       WGA20993.jpg
     file: art-f19685484ef9776bc46d.jpg
-  Q117832067:
-    title:
-      fr: Atalante et Hippomène
-      en: Hippomenes and Atalanta
-    painters:
-    - Q109061
-    source: commons.wikimedia.org/Guido Reni - Atalanta and Hippomenes - Google Art Project.jpg
-    file: art-e55cbf38d5aae85a7c93.jpg
-  Q5701552:
-    title:
-      fr: Apollon écorchant Marsyas
-      en: Apollo Flaying Marsyas
-    painters:
-    - Q297838
-    source: commons.wikimedia.org/José de Ribera - Apollo Flaying Marsyas - WGA19374.jpg
-    file: art-76d84d09b648ea3f3c27.jpg
-  Q26689523:
-    title:
-      fr: Oedipus and the Sphinx
-      en: Oedipus and the Sphinx
-    painters:
-    - Q23380
-    source: commons.wikimedia.org/Jean-Auguste-Dominique Ingres (1780-1867) - Oedipus and the Sphinx -
-      NG3290 - National Gallery.jpg
-    file: art-96e20d7307c14e0b3406.jpg
   Q3201883:
     title:
       fr: L'Amour et Psyché
@@ -15041,15 +15016,6 @@ works:
     - Q5599
     source: commons.wikimedia.org/Peter Paul Rubens - The Birth of the Milky Way, 1636-1637.jpg
     file: art-18521d3b809a1f586d4c.jpg
-  Q68809896:
-    title:
-      fr: Le Dénombrement de Bethléem
-      en: Census at Bethlehem
-    painters:
-    - Q255828
-    source: commons.wikimedia.org/Pieter Brueghel II - De volkstelling in Betlehem - 776 - Royal Museum
-      of Fine Arts Antwerp.tiff
-    file: art-0a6e70cccec943d9be10.jpg
   Q20890710:
     title:
       fr: Moses Defending the Daughters of Jethro
@@ -15176,14 +15142,6 @@ works:
     - Q5599
     source: commons.wikimedia.org/Peter Paul Rubens 115.jpg
     file: art-5ebff047a6b141544f24.jpg
-  Q5573243:
-    title:
-      fr: Médée furieuse
-      en: Medea about to Kill her Children
-    painters:
-    - Q33477
-    source: commons.wikimedia.org/Eugène Delacroix - Medea about to Kill her Children - Musée du Louvre.jpg
-    file: art-aad6903c5693df98ff62.jpg
   Q113513113:
     title:
       fr: Hylas et la Nymphe
@@ -15248,6 +15206,30 @@ works:
     - Q296
     source: commons.wikimedia.org/Claude Monet 038.jpg
     file: art-591c55bced599896da36.jpg
+  Q134621376:
+    title:
+      fr: Apollo and Marsyas
+      en: Apollo and Marsyas
+    painters:
+    - Q334262
+    source: commons.wikimedia.org/Guerchin 60.jpg
+    file: art-ee8460958e1816be3561.jpg
+  Q101030740:
+    title:
+      fr: Œdipe et le Sphinx
+      en: Oedipus and the Sphinx
+    painters:
+    - Q726941
+    source: commons.wikimedia.org/François-Xavier Fabre - Oedipus and the Sphinx.jpg
+    file: art-50353aec44f08e54a0a3.jpg
+  Q29352307:
+    title:
+      fr: Medea
+      en: Medea
+    painters:
+    - Q212657
+    source: commons.wikimedia.org/Medea - A. Gentileschi.jpg
+    file: art-bc6f87f61e6b8dbe9e87.jpg
 painters:
   Q102272:
     name:
@@ -18955,3 +18937,9 @@ painters:
       en: Giovanni Battista Cima da Conegliano
     born: 1459
     died: 1517
+  Q726941:
+    name:
+      fr: François-Xavier Fabre
+      en: François-Xavier Fabre
+    born: 1766
+    died: 1837

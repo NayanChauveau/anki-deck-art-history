@@ -221,7 +221,7 @@ branche Peinture.
 
 ### Peinture ✅
 
-Les trois niveaux ci-dessus : 6 659 cartes par édition. Les identifiants de cartes, de
+Les trois niveaux ci-dessus : 6 657 cartes par édition. Les identifiants de cartes, de
 mouvements et de decks n'ont pas changé quand le deck a été rangé sous `Peinture`.
 
 ### Photographie ✅

@@ -13,7 +13,7 @@ format:
 	uv run --frozen ruff format .
 
 REF ?= origin/main
-# This publication: make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo"
+# This publication: make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"
 COMPARE_ARGS ?=
 .PHONY: baseline compare
 # Builds REF with REF's own code into build/baseline/engrami; compare then checks dist/engrami
