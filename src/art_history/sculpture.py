@@ -267,6 +267,52 @@ def format_date(year: int, end: int | None, circa: bool, century: bool, lang: st
     return f"{prefix}{year}–{end}"
 
 
+def painting_event_keys(levels: list[Level]) -> set[tuple[int, str]]:
+    """(year, French place) of every painting event: a sculpture event may not repeat one."""
+    return {(event.year, event.place["fr"]) for level in levels for event in level.events}
+
+
+def check_distinct_works_across(branches: list) -> None:
+    """No work (QID) may appear in two branches among painting levels, photography, sculpture.
+    Each item is a Level or a branch; every one exposes `all_works`."""
+    seen: dict[str, int] = {}
+    for index, branch in enumerate(branches):
+        for work in branch.all_works:
+            if seen.setdefault(work.id, index) != index:
+                raise ValueError(f"a work appears in two branches: {work.id}")
+
+
+def check_sculpture_creators(
+    levels: list[Level],
+    photo: PhotoBranch | None,
+    branch: SculptureBranch,
+    catalog: Catalog,
+) -> None:
+    """The sculpture branch must not rename a creator the painting or photography branch shows;
+    a named work needs a known author (Wikidata or `sculptor_name`); an anonymous work gets none
+    from Wikidata; a training work is by the announced sculptor."""
+    creators = painting_creators(levels, catalog)
+    if photo:
+        creators |= set(photo.key_painters)
+        creators |= {
+            c for p in photo.photos if p.id in catalog.works for c in catalog.works[p.id].painters
+        }
+    if clash := sorted(creators & branch.creator_names.keys()):
+        raise ValueError(f"sculpture creator_names rename other creators: {clash}")
+    for s in branch.sculptures:
+        entry = catalog.works.get(s.id)
+        if entry is None:
+            continue
+        if s.anonymous and entry.painters:
+            raise ValueError(f"{s.id}: anonymous work has a creator in the catalog")
+        if not s.anonymous and not entry.painters and s.sculptor_name is None:
+            raise ValueError(f"{s.id}: sculpture without a known sculptor")
+    for t in branch.training:
+        entry = catalog.works.get(t.id)
+        if entry and t.painter not in entry.painters:
+            raise ValueError(f"{t.id}: training sculpture not by {t.painter} in the catalog")
+
+
 def sculpture_card(kind: str, key: str, **fields) -> Card:
     return Card(id=f"{kind}::{key}", level=1, kind=kind, branch="sculpture", **fields)
 

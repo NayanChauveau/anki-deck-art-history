@@ -158,5 +158,11 @@ Pour cette publication (la peinture passe sous « Peinture », la photographie a
 make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"
 ```
 
+Pour la publication de la sculpture (aucune note publiée ne change) :
+
+```sh
+make compare COMPARE_ARGS="--new-tag branch::sculpture"
+```
+
 Les identifiants de cartes (`<type>::<id>`), les espaces de noms, les identifiants de modèle
 et ceux des decks de chaque édition sont permanents : ne jamais les renommer ni les réutiliser.

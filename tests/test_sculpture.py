@@ -638,3 +638,174 @@ def test_painting_cards_unchanged():
     before = generate([level], catalog, EDITIONS["fr"])
     sculpture_cards_of()
     assert generate([level], catalog, EDITIONS["fr"]) == before
+
+
+# --- wiring: fetch, validate, build --------------------------------------------------------
+
+
+def _painting_level(works=(), events=()):
+    from art_history.selection import Level
+
+    data = copy.deepcopy(PAINTING)
+    data["works"] = list(works)
+    data["events"] = list(events)
+    return Level.model_validate(data)
+
+
+def _painting_work(qid):
+    return {
+        "id": qid,
+        "title": L("Un tableau"),
+        "date": "1500",
+        "movement": "renaissance",
+        "place": L("Florence"),
+        "note": L("n"),
+    }
+
+
+def _photo_branch(qid):
+    from art_history.photo import PhotoBranch
+
+    data = {
+        "level": 1,
+        "movements": [
+            {
+                "id": "humaniste",
+                "name": L("Humaniste"),
+                "period": [1930, 1960],
+                "place": L("France"),
+            }
+        ],
+        "photographers": {"Q30": {"name": "Cartier-Bresson", "movement": "humaniste"}},
+        "photos": [
+            {
+                "id": qid,
+                "title": L("Une photo"),
+                "date": "1932",
+                "movement": "humaniste",
+                "kind": "art",
+                "context": L("Paris"),
+                "note": L("n"),
+            }
+        ],
+    }
+    return PhotoBranch.model_validate(data, context={"other_movements": {"renaissance"}})
+
+
+def test_work_in_two_branches_is_refused():
+    from art_history.sculpture import check_distinct_works_across
+
+    sculpture = validate(build())
+    painting = _painting_level([_painting_work("Q1")])
+    with pytest.raises(ValueError, match="Q1"):
+        check_distinct_works_across([painting, sculpture])
+    with pytest.raises(ValueError, match="Q2"):
+        check_distinct_works_across([_photo_branch("Q2"), sculpture])
+    check_distinct_works_across([_painting_level([_painting_work("Q99")]), sculpture])
+    check_distinct_works_across([_painting_level([_painting_work("Q98")]), _photo_branch("Q97")])
+
+
+def _cat(**changes):
+    cat = copy.deepcopy(CATALOG)
+    cat["works"].update(changes)
+    from art_history.catalog import Catalog
+
+    return Catalog.model_validate(cat)
+
+
+def test_sculpture_cannot_rename_painting_creator():
+    from art_history.catalog import Catalog
+    from art_history.sculpture import check_sculpture_creators
+
+    cat = copy.deepcopy(CATALOG)
+    cat["works"]["Q60"] = {"title": L("t"), "painters": ["Q12"], "file": "p.jpg"}
+    cat["painters"]["Q12"] = {"name": L("X")}
+    catalog = Catalog.model_validate(cat)
+    level = _painting_level([_painting_work("Q60")])
+    data = build(creator_names={"Q12": L("Autre nom")})
+    with pytest.raises(ValueError, match="Q12"):
+        check_sculpture_creators([level], None, validate(data), catalog)
+    check_sculpture_creators([level], None, validate(build()), catalog)
+    # A photographer too.
+    cat["works"]["Q61"] = {"title": L("t"), "painters": ["Q30"], "file": "ph.jpg"}
+    cat["painters"]["Q30"] = {"name": L("Y")}
+    data = build(creator_names={"Q30": L("Autre nom")})
+    with pytest.raises(ValueError, match="Q30"):
+        check_sculpture_creators(
+            [level], _photo_branch("Q61"), validate(data), Catalog.model_validate(cat)
+        )
+
+
+def test_anonymous_with_catalog_creator_is_refused():
+    from art_history.sculpture import check_sculpture_creators
+
+    catalog = _cat(Q2={"title": L("Scribe"), "painters": ["Q10"], "file": "sc-2.jpg"})
+    with pytest.raises(ValueError, match="Q2"):
+        check_sculpture_creators([], None, validate(build()), catalog)
+    check_sculpture_creators([], None, validate(build()), _cat())
+
+
+def test_named_work_without_author_is_refused():
+    from art_history.sculpture import check_sculpture_creators
+
+    catalog = _cat(Q1={"title": L("Athéna"), "painters": [], "file": "sc-1.jpg"})
+    with pytest.raises(ValueError, match="Q1"):
+        check_sculpture_creators([], None, validate(build()), catalog)
+    data = build()
+    data["sculptures"][0]["sculptor_name"] = L("Phidias")
+    check_sculpture_creators([], None, validate(data), catalog)
+
+
+def test_training_work_is_by_the_announced_sculptor():
+    from art_history.sculpture import check_sculpture_creators
+
+    catalog = _cat(Q3={"title": L("Frise"), "painters": ["Q11"], "file": "sc-3.jpg"})
+    with pytest.raises(ValueError, match="Q3"):
+        check_sculpture_creators([], None, validate(build()), catalog)
+
+
+def test_painting_events_make_the_duplicate_front_check_real():
+    from art_history.sculpture import painting_event_keys
+
+    event = {"id": "pe", "year": 1500, "place": L("Rome"), "name": L("n"), "impact": L("i")}
+    level = _painting_level(events=[event])
+    keys = painting_event_keys([level])
+    assert keys == {(1500, "Rome")}
+    with pytest.raises(ValidationError, match="same year and place"):
+        load_sculpture_from(build(), keys)
+    load_sculpture_from(build(), painting_event_keys([_painting_level()]))
+
+
+def load_sculpture_from(data, events):
+    return SculptureBranch.model_validate(
+        data, context={"other_movements": set(OTHER), "painting_events": events}
+    )
+
+
+def test_fetch_keeps_sculptures(monkeypatch, tmp_path):
+    from art_history import catalog as catalog_module
+    from art_history.catalog import Catalog
+
+    previous = Catalog.model_validate(
+        {
+            "works": {"Q50": {"title": L("Rêve"), "painters": ["Q2"], "file": "art-50.jpg"}},
+            "painters": {"Q2": {"name": L("Peintre"), "born": 1900, "died": 1980}},
+        }
+    )
+    level = _painting_level([_painting_work("Q50")])
+
+    monkeypatch.setattr(
+        catalog_module.wikidata, "claims", lambda ids, props: {"Q1": {"creator": ["Q10"]}}
+    )
+    monkeypatch.setattr(catalog_module.wikidata, "best_claims", lambda ids, props: {})
+    monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
+    monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
+    monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
+    monkeypatch.setattr(catalog_module.media, "host_file", lambda *a: "art-1.jpg")
+    result = catalog_module.fetch(
+        [level, validate(build())], tmp_path, tmp_path, previous=previous, report=lambda m: None
+    )
+    assert result.works["Q50"] == previous.works["Q50"]
+    assert result.painters["Q2"] == previous.painters["Q2"]
+    assert {"Q1", "Q2", "Q3", "Q4"} <= result.works.keys()
+    assert {"Q10", "Q11"} <= result.painters.keys()

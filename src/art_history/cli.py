@@ -9,6 +9,13 @@ from art_history.cards import generate
 from art_history.compare import compare, report
 from art_history.locales import EDITIONS
 from art_history.photo import check_distinct_works, check_shared_creators, load_photo, photo_cards
+from art_history.sculpture import (
+    check_distinct_works_across,
+    check_sculpture_creators,
+    load_sculpture,
+    painting_event_keys,
+    sculpture_cards,
+)
 from art_history.selection import load_levels
 
 CATALOG = Path("data/catalog.yml")
@@ -72,7 +79,15 @@ def main():
         photo = load_photo(root, {m.id for level in levels for m in level.movements})
         if photo:
             check_distinct_works(levels, photo)
-        sources = [*levels, photo] if photo else levels
+        sculpture = load_sculpture(
+            root,
+            {m.id for level in levels for m in level.movements}
+            | {m.id for m in (photo.movements if photo else [])},
+            painting_event_keys(levels),
+        )
+        if sculpture:
+            check_distinct_works_across([*levels, *filter(None, [photo]), sculpture])
+        sources = [*levels, *filter(None, [photo, sculpture])]
         if args.command == "fetch":
             previous = None
             if (root / CATALOG).exists() and not args.refresh:
@@ -88,10 +103,16 @@ def main():
             raise ValueError(f"works missing from the catalog, run make fetch: {sorted(missing)}")
         if photo:
             check_shared_creators(levels, photo, base)
+        if sculpture:
+            check_sculpture_creators(levels, photo, sculpture, base)
 
         def edition_cards(edition):
             cards = generate(levels, base, edition)
-            return cards + photo_cards(photo, base, edition, levels) if photo else cards
+            if photo:
+                cards += photo_cards(photo, base, edition, levels)
+            if sculpture:
+                cards += sculpture_cards(sculpture, base, edition, levels, photo)
+            return cards
 
         editions = {lang: edition_cards(edition) for lang, edition in EDITIONS.items()}
         retired = retired_ids(root)
