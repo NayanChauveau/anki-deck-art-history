@@ -35,7 +35,7 @@ Un niveau terminé est un palier complet ; le suivant élargit et approfondit, s
 | 2. L'amateur | visites de musées sérieuses | ≈ 600 | ≈ 150 | ≈ 40 |
 | 3. L'amateur éclairé | écoles régionales, peintres secondaires | 1 500 et plus | 400 et plus | 60 et plus |
 
-Dans Anki, chaque niveau est un sous-deck qui contient les sous-decks des modules
+Dans Anki, chaque niveau de la branche Peinture est un sous-deck qui contient les sous-decks des modules
 (`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`) : on suit le niveau 1 seul, puis on
 ouvre le suivant quand on est prêt. Chaque carte porte aussi un tag `level::1`, `level::2`…
 
@@ -230,8 +230,9 @@ Un niveau, **1 · Incontournables** ([liste](photo-1.md)), avec quatre modules :
 Photos célèbres, Photographes, Mouvements, Chronologie. Fait : 145 photographies (73 photos
 d'art, 72 photos d'histoire), 43 photographes, 15 courants, 17 événements, 66 photos
 d'entraînement et 6 paires, soit 851 cartes par édition. Les courants renvoient au mouvement de
-peinture qui leur répond. Pas encore de modules « Lire une photo », vocabulaire ni musées ; les
-niveaux 2 et 3 restent à faire.
+peinture qui leur répond. Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents : ils ne
+servent pas les deux objectifs de la branche (reconnaître les photos célèbres et leurs
+photographes). Un seul niveau pour l'instant, aucun autre n'est prévu.
 
 ### Architecture — un deck à part (prévu)
 

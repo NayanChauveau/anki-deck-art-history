@@ -127,7 +127,8 @@ data/level-*.yml, photo-1.yml ────────────────�
 
 Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
 (requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
-`photo.py` (la branche photographie), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami, aperçu).
+`photo.py` (la branche photographie), `cards.py` (les types de cartes), `deck.py` (Anki, Engrami,
+aperçu).
 
 ## Développer
 
