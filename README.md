@@ -12,26 +12,26 @@ Aujourd'hui, en français et en anglais (installables côte à côte), deux bran
 - **Niveau 1 · Incontournables** ([liste](docs/niveau-1.md)) — 174 chefs-d'œuvre, 55 grands
   peintres et 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés,
   112 œuvres d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes
-  et 8 grands musées : 1 331 cartes par édition.
+  et 8 grands musées : 1 329 cartes par édition.
 - **Niveau 2 · Amateur** ([liste](docs/niveau-2.md)) — 388 œuvres de plus, 20 nouveaux
   mouvements (gothique international, caravagisme européen, nabis, Blaue Reiter, De Stijl…),
-  82 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
+  81 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
   25 scènes, 12 saints, 12 symboles, 30 termes, 14 événements et 9 musées de plus.
 - **Niveau 3 · Amateur éclairé** ([liste](docs/niveau-3.md)) — 674 œuvres de plus, 20 nouveaux
   mouvements (école du Danube, nazaréens, Hudson River School, Ambulants, macchiaioli, Color
   Field…), 86 nouveaux grands peintres et 15 autoportraits, 101 œuvres d'entraînement et
   10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et 12 musées de plus :
-  3 211 cartes, 6 670 au total par édition.
+  3 211 cartes, 6 659 au total par édition.
 
 ### Photographie
 
 - **Niveau 1 · Incontournables** ([liste](docs/photo-1.md)) — 145 photographies célèbres
   (73 photos d'art, 72 photos d'histoire), 43 photographes, 15 courants (des pionniers à la
-  photographie plasticienne et au photojournalisme contemporain), 17 événements, 66 photos
+  photographie mise en scène et au photojournalisme contemporain), 17 événements, 66 photos
   d'entraînement au regard et 6 paires de photographes qu'on confond : 851 cartes par édition.
   Les courants renvoient au mouvement de peinture qui leur répond, quand il existe.
 
-Les deux branches font **7 521 cartes** par édition. L'architecture est prévue comme un deck à
+Les deux branches font **7 510 cartes** par édition. L'architecture est prévue comme un deck à
 part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
 
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
@@ -60,7 +60,7 @@ Chaque branche est un sous-deck, qui contient un sous-deck par niveau, puis un p
 | Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
 | Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
 | Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
-| Lire un tableau | une œuvre d'un autre niveau : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
+| Lire un tableau | une autre version de la scène, que le deck ne montre pas ailleurs : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
 | Lire un tableau | « Saint Pierre : à quel attribut le reconnaît-on ? », et l'inverse | l'attribut ou le saint |
 | Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
 | Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |

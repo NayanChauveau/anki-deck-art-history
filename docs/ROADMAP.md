@@ -187,7 +187,7 @@ des 20 grands mouvements, et on sait raconter l'histoire de la peinture dans ses
 
 ### Niveau 2 — L'amateur ✅
 
-Fait : 388 œuvres de plus (≈ 560 au total), 43 mouvements dont 20 nouveaux, 82 nouveaux grands
+Fait : 388 œuvres de plus (≈ 560 au total), 43 mouvements dont 20 nouveaux, 81 nouveaux grands
 peintres, 75 œuvres d'entraînement et 8 paires, 25 scènes, 12 saints, 12 symboles, 30 termes,
 14 événements et 9 musées de plus. Pas de frise à trous au niveau 2 : la plupart des nouveaux
 mouvements sont parallèles à ceux du niveau 1, une frise linéaire serait trompeuse.
@@ -221,7 +221,7 @@ branche Peinture.
 
 ### Peinture ✅
 
-Les trois niveaux ci-dessus : 6 670 cartes par édition. Les identifiants de cartes, de
+Les trois niveaux ci-dessus : 6 659 cartes par édition. Les identifiants de cartes, de
 mouvements et de decks n'ont pas changé quand le deck a été rangé sous `Peinture`.
 
 ### Photographie ✅
