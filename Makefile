@@ -13,9 +13,11 @@ format:
 	uv run --frozen ruff format .
 
 REF ?= origin/main
-COMPARE_ARGS ?= --prefix-fr Peinture:: --prefix-en Painting::
+# This publication: make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo"
+COMPARE_ARGS ?=
 .PHONY: baseline compare
-# Builds REF with REF's own code into build/baseline/engrami.
+# Builds REF with REF's own code into build/baseline/engrami; compare then checks dist/engrami
+# against it and lists the changed notes in build/compare-changes.md.
 baseline:
 	rm -rf build/baseline && mkdir -p build/baseline/src
 	git archive $(REF) | tar -x -C build/baseline/src

@@ -141,5 +141,22 @@ make check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory build   # puis /preview/fr/ ou /preview/en/
 ```
 
+Avant de publier, comparer le deck construit à celui qui est en ligne :
+
+```sh
+make baseline        # construit origin/main (REF=… pour un autre commit) dans build/baseline/engrami
+make build
+make compare         # échoue si une note publiée disparaît sans être retirée, change de deck…
+```
+
+`make compare` classe chaque note publiée : inchangée, modifiée (mêmes guid et modèle, champs ou
+tags différents : Engrami les met à jour et garde les révisions) ou retirée (son id doit être dans
+`data/retired-cards.txt`). Il écrit le détail des notes modifiées dans `build/compare-changes.md`.
+Pour cette publication (la peinture passe sous « Peinture », la photographie arrive) :
+
+```sh
+make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo"
+```
+
 Les identifiants de cartes (`<type>::<id>`), les espaces de noms, les identifiants de modèle
 et ceux des decks de chaque édition sont permanents : ne jamais les renommer ni les réutiliser.

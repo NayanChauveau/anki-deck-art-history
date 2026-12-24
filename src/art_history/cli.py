@@ -6,12 +6,13 @@ from pathlib import Path
 
 from art_history import catalog, deck, media
 from art_history.cards import generate
-from art_history.compare import compare
+from art_history.compare import compare, report
 from art_history.locales import EDITIONS
 from art_history.photo import check_distinct_works, check_shared_creators, load_photo, photo_cards
 from art_history.selection import load_levels
 
 CATALOG = Path("data/catalog.yml")
+CHANGES = Path("build/compare-changes.md")
 
 
 def retired_ids(root: Path) -> set[str]:
@@ -24,18 +25,24 @@ def retired_ids(root: Path) -> set[str]:
 
 
 def run_compare(root: Path, args) -> None:
+    if args.baseline is None:
+        raise ValueError("compare needs --baseline <dir holding <lang>/deck.json> (make baseline)")
     prefixes = {"fr": args.prefix_fr, "en": args.prefix_en}
-    problems, report = [], []
+    retired = retired_ids(root)
+    problems, results = [], {}
     for lang in EDITIONS:
         old = json.loads((args.baseline / lang / "deck.json").read_text(encoding="utf-8"))
         new = json.loads((root / "dist/engrami" / lang / "deck.json").read_text(encoding="utf-8"))
-        found = compare(old, new, prefixes[lang])
-        problems += [f"({lang}) {problem}" for problem in found]
-        added = len(new["notes"]) - len(old["notes"])
-        report.append(f"{len(old['notes'])} notes inchangées, {added} nouvelles ({lang})")
+        result = compare(old, new, prefixes[lang], retired, args.new_tag)
+        problems += [f"({lang}) {problem}" for problem in result.problems]
+        results[lang] = result
+    path = root / CHANGES
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(report(results), encoding="utf-8")
+    summary = " ; ".join(f"{result.summary()} ({lang})" for lang, result in results.items())
     if problems:
-        raise ValueError("\n".join(problems))
-    print("Comparaison réussie : " + " ; ".join(report))
+        raise ValueError("\n".join([*problems, summary]))
+    print(f"Comparaison réussie : {summary}. Détail : {CHANGES}")
 
 
 def main():
@@ -50,6 +57,7 @@ def main():
     parser.add_argument("--baseline", type=Path, help="compare: dir holding <lang>/deck.json")
     parser.add_argument("--prefix-fr", default="", help="compare: expected deck prefix (fr)")
     parser.add_argument("--prefix-en", default="", help="compare: expected deck prefix (en)")
+    parser.add_argument("--new-tag", help="compare: a tag every new note must carry")
     args = parser.parse_args()
     root = args.root.resolve()
     try:
