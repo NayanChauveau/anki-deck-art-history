@@ -13037,15 +13037,6 @@ works:
     - Q187850
     source: commons.wikimedia.org/Photo of Lincoln (Cooper Union photo, 1860) LCCN2016823206.jpg
     file: art-4169b73f07b7800f57f6.jpg
-  Q64147555:
-    title:
-      fr: Interior of the North Fort Taku After Its Capture on August 21, 1860
-      en: Interior of the North Fort Taku After Its Capture on August 21, 1860
-    painters:
-    - Q318352
-    source: commons.wikimedia.org/Felice Beato, Interior of the North Fort Taku After Its Capture on August
-      21, 1860, 1860, NGA 163373.jpg
-    file: art-e2fe6a78db748f8ea267.jpg
   Q4258626:
     title:
       fr: Tartan Ribbon
@@ -14168,14 +14159,6 @@ works:
     source: commons.wikimedia.org/Felice Beato, Imperial Summer Palace Yuen Min Yuen, Pekin, Before the
       Burning, October 18, 1860, 1860, NGA 163388.jpg
     file: art-c426a1caedf3c5b044a2.jpg
-  Q92312716:
-    title:
-      fr: Prince Kung. Emperor of China
-      en: Prince Kung. Emperor of China
-    painters:
-    - Q318352
-    source: commons.wikimedia.org/Prince+Kung+Emperor+of+China+MET+DP-17301-205.jpg
-    file: art-767aa8d4fbf5b0dfd769.jpg
   Q97580211:
     title:
       fr: General Robert E. Lee
@@ -14363,14 +14346,6 @@ works:
     - Q271918
     source: commons.wikimedia.org/Gertrude Käsebier, The Manger, c.1900, NGA 150206.jpg
     file: art-0cd921c57a07df94e06f.jpg
-  Q64154277:
-    title:
-      fr: The Bat
-      en: The Bat
-    painters:
-    - Q271918
-    source: commons.wikimedia.org/Gertrude Käsebier, The Bat, 1902, NGA 139520.jpg
-    file: art-df53c65272fbef149861.jpg
   Q109972666:
     title:
       fr: Zitkala Sa, Sioux Indian and activist
@@ -14602,6 +14577,30 @@ works:
     source: commons.wikimedia.org/Looking across lake toward mountains, "Evening, McDonald Lake, Glacier
       National Park," Montana., 1933 - 1942 - NARA - 519861.jpg
     file: art-6281aae56bf97652cd22.jpg
+  Q138882879:
+    title:
+      fr: 'Abu Simbel: Entrance to the Speos of Hathor'
+      en: 'Abu Simbel: Entrance to the Speos of Hathor'
+    painters:
+    - Q918268
+    source: commons.wikimedia.org/Abu Simbel-Entrance to the Speos of Hathor (2007.17.10).jpg
+    file: art-fc7b1c280f25c7d56c3b.jpg
+  Q97010008:
+    title:
+      fr: The Floods of 1856, Avignon
+      en: The Floods of 1856, Avignon
+    painters:
+    - Q71244
+    source: commons.wikimedia.org/The Floods of 1856, Avignon MET DP109596.jpg
+    file: art-c9bb7b8ed6568e9cc2f2.jpg
+  Q55435471:
+    title:
+      fr: nuage atomique sur Hiroshima
+      en: Mushroom cloud over Hiroshima
+    painters:
+    - Q3101846
+    source: commons.wikimedia.org/Atomic cloud over Hiroshima - NARA 542192 - Edit.jpg
+    file: art-a4094f347e4f0176e898.jpg
 painters:
   Q102272:
     name:
@@ -18236,3 +18235,21 @@ painters:
       en: Frank Hurley
     born: 1885
     died: 1962
+  Q3101846:
+    name:
+      fr: George R. Caron
+      en: George R. Caron
+    born: 1919
+    died: 1995
+  Q71244:
+    name:
+      fr: Édouard Baldus
+      en: Édouard Baldus
+    born: 1813
+    died: 1889
+  Q918268:
+    name:
+      fr: Maxime Du Camp
+      en: Maxime Du Camp
+    born: 1822
+    died: 1894

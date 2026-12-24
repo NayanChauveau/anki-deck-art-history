@@ -1178,6 +1178,19 @@ photos:
   note:
     fr: Le peintre Hill et le chimiste Adamson font du calotype un art du portrait en plein air.
     en: The painter Hill and the chemist Adamson make the calotype an art of open-air portraiture.
+- id: Q138882879
+  title:
+    fr: Abou Simbel, entrée du spéos d'Hathor
+    en: 'Abu Simbel: Entrance to the Speos of Hathor'
+  date: '1850'
+  movement: ere-du-collodion
+  kind: art
+  context:
+    fr: Nubie (Égypte), voyage avec Gustave Flaubert
+    en: Nubia (Egypt), a journey with Gustave Flaubert
+  note:
+    fr: Maxime Du Camp rapporte d'Orient l'un des premiers livres illustrés de photographies.
+    en: Maxime Du Camp brought back from the East one of the first books illustrated with photographs.
 - id: Q63930597
   title:
     fr: Le Stryge
@@ -1230,6 +1243,19 @@ photos:
   note:
     fr: 'Un triomphe à Londres : on croit voir la lune, mais c''est le soleil, pris à contre-jour.'
     en: 'A sensation in London: it looks like moonlight, but it is the sun, shot against the light.'
+- id: Q97010008
+  title:
+    fr: Les Inondations de 1856, Avignon
+    en: The Floods of 1856, Avignon
+  date: '1856'
+  movement: ere-du-collodion
+  kind: history
+  context:
+    fr: Avignon, crue du Rhône
+    en: Avignon, the Rhône in flood
+  note:
+    fr: Commandée par l'État, l'une des premières photos d'une catastrophe naturelle.
+    en: Commissioned by the State, one of the first photographs of a natural disaster.
 - id: Q101093591
   title:
     fr: Isambard Kingdom Brunel devant les chaînes de lancement
@@ -1326,19 +1352,6 @@ photos:
   note:
     fr: Lincoln dira que ce portrait, reproduit partout, et son discours l'ont fait élire président.
     en: Lincoln said this widely reproduced portrait and his speech made him president.
-- id: Q64147555
-  title:
-    fr: Le Fort de Taku après sa prise
-    en: Interior of the North Fort Taku After Its Capture
-  date: '1860'
-  movement: ere-du-collodion
-  kind: history
-  context:
-    fr: Chine, seconde guerre de l'opium
-    en: China, Second Opium War
-  note:
-    fr: 'Des soldats chinois morts dans le fort : Beato est l''un des premiers à montrer les cadavres d''une bataille.'
-    en: 'Dead Chinese soldiers inside the fort: Beato was among the first to show a battle''s corpses.'
 - id: Q4258626
   title:
     fr: Le Ruban de tartan
@@ -1484,8 +1497,8 @@ photos:
     en: 'Executed insurgents laid out in numbered coffins: one of the few images of the crushing of the Commune.'
 - id: Q18685701
   title:
-    fr: « Hookey Alf » de Whitechapel
-    en: '''Hookey Alf'' of Whitechapel'
+    fr: Hookey Alf de Whitechapel
+    en: Hookey Alf of Whitechapel
   date: '1877'
   movement: ere-du-collodion
   kind: history
@@ -2369,6 +2382,19 @@ photos:
   note:
     fr: 'Les rails qui entrent dans le camp sous le porche : l''image même de la Shoah.'
     en: 'The rails running into the camp under the gatehouse: the very image of the Holocaust.'
+- id: Q55435471
+  title:
+    fr: Le Champignon atomique d'Hiroshima
+    en: Mushroom Cloud over Hiroshima
+  date: '1945'
+  movement: photojournalisme
+  kind: history
+  context:
+    fr: Depuis le bombardier Enola Gay, 6 août 1945
+    en: From the Enola Gay bomber, 6 August 1945
+  note:
+    fr: Le mitrailleur de queue photographie le nuage de la première bombe atomique utilisée en guerre.
+    en: The tail gunner photographs the cloud of the first atomic bomb used in war.
 - id: Q80218194
   title:
     fr: Gandhi au rouet
@@ -3125,12 +3151,6 @@ training:
   title:
     fr: Le Palais d'été avant l'incendie
     en: Imperial Summer Palace Before the Burning
-- id: Q92312716
-  painter: Q318352
-  movement: ere-du-collodion
-  title:
-    fr: Le Prince Gong
-    en: Prince Kung
 - id: Q97580211
   painter: Q187850
   movement: ere-du-collodion
@@ -3269,12 +3289,6 @@ training:
   title:
     fr: La Crèche
     en: The Manger
-- id: Q64154277
-  painter: Q271918
-  movement: pictorialisme
-  title:
-    fr: La Chauve-souris
-    en: The Bat
 - id: Q109972666
   painter: Q271918
   movement: pictorialisme
