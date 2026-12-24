@@ -55,19 +55,19 @@ Chaque branche est un sous-deck, qui contient un sous-deck par niveau, puis un p
 | Peintres | « Qui fut le maître de Raphaël ? » | le maître, l'élève ou le rival |
 | Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
 | Mouvements | « Impressionnisme : quels traits visuels ? », et l'inverse | trois traits qui le reconnaissent |
-| Mouvements | « Réalisme : en réaction à quoi ? » · « … : quels chefs de file ? » | ce contre quoi il réagit · ses chefs de file |
+| Mouvements | « Réalisme : en réaction à quoi, dans quel contexte ? » · « … : quels chefs de file ? » | ce contre quoi il réagit, ou d'où il naît · ses chefs de file |
 | Mouvements | une œuvre emblématique : « À quel mouvement appartient-elle ? » | le mouvement |
 | Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
 | Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
 | Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
-| Lire un tableau | une œuvre : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
+| Lire un tableau | une œuvre d'un autre niveau : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
 | Lire un tableau | « Saint Pierre : à quel attribut le reconnaît-on ? », et l'inverse | l'attribut ou le saint |
 | Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
 | Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |
 | Vocabulaire | « Que désigne le terme sfumato ? », et l'inverse | la définition ou le terme, avec une œuvre en exemple |
 | Musées | une œuvre : « Où peut-on voir cette œuvre ? » | le musée et la ville |
 | Musées | « Musée du Prado : quelles œuvres phares y voir ? » · « … : dans quelle ville ? » | trois œuvres, en images · la ville |
-| Style | une œuvre moins connue : « Qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
+| Style | une œuvre d'entraînement : « Autre œuvre : qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
 | Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
 
 Chaque carte de peinture porte les tags `level::1`, `kind::…` et, selon le cas, `movement::…`,
@@ -80,13 +80,13 @@ Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) et ses tags `br
 
 | Module | Recto | Verso |
 | --- | --- | --- |
-| Photos célèbres | l'image : « Qui a pris cette photo ? » · « Quelle est cette photo ? » | le photographe · le titre, puis le photographe, la date et le courant |
-| Photos célèbres | l'image : « De quand date cette photo ? » · titre et photographe : « à quoi ressemble cette photo ? » | la date, le courant · l'image |
-| Photographes | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | le pays et les dates · le photographe |
-| Photographes | « Nadar : quelles photos phares ? » | trois titres, et deux photos en images |
-| Photographes | une photo moins connue : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, et les indices de son regard · qui est qui, et comment les distinguer |
-| Mouvements | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, trois traits · trois figures |
-| Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant |
+| Photos célèbres | l'image : « Qui a pris cette photo ? » · « Quelle est cette photo ? » | le photographe, puis le titre, la date et le courant · le titre, puis le photographe, le contexte et un « à retenir » |
+| Photos célèbres | l'image : « De quand date cette photo ? » · titre et photographe : « à quoi ressemble cette photo ? » | la date, puis le titre et le photographe · l'image, puis la date, le courant et le contexte |
+| Photographes | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | le pays, les dates et le courant · le photographe et son courant |
+| Photographes | « Nadar : quelles photos phares ? » | deux ou trois titres, et autant de photos en images |
+| Photographes | une photo moins connue : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, puis le titre, le courant et les indices de son regard · qui est à gauche, qui est à droite, et comment les distinguer |
+| Mouvements | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, et le mouvement de peinture qui lui répond s'il existe · trois traits · ses figures, trois au plus |
+| Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant et sa période |
 | Chronologie | « Paris, 1839 : quel événement marque la photographie ? », et l'inverse | l'événement, ou l'année, et ce que cela change |
 
 **Les images ne sont pas dans le deck** : les cartes contiennent des liens vers

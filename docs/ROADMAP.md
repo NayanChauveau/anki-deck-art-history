@@ -230,7 +230,7 @@ Un niveau, **1 · Incontournables** ([liste](photo-1.md)), avec quatre modules :
 Photos célèbres, Photographes, Mouvements, Chronologie. Fait : 145 photographies (73 photos
 d'art, 72 photos d'histoire), 43 photographes, 15 courants, 17 événements, 66 photos
 d'entraînement et 6 paires, soit 851 cartes par édition. Les courants renvoient au mouvement de
-peinture qui leur répond. Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents : ils ne
+peinture qui leur répond, quand il existe. Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents : ils ne
 servent pas les deux objectifs de la branche (reconnaître les photos célèbres et leurs
 photographes). Un seul niveau pour l'instant, aucun autre n'est prévu.
 
