@@ -35,6 +35,14 @@ class SculptureMovement(Strict):
     emblem: QID | None = None  # One sculpture of this movement.
     painting: str | None = None  # The painting movement it echoes.
 
+    @model_validator(mode="after")
+    def period_makes_sense(self):
+        if 0 in self.period:
+            raise ValueError(f"{self.id}: there is no year 0")
+        if self.period[0] > self.period[1]:
+            raise ValueError(f"{self.id}: the period ends before it starts")
+        return self
+
 
 class Sculptor(Person):
     name: str  # Editorial reminder only; the displayed name comes from Wikidata.
@@ -47,11 +55,12 @@ class Sculptor(Person):
 class Sculpture(Strict):
     id: QID
     title: Label
+    # Century ranges are entered as x00-x99: 1100-1199 is the XIIe s.; -190 is the IIe s. BC.
     year: int
     year_end: int | None = None
     circa: bool = False
     century: bool = False  # Shown in centuries.
-    copy: Label | None = None  # « copie romaine »
+    copy_of: Label | None = None  # « copie romaine »
     movement: str
     region: Literal["west", "africa", "asia", "americas"]
     origin: Label | None = None  # Civilisation and region shown; required when anonymous.
@@ -62,6 +71,16 @@ class Sculpture(Strict):
     note: Label
     image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
     title_on_image: bool = False
+
+    @model_validator(mode="after")
+    def dates_make_sense(self):
+        if 0 in (self.year, self.year_end):
+            raise ValueError(f"{self.id}: there is no year 0")
+        if self.year_end is not None and self.year_end < self.year:
+            raise ValueError(f"{self.id}: year_end is before year")
+        if self.circa and self.century:
+            raise ValueError(f"{self.id}: circa and century cannot go together")
+        return self
 
     @property
     def last_year(self) -> int:
@@ -94,7 +113,7 @@ class SculptureBranch(Strict):
                 raise ValueError(f"{m.id}: unknown painting movement {m.painting}")
             if m.kind == "civilisation" and m.figures:
                 raise ValueError(f"{m.id}: a civilisation has no figures")
-            if m.traits and len(m.traits["fr"]) != 3:
+            if m.traits and any(len(m.traits[lang]) != 3 for lang in ("fr", "en")):
                 raise ValueError(f"{m.id}: three traits expected")
             if len(m.figures) > 3:
                 raise ValueError(f"{m.id}: at most three figures")
@@ -176,25 +195,39 @@ def _roman(n: int) -> str:
     return out
 
 
-def _ordinal(n: int) -> str:
+def _ordinal_fr(n: int) -> str:
+    return "Ier" if n == 1 else f"{_roman(n)}e"
+
+
+def _ordinal_en(n: int) -> str:
     suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
     return f"{n}{suffix}"
 
 
 def _century(year: int) -> int:
-    return year // 100 + 1  # Hundreds digit: 1100 opens the 12th century, 1499 ends the 15th.
+    """x00-x99 is one century; before our era, -100 to -1 is the 1st."""
+    return (-year - 1) // 100 + 1 if year < 0 else year // 100 + 1
+
+
+def _centuries(year: int, end: int | None, lang: str) -> str:
+    fr = lang == "fr"
+    end = year if end is None else end
+    first, last = _century(year), _century(end)
+    bc, ad = ("av. J.-C.", "apr. J.-C.") if fr else ("BC", "AD")
+    word = _ordinal_fr if fr else _ordinal_en
+    unit = "s." if fr else "c."
+    if year < 0 <= end:
+        return f"{word(first)} {unit} {bc}–{word(last)} {unit} {ad}"
+    era = f" {bc}" if year < 0 else ""
+    if first == last:
+        return f"{word(first)} {unit}{era}"
+    return f"{word(first)}–{word(last)} {unit}{era}"
 
 
 def format_date(year: int, end: int | None, circa: bool, century: bool, lang: str) -> str:
     fr = lang == "fr"
     if century:
-        first = _century(year)
-        last = _century(end) if end is not None else first
-        if fr:
-            a, b = _roman(first), _roman(last)
-            return f"{a}e s." if first == last else f"{a}e–{b}e s."
-        a, b = _ordinal(first), _ordinal(last)
-        return f"{a} c." if first == last else f"{a}–{b} c."
+        return _centuries(year, end, lang)
     bc, ad = ("av. J.-C.", "apr. J.-C.") if fr else ("BC", "AD")
     prefix = ("v. " if fr else "c. ") if circa else ""
     if end is None or end == year:
