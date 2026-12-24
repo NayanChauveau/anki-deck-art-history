@@ -820,6 +820,7 @@ sculptors:
     country:
       fr: Japon
       en: Japan
+    born: 1150
     circa_born: true
     anecdote:
       fr: Il donnait vie à ses statues de bois en leur posant des yeux de cristal, insérés par l'intérieur de la
@@ -3067,8 +3068,8 @@ sculptures:
     en: 'Six life-size prophets around the base of a lost Calvary: horned, bearded Moses opens Burgundian realism.'
 - id: Q963460
   title:
-    fr: Retable de Veit Stoss
-    en: Veit Stoss Altarpiece
+    fr: Retable de Notre-Dame de Cracovie
+    en: St Mary's Altarpiece, Kraków
   year: 1477
   year_end: 1489
   movement: art-gothique
