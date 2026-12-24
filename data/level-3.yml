@@ -226,8 +226,8 @@ movements:
   - 1809
   - 1840
   place:
-    fr: Rome et Allemagne
-    en: Rome and Germany
+    fr: Vienne, Rome et Allemagne
+    en: Vienna, Rome and Germany
   traits:
     fr:
     - Contours nets et dessin précis
@@ -243,8 +243,8 @@ movements:
     en: Against Neoclassical academic training, they sought to recover the faith and the art of Dürer and the young
       Raphael.
   leaders:
-  - fr: Friedrich Overbeck
-    en: Friedrich Overbeck
+  - fr: Johann Friedrich Overbeck
+    en: Johann Friedrich Overbeck
   - fr: Franz Pforr
     en: Franz Pforr
   - fr: Peter von Cornelius
@@ -460,8 +460,9 @@ movements:
     - Bold flat colour drawn from icons and lubok prints
     - Stylised peasants and folk scenes
   reaction:
-    fr: Cesse d'imiter Paris pour puiser dans l'art populaire russe, puis fait éclater la lumière en faisceaux colorés.
-    en: Stops copying Paris to draw on Russian folk art, then splits light into coloured beams.
+    fr: Il cesse d'imiter Paris pour puiser dans l'art populaire russe, puis fait éclater la lumière en faisceaux
+      colorés.
+    en: It stops copying Paris to draw on Russian folk art, then splits light into coloured beams.
   leaders:
   - fr: Mikhaïl Larionov
     en: Mikhail Larionov
@@ -564,7 +565,7 @@ movements:
     en: Georges Mathieu
   - fr: Jean Dubuffet
     en: Jean Dubuffet
-  emblem: Q22234726
+  emblem: Q17102867
 - id: color-field
   name:
     fr: Color Field
@@ -795,6 +796,7 @@ key_painters:
   Q15790:
     name: Cimabue
     movement: trecento
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -804,6 +806,8 @@ key_painters:
   Q309635:
     name: Pietro Lorenzetti
     movement: trecento
+    circa_born: true
+    circa_died: true
     country:
       fr: Italie
       en: Italy
@@ -814,6 +818,8 @@ key_painters:
   Q68631:
     name: Rogier van der Weyden
     movement: primitifs-flamands
+    born: 1399
+    circa_born: true
     country:
       fr: Pays-Bas bourguignons
       en: Burgundian Netherlands
@@ -825,6 +831,7 @@ key_painters:
   Q7129:
     name: Cosmè Tura
     movement: ecole-de-ferrare
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -835,6 +842,7 @@ key_painters:
   Q379521:
     name: Ercole de' Roberti
     movement: ecole-de-ferrare
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -844,6 +852,9 @@ key_painters:
   Q348024:
     name: Carlo Crivelli
     movement: ecole-de-ferrare
+    circa_born: true
+    died: 1495
+    circa_died: true
     country:
       fr: Italie
       en: Italy
@@ -854,6 +865,7 @@ key_painters:
   Q5681:
     name: Andrea Mantegna
     movement: premiere-renaissance
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -863,6 +875,7 @@ key_painters:
   Q290407:
     name: Gentile Bellini
     movement: renaissance-venitienne
+    circa_born: true
     country:
       fr: Italie
       en: Italy
@@ -872,6 +885,9 @@ key_painters:
   Q5581:
     name: Vittore Carpaccio
     movement: renaissance-venitienne
+    circa_born: true
+    died: 1525
+    circa_died: true
     country:
       fr: Italie
       en: Italy
@@ -891,6 +907,7 @@ key_painters:
   Q207929:
     name: Pontormo
     movement: manierisme
+    died: 1557
     country:
       fr: Italie
       en: Italy
@@ -928,7 +945,7 @@ key_painters:
     name: Jacob Jordaens
     movement: baroque
     country:
-      fr: Flandres
+      fr: Flandre
       en: Flanders
     anecdote:
       fr: Devenu protestant, il continua pourtant à peindre des retables pour les églises catholiques.
@@ -946,14 +963,17 @@ key_painters:
     name: Hendrick ter Brugghen
     movement: caravagisme-europeen
     country:
-      fr: Pays-Bas
-      en: Netherlands
+      fr: Provinces-Unies
+      en: Dutch Republic
     anecdote:
       fr: Il fut le premier peintre d'Utrecht à rapporter d'Italie la manière du Caravage, vers 1614.
       en: He was the first Utrecht painter to bring Caravaggio's manner back from Italy, around 1614.
   Q720941:
     name: Corneille de Lyon
     movement: ecole-fontainebleau
+    born: 1505
+    circa_born: true
+    died: 1575
     country:
       fr: France
       en: France
@@ -965,6 +985,7 @@ key_painters:
   Q332494:
     name: Luca Giordano
     movement: baroque-napolitain
+    born: 1634
     country:
       fr: Italie
       en: Italy
@@ -1014,6 +1035,8 @@ key_painters:
   Q265398:
     name: Clara Peeters
     movement: peinture-flamande-xviie
+    circa_born: true
+    circa_died: true
     country:
       fr: Flandre
       en: Flanders
@@ -1045,7 +1068,7 @@ key_painters:
       fr: Provinces-Unies
       en: Dutch Republic
     anecdote:
-      fr: Inventeur de la nature morte d'apparat, il mettait en scène porcelaines chinoises et verres de Venise
+      fr: Maître de la nature morte d'apparat, il mettait en scène porcelaines chinoises et verres de Venise
         dans une pénombre dorée.
       en: A master of the lavish 'pronk' still life, he staged Chinese porcelain and Venetian glass in golden half-light.
   Q205863:
@@ -1060,6 +1083,7 @@ key_painters:
   Q314889:
     name: Pieter de Hooch
     movement: scene-genre-hollandaise
+    died: 1684
     country:
       fr: Provinces-Unies
       en: Dutch Republic
@@ -1247,6 +1271,7 @@ key_painters:
   Q193064:
     name: Ivan Chichkine
     movement: ambulants
+    born: 1832
     country:
       fr: Russie
       en: Russia
@@ -1324,6 +1349,8 @@ key_painters:
   Q365068:
     name: Peder Severin Krøyer
     movement: skagen
+    highlights: [Q18085208, Q3135789]
+    highlights_only: true
     country:
       fr: Danemark
       en: Denmark
@@ -1380,6 +1407,7 @@ key_painters:
   Q326606:
     name: Paul Sérusier
     movement: nabis
+    born: 1864
     country:
       fr: France
       en: France
@@ -1424,8 +1452,8 @@ key_painters:
     anecdote:
       fr: L'été 1905 à Collioure, il inventa avec Matisse les couleurs pures qui valurent au groupe le surnom de
         « fauves ».
-      en: In summer 1905 at Collioure he and Matisse devised the pure colours that earned the group the name "wild
-        beasts".
+      en: In summer 1905 at Collioure he and Matisse devised the pure colours that earned the group the name 'wild
+        beasts'.
   Q234370:
     name: Paula Modersohn-Becker
     movement: fauvisme-expressionnisme
@@ -1446,7 +1474,7 @@ key_painters:
     anecdote:
       fr: Voisin de Picasso au Bateau-Lavoir, il gagnait sa vie en dessinant pour des journaux satiriques avant
         de devenir le « troisième cubiste ».
-      en: Picasso's neighbour at the Bateau-Lavoir, he drew for satirical papers before becoming the "third Cubist".
+      en: Picasso's neighbour at the Bateau-Lavoir, he drew for satirical papers before becoming the 'third Cubist'.
   Q232391:
     name: Natalia Gontcharova
     movement: rayonnisme
@@ -1500,7 +1528,7 @@ key_painters:
     anecdote:
       fr: Il signa « R. Mutt » un urinoir renversé en 1917, puis prétendit avoir quitté l'art pour les échecs, qu'il
         joua en équipe de France.
-      en: He signed an upturned urinal "R. Mutt" in 1917, then claimed to have quit art for chess, which he played
+      en: He signed an upturned urinal 'R. Mutt' in 1917, then claimed to have quit art for chess, which he played
         for France.
   Q156622:
     name: Giorgio De Chirico
@@ -1530,7 +1558,7 @@ key_painters:
       fr: Tchéquie
       en: Czech Republic
     anecdote:
-      fr: Ancien médium spirite à Prague, il expose au Salon d'automne de 1912 l'une des toutes premières toiles
+      fr: Ancien médium spirite à Prague, il exposa au Salon d'automne de 1912 l'une des toutes premières toiles
         abstraites.
       en: A former spiritualist medium in Prague, he showed one of the very first abstract canvases at the 1912
         Salon d'Automne.
@@ -1628,6 +1656,15 @@ key_painters:
       fr: Négociant en vins, il ne se consacra pour de bon à la peinture qu'en 1942, à 41 ans.
       en: A wine merchant, he only devoted himself to painting for good in 1942, aged 41.
 painter_names:
+  Q379521:
+    fr: Ercole de' Roberti
+    en: Ercole de' Roberti
+  Q346952:
+    fr: Jan Gossaert
+    en: Jan Gossaert
+  Q468252:
+    fr: Michael Ancher
+    en: Michael Ancher
   Q3258676:
     fr: Loïs Mailou Jones
     en: Loïs Mailou Jones
@@ -1739,10 +1776,10 @@ relations:
     en: Bernard felt he had inspired Vision after the Sermon; the two friends fell out in 1891.
 styles:
   Q15790:
-    fr: Grandes Vierges sur fond d'or, plis striés de fines lignes dorées et visages allongés hérités des icônes
-      byzantines, avec un modelé naissant.
-    en: Large Madonnas on gold grounds, drapery hatched with fine gold lines and long faces inherited from Byzantine
-      icons, with modelling just emerging.
+    fr: Grandes Vierges sur fond d'or et grands crucifix peints au Christ arqué, plis striés de fines lignes dorées
+      et visages allongés hérités des icônes byzantines, avec un modelé naissant.
+    en: Large Madonnas on gold grounds and big painted crucifixes with a sagging Christ, drapery hatched with fine
+      gold lines and long faces inherited from Byzantine icons, with modelling just emerging.
   Q309635:
     fr: Figures siennoises massives et graves, regards intenses échangés entre la Vierge et l'Enfant, architectures
       peintes qui creusent le retable.
@@ -2124,25 +2161,25 @@ scenes:
   name:
     fr: La Fuite en Égypte
     en: The Flight into Egypt
-  work: Q549172
+  work: Q970808
   clues:
-    fr: Marie et l'Enfant sur un âne, conduits par Joseph à pied, fuient le massacre ordonné par Hérode.
-    en: Mary and the Child ride a donkey led by Joseph on foot, fleeing the massacre Herod has ordered.
+    fr: Marie et l'Enfant, souvent sur un âne, conduits par Joseph, fuient le massacre ordonné par Hérode.
+    en: Mary and the Child, often on a donkey, led by Joseph, flee the massacre ordered by Herod.
 - id: christ-aux-outrages
   kind: bible
   name:
     fr: Le Christ aux outrages
     en: The Mocking of Christ
-  work: Q68496636
+  work: Q878981
   clues:
-    fr: Le Christ, souvent les yeux bandés, est entouré de soldats ou de juifs qui le frappent et le raillent.
-    en: Christ, often blindfolded, is surrounded by soldiers or bystanders who strike and taunt him.
+    fr: Le Christ, souvent les yeux bandés, est entouré de soldats et de serviteurs qui le frappent et le raillent.
+    en: Christ, often blindfolded, is surrounded by soldiers and servants who strike and mock him.
 - id: presentation-au-temple
   kind: bible
   name:
     fr: La Présentation au Temple
     en: The Presentation in the Temple
-  work: Q3910903
+  work: Q3212033
   clues:
     fr: Le vieillard Siméon reçoit l'Enfant au Temple ; Marie, Joseph, souvent avec deux colombes, et la prophétesse
       Anne l'entourent.
@@ -2153,7 +2190,7 @@ scenes:
   name:
     fr: Saint Jean à Patmos
     en: Saint John on Patmos
-  work: Q2390197
+  work: Q3463890
   clues:
     fr: Saint Jean, seul sur son île, écrit l'Apocalypse ; son aigle est près de lui et sa vision apparaît dans
       le ciel.
@@ -2164,26 +2201,25 @@ scenes:
   name:
     fr: Le Parnasse
     en: Parnassus
-  work: Q3225258
+  work: Q14914880
   clues:
-    fr: Sur la montagne sacrée, les neuf Muses dansent au son de la lyre d'Apollon ; Pégase, le cheval ailé, est
-      proche.
-    en: On the sacred mountain the nine Muses dance to Apollo's lyre; Pegasus, the winged horse, stands nearby.
+    fr: Sur la montagne sacrée, Apollon et les neuf Muses, souvent entourés de poètes ; Pégase, le cheval ailé, est parfois proche.
+    en: On the sacred mountain, Apollo and the nine Muses, often surrounded by poets; Pegasus, the winged horse, is sometimes nearby.
 - id: remise-des-clefs
   kind: bible
   name:
     fr: La Remise des clefs à saint Pierre
     en: The Delivery of the Keys
-  work: Q2620028
+  work: Q1087249
   clues:
-    fr: Le Christ tend les clefs du Royaume des cieux à saint Pierre agenouillé, au milieu des apôtres.
-    en: Christ hands the keys of the Kingdom of Heaven to the kneeling Saint Peter, among the apostles.
+    fr: Le Christ tend les clefs du Royaume des cieux à saint Pierre, agenouillé ou incliné, au milieu des apôtres.
+    en: Christ hands the keys of the Kingdom of Heaven to Saint Peter, kneeling or bowing, among the apostles.
 - id: jardin-des-oliviers
   kind: bible
   name:
     fr: Le Christ au jardin des Oliviers
     en: The Agony in the Garden
-  work: Q1131110
+  work: Q2680589
   clues:
     fr: Le Christ prie à genoux sur un rocher, un ange lui présente un calice, trois apôtres dorment ; Judas arrive
       au loin.
@@ -2194,7 +2230,7 @@ scenes:
   name:
     fr: L'Origine de la Voie lactée
     en: The Origin of the Milky Way
-  work: Q2274267
+  work: Q3885854
   clues:
     fr: Jupiter, avec son aigle, met le petit Hercule au sein de Junon endormie ; le lait jaillit et devient étoiles.
     en: Jupiter, with his eagle, puts the infant Hercules to the breast of sleeping Juno; her milk spurts out and
@@ -2204,7 +2240,7 @@ scenes:
   name:
     fr: Le Recensement de Bethléem
     en: The Census at Bethlehem
-  work: Q375216
+  work: Q68809896
   clues:
     fr: Marie sur un âne et Joseph, une scie sur l'épaule, arrivent à Bethléem où la foule se presse pour se faire
       recenser.
@@ -2214,7 +2250,7 @@ scenes:
   name:
     fr: Moïse défendant les filles de Jethro
     en: Moses Defending the Daughters of Jethro
-  work: Q1863885
+  work: Q20890710
   clues:
     fr: Au bord d'un puits, Moïse chasse violemment les bergers qui empêchaient les filles de Jethro d'abreuver
       leurs moutons.
@@ -2224,7 +2260,7 @@ scenes:
   name:
     fr: La Chute des anges rebelles
     en: The Fall of the Rebel Angels
-  work: Q3947694
+  work: Q594406
   clues:
     fr: L'archange Michel, en armure et l'épée levée, précipite dans l'abîme les anges révoltés devenus démons.
     en: The archangel Michael, in armour with his sword raised, hurls the rebel angels, now demons, into the abyss.
@@ -2233,7 +2269,7 @@ scenes:
   name:
     fr: Hercule à la croisée des chemins
     en: The Choice of Hercules
-  work: Q283665
+  work: Q20486566
   clues:
     fr: 'Hercule, assis entre deux femmes, doit choisir : la Vertu lui montre un sentier escarpé, le Vice les plaisirs.'
     en: 'Hercules, seated between two women, must choose: Virtue points to a steep path, Vice to pleasures.'
@@ -2242,28 +2278,25 @@ scenes:
   name:
     fr: L'Aurore
     en: Aurora
-  work: Q777124
+  work: Q97378807
   clues:
-    fr: L'Aurore vole en semant des fleurs devant le char du Soleil, conduit par Apollon et entouré des Heures qui
-      dansent.
-    en: Aurora flies ahead scattering flowers before the Sun's chariot, driven by Apollo and ringed by the dancing
-      Hours.
+    fr: L'Aurore, déesse du point du jour, traverse le ciel sur son char en semant des fleurs et chasse la nuit devant le Soleil.
+    en: Aurora, goddess of the dawn, crosses the sky in her chariot scattering flowers and drives the night away before the Sun.
 - id: abraham-agar
   kind: bible
   name:
     fr: Abraham chassant Agar et Ismaël
     en: Abraham Casting Out Hagar and Ishmael
-  work: Q9138435
+  work: Q19904878
   clues:
-    fr: Le vieil Abraham renvoie d'un geste la servante Agar en pleurs et son fils Ismaël ; Sarah leur tourne le
-      dos.
-    en: Old Abraham sends away the weeping servant Hagar and her son Ishmael with a gesture; Sarah turns her back.
+    fr: Le vieil Abraham renvoie d'un geste la servante Agar en pleurs et son fils Ismaël ; Sarah, parfois, les regarde partir.
+    en: Old Abraham sends away the weeping servant Hagar and her son Ishmael with a gesture; Sarah sometimes watches them leave.
 - id: conversion-saint-paul
   kind: bible
   name:
     fr: La Conversion de saint Paul
     en: The Conversion of Saint Paul
-  work: Q2273517
+  work: Q3689725
   clues:
     fr: Saul, jeté à bas de son cheval sur la route de Damas, est aveuglé par une lumière venue du ciel.
     en: Saul, thrown from his horse on the road to Damascus, is blinded by a light from heaven.
@@ -2272,7 +2305,7 @@ scenes:
   name:
     fr: La Mise au tombeau
     en: The Entombment
-  work: Q1213151
+  work: Q3705722
   clues:
     fr: Des disciples portent le corps du Christ jusqu'au sépulcre, entourés de la Vierge et des saintes femmes
       en pleurs.
@@ -2282,7 +2315,7 @@ scenes:
   name:
     fr: Yaël et Siséra
     en: Jael and Sisera
-  work: Q3762348
+  work: Q20267989
   clues:
     fr: Une femme, un marteau à la main, s'apprête à enfoncer un pieu de tente dans la tempe d'un général endormi.
     en: A woman, hammer in hand, is about to drive a tent peg into the temple of a sleeping general.
@@ -2291,7 +2324,7 @@ scenes:
   name:
     fr: La Crucifixion
     en: The Crucifixion
-  work: Q7728258
+  work: Q598913
   clues:
     fr: Le Christ en croix, sous l'écriteau INRI, entre la Vierge et saint Jean ; souvent le crâne d'Adam au pied
       de la croix.
@@ -2301,18 +2334,16 @@ scenes:
   name:
     fr: Prométhée enchaîné
     en: Prometheus Bound
-  work: Q16933788
+  work: Q16944352
   clues:
-    fr: Vulcain, le dieu forgeron, enchaîne Prométhée, puni pour avoir volé le feu ; Mercure, au casque ailé, assiste
-      à la scène.
-    en: Vulcan, the smith god, chains up Prometheus, punished for stealing fire; Mercury, in his winged helmet,
-      looks on.
+    fr: Prométhée, puni pour avoir volé le feu des dieux, est enchaîné à un rocher ; un aigle vient lui dévorer le foie.
+    en: Prometheus, punished for stealing fire from the gods, is chained to a rock; an eagle comes to devour his liver.
 - id: denier-de-cesar
   kind: bible
   name:
     fr: Le Denier de César
     en: The Tribute Money
-  work: Q18683395
+  work: Q2459887
   clues:
     fr: 'Un pharisien montre une pièce au Christ, qui répond : « Rendez à César ce qui est à César ».'
     en: 'A Pharisee shows a coin to Christ, who answers: “Render unto Caesar the things that are Caesar''s.”'
@@ -2321,7 +2352,7 @@ scenes:
   name:
     fr: Minerve et Arachné
     en: Minerva and Arachne
-  work: Q984058
+  work: Q65049971
   clues:
     fr: La tisseuse Arachné défie Minerve, casquée ; vaincue, elle sera changée en araignée. Rouets, laine et tapisserie.
     en: The weaver Arachne challenges the helmeted Minerva; beaten, she will be turned into a spider. Spinning wheels,
@@ -2331,26 +2362,25 @@ scenes:
   name:
     fr: Le Péché originel
     en: The Fall of Man
-  work: Q3898507
+  work: Q9140602
   clues:
-    fr: Dans le jardin d'Éden peuplé d'animaux, Ève tend à Adam le fruit défendu ; le serpent est enroulé dans l'arbre.
-    en: In a Garden of Eden full of animals, Eve hands Adam the forbidden fruit; the serpent is coiled in the tree.
+    fr: Dans le jardin d'Éden, Ève cueille ou tend à Adam le fruit défendu ; le serpent, parfois à visage humain, est enroulé dans l'arbre.
+    en: In the Garden of Eden, Eve picks or hands Adam the forbidden fruit; the serpent, sometimes with a human face, is coiled in the tree.
 - id: sommeil-endymion
   kind: myth
   name:
     fr: Le Sommeil d'Endymion
     en: The Sleep of Endymion
-  work: Q19753132
+  work: Q110877925
   clues:
-    fr: 'Un beau berger dort, nu, caressé par un rayon de lune : la déesse de la Lune, amoureuse, vient le contempler.'
-    en: 'A handsome shepherd sleeps naked, touched by a moonbeam: the Moon goddess, in love with him, comes to gaze
-      at him.'
+    fr: 'Un beau berger dort, caressé par un rayon de lune : la déesse de la Lune, amoureuse, vient le contempler.'
+    en: 'A handsome shepherd sleeps, touched by a moonbeam: the Moon goddess, in love with him, comes to gaze at him.'
 - id: jugement-paris
   kind: myth
   name:
     fr: Le Jugement de Pâris
     en: The Judgement of Paris
-  work: Q27971295
+  work: Q17519102
   clues:
     fr: 'Le berger Pâris donne la pomme d''or à la plus belle : Junon (paon), Minerve (casque) ou Vénus (Cupidon).'
     en: 'The shepherd Paris gives the golden apple to the fairest: Juno (peacock), Minerva (helmet) or Venus (Cupid).'
@@ -2359,7 +2389,7 @@ scenes:
   name:
     fr: Médée
     en: Medea
-  work: Q16011494
+  work: Q5573243
   clues:
     fr: 'Une mère au regard affolé serre ses deux enfants contre elle, un poignard à la main : Médée trahie par
       Jason.'
@@ -2369,25 +2399,25 @@ scenes:
   name:
     fr: Hylas et les Nymphes
     en: Hylas and the Nymphs
-  work: Q9295442
+  work: Q113513113
   clues:
-    fr: Venu puiser de l'eau, le jeune Hylas, compagnon d'Hercule, est attiré dans une source par des nymphes.
-    en: Come to draw water, young Hylas, Hercules' companion, is lured into a spring by nymphs.
+    fr: Venu puiser de l'eau, le jeune Hylas, compagnon d'Hercule, est attiré dans une source par une ou plusieurs nymphes.
+    en: Come to draw water, young Hylas, Hercules's companion, is pulled into a spring by one or more nymphs.
 - id: pygmalion-galatee
   kind: myth
   name:
     fr: Pygmalion et Galatée
     en: Pygmalion and Galatea
-  work: Q109562503
+  work: Q111577849
   clues:
-    fr: Un sculpteur enlace sa statue de femme, qui prend vie grâce à Vénus ; Cupidon vise souvent le couple.
-    en: A sculptor embraces his statue of a woman, brought to life by Venus; Cupid often takes aim at the couple.
+    fr: Un sculpteur, amoureux de sa statue de femme, supplie Vénus ; la statue prend vie et il l'enlace.
+    en: A sculptor in love with his statue of a woman prays to Venus; the statue comes to life and he embraces her.
 - id: veau-d-or
   kind: bible
   name:
     fr: L'Adoration du Veau d'or
     en: The Worship of the Golden Calf
-  work: Q30076421
+  work: Q377810
   clues:
     fr: Pendant que Moïse est sur le Sinaï, les Hébreux dansent autour d'une idole d'or en forme de veau.
     en: While Moses is on Mount Sinai, the Israelites dance around a golden idol shaped like a calf.
@@ -2396,7 +2426,7 @@ scenes:
   name:
     fr: Le Christ et la Femme adultère
     en: Christ and the Woman Taken in Adultery
-  work: Q25205712
+  work: Q1087244
   clues:
     fr: 'Le Christ protège une femme agenouillée que la foule veut lapider : « Que celui qui est sans péché jette
       la première pierre ».'
@@ -2406,10 +2436,131 @@ scenes:
   name:
     fr: Joseph vendu par ses frères
     en: Joseph Sold by His Brothers
-  work: Q18686629
+  work: Q59710099
   clues:
     fr: Jaloux, les frères du jeune Joseph le vendent pour vingt pièces d'argent à des marchands en route vers l'Égypte.
     en: Out of jealousy, young Joseph's brothers sell him for twenty pieces of silver to merchants bound for Egypt.
+scene_works:
+- id: Q970808
+  title:
+    fr: La Fuite en Égypte
+    en: The Flight into Egypt
+- id: Q878981
+  title:
+    fr: Le Christ aux outrages
+    en: The Mocking of Christ
+- id: Q3212033
+  title:
+    fr: La Présentation au Temple
+    en: The Presentation in the Temple
+- id: Q3463890
+  title:
+    fr: Saint Jean l'Évangéliste à Patmos
+    en: Saint John the Evangelist on Patmos
+- id: Q14914880
+  title:
+    fr: Le Parnasse
+    en: Parnassus
+- id: Q1087249
+  title:
+    fr: Le Christ remettant les clefs à saint Pierre
+    en: Christ Giving the Keys to Saint Peter
+- id: Q2680589
+  title:
+    fr: Le Christ au jardin des Oliviers
+    en: The Agony in the Garden
+- id: Q3885854
+  title:
+    fr: La Naissance de la Voie lactée
+    en: The Origin of the Milky Way
+- id: Q68809896
+  title:
+    fr: Le Dénombrement de Bethléem
+    en: The Census at Bethlehem
+- id: Q20890710
+  title:
+    fr: Moïse défendant les filles de Jethro
+    en: Moses Defending the Daughters of Jethro
+- id: Q594406
+  title:
+    fr: La Chute des anges rebelles
+    en: The Fall of the Rebel Angels
+- id: Q20486566
+  title:
+    fr: Hercule à la croisée des chemins
+    en: Hercules at the Crossroads
+- id: Q97378807
+  title:
+    fr: L'Aurore
+    en: Aurora
+- id: Q19904878
+  title:
+    fr: Abraham renvoyant Agar et Ismaël
+    en: Abraham Dismissing Hagar and Ishmael
+- id: Q3689725
+  title:
+    fr: La Conversion de saint Paul
+    en: The Conversion of Saint Paul
+- id: Q3705722
+  title:
+    fr: La Mise au tombeau
+    en: The Entombment
+- id: Q20267989
+  title:
+    fr: Yaël tuant Siséra
+    en: Jael Killing Sisera
+- id: Q598913
+  title:
+    fr: La Crucifixion Mond
+    en: The Mond Crucifixion
+- id: Q16944352
+  title:
+    fr: Prométhée enchaîné
+    en: Prometheus Bound
+- id: Q2459887
+  title:
+    fr: Le Denier de César
+    en: The Tribute Money
+- id: Q65049971
+  title:
+    fr: Pallas et Arachné
+    en: Pallas and Arachne
+- id: Q9140602
+  title:
+    fr: Adam et Ève
+    en: Adam and Eve
+- id: Q110877925
+  title:
+    fr: Le Sommeil d'Endymion
+    en: The Sleep of Endymion
+- id: Q17519102
+  title:
+    fr: Le Jugement de Pâris
+    en: The Judgement of Paris
+- id: Q5573243
+  title:
+    fr: Médée furieuse
+    en: Medea about to Kill her Children
+- id: Q113513113
+  title:
+    fr: Hylas et la nymphe
+    en: Hylas and the Nymph
+- id: Q111577849
+  title:
+    fr: Pygmalion et Galatée
+    en: Pygmalion and Galatea
+- id: Q377810
+  title:
+    fr: L'Adoration du veau d'or
+    en: The Adoration of the Golden Calf
+- id: Q1087244
+  title:
+    fr: Le Christ et la Femme adultère
+    en: Christ and the Woman Taken in Adultery
+- id: Q59710099
+  title:
+    fr: Joseph vendu par ses frères
+    en: Joseph Sold by His Brothers
 saints:
 - id: saint-jacques-majeur
   name:
@@ -2426,6 +2577,7 @@ saints:
     fr: Ailes, armure et épée ou lance pour terrasser le démon ; parfois une balance pour peser les âmes.
     en: Wings, armour and a sword or spear to slay the devil; sometimes scales to weigh souls.
 - id: sainte-marguerite
+  feminine: true
   name:
     fr: Sainte Marguerite d'Antioche
     en: Saint Margaret of Antioch
@@ -2475,6 +2627,7 @@ saints:
     fr: Dominicain en blanc et noir, une étoile au front, un lys, un chien qui tient une torche.
     en: A Dominican in black and white, a star on his brow, a lily, a dog holding a torch.
 - id: sainte-claire
+  feminine: true
   name:
     fr: Sainte Claire
     en: Saint Clare
@@ -2496,6 +2649,7 @@ saints:
     fr: Vieil homme au bâton fleuri ou au lys, avec des outils de charpentier.
     en: An old man with a flowering staff or a lily, and carpenter's tools.
 - id: sainte-veronique
+  feminine: true
   name:
     fr: Sainte Véronique
     en: Saint Veronica
@@ -2510,6 +2664,7 @@ saints:
     fr: Dominicain avec un couteau ou un coutelas planté dans le crâne.
     en: A Dominican with a knife or cleaver lodged in his skull.
 - id: sainte-helene
+  feminine: true
   name:
     fr: Sainte Hélène
     en: Saint Helena
@@ -3407,7 +3562,7 @@ works:
   note:
     fr: 'Dernière œuvre signée et datée du peintre : son cadre d''origine porte sa devise « Als ich can », « comme
       je peux ».'
-    en: 'The painter''s last signed and dated work: its original frame bears his motto, Als ich can, "as I can".'
+    en: 'The painter''s last signed and dated work: its original frame bears his motto, Als ich can, ''as I can''.'
 - id: Q1747569
   title:
     fr: La Vierge dans une église
@@ -4220,7 +4375,7 @@ works:
   movement: renaissance-venitienne
   place:
     fr: Musée de Capodimonte, Naples
-    en: Museo di Capodimonte, Naples
+    en: Capodimonte Museum, Naples
   note:
     fr: 'Resté inachevé, il laisse voir les tensions de la famille Farnèse : Ottavio s''incline avec une déférence
       presque inquiétante.'
@@ -4388,14 +4543,14 @@ works:
     fr: Collection Würth, Schwäbisch Hall
     en: Würth Collection, Schwäbisch Hall
   note:
-    fr: Le bourgmestre catholique de Bâle place sa famille sous le manteau de la Vierge, alors que la Réforme gagne
-      la ville.
-    en: Basel's Catholic mayor places his family under the Virgin's cloak just as the Reformation was sweeping the
-      city.
+    fr: L'ancien bourgmestre catholique de Bâle place sa famille sous le manteau de la Vierge, alors que la Réforme
+      gagne la ville.
+    en: Basel's former Catholic mayor places his family under the Virgin's cloak just as the Reformation was sweeping
+      the city.
 - id: Q21129709
   title:
     fr: Le Marchand Georg Gisze
-    en: Portrait of Georg Giese
+    en: The Merchant Georg Gisze
   date: '1532'
   movement: renaissance-nordique
   place:
@@ -4560,7 +4715,7 @@ works:
     en: One of the very rare portraits by a painter far better known for his forests and landscapes than for faces.
 - id: Q16691214
   title:
-    fr: Lamentation sous la Croix
+    fr: La Crucifixion
     en: The Crucifixion
   date: '1503'
   movement: ecole-du-danube
@@ -5385,7 +5540,7 @@ works:
   movement: baroque-napolitain
   place:
     fr: Musée de Capodimonte, Naples
-    en: Museo di Capodimonte, Naples
+    en: Capodimonte Museum, Naples
   note:
     fr: Peint au lendemain de la peste de 1656, le martyr, protecteur contre l'épidémie, surgit de l'ombre avec
       un naturalisme brutal.
@@ -5400,7 +5555,7 @@ works:
   movement: baroque-napolitain
   place:
     fr: Musée de Capodimonte, Naples
-    en: Museo di Capodimonte, Naples
+    en: Capodimonte Museum, Naples
   note:
     fr: 'Un banquet fastueux à la Véronèse plongé dans l''ombre du Caravage : la synthèse propre au « chevalier
       calabrais ».'
@@ -6378,9 +6533,10 @@ works:
     fr: Wallace Collection, Londres
     en: Wallace Collection, London
   note:
-    fr: 'Les Saisons dansent en ronde au son de la lyre du Temps : une allégorie commandée par le futur pape Clément
-      IX.'
-    en: 'The Seasons dance in a ring to Time''s lyre: an allegory commissioned by the future Pope Clement IX.'
+    fr: 'Plaisir, Richesse, Pauvreté et Travail dansent en ronde au son de la lyre du Temps : une allégorie du cycle
+      de la fortune, commandée par le futur pape Clément IX.'
+    en: 'Pleasure, Wealth, Poverty and Labour dance in a ring to Time''s lyre: an allegory of the wheel of fortune,
+      commissioned by the future Pope Clement IX.'
 - id: Q19820184
   title:
     fr: Le Débarquement de Cléopâtre à Tarse
@@ -7245,10 +7401,10 @@ works:
     fr: Metropolitan Museum, New York
     en: Metropolitan Museum, New York
   note:
-    fr: Longtemps célébré comme un chef-d'œuvre de David, ce portrait fut rendu en 1996 à une femme peintre, dont
-      il est devenu l'emblème.
-    en: Long celebrated as a David masterpiece, the portrait was reassigned in 1996 to a woman painter, and has
-      become her emblem.
+    fr: Longtemps célébré comme un chef-d'œuvre de David, ce portrait lui fut retiré en 1951, puis rendu en 1996 à
+      Marie-Denise Villers, dont il est devenu l'emblème.
+    en: Long celebrated as a David masterpiece, the portrait was taken away from him in 1951, then given in 1996 to
+      Marie-Denise Villers, and has become her emblem.
 - id: Q15965385
   title:
     fr: Marius prisonnier à Minturnes
@@ -7524,7 +7680,7 @@ works:
     en: Museum Georg Schäfer, Schweinfurt
   note:
     fr: 'Deux fiancées symboliques, l''une italienne, l''autre allemande : ce petit panneau en deux volets est le
-      manifeste intime du fondateur.'
+      manifeste intime du cofondateur.'
     en: 'Two symbolic brides, one Italian, one German: this small two-part panel is the co-founder''s personal manifesto.'
 - id: Q64799207
   title:
@@ -8328,7 +8484,7 @@ works:
     fr: Wightwick Manor, Wolverhampton
     en: Wightwick Manor, Wolverhampton
   note:
-    fr: 'Hommage direct au Printemps de Botticelli : la déesse des fleurs se tient devant un néflier chargé de fruits.'
+    fr: 'Hommage direct au Printemps de Botticelli : la déesse des fleurs se tient devant un néflier du Japon chargé de fruits.'
     en: 'A direct tribute to Botticelli''s Primavera: the goddess of flowers stands before a fruit-laden loquat
       tree.'
 - id: Q3172259
@@ -8354,9 +8510,10 @@ works:
     fr: Wadsworth Atheneum, Hartford
     en: Wadsworth Atheneum, Hartford
   note:
-    fr: 'Un Amérindien seul sur la roche, aucun touriste : la cascade célèbre des Catskills rêvée comme une nature
-      encore vierge.'
-    en: 'A lone Native American on the rock and no tourists: the famous Catskills falls imagined as untouched wilderness.'
+    fr: 'Vue depuis la grotte sous la chute, sans aucun touriste : la célèbre cascade des Catskills rêvée comme une
+      nature encore vierge, sous un ciel d''orage.'
+    en: 'Seen from the cave beneath the falls, with no tourists: the famous Catskills falls imagined as untouched
+      wilderness, under a stormy sky.'
 - id: Q16680559
   title:
     fr: Niagara
@@ -8864,7 +9021,7 @@ works:
     en: Painted on an English trip paid for by the baritone Jean-Baptiste Faure; posts and flags punctuate the water.
 - id: Q13575429
   title:
-    fr: Une loge aux Théâtre des Italiens
+    fr: Une loge au Théâtre des Italiens
     en: A Box at the Théâtre des Italiens
   date: '1874'
   circa: true
@@ -9919,7 +10076,7 @@ works:
   note:
     fr: 'Premier tableau du peintre acheté par un musée, saisi par les nazis comme « art dégénéré » : une jeune
       noble rongée par la tuberculose.'
-    en: 'The painter''s first work bought by a museum, later seized by the Nazis as "degenerate": a young noblewoman
+    en: 'The painter''s first work bought by a museum, later seized by the Nazis as ''degenerate'': a young noblewoman
       wasting from tuberculosis.'
 - id: Q20980856
   title:
@@ -10076,7 +10233,7 @@ works:
 - id: Q13308970
   title:
     fr: Jeunes Filles sous les arbres
-    en: Girls in Green
+    en: Girls under Trees
   date: '1914'
   movement: blaue-reiter
   place:
@@ -10237,7 +10394,7 @@ works:
   note:
     fr: 'Application de la « perspective mobile » théorisée dans Du « Cubisme » : le match est vu de plusieurs points
       à la fois.'
-    en: 'An application of the "mobile perspective" set out in Du "Cubisme": the match is seen from several viewpoints
+    en: 'An application of the ''mobile perspective'' set out in Du ''Cubisme'': the match is seen from several viewpoints
       at once.'
 - id: Q6455814
   title:
@@ -10251,7 +10408,7 @@ works:
   note:
     fr: Exposée en 1913, peu après le manifeste Du « Cubisme » écrit avec Gleizes, Apollinaire y vit l'œuvre majeure
       du peintre.
-    en: Shown in 1913, soon after the Du "Cubisme" manifesto written with Gleizes, it struck Apollinaire as the
+    en: Shown in 1913, soon after the Du 'Cubisme' manifesto written with Gleizes, it struck Apollinaire as the
       painter's major work.
 - id: Q19923372
   title:
@@ -10403,7 +10560,7 @@ works:
   note:
     fr: 'Un poisson, un sabre, une bougie et une église se superposent sans logique : c''est l''« alogisme », un
       défi au bon sens.'
-    en: 'A fish, a sabre, a candle and a church overlap without logic: this is "alogism", a challenge to common
+    en: 'A fish, a sabre, a candle and a church overlap without logic: this is ''alogism'', a challenge to common
       sense.'
   image: en.wikipedia.org/An Englishman in Moscow, by Kazimir Malevich.jpg
 - id: Q3879280
@@ -10598,7 +10755,7 @@ works:
   note:
     fr: 'Des lignes sinueuses et des mots, « Haut », « Bas », « Fragile », et les lettres L.H.O.O.Q. : un pied de
       nez à la peinture sérieuse.'
-    en: 'Wiggly lines and words, "Haut", "Bas", "Fragile", plus the letters L.H.O.O.Q.: a snook cocked at serious
+    en: 'Wiggly lines and words, ''Haut'', ''Bas'', ''Fragile'', plus the letters L.H.O.O.Q.: a snook cocked at serious
       painting.'
 - id: Q20087552
   title:
@@ -10668,7 +10825,7 @@ works:
   note:
     fr: 'Une fillette au cerceau court vers une ombre menaçante entre deux arcades : la « métaphysique » qui fascinera
       les surréalistes.'
-    en: 'A girl with a hoop runs towards a menacing shadow between arcades: the "metaphysical" painting that would
+    en: 'A girl with a hoop runs towards a menacing shadow between arcades: the ''metaphysical'' painting that would
       fascinate the Surrealists.'
 - id: Q16987108
   title:
@@ -10919,7 +11076,7 @@ works:
   note:
     fr: Saisi par les nazis comme « art dégénéré », il plonge l'Évangile dans une foule hargneuse aux corps tordus
       de l'Allemagne en guerre.
-    en: Seized by the Nazis as "degenerate", it plunges the Gospel into a snarling crowd of twisted bodies from
+    en: Seized by the Nazis as 'degenerate', it plunges the Gospel into a snarling crowd of twisted bodies from
       wartime Germany.
   image: en.wikipedia.org/Christ and the Sinner 1851955 .jpg
 - id: Q21712392
@@ -11029,7 +11186,7 @@ works:
   note:
     fr: 'Malevitch l''antidate de 1918 : de minuscules cavaliers filent sur des bandes de terre colorées, sous un
       ciel immense.'
-    en: 'Malevich backdated it to 1918: tiny riders race across bands of colored earth beneath a vast sky.'
+    en: 'Malevich backdated it to 1918: tiny riders race across bands of coloured earth beneath a vast sky.'
 - id: Q12015640
   title:
     fr: La Raie verte
@@ -11082,7 +11239,7 @@ works:
   note:
     fr: 'Des joueurs de cartes réduits à des plans de couleur pure : l''aboutissement d''une décomposition méthodique
       du motif.'
-    en: 'Card players reduced to planes of pure color: the outcome of a methodical breakdown of the motif.'
+    en: 'Card players reduced to planes of pure colour: the outcome of a methodical breakdown of the motif.'
   image: en.wikipedia.org/Doesburg--Compositie-IX.jpg
 - id: Q2329816
   title:
@@ -11134,7 +11291,7 @@ works:
   note:
     fr: Inspirés du disque de Newton qui fond les couleurs en tournant, ces cercles comptent parmi les toutes premières
       abstractions.
-    en: Inspired by Newton's disc, which blends colors as it spins, these circles are among the very first abstractions.
+    en: Inspired by Newton's disc, which blends colours as it spins, these circles are among the very first abstractions.
   image: commons.wikimedia.org/Aerrapc Guggenheim art photo (125).png
 - id: Q17082948
   title:
@@ -11149,11 +11306,11 @@ works:
     fr: 'Des plans verticaux bleus et rouges évoquent deux vitraux dans la pénombre : l''architecture devenue rythme
       coloré.'
     en: 'Vertical planes of blue and red suggest two stained-glass windows in the dark: architecture turned into
-      colored rhythm.'
+      coloured rhythm.'
 - id: Q5598238
   title:
-    fr: Arbre argenté
-    en: Gray Tree
+    fr: L'Arbre gris
+    en: The Grey Tree
   date: '1911'
   movement: abstraction
   place:
@@ -11174,7 +11331,7 @@ works:
     en: MoMA, New York
   note:
     fr: 'Plus de cinq mètres de coulures sans centre ni bord : le spectateur est englouti dans le geste du peintre.'
-    en: 'More than five meters of poured paint with no center or edge: the viewer is swallowed by the painter''s
+    en: 'More than five metres of poured paint with no centre or edge: the viewer is swallowed by the painter''s
       gesture.'
 - id: Q41695778
   title:
@@ -11216,7 +11373,7 @@ works:
   note:
     fr: 'La plus colorée de la série des Women : une figure lacérée de coups de brosse, quand l''avant-garde attendait
       l''abstraction.'
-    en: 'The most colorful of the Women series: a figure slashed by brushstrokes, when the avant-garde expected
+    en: 'The most colourful of the Women series: a figure slashed by brushstrokes, when the avant-garde expected
       pure abstraction.'
 - id: Q77473719
   title:
@@ -11296,7 +11453,7 @@ works:
     en: Brooklyn Museum, New York
   note:
     fr: 'Six ans de travail pour traduire le jazz en signes et en couleurs vives : le paysage urbain devient improvisation.'
-    en: 'Six years of work to translate jazz into signs and bright colors: the cityscape becomes an improvisation.'
+    en: 'Six years of work to translate jazz into signs and bright colours: the cityscape becomes an improvisation.'
 - id: Q20190808
   title:
     fr: One Third of a Nation
@@ -11309,7 +11466,7 @@ works:
   note:
     fr: 'Le titre reprend Roosevelt, qui voyait « un tiers de la nation mal logé » : le taudis urbain peint avec
       une netteté glacée.'
-    en: 'The title quotes Roosevelt, who saw "one-third of a nation ill-housed": an urban slum painted with icy
+    en: 'The title quotes Roosevelt, who saw ''one-third of a nation ill-housed'': an urban slum painted with icy
       crispness.'
 - id: Q19884479
   title:
@@ -11439,7 +11596,7 @@ works:
   note:
     fr: 'Peint pour le film de 1945 : le portrait putréfié apparaît soudain en couleurs dans un film en noir et
       blanc.'
-    en: 'Painted for the 1945 film: the rotting portrait suddenly appears in color in an otherwise black-and-white
+    en: 'Painted for the 1945 film: the rotting portrait suddenly appears in colour in an otherwise black-and-white
       movie.'
   image: commons.wikimedia.org/The Picture of Dorian Gray.jpg
 - id: Q713199
@@ -11507,7 +11664,7 @@ works:
   note:
     fr: Portraits de pionnières noires de l'éducation et de la finance, en aplats francs, pour sa série Fighters
       for Freedom.
-    en: Portraits of Black women pioneers in education and finance, in flat bold colors, for his Fighters for Freedom
+    en: Portraits of Black women pioneers in education and finance, in flat bold colours, for his Fighters for Freedom
       series.
 - id: Q23939645
   title:
@@ -11536,7 +11693,7 @@ works:
   note:
     fr: Un accouchement dans un taudis de Harlem pendant la Grande Dépression, en formes plates et couleurs vives,
       sans pathos.
-    en: A birth in a Harlem tenement during the Great Depression, in flat shapes and bright colors, without sentimentality.
+    en: A birth in a Harlem tenement during the Great Depression, in flat shapes and bright colours, without sentimentality.
 - id: Q16685337
   title:
     fr: Épopée du peuple mexicain
@@ -11628,7 +11785,7 @@ works:
     en: Palacio de Bellas Artes, Mexico City
   note:
     fr: Le dernier empereur aztèque, vêtu d'une armure, terrasse un centaure qui incarne la conquête espagnole.
-    en: The last Aztec emperor, clad in armor, strikes down a centaur that embodies the Spanish conquest.
+    en: The last Aztec emperor, clad in armour, strikes down a centaur that embodies the Spanish conquest.
 - id: Q7968574
   title:
     fr: Guerre et Paix
@@ -11641,7 +11798,7 @@ works:
   note:
     fr: 'Deux panneaux de 14 mètres offerts par le Brésil à l''ONU : le muralisme mexicain gagne toute l''Amérique
       latine.'
-    en: 'Two 14-meter panels given by Brazil to the UN: Mexican muralism spreads across Latin America.'
+    en: 'Two 14-metre panels given by Brazil to the UN: Mexican muralism spreads across Latin America.'
 - id: Q7797494
   title:
     fr: Groupe de trois jeunes femmes
@@ -11694,7 +11851,7 @@ works:
   note:
     fr: 'La Cuca, ogresse du folklore brésilien, en couleurs pures : une modernité tropicale nourrie de souvenirs
       d''enfance.'
-    en: 'The Cuca, an ogress of Brazilian folklore, in pure colors: a tropical modernism fed by childhood memories.'
+    en: 'The Cuca, an ogress of Brazilian folklore, in pure colours: a tropical modernism fed by childhood memories.'
 - id: Q22920057
   title:
     fr: Coming from the Mill
@@ -12275,12 +12432,12 @@ training:
   title:
     fr: Le Christ au jardin des Oliviers
     en: The Agony in the Garden
-- id: Q3937436
+- id: Q48808013
   painter: Q290407
   movement: renaissance-venitienne
   title:
-    fr: Portrait du sultan Mehmed II
-    en: Portrait of Mehmed II
+    fr: Portrait du doge Giovanni Mocenigo
+    en: Portrait of Doge Giovanni Mocenigo
 - id: Q3937678
   painter: Q5581
   movement: renaissance-venitienne
@@ -12641,12 +12798,12 @@ training:
   title:
     fr: La Terrasse du Mall, Central Park
     en: Terrace at the Mall, Central Park
-- id: Q2664039
+- id: Q12859122
   painter: Q155626
   movement: impressionnisme-americain
   title:
-    fr: Madame X
-    en: Madame X
+    fr: Mrs Hugh Hammersley
+    en: Mrs Hugh Hammersley
 - id: Q644106
   painter: Q155626
   movement: impressionnisme-americain
@@ -12962,7 +13119,7 @@ pairs:
       under a wide sky.
 - id: sargent-boldini
   works:
-  - Q2664039
+  - Q12859122
   - Q17492870
   clue:
     fr: Boldini étire ses figures et fouette la toile de longues virgules nerveuses ; Sargent garde des poses stables

@@ -15248,23 +15248,6 @@ works:
     - Q296
     source: commons.wikimedia.org/Claude Monet 038.jpg
     file: art-591c55bced599896da36.jpg
-  Q3937436:
-    title:
-      fr: Le Sultan Mehmet II
-      en: The Sultan Mehmet II
-    painters:
-    - Q290407
-    source: commons.wikimedia.org/Gentile Bellini (c.1429-1507) (attributed to) - The Sultan Mehmet II
-      - LOAN-NATIONAL GALLERY.425-2009 - Victoria and Albert Museum.jpg
-    file: art-712dda2a860cb2cb6f80.jpg
-  Q2664039:
-    title:
-      fr: Madame X
-      en: Madame X
-    painters:
-    - Q155626
-    source: commons.wikimedia.org/Sargent MadameX.jpeg
-    file: art-ae2b20ae406db74c0cb0.jpg
 painters:
   Q102272:
     name:
@@ -18972,8 +18955,3 @@ painters:
       en: Giovanni Battista Cima da Conegliano
     born: 1459
     died: 1517
-  Q475098:
-    name:
-      fr: Martial Raysse
-      en: Martial Raysse
-    born: 1936

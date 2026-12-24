@@ -36,7 +36,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | Retable des saints patrons de Cologne | Stefan Lochner | v. 1440–1442 | Cathédrale de Cologne, Cologne |
 | Portrait de Lionel d'Este | Pisanello | v. 1441 | Accademia Carrara, Bergame |
 
-## Primitifs flamands — 1420-1520, Flandres
+## Primitifs flamands — 1420-1520, Flandre
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -83,10 +83,10 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | Volets d'orgue de la cathédrale de Ferrare | Cosmè Tura ★ | 1469 | Musée de la cathédrale, Ferrare |
 | Saint Florian | Francesco del Cossa | v. 1472 | National Gallery of Art, Washington |
 | Vierge à l'Enfant au livre | Vincenzo Foppa | v. 1475 | Castello Sforzesco, Milan |
-| Retable de Santa Maria in Porto | Ercole de’ Roberti ★ | v. 1479–1481 | Pinacothèque de Brera, Milan |
+| Retable de Santa Maria in Porto | Ercole de' Roberti ★ | v. 1479–1481 | Pinacothèque de Brera, Milan |
 | L'Annonciation d'Ascoli | Carlo Crivelli ★ | 1486 | National Gallery, Londres |
 | Retable Bentivoglio | Lorenzo Costa | 1488 | San Giacomo Maggiore, Bologne |
-| La Femme d'Hasdrubal et ses enfants | Ercole de’ Roberti ★ | v. 1490–1493 | National Gallery of Art, Washington |
+| La Femme d'Hasdrubal et ses enfants | Ercole de' Roberti ★ | v. 1490–1493 | National Gallery of Art, Washington |
 | La Vierge à l'hirondelle | Carlo Crivelli ★ | v. 1490 | National Gallery, Londres |
 
 ## Haute Renaissance — 1490-1530, Florence, Rome, Milan
@@ -131,7 +131,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | --- | --- | --- | --- |
 | Le Retable Paumgartner | Albrecht Dürer | v. 1500 | Alte Pinakothek, Munich |
 | La Vierge de la fête du rosaire | Albrecht Dürer | 1506 | Galerie nationale, Prague |
-| L'Adoration des mages | Jan Mabuse | 1510–1515 | National Gallery, Londres |
+| L'Adoration des mages | Jan Gossaert | 1510–1515 | National Gallery, Londres |
 | L'Adoration de la Sainte Trinité | Albrecht Dürer | 1511 | Kunsthistorisches Museum, Vienne |
 | Vieille Femme grotesque | Quentin Metsys | v. 1513 | National Gallery, Londres |
 | La Madone de Darmstadt | Hans Holbein le Jeune | v. 1526–1528 | Collection Würth, Schwäbisch Hall |
@@ -148,7 +148,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
-| Lamentation sous la Croix | Lucas Cranach l'Ancien | 1503 | Alte Pinakothek, Munich |
+| La Crucifixion | Lucas Cranach l'Ancien | 1503 | Alte Pinakothek, Munich |
 | Les Adieux de saint Florian | Albrecht Altdorfer | v. 1518–1520 | Offices, Florence |
 | Le Martyre de saint Florian | Albrecht Altdorfer | v. 1518–1520 | Offices, Florence |
 | La Nativité de la Vierge | Albrecht Altdorfer | v. 1520 | Alte Pinakothek, Munich |
@@ -392,7 +392,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | La Malédiction paternelle | Jean-Baptiste Greuze | 1777 | Louvre, Paris |
 | Projet d'aménagement de la Grande Galerie du Louvre | Hubert Robert | 1796 | Louvre, Paris |
 
-## Peinture anglaise du XVIIIe siècle — 1730-1820, Londres et la campagne anglaise
+## Peinture britannique du XVIIIe siècle — 1730-1820, Londres et la campagne anglaise
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -449,7 +449,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | Château de Norham, lever de soleil | William Turner | v. 1845 | Tate Britain, Londres |
 | Le Grand Jour de sa colère | John Martin | 1851–1853 | Tate Britain, Londres |
 
-## Nazaréens (nouveau) — 1809-1840, Rome et Allemagne
+## Nazaréens (nouveau) — 1809-1840, Vienne, Rome et Allemagne
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -552,7 +552,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | Régates à Argenteuil | Claude Monet | 1872 | Musée d'Orsay, Paris |
 | Le Chemin de fer | Édouard Manet | 1873 | National Gallery of Art, Washington |
 | Les Régates à Molesey | Alfred Sisley | 1874 | Musée d'Orsay, Paris |
-| Une loge aux Théâtre des Italiens | Eva Gonzalès | v. 1874 | Musée d'Orsay, Paris |
+| Une loge au Théâtre des Italiens | Eva Gonzalès | v. 1874 | Musée d'Orsay, Paris |
 | La Japonaise | Claude Monet | 1876 | Museum of Fine Arts, Boston |
 | La Psyché | Berthe Morisot | 1876 | Musée Thyssen-Bornemisza, Madrid |
 | Madame Charpentier et ses enfants | Auguste Renoir | 1878 | Metropolitan Museum, New York |
@@ -601,7 +601,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | L'Ange blessé | Hugo Simberg | 1903 | Ateneum, Helsinki |
 | Les Vierges | Gustav Klimt | 1913 | Galerie nationale, Prague |
 
-## Académisme et art pompier — 1850-1900, France (Salon de Paris), Royaume-Uni
+## Académisme et art pompier — 1840-1900, France (Salon de Paris), Royaume-Uni
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
@@ -650,7 +650,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
-| Doublera-t-il la pointe ? | Michael Peter Ancher | 1885 | Skagens Museum, Skagen |
+| Doublera-t-il la pointe ? | Michael Ancher | 1885 | Skagens Museum, Skagen |
 | Hip, Hip, Hurrah! | Peder Severin Krøyer ★ | 1888 | Musée d'art de Göteborg, Göteborg |
 | Rayon de soleil dans la pièce bleue | Anna Ancher ★ | 1891 | Skagens Museum, Skagen |
 | Omnibus | Anders Zorn ★ | 1891–1892 | Nationalmuseum, Stockholm |
@@ -789,7 +789,7 @@ Vue lisible de la sélection : la source est [`data/level-3.yml`](../data/level-
 | Œuvre | Peintre | Date | Lieu |
 | --- | --- | --- | --- |
 | Composition IV | Vassily Kandinsky | 1911 | Kunstsammlung Nordrhein-Westfalen, Düsseldorf |
-| Arbre argenté | Piet Mondrian | 1911 | Kunstmuseum, La Haye |
+| L'Arbre gris | Piet Mondrian | 1911 | Kunstmuseum, La Haye |
 | Disques de Newton | František Kupka ★ | 1912 | Philadelphia Museum of Art, Philadelphie |
 | La Cathédrale | František Kupka ★ | 1912–1913 | Museum Kampa, Prague |
 | Quelques cercles | Vassily Kandinsky | 1926 | Solomon R. Guggenheim Museum, New York |
