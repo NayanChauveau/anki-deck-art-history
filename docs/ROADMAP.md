@@ -240,7 +240,7 @@ Un niveau, **1 · Incontournables** ([liste](sculpture-1.md)), avec quatre modul
 Sculptures célèbres, Sculpteurs, Courants et civilisations, Chronologie. Fait : 151 sculptures
 (81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
 16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations, 15 jalons,
-38 œuvres d'entraînement et 5 paires, soit 752 cartes par édition ; 8 260 avec la peinture et la
+38 œuvres d'entraînement et 5 paires, soit 750 cartes par édition ; 8 258 avec la peinture et la
 photographie. Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et
 de quand ? ». Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents,
 comme pour la photographie. Un seul niveau pour l'instant, aucun autre n'est prévu.

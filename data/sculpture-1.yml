@@ -439,8 +439,8 @@ movements:
     en: Gian Lorenzo Bernini
   - fr: Pierre Puget
     en: Pierre Puget
-  - fr: Giuseppe Sanmartino
-    en: Giuseppe Sanmartino
+  - fr: Stefano Maderno
+    en: Stefano Maderno
   emblem: Q1333433
   painting: baroque
 - id: sculpture-neoclassique
@@ -450,7 +450,7 @@ movements:
     en: Neoclassicism
   period:
   - 1760
-  - 1840
+  - 1880
   place:
     fr: Rome, Paris, Copenhague et toute l'Europe
     en: Rome, Paris, Copenhagen and all of Europe
@@ -640,8 +640,8 @@ events:
 - id: venus-milo
   year: 1820
   place:
-    fr: Milos
-    en: Milos
+    fr: Cyclades (Grèce)
+    en: The Cyclades (Greece)
   name:
     fr: Un paysan découvre la Vénus de Milo
     en: A farmer discovers the Venus de Milo
@@ -653,8 +653,8 @@ events:
 - id: victoire-samothrace
   year: 1863
   place:
-    fr: Samothrace
-    en: Samothrace
+    fr: Nord de l'Égée (Grèce)
+    en: The northern Aegean (Greece)
   name:
     fr: Le consul Champoiseau découvre une Victoire ailée en morceaux
     en: The consul Champoiseau finds a winged Victory in pieces
@@ -671,7 +671,7 @@ events:
     en: Rodin's The Age of Bronze is accused of being cast from life
   impact:
     fr: 'Le scandale du Salon fait connaître Rodin, qui fera son Saint Jean-Baptiste plus grand que nature.'
-    en: 'The Salon scandal makes Rodin known; he makes his Saint John the Baptist larger than life.'
+    en: 'The Salon scandal makes Rodin known; he would make his Saint John the Baptist larger than life.'
 - id: liberte-inauguree
   year: 1886
   place:
@@ -681,8 +681,8 @@ events:
     fr: Inauguration de la statue de la Liberté
     en: The Statue of Liberty is dedicated
   impact:
-    fr: 'Alors le plus grand monument de cuivre jamais construit : la statue devient le symbole des immigrants.'
-    en: 'Then the largest copper monument ever built: the statue becomes the symbol of immigrants.'
+    fr: 'Le plus grand monument de cuivre de son temps : la statue devient le symbole des immigrants.'
+    en: 'The largest copper monument of its day: the statue becomes the symbol of immigrants.'
 - id: benin-1897
   year: 1897
   place:
@@ -886,10 +886,10 @@ sculptors:
     movement: sculpture-renaissance
     country: *italie
     anecdote:
-      fr: Orfèvre et bagarreur, il raconte avoir défendu le château Saint-Ange pendant le sac de Rome, puis s'en
-        être évadé avec des draps noués.
-      en: A goldsmith and brawler, he tells how he defended Castel Sant'Angelo during the Sack of Rome, then escaped
-        from it on knotted sheets.
+      fr: Orfèvre et bagarreur, il raconte avoir défendu le château Saint-Ange pendant le sac de Rome, puis,
+        emprisonné au même château, s'en être évadé avec des draps noués.
+      en: A goldsmith and brawler, he tells how he defended Castel Sant'Angelo during the Sack of Rome, and later,
+        imprisoned there, escaped on knotted sheets.
   Q220136:
     name: Jean Bologne
     movement: sculpture-renaissance
@@ -905,8 +905,8 @@ sculptors:
     name: Le Bernin
     movement: sculpture-baroque
     country:
-      fr: Italie (Rome)
-      en: Italy (Rome)
+      fr: Italie (né à Naples, actif à Rome)
+      en: Italy (born in Naples, active in Rome)
     highlights:
     - Q945850
     - Q1333433
@@ -984,7 +984,7 @@ sculptors:
       en: He is said to have given the Statue of Liberty the face of his mother, Charlotte.
   Q512065:
     name: Edmonia Lewis
-    movement: statuaire-publique
+    movement: sculpture-neoclassique
     feminine: true
     circa_born: true
     country:
@@ -1017,8 +1017,8 @@ sculptors:
     name: Constantin Brâncuși
     movement: avant-gardes-modernite
     country:
-      fr: France (né en Roumanie)
-      en: France (born in Romania)
+      fr: Roumanie (installé à Paris)
+      en: Romania (settled in Paris)
     anecdote:
       fr: 'Arrivé à Paris en partie à pied, il quitta l''atelier de Rodin au bout de quelques semaines : « Rien
         ne pousse à l''ombre des grands arbres. »'
@@ -1169,9 +1169,10 @@ styles:
     fr: Formes molles et arrondies, comme des galets ou des bourgeons, nées du hasard et de la nature.
     en: Soft, rounded forms, like pebbles or buds, born of chance and nature.
   Q151097:
-    fr: Figures couchées, massives, percées de trous et divisées en blocs, comme un paysage de collines et de
-      rochers.
-    en: Massive reclining figures, pierced with holes and split into blocks, like a landscape of hills and rocks.
+    fr: Formes massives, souvent des figures couchées, percées de trous et divisées en blocs, comme un paysage de
+      collines et de rochers.
+    en: Massive forms, often reclining figures, pierced with holes and split into blocks, like a landscape of hills
+      and rocks.
   Q234109:
     fr: Formes abstraites pures, ovales ou sphères, percées et creusées, parfois tendues de fils, peintes à l'intérieur.
     en: Pure abstract forms, ovals or spheres, pierced and hollowed, sometimes strung with wires, painted inside.
@@ -1233,6 +1234,7 @@ training:
 - id: Q7848306
   painter: Q160538
   movement: sculpture-baroque
+  image: 'commons.wikimedia.org/Gianlorenzo bernini, verità svelata, 1646-52 (galleria borghese) 01.jpg'
   title:
     fr: La Vérité dévoilée par le Temps
     en: Truth Unveiled by Time
@@ -1294,7 +1296,7 @@ training:
   painter: Q47812
   movement: sculpture-neoclassique
   title:
-    fr: Christus
+    fr: Le Christ
     en: Christus
 - id: Q526178
   painter: Q30755
@@ -1324,8 +1326,8 @@ training:
   painter: Q120582
   movement: rodin-modernite
   title:
-    fr: Sakountala
-    en: Sakuntala
+    fr: Sakountala (Vertumne et Pomone)
+    en: Sakuntala (Vertumnus and Pomona)
 - id: Q106265262
   painter: Q120582
   movement: rodin-modernite
@@ -1374,12 +1376,12 @@ training:
   title:
     fr: Figure couchée en deux parties n° 5
     en: Two Piece Reclining Figure No. 5
-- id: Q19759536
+- id: Q5822058
   painter: Q151097
   movement: avant-gardes-modernite
   title:
-    fr: Motif vertical n° 1 (croix de Glenkiln)
-    en: 'Upright Motive No. 1: Glenkiln Cross'
+    fr: Le Guerrier de Goslar
+    en: The Goslar Warrior
 - id: Q19759382
   painter: Q151097
   movement: avant-gardes-modernite
@@ -1896,9 +1898,9 @@ sculptures:
     fr: Musées du Capitole, Rome (copie sur la place)
     en: Capitoline Museums, Rome (a copy stands in the square)
   note:
-    fr: 'Seule grande statue équestre antique conservée : on la croyait celle de Constantin, l''empereur chrétien,
+    fr: 'Seule statue équestre en bronze d''un empereur romain parvenue presque intacte : on la croyait celle de Constantin, l''empereur chrétien,
       et on ne l''a pas fondue.'
-    en: 'The only large ancient equestrian statue to survive: it was taken for Constantine, the Christian emperor,
+    en: 'The only bronze equestrian statue of a Roman emperor to survive almost intact: it was taken for Constantine, the Christian emperor,
       and so was not melted down.'
 - id: Q1289781
   title:
@@ -2041,10 +2043,8 @@ sculptures:
     fr: Musée égyptien du Caire
     en: Egyptian Museum, Cairo
   note:
-    fr: 'Le pharaon assis, immobile pour l''éternité, protégé par le faucon Horus qui déploie ses ailes derrière
-      sa tête.'
-    en: 'The pharaoh seated, motionless for eternity, protected by the falcon Horus spreading its wings behind
-      his head.'
+    fr: 'Le pharaon assis sur son trône, immobile pour l''éternité, dans une diorite presque noire.'
+    en: 'The pharaoh on his throne, motionless for eternity, in almost black diorite.'
 - id: Q90568358
   title:
     fr: Mykérinos et la reine
@@ -2306,10 +2306,10 @@ sculptures:
     fr: Iziko South African Museum, Le Cap
     en: Iziko South African Museum, Cape Town
   note:
-    fr: 'Sept têtes de terre cuite aux yeux fendus, les plus anciennes sculptures d''Afrique australe : trouvées
-      dans les années 1950 par un adolescent.'
-    en: 'Seven terracotta heads with slit eyes, the oldest sculptures of southern Africa: found in the 1950s by a
-      teenage boy.'
+    fr: 'Sept têtes de terre cuite aux yeux fendus, les plus anciennes sculptures d''Afrique australe : découvertes
+      à partir de 1957 par un jeune garçon.'
+    en: 'Seven terracotta heads with slit eyes, the oldest sculptures of southern Africa: found from 1957 onwards
+      by a young boy.'
 - id: Q25401986
   title:
     fr: Taureaux ailés de Khorsabad
@@ -3158,8 +3158,8 @@ sculptures:
   movement: art-gothique
   region: west
   origin:
-    fr: Art gothique tardif, Rhénanie (Allemagne)
-    en: Late Gothic art, Rhineland (Germany)
+    fr: Art gothique, Rhénanie (Allemagne)
+    en: Gothic art, Rhineland (Germany)
   anonymous: true
   place:
     fr: LVR-LandesMuseum, Bonn
@@ -3180,6 +3180,7 @@ sculptures:
   sculptor_name:
     fr: Claus Sluter, avec Claus de Werve (peint par Jean Malouel)
     en: Claus Sluter, with Claus de Werve (painted by Jean Malouel)
+  image: 'commons.wikimedia.org/2017 Dijon Puits de Moïse (15).jpg'
   place:
     fr: Chartreuse de Champmol, Dijon
     en: Chartreuse de Champmol, Dijon
@@ -3211,6 +3212,7 @@ sculptures:
   year_end: 1452
   movement: sculpture-renaissance
   region: west
+  image: 'commons.wikimedia.org/Lorenzo ghiberti, porta del paradiso, 1425-52, 00.JPG'
   place:
     fr: Museo dell'Opera del Duomo, Florence (copie au baptistère)
     en: Museo dell'Opera del Duomo, Florence (a copy is on the Baptistery)
@@ -3231,7 +3233,7 @@ sculptures:
     fr: Musée national du Bargello, Florence
     en: Bargello National Museum, Florence
   note:
-    fr: 'Le premier nu masculin en bronze, isolé, depuis l''Antiquité : un adolescent au chapeau fleuri, le pied
+    fr: 'Le premier nu masculin en bronze en ronde-bosse depuis l''Antiquité : un adolescent au chapeau fleuri, le pied
       sur la tête de Goliath.'
     en: 'The first free-standing bronze male nude since antiquity: a youth in a garlanded hat, his foot on Goliath''s
       head.'
@@ -3578,6 +3580,7 @@ sculptures:
   movement: sculpture-neoclassique
   region: west
   image: commons.wikimedia.org/The Bronze Horseman (St. Petersburg, Russia).jpg
+  date_on_image: true
   place:
     fr: Place du Sénat, Saint-Pétersbourg
     en: Senate Square, Saint Petersburg
@@ -3675,10 +3678,10 @@ sculptures:
     fr: Apsley House, Londres
     en: Apsley House, London
   note:
-    fr: 'L''empereur en dieu nu de plus de trois mètres : Napoléon le trouva trop athlétique, et Wellington, son
-      vainqueur, finit par l''acquérir.'
-    en: 'The emperor as a naked god over three metres tall: Napoleon found it too athletic, and Wellington, who
-      defeated him, ended up owning it.'
+    fr: 'L''empereur en dieu nu de plus de trois mètres : Napoléon le trouva trop athlétique, et le gouvernement
+      britannique l''offrit à Wellington, son vainqueur.'
+    en: 'The emperor as a naked god over three metres tall: Napoleon found it too athletic, and the British government
+      gave it to Wellington, who defeated him.'
 - id: Q4563532
   title:
     fr: Jason et la Toison d'or
@@ -3786,7 +3789,7 @@ sculptures:
     fr: La Mort de Cléopâtre
     en: The Death of Cleopatra
   year: 1876
-  movement: statuaire-publique
+  movement: sculpture-neoclassique
   region: west
   place:
     fr: Smithsonian American Art Museum, Washington
@@ -3833,6 +3836,7 @@ sculptures:
   year: 1937
   movement: statuaire-publique
   region: west
+  image: 'commons.wikimedia.org/Worker and Kolkhoz Woman.jpg'
   place:
     fr: Parc VDNKh, Moscou
     en: VDNKh park, Moscow
@@ -3868,6 +3872,7 @@ sculptures:
   year_end: 1898
   movement: rodin-modernite
   region: west
+  image: 'commons.wikimedia.org/Rodin - Le Baiser 06.jpg'
   place:
     fr: Musée Rodin, Paris
     en: Musée Rodin, Paris
@@ -3954,8 +3959,8 @@ sculptures:
     fr: Cire à la National Gallery of Art, Washington ; bronzes posthumes au musée d'Orsay et ailleurs
     en: Wax at the National Gallery of Art, Washington; posthumous bronzes at the Musée d'Orsay and elsewhere
   note:
-    fr: 'Une petite danseuse en cire, vrais cheveux, tutu de tulle et ruban de satin : au Salon des impressionnistes
-      de 1881, on la trouva laide.'
+    fr: 'Une petite danseuse en cire, vrais cheveux, tutu de tulle et ruban de satin : à la sixième exposition
+      impressionniste, en 1881, on la trouva laide.'
     en: 'A young dancer in wax with real hair, a tulle tutu and a satin ribbon: at the 1881 Impressionist exhibition,
       she was thought ugly.'
 - id: Q933665
@@ -3980,6 +3985,7 @@ sculptures:
   year: 1917
   movement: avant-gardes-modernite
   region: west
+  date_on_image: true
   place:
     fr: Original perdu ; répliques de 1964 au Centre Pompidou, à la Tate et ailleurs
     en: Original lost; 1964 replicas at the Centre Pompidou, Tate and elsewhere
@@ -4012,6 +4018,7 @@ sculptures:
   year_end: 1938
   movement: avant-gardes-modernite
   region: west
+  image: 'commons.wikimedia.org/Coloana infinitului, Targu Jiu, vedere cu parc.jpg'
   place:
     fr: Târgu Jiu (Roumanie)
     en: Târgu Jiu (Romania)
@@ -4069,6 +4076,7 @@ sculptures:
   year_end: 1953
   movement: avant-gardes-modernite
   region: west
+  image: 'commons.wikimedia.org/Henry Moore 001.jpg'
   place:
     fr: Fontes au Hirshhorn Museum (Washington), à la Tate (Londres) et au Middelheim (Anvers), entre autres
     en: Casts at the Hirshhorn Museum (Washington), Tate (London) and Middelheim (Antwerp), among others
@@ -4099,7 +4107,7 @@ sculptures:
   year_end: 1963
   movement: avant-gardes-modernite
   region: west
-  image: 'commons.wikimedia.org/Barbara Hepworth sculpture, Winged Figure 1963, on John Lewis Building, London.jpg'
+  image: 'commons.wikimedia.org/Hepworth ''Winged Figure'' (9670142491).jpg'
   place:
     fr: Façade du grand magasin John Lewis, Oxford Street, Londres
     en: John Lewis department store façade, Oxford Street, London

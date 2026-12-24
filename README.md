@@ -37,11 +37,11 @@ Aujourd'hui, en français et en anglais (installables côte à côte), trois bra
   (81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
   16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations (de la
   préhistoire à la sculpture contemporaine), 15 jalons, 38 œuvres d'entraînement à la main du
-  sculpteur et 5 paires de sculpteurs qu'on confond : 752 cartes par édition.
+  sculpteur et 5 paires de sculpteurs qu'on confond : 750 cartes par édition.
   Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et de
   quand ? », jamais les deux.
 
-Les trois branches font **8 260 cartes** par édition. L'architecture est prévue comme un deck à
+Les trois branches font **8 258 cartes** par édition. L'architecture est prévue comme un deck à
 part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
 
 Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de

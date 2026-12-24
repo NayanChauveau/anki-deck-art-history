@@ -15710,16 +15710,6 @@ works:
       en: Pietà (former Roettgen collection)
     source: en.wikipedia.org/Pietà Roettgen.jpg
     file: art-86e8c36c7510dd722ccd.jpg
-  Q1541884:
-    title:
-      fr: puits de Moïse
-      en: Well of Moses
-    painters:
-    - Q372367
-    - Q703287
-    - Q724570
-    source: commons.wikimedia.org/Well of Moses, Champmol, 2010.JPG
-    file: art-0b24867f34225fb866d9.jpg
   Q963460:
     title:
       fr: retable de Cracovie
@@ -15729,14 +15719,6 @@ works:
     source: commons.wikimedia.org/Church of Our Lady Assumed into Heaven, St. Mary's (Main) Altar (1489
       by Veit Stoss), 5 Mariacki square, Old Town, Kraków, Poland.jpg
     file: art-00c5d38bba06ab746a00.jpg
-  Q2480856:
-    title:
-      fr: porte du Paradis
-      en: Gates of Paradise
-    painters:
-    - Q208125
-    source: commons.wikimedia.org/Firenze, battistero di san giovanni, porta del paradiso 02.jpg
-    file: art-0adcb044c81bd134b0d8.jpg
   Q735085:
     title:
       fr: David
@@ -16031,22 +16013,6 @@ works:
     - Q720910
     source: commons.wikimedia.org/Lincoln statue, Lincoln Memorial.jpg
     file: art-54ef5198eb1592fdb060.jpg
-  Q627114:
-    title:
-      fr: L'Ouvrier et la Kolkhozienne
-      en: Worker and Kolkhoz Woman
-    painters:
-    - Q234601
-    source: commons.wikimedia.org/Рабочий и колхозница Павильон СССР Париж 1937 (Колоризованная) (cropped).png
-    file: art-d0be29c98308952f479e.jpg
-  Q2418237:
-    title:
-      fr: Le Baiser
-      en: The Kiss
-    painters:
-    - Q30755
-    source: commons.wikimedia.org/13602 El-beso-2.jpg
-    file: art-b1060306b8fe30e2e030.jpg
   Q2003287:
     title:
       fr: La Porte de l'Enfer
@@ -16095,14 +16061,6 @@ works:
     - Q153048
     source: commons.wikimedia.org/Bird in Space.jpg
     file: art-a24348cf09dac52e7fc4.jpg
-  Q2628659:
-    title:
-      fr: colonne sans fin
-      en: The Endless Column
-    painters:
-    - Q153048
-    source: commons.wikimedia.org/RO GJ Tg Jiu park featuring Endless Column.jpg
-    file: art-20574329d748ae2ecfaf.jpg
   Q4996526:
     title:
       fr: Tête de taureau
@@ -16127,14 +16085,6 @@ works:
     - Q157194
     source: en.wikipedia.org/L'Homme au doigt Alberto Giacometti.jpg
     file: art-42c3e1888b8023e5b6fc.jpg
-  Q16980945:
-    title:
-      fr: King and Queen
-      en: King and Queen
-    painters:
-    - Q151097
-    source: commons.wikimedia.org/Sculpture Garden - Hirshhorn Museum.JPG
-    file: art-a82879de8253b2c61ca8.jpg
   Q6422110:
     title:
       fr: Knife Edge Two Piece
@@ -16265,14 +16215,6 @@ works:
     - Q160538
     source: commons.wikimedia.org/Gianlorenzo bernini, ritratto di costanza bonarelli, 1637-38, 02.JPG
     file: art-30a937b05f1b9ac5060a.jpg
-  Q7848306:
-    title:
-      fr: La Vérité
-      en: Truth unveiled by Time
-    painters:
-    - Q160538
-    source: commons.wikimedia.org/Bernini Truth unveiled by Time Gal Borghese.jpg
-    file: art-b4e68021e0a39248aac2.jpg
   Q2928781:
     title:
       fr: Buste de Louis XIV
@@ -16452,14 +16394,6 @@ works:
     - Q151097
     source: commons.wikimedia.org/Henry Moore - Two Piece Reclining Figure 5 - Kenwood.jpg
     file: art-43d2fe124cd7109b60a4.jpg
-  Q19759536:
-    title:
-      fr: 'Upright Motive No. 1: Glenkiln Cross'
-      en: 'Upright Motive No. 1: Glenkiln Cross'
-    painters:
-    - Q151097
-    source: commons.wikimedia.org/Glenkiln Cross , by Henry Moore - geograph.org.uk - 223434.jpg
-    file: art-9257025e7f61ec2a6625.jpg
   Q19759382:
     title:
       fr: Sheep Piece
@@ -16567,15 +16501,6 @@ works:
     - Q525819
     source: en.wikipedia.org/Copenhagen - the little mermaid statue - 2013.jpg
     file: art-8cf915dd57b748fcc894.jpg
-  Q16903550:
-    title:
-      fr: Winged Figure
-      en: Winged Figure
-    painters:
-    - Q234109
-    source: commons.wikimedia.org/Barbara Hepworth sculpture, Winged Figure 1963, on John Lewis Building,
-      London.jpg
-    file: art-d05fce5db3786a2d33f9.jpg
   Q589099:
     title:
       fr: Cloud Gate
@@ -16629,6 +16554,80 @@ works:
     - Q177302
     source: commons.wikimedia.org/Parthenon West Frieze Block VI.jpg
     file: art-6b945a1222aaae6a41fc.jpg
+  Q1541884:
+    title:
+      fr: puits de Moïse
+      en: Well of Moses
+    painters:
+    - Q372367
+    - Q703287
+    - Q724570
+    source: commons.wikimedia.org/2017 Dijon Puits de Moïse (15).jpg
+    file: art-0df6c7ee626827802953.jpg
+  Q2480856:
+    title:
+      fr: porte du Paradis
+      en: Gates of Paradise
+    painters:
+    - Q208125
+    source: commons.wikimedia.org/Lorenzo ghiberti, porta del paradiso, 1425-52, 00.JPG
+    file: art-f8005e444bebe8345931.jpg
+  Q627114:
+    title:
+      fr: L'Ouvrier et la Kolkhozienne
+      en: Worker and Kolkhoz Woman
+    painters:
+    - Q234601
+    source: commons.wikimedia.org/Worker and Kolkhoz Woman.jpg
+    file: art-5aca88cdb7db124285e8.jpg
+  Q2418237:
+    title:
+      fr: Le Baiser
+      en: The Kiss
+    painters:
+    - Q30755
+    source: commons.wikimedia.org/Rodin - Le Baiser 06.jpg
+    file: art-aa50e9f090e0c9114387.jpg
+  Q2628659:
+    title:
+      fr: colonne sans fin
+      en: The Endless Column
+    painters:
+    - Q153048
+    source: commons.wikimedia.org/Coloana infinitului, Targu Jiu, vedere cu parc.jpg
+    file: art-c72f7dacb4bdc89e6f1f.jpg
+  Q16980945:
+    title:
+      fr: King and Queen
+      en: King and Queen
+    painters:
+    - Q151097
+    source: commons.wikimedia.org/Henry Moore 001.jpg
+    file: art-d5ab640c11b30a3f8f33.jpg
+  Q16903550:
+    title:
+      fr: Winged Figure
+      en: Winged Figure
+    painters:
+    - Q234109
+    source: commons.wikimedia.org/Hepworth 'Winged Figure' (9670142491).jpg
+    file: art-c3d9c1ad943ace228cbd.jpg
+  Q7848306:
+    title:
+      fr: La Vérité
+      en: Truth unveiled by Time
+    painters:
+    - Q160538
+    source: commons.wikimedia.org/Gianlorenzo bernini, verità svelata, 1646-52 (galleria borghese) 01.jpg
+    file: art-e9e1425dbd9e40896718.jpg
+  Q5822058:
+    title:
+      fr: Goslar Warrior
+      en: Goslar Warrior
+    painters:
+    - Q151097
+    source: commons.wikimedia.org/ElGuerrerodeGoslar.JPG
+    file: art-c8f6c2f6a895f648d469.jpg
 painters:
   Q102272:
     name:

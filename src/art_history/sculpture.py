@@ -79,6 +79,7 @@ class Sculpture(Strict):
     note: Label
     image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
     title_on_image: bool = False
+    date_on_image: bool = False  # The date is in the image (« R. MUTT 1917 »): no date card.
 
     @model_validator(mode="after")
     def dates_make_sense(self):
@@ -420,7 +421,9 @@ def sculptures_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
         date = sculpture_date(s, lang, w.text)
         place = w.text["sculpture_place"].format(value=s.place[lang])
         group = movements[s.movement]
-        movement = w.text[group.kind].format(value=group.name[lang])
+        # A named work of a civilisation (Myron, the Naumburg Master) gives its period.
+        label = "sculpture_era" if group.kind == "civilisation" and not s.anonymous else group.kind
+        movement = w.text[label].format(value=group.name[lang])
         who = s.origin[lang] if s.anonymous else sculptor_of(s, w)
         image, sources = image_of(w, s)
         tags = (f"sculpture-region::{s.region}", f"movement::{s.movement}")
@@ -458,7 +461,7 @@ def sculptures_cards(branch: SculptureBranch, w: Writer) -> list[Card]:
                     **common,
                 )
             )
-        if not s.anonymous:
+        if not (s.anonymous or s.date_on_image):
             groups["sculpture-date"].append(
                 sculpture_card(
                     kind="sculpture-date",

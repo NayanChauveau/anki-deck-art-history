@@ -15,7 +15,7 @@ Quatre modules : `Histoire de l'art › Sculpture › 1 · Incontournables › S
 | Sculptures célèbres | `sculpture-sculptor` | l'image : « Qui a sculpté cette œuvre ? » (auteur connu) | le sculpteur, puis le titre, la date et le lieu | 81 |
 | Sculptures célèbres | `sculpture-origin` | l'image : « D'où et de quand vient cette œuvre ? » (anonyme) | la civilisation, la région et l'époque, puis le titre et le lieu | 70 |
 | Sculptures célèbres | `sculpture-title` | l'image : « Quelle est cette œuvre ? » | le titre, puis un « à retenir » | 150 |
-| Sculptures célèbres | `sculpture-date` | l'image : « De quand date cette œuvre ? » (auteur connu) | la date, puis le titre et le sculpteur | 81 |
+| Sculptures célèbres | `sculpture-date` | l'image : « De quand date cette œuvre ? » (auteur connu) | la date, puis le titre et le sculpteur | 79 |
 | Sculptures célèbres | `sculpture-recall` | titre et sculpteur (ou civilisation) : « à quoi ressemble cette œuvre ? » | l'image, puis la date, le courant et le lieu | 151 |
 | Sculpteurs | `sculptor-origin` | « Rodin : de quel pays, et quand ? » | le pays, les dates et le courant | 31 |
 | Sculpteurs | `sculptor-works` | « Rodin : quelles sculptures phares ? » | deux ou trois titres, et autant de sculptures en images | 14 |
@@ -31,7 +31,7 @@ Quatre modules : `Histoire de l'art › Sculpture › 1 · Incontournables › S
 
 ## Les règles éditoriales
 
-- **« Qui ? » ou « D'où et de quand ? », jamais les deux.** Une œuvre d'auteur connu a la carte « Qui a sculpté cette œuvre ? » et la carte de date ; une œuvre anonyme (70 sur 151) a la carte « D'où et de quand vient cette œuvre ? » et pas de carte de date, puisque l'origine répond déjà à « de quand » et que la même image reviendrait avec presque la même réponse. Une attribution traditionnelle (« attribué à Thoutmôsis », 4 œuvres) compte comme un auteur, avec la mention « attribué à ».
+- **« Qui ? » ou « D'où et de quand ? », jamais les deux.** Une œuvre d'auteur connu a la carte « Qui a sculpté cette œuvre ? » et la carte de date (sauf quand la date se lit sur l'image : la Fontaine de Duchamp, « R. MUTT 1917 », et le Cavalier de bronze, `date_on_image`) ; une œuvre anonyme (70 sur 151) a la carte « D'où et de quand vient cette œuvre ? » et pas de carte de date, puisque l'origine répond déjà à « de quand » et que la même image reviendrait avec presque la même réponse. Une attribution traditionnelle (« attribué à Thoutmôsis », 4 œuvres) compte comme un auteur, avec la mention « attribué à ».
 - **Les créateurs non personnes.** Wikidata donne parfois comme créateur un peuple ou un lieu (les Mexicas, par exemple) : cela ne rend pas l'œuvre « d'auteur » ; une œuvre anonyme ignore ces créateurs. Le champ `sculptor_name` de la sélection remet en ordre les créateurs de Wikidata (ou écarte une fonderie) mais ne nomme jamais d'autres personnes que ceux de Wikidata.
 - **La région.** Chaque œuvre porte une région, `sculpture-region::…` : `west` (Europe, Grèce et Rome, Amérique du Nord moderne), `africa` (Égypte comprise), `asia` (Proche-Orient compris), `americas` (Amériques précolombiennes, Amérique latine, peuples autochtones et Rapa Nui, territoire chilien). La sélection tient deux tiers d'Occident et un tiers du reste du monde : 100, 16, 19 et 16 œuvres.
 - **Les copies romaines.** Une œuvre grecque connue par une copie romaine est présentée par sa copie la plus célèbre, avec une date double : « original v. 450 av. J.-C., copie romaine du IIe s. » (7 œuvres, champ `copy_of`). Plusieurs fontes d'un même bronze (Le Penseur) comptent pour une seule œuvre.
@@ -42,16 +42,16 @@ Quatre modules : `Histoire de l'art › Sculpture › 1 · Incontournables › S
 
 ## Les nombres
 
-La branche ajoute **752 cartes** par édition, en français comme en anglais.
+La branche ajoute **750 cartes** par édition, en français comme en anglais.
 
 | Module | Cartes |
 | --- | --- |
-| Sculptures célèbres | 533 |
+| Sculptures célèbres | 531 |
 | Sculpteurs | 122 |
 | Courants et civilisations | 67 |
 | Chronologie | 30 |
 
-Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes** par édition. Les chiffres viennent de `make build` ; `make compare COMPARE_ARGS="--new-tag branch::sculpture"` le confirme : 7 508 notes publiées inchangées, 0 modifiée, 0 retirée, 752 nouvelles.
+Avec la peinture (6 657) et la photographie (851), le deck compte **8 258 cartes** par édition. Les chiffres viennent de `make build` ; `make compare COMPARE_ARGS="--new-tag branch::sculpture"` le confirme : 7 508 notes publiées inchangées, 0 modifiée, 0 retirée, 750 nouvelles.
 
 ## Préhistoire — 40000–10000 av. J.-C., Europe, du Danube aux Pyrénées
 
@@ -224,7 +224,7 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | Le Cavalier de Bamberg | anonyme : Art gothique, Franconie (Allemagne) | v. 1225–1237 | Cathédrale de Bamberg |
 | L'Ange au sourire | anonyme : Art gothique, Champagne (France) | v. 1240 | Cathédrale Notre-Dame de Reims (portail nord de la façade) |
 | Uta de Naumbourg | Maître de Naumbourg | v. 1245–1260 | Cathédrale de Naumbourg |
-| Pietà Röttgen | anonyme : Art gothique tardif, Rhénanie (Allemagne) | v. 1300–1325 | LVR-LandesMuseum, Bonn |
+| Pietà Röttgen | anonyme : Art gothique, Rhénanie (Allemagne) | v. 1300–1325 | LVR-LandesMuseum, Bonn |
 | Le Puits de Moïse | Claus Sluter, avec Claus de Werve (peint par Jean Malouel) ★ | 1395–1405 | Chartreuse de Champmol, Dijon |
 | Retable de Notre-Dame de Cracovie | Veit Stoss | 1477–1489 | Basilique Notre-Dame, Cracovie |
 
@@ -260,7 +260,7 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | Milon de Crotone | Pierre Puget | 1671–1682 | Musée du Louvre, Paris |
 | Le Christ voilé | Giuseppe Sanmartino | 1753 | Chapelle Sansevero, Naples |
 
-## Néoclassicisme — 1760–1840, Rome, Paris, Copenhague et toute l'Europe
+## Néoclassicisme — 1760–1880, Rome, Paris, Copenhague et toute l'Europe
 
 | Sculpture | Sculpteur | Date | Lieu |
 | --- | --- | --- | --- |
@@ -274,6 +274,7 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | Pauline Borghèse en Vénus victorieuse | Antonio Canova ★ | 1805–1808 | Galerie Borghèse, Rome |
 | Les Trois Grâces | Antonio Canova ★ | 1813–1816 | Musée de l'Ermitage, Saint-Pétersbourg (seconde version à Londres et Édimbourg) |
 | Le Lion de Lucerne | Bertel Thorvaldsen (taillé par Lukas Ahorn) ★ | 1820–1821 | Lucerne (Suisse) |
+| La Mort de Cléopâtre | Edmonia Lewis ★ | 1876 | Smithsonian American Art Museum, Washington |
 
 ## Statuaire publique — 1830–1945, Europe et Amériques
 
@@ -283,7 +284,6 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | La Danse | Jean-Baptiste Carpeaux ★ | 1865–1869 | Musée d'Orsay, Paris (copie sur la façade de l'Opéra Garnier) |
 | Ugolin et ses fils | Jean-Baptiste Carpeaux ★ | 1865–1867 | Metropolitan Museum of Art, New York |
 | La Liberté éclairant le monde | Auguste Bartholdi (structure de Gustave Eiffel, socle de Richard Morris Hunt) ★ | 1876–1886 | Liberty Island, New York |
-| La Mort de Cléopâtre | Edmonia Lewis ★ | 1876 | Smithsonian American Art Museum, Washington |
 | La Petite Sirène | Edvard Eriksen | 1913 | Langelinie, Copenhague |
 | Abraham Lincoln | Daniel Chester French | 1915–1920 | Lincoln Memorial, Washington |
 | Christ Rédempteur | Paul Landowski (d'après un dessin de Carlos Oswald) | 1922–1931 | Mont Corcovado, Rio de Janeiro |
@@ -346,7 +346,7 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | Michel-Ange | Renaissance | déjà appris en Peinture |
 | Benvenuto Cellini | Renaissance | Italie (Florence) |
 | Jean Bologne | Renaissance | Italie (né à Douai, en Flandre) |
-| Le Bernin | Sculpture baroque | Italie (Rome) |
+| Le Bernin | Sculpture baroque | Italie (né à Naples, actif à Rome) |
 | Étienne Maurice Falconet | Néoclassicisme | France |
 | Jean-Antoine Houdon | Néoclassicisme | France |
 | Antonio Canova | Néoclassicisme | Italie (Venise, puis Rome) |
@@ -354,11 +354,11 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | François Rude | Statuaire publique | France |
 | Jean-Baptiste Carpeaux | Statuaire publique | France |
 | Auguste Bartholdi | Statuaire publique | France (né à Colmar) |
-| Edmonia Lewis | Statuaire publique | États-Unis (installée à Rome) |
+| Edmonia Lewis | Néoclassicisme | États-Unis (installée à Rome) |
 | Vera Moukhina | Statuaire publique | URSS |
 | Auguste Rodin | Rodin et le tournant moderne | France |
 | Camille Claudel | Rodin et le tournant moderne | France |
-| Constantin Brâncuși | Avant-gardes et modernité | France (né en Roumanie) |
+| Constantin Brâncuși | Avant-gardes et modernité | Roumanie (installé à Paris) |
 | Jean Arp | Avant-gardes et modernité | France et Suisse (né à Strasbourg) |
 | Henry Moore | Avant-gardes et modernité | Royaume-Uni |
 | Alexander Calder | Avant-gardes et modernité | États-Unis |
@@ -377,8 +377,8 @@ Avec la peinture (6 657) et la photographie (851), le deck compte **8 260 cartes
 | 1790 | Mexico | On déterre la Coatlicue et la Pierre du Soleil sur la grand-place |
 | 1797 | Tolentino | Un traité livre à Bonaparte les antiques du Vatican |
 | 1816 | Londres | Le Parlement achète les marbres du Parthénon rapportés par lord Elgin |
-| 1820 | Milos | Un paysan découvre la Vénus de Milo |
-| 1863 | Samothrace | Le consul Champoiseau découvre une Victoire ailée en morceaux |
+| 1820 | Cyclades (Grèce) | Un paysan découvre la Vénus de Milo |
+| 1863 | Nord de l'Égée (Grèce) | Le consul Champoiseau découvre une Victoire ailée en morceaux |
 | 1877 | Paris | L'Âge d'airain de Rodin, accusé d'être moulé sur le modèle |
 | 1886 | New York | Inauguration de la statue de la Liberté |
 | 1897 | Benin City | Une expédition britannique pille le palais de l'oba |

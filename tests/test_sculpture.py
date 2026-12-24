@@ -887,3 +887,22 @@ def test_fetch_marks_creators_that_are_not_people(monkeypatch, tmp_path):
     assert result.painters["Q11"].group
     assert not result.painters["Q10"].group
     assert "group" not in result.model_dump(exclude_defaults=True)["painters"]["Q10"]
+
+
+def test_date_on_image_skips_date_card():
+    """A date legible in the image (« R. MUTT 1917 ») would give the date card's answer away."""
+    data = card_branch()
+    data["sculptures"][2]["date_on_image"] = True  # Q5
+    c = by_id(data)
+    assert "sculpture-date::Q5" not in c
+    assert "sculpture-sculptor::Q5" in c and "sculpture-title::Q5" in c
+    assert "sculpture-date::Q6" in c
+
+
+def test_named_work_of_a_civilisation_shows_its_period_not_civilisation():
+    data = card_branch()
+    data["sculptures"][3]["movement"] = "egypte"  # Q6, by Praxitèle
+    fr, en = by_id(data), by_id(data, lang="en")
+    assert "Époque : Égypte antique" in fr["sculpture-recall::Q6"].details
+    assert "Period: Égypte antique" in en["sculpture-recall::Q6"].details
+    assert "Civilisation : Égypte antique" in fr["sculpture-recall::Q8"].details
