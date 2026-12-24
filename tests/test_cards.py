@@ -2,9 +2,9 @@ from pathlib import Path
 
 import pytest
 
-from art_history.cards import generate
+from art_history.cards import Card, generate
 from art_history.catalog import Catalog, load, year
-from art_history.deck import fields, guid, subdeck_name
+from art_history.deck import deck_key, fields, guid, subdeck_name, tags
 from art_history.locales import EDITIONS
 from art_history.media import reduce
 from art_history.selection import Level, load_levels
@@ -179,6 +179,59 @@ def test_painting_decks_match_nayans_anki():
     }
     assert names == INSTALLED
     assert subdeck_name("1/movements", EDITIONS["en"]) == "Painting::1 · Essentials::Movements"
+
+
+def test_photo_subdecks():
+    fr, en = EDITIONS["fr"], EDITIONS["en"]
+    assert subdeck_name("photo-1/photos", fr) == (
+        "Photographie::1 · Incontournables::Photos célèbres"
+    )
+    assert subdeck_name("photo-1/photographers", fr) == (
+        "Photographie::1 · Incontournables::Photographes"
+    )
+    assert subdeck_name("photo-1/movements", fr) == "Photographie::1 · Incontournables::Mouvements"
+    assert subdeck_name("photo-1/chronology", fr) == (
+        "Photographie::1 · Incontournables::Chronologie"
+    )
+    assert subdeck_name("photo-1/photos", en) == "Photography::1 · Essentials::Famous photographs"
+
+
+def _card(**changes):
+    fields = dict(
+        id="x",
+        level=1,
+        module="photos",
+        kind="photo-photographer",
+        question="q",
+        answer="a",
+        details=[],
+        image=None,
+        sources=[],
+    )
+    return Card(**{**fields, **changes})
+
+
+def test_photo_tags():
+    card = _card(branch="photo")
+    result = tags(card, EDITIONS["fr"])
+    assert deck_key(card) == "photo-1/photos"
+    assert "level::photo-1" in result
+    assert "branch::photo" in result
+    assert "level::1" not in result
+    assert result.index("branch::photo") == result.index("level::photo-1") + 1
+
+
+def test_painting_tags_unchanged():
+    card = _card(module="works", kind="painting-painter", tags=("movement::x",))
+    assert tags(card, EDITIONS["fr"]) == [
+        "art-history",
+        "language::fr",
+        "level::1",
+        "kind::painting-painter",
+        "movement::x",
+        "id::x",
+    ]
+    assert deck_key(card) == "1/works"
 
 
 def test_guids_differ_between_editions():

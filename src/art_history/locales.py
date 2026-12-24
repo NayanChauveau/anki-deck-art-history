@@ -10,6 +10,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+PHOTO_MODULES = ("photos", "photographers", "movements", "chronology")
+
 MODULES = (
     "works",
     "painters",
@@ -63,10 +65,18 @@ EDITIONS = {
             "3/reading": 1641436744,
             "3/vocabulary": 1687078612,
             "3/museums": 1701823316,
+            "photo-1/photos": 1319647879,
+            "photo-1/photographers": 1917015188,
+            "photo-1/movements": 2133962236,
+            "photo-1/chronology": 1665800945,
         },
         text={
             "root_deck": "Histoire de l'art",
             "branch_painting": "Peinture",
+            "branch_photo": "Photographie",
+            "photo_level_1": "1 · Incontournables",
+            "photos": "Photos célèbres",
+            "photographers": "Photographes",
             "level_1": "1 · Incontournables",
             "level_2": "2 · Amateur",
             "level_3": "3 · Amateur éclairé",
@@ -165,10 +175,18 @@ EDITIONS = {
             "3/reading": 2131538599,
             "3/vocabulary": 1382860806,
             "3/museums": 1942991215,
+            "photo-1/photos": 1139744456,
+            "photo-1/photographers": 1745689145,
+            "photo-1/movements": 1438216669,
+            "photo-1/chronology": 1081810601,
         },
         text={
             "root_deck": "Art history",
             "branch_painting": "Painting",
+            "branch_photo": "Photography",
+            "photo_level_1": "1 · Essentials",
+            "photos": "Famous photographs",
+            "photographers": "Photographers",
             "level_1": "1 · Essentials",
             "level_2": "2 · Enthusiast",
             "level_3": "3 · Connoisseur",

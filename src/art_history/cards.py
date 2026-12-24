@@ -63,6 +63,7 @@ class Card:
     tags: tuple[str, ...] = ()
     second_image: str | None = None  # Shown to the right of `image` (confusable pairs).
     back_images: tuple[str, ...] = ()  # Shown on the back only (a painter's major works).
+    branch: str = "painting"  # "painting" or "photo".
 
 
 def roman(n: int) -> str:
