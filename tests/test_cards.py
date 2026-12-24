@@ -535,10 +535,6 @@ READING_LEVEL = {
 
 def test_reading_cards():
     built = cards(level=READING_LEVEL, catalog=STYLE_CATALOG)
-    scene = built["scene-image::annonciation"]
-    assert scene.module == "reading" and scene.image
-    assert scene.answer == "L'Annonciation"
-    assert scene.details == ["Un ange et Marie.", "« Tableau » — Peintre"]
     assert built["scene-clues::annonciation"].answer == "Un ange et Marie."
     assert built["saint-attribute::pierre"].answer == "Les clés"
     assert built["attribute-saint::pierre"].question == "Quel saint ? Les clés"
@@ -552,13 +548,6 @@ def test_reading_cards():
 def test_reverse_reading_cards_come_last():
     kinds = [c.kind for c in cards(level=READING_LEVEL, catalog=STYLE_CATALOG).values()]
     assert kinds.index("attribute-saint") > kinds.index("symbol-meaning")
-    assert kinds.index("scene-clues") > kinds.index("scene-image")
-
-
-def test_scene_work_must_be_in_the_level():
-    broken = {**READING_LEVEL, "scenes": [{**READING_LEVEL["scenes"][0], "work": "Q99"}]}
-    with pytest.raises(ValueError, match="not in the level"):
-        Level.model_validate(broken)
 
 
 VOCABULARY_LEVEL = {
@@ -764,3 +753,98 @@ def test_a_circa_decade_reads_as_the_decade():
     assert cards(level=exact)["work-date::Q1"].answer == "1530–1539"
     other = {**LEVEL, "works": [{**WORK, "date": "1530-1540"}]}
     assert cards(level=other)["work-date::Q1"].answer == "v. 1530–1540"
+
+
+def test_highlights_lead_the_major_works():
+    third = {**WORK, "id": "Q6", "title": {"fr": "Troisième", "en": "Third"}, "date": "1510"}
+    painter = {**PAINTER_LEVEL["key_painters"]["Q2"], "highlights": ["Q6"]}
+    level = {
+        **PAINTER_LEVEL,
+        "works": [*PAINTER_LEVEL["works"], third],
+        "key_painters": {"Q2": painter},
+    }
+    catalog = {
+        **PAINTER_CATALOG,
+        "works": {
+            **PAINTER_CATALOG["works"],
+            "Q6": PAINTER_CATALOG["works"]["Q5"] | {"file": "art-Q6.jpg"},
+        },
+    }
+    works = cards(level=level, catalog=catalog)["painter-works::Q2"]
+    assert works.answer == "« Troisième » · « Tableau » · « Second »"
+    assert works.back_images[0].endswith("art-Q6.jpg")
+    with pytest.raises(ValueError, match="highlights"):
+        Level.model_validate({**level, "key_painters": {"Q2": {**painter, "highlights": ["Q99"]}}})
+
+
+def test_movement_examples_take_one_work_per_painter_unless_chosen():
+    works = [
+        {**WORK, "id": "Q1", "date": "1500"},
+        {**WORK, "id": "Q5", "title": {"fr": "Second", "en": "Second"}, "date": "1501"},
+        {**WORK, "id": "Q7", "title": {"fr": "Autre", "en": "Other"}, "date": "1502"},
+    ]
+    catalog = {
+        "works": {
+            "Q1": CATALOG["works"]["Q1"],
+            "Q5": CATALOG["works"]["Q1"],
+            "Q7": {**CATALOG["works"]["Q1"], "painters": ["Q3"]},
+        },
+        "painters": {**CATALOG["painters"], "Q3": {"name": {"fr": "Autre", "en": "Other"}}},
+    }
+    level = {**LEVEL, "works": works}
+    period = cards(level=level, catalog=catalog)["movement-period::renaissance"]
+    assert period.details[-1] == "Œuvres : Tableau (Peintre) · Autre (Autre)"
+    chosen = {**level, "movements": [{**MOVEMENT, "highlights": ["Q5", "Q1"]}]}
+    period = cards(level=chosen, catalog=catalog)["movement-period::renaissance"]
+    assert period.details[-1] == "Œuvres : Second (Peintre) · Tableau (Peintre) · Autre (Autre)"
+    with pytest.raises(ValueError, match="highlights"):
+        Level.model_validate({**level, "movements": [{**MOVEMENT, "highlights": ["Q99"]}]})
+
+
+def test_work_flags_skip_cards_that_give_the_answer_away():
+    for flag, gone, kept in [
+        ("anonymous", "painting-painter", "painting-title"),
+        ("painter_on_image", "painting-painter", "painting-title"),
+        ("title_on_image", "painting-title", "painting-painter"),
+    ]:
+        built = cards(level={**LEVEL, "works": [{**WORK, flag: True}]})
+        assert f"{gone}::Q1" not in built and f"{kept}::Q1" in built, flag
+
+
+def test_scene_image_needs_a_work_from_another_level(tmp_path):
+    import yaml
+
+    from art_history.selection import load_levels as load
+
+    assert "scene-image::annonciation" not in cards(level=READING_LEVEL, catalog=STYLE_CATALOG)
+    assert "scene-clues::annonciation" in cards(level=READING_LEVEL, catalog=STYLE_CATALOG)
+    (tmp_path / "data").mkdir()
+    scene = {**READING_LEVEL["scenes"][0], "work": "Q8"}
+    level_1 = {**LEVEL, "scenes": [scene]}
+    level_2 = {"level": 2, "movements": [], "key_painters": {}, "works": [{**WORK, "id": "Q8"}]}
+    (tmp_path / "data/level-1.yml").write_text(yaml.safe_dump(level_1, allow_unicode=True))
+    (tmp_path / "data/level-2.yml").write_text(yaml.safe_dump(level_2, allow_unicode=True))
+    levels = load(tmp_path)
+    catalog = Catalog.model_validate(
+        {**CATALOG, "works": {**CATALOG["works"], "Q8": CATALOG["works"]["Q1"]}}
+    )
+    built = {c.id: c for c in generate(levels, catalog, EDITIONS["fr"])}
+    scene_card = built["scene-image::annonciation"]
+    assert scene_card.level == 1 and scene_card.module == "reading" and scene_card.image
+    assert scene_card.answer == "L'Annonciation"
+    assert scene_card.details == ["Un ange et Marie.", "« Tableau » — Peintre"]
+    assert [c.kind for c in built.values()].index("scene-clues") > list(built).index(
+        "scene-image::annonciation"
+    )
+    level_1["scenes"] = [{**scene, "work": "Q99"}]
+    (tmp_path / "data/level-1.yml").write_text(yaml.safe_dump(level_1, allow_unicode=True))
+    with pytest.raises(ValueError, match="Q99"):
+        load(tmp_path)
+
+
+def test_a_key_painter_without_work_in_the_level_has_no_card():
+    painter = {**PAINTER_LEVEL["key_painters"]["Q2"]}
+    level = {**LEVEL, "key_painters": {"Q2": painter, "Q3": {**painter, "name": "Autre"}}}
+    built = cards(level=level, catalog=STYLE_CATALOG)
+    assert "painter-movement::Q2" in built
+    assert not [c for c in built if c.endswith("::Q3") and c.startswith("painter-")]

@@ -63,6 +63,7 @@ class Movement(Strict):
     reaction: Label | None = None  # What it reacts against, what it brings.
     leaders: list[Label] = []  # Its leading figures, at most three.
     emblem: QID | None = None  # One of its works, shown to name the movement.
+    highlights: list[QID] = []  # Works of the level shown first among its examples, in order.
 
 
 class Event(Strict):
@@ -95,6 +96,7 @@ class KeyPainter(Person):
     movement: str
     country: Label | None = None  # Where they worked (step 1.4).
     anecdote: Label | None = None  # One memorable fact (step 1.4).
+    highlights: list[QID] = []  # Their works of the level named first among the major works.
 
 
 class SelfPortrait(Strict):
@@ -125,6 +127,10 @@ class Work(Strict):
     note: Label
     painter_name: Label | None = None  # Overrides Wikidata's painter(s).
     image: str | None = None  # "<wiki host>/<file name>": overrides the image found by make fetch.
+    anonymous: bool = False  # No painter one can learn (a master known by a work): no
+    # painting-painter card.
+    painter_on_image: bool = False  # The painter's name is painted on it: no painting-painter.
+    title_on_image: bool = False  # The title is painted on it: no painting-title card.
 
     @property
     def start(self) -> int:
@@ -150,7 +156,8 @@ class Pair(Strict):
 
 
 class Scene(Strict):
-    """A biblical or mythological scene, shown through a work of the level (step 1.5)."""
+    """A biblical or mythological scene (step 1.5), shown through a work of any level; when the
+    level already shows that work, the scene is only asked through its clues."""
 
     id: str
     kind: str  # "bible" or "myth".
@@ -247,7 +254,15 @@ class Level(Strict):
         if len(ids) != len(set(ids)):
             raise ValueError("duplicate work ids")
         works = {w.id: w for w in self.works}
+        for key, painter in self.key_painters.items():
+            if not set(painter.highlights) <= works.keys():
+                raise ValueError(f"{key}: highlights must be works of the level")
         for movement in self.movements:
+            if any(
+                works.get(h) is None or works[h].movement != movement.id
+                for h in movement.highlights
+            ):
+                raise ValueError(f"{movement.id}: highlights must be its works of the level")
             if movement.emblem and works.get(movement.emblem, None) is None:
                 raise ValueError(f"{movement.id}: emblem {movement.emblem} is not a work")
             if movement.emblem and works[movement.emblem].movement != movement.id:
@@ -285,8 +300,6 @@ class Level(Strict):
             raise ValueError("duplicate relation ids")
         shown = works.keys() | training.keys()
         for scene in self.scenes:
-            if scene.work not in shown:
-                raise ValueError(f"{scene.id}: scene work {scene.work} is not in the level")
             if scene.kind not in ("bible", "myth"):
                 raise ValueError(f"{scene.id}: kind is bible or myth")
         for genre in self.genres:
@@ -329,6 +342,11 @@ class Level(Strict):
     _styles: dict[str, Label] = PrivateAttr(default_factory=dict)
     _ranks: dict[str, int] = PrivateAttr(default_factory=dict)
     _known_museums: list[Museum] = PrivateAttr(default_factory=list)
+    _scene_works: dict = PrivateAttr(default_factory=dict)  # Works and training of all levels.
+
+    def scene_work(self, key: str) -> Work | TrainingWork:
+        works = self._scene_works or {x.id: x for x in [*self.works, *self.training]}
+        return works[key]
 
     def known_museums(self) -> list[Museum]:
         """The museums of this level and of the levels before it."""
@@ -379,6 +397,12 @@ def load_levels(root: Path) -> list[Level]:
     works = [w.id for level in levels for w in level.all_works]
     if len(works) != len(set(works)):
         raise ValueError("a work appears in two levels")
+    scene_works = {x.id: x for level in levels for x in [*level.works, *level.training]}
+    for level in levels:
+        level._scene_works = scene_works
+        for scene in level.scenes:
+            if scene.work not in scene_works:
+                raise ValueError(f"{scene.id}: scene work {scene.work} is not a work of any level")
     if len({m.id for m in museums}) != len(museums):
         raise ValueError("a museum appears in two levels")
     return levels

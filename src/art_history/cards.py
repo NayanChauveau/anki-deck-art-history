@@ -200,39 +200,42 @@ def work_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
     """
     painted_by, titled = [], []
     for work in works:
+        ask_painter = not (work.anonymous or work.painter_on_image)
         movement = w.text["movement"].format(value=level.movement(work.movement).name[w.lang])
         title = w.text["title"].format(title=w.title(work))
         image, sources = image_of(w, work)
         tags = (f"movement::{work.movement}", *museum_tags(level, work))
         common = dict(image=image, sources=sources, tags=tags)
-        painted_by.append(
-            card(
-                level,
-                "works",
-                "painting-painter",
-                work.id,
-                question=w.text["who_painted"],
-                answer=w.painter(work),
-                details=[title, w.date(work), movement],
-                **common,
+        if ask_painter:
+            painted_by.append(
+                card(
+                    level,
+                    "works",
+                    "painting-painter",
+                    work.id,
+                    question=w.text["who_painted"],
+                    answer=w.painter(work),
+                    details=[title, w.date(work), movement],
+                    **common,
+                )
             )
-        )
-        titled.append(
-            card(
-                level,
-                "works",
-                "painting-title",
-                work.id,
-                question=w.text["what_title"],
-                answer=title,
-                details=[
-                    w.painter(work),
-                    w.text["place"].format(value=work.place[w.lang]),
-                    work.note[w.lang],
-                ],
-                **common,
+        if not work.title_on_image:
+            titled.append(
+                card(
+                    level,
+                    "works",
+                    "painting-title",
+                    work.id,
+                    question=w.text["what_title"],
+                    answer=title,
+                    details=[
+                        w.painter(work),
+                        w.text["place"].format(value=work.place[w.lang]),
+                        work.note[w.lang],
+                    ],
+                    **common,
+                )
             )
-        )
     return painted_by + titled
 
 
@@ -254,7 +257,14 @@ def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[
     for key, painter in painters:
         name = w.name(key)
         own = [x for x in works if key in w.catalog.works[x.id].painters]
+        if not own:
+            continue  # A painter the level never shows: no card about them.
         titles = [w.title(x) for x in own]
+        by_id = {x.id: x for x in own}
+        if unknown := [h for h in painter.highlights if h not in by_id]:
+            raise ValueError(f"{key}: highlights not painted by them: {unknown}")
+        major = [by_id[h] for h in painter.highlights]
+        major += [x for x in own if x not in major]
         life = w.lifespan(key)
         movement = level.movement(painter.movement).name[lang]
         common = dict(
@@ -295,12 +305,12 @@ def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[
                 )
             )
         if len(own) >= 2:
-            first, second = (image_of(w, x) for x in own[:2])
+            first, second = (image_of(w, x) for x in major[:2])
             kinds["painter-works"].append(
                 card(
                     kind="painter-works",
                     question=w.text["painter_works"].format(name=name),
-                    answer=" · ".join(w.quoted(t) for t in titles[:3]),
+                    answer=" · ".join(w.quoted(w.title(x)) for x in major[:3]),
                     details=[movement],
                     back_images=(first[0], second[0]),
                     **{**common, "sources": first[1] + second[1]},
@@ -357,7 +367,7 @@ def movement_cards(level: Level, works: list[Work], painters, w: Writer) -> list
         start, end = m.period
         period = w.text["period"].format(start=start, end=end, place=m.place[lang])
         key_names = [w.name(key) for key, p in painters if p.movement == m.id]
-        examples = [f"{w.title(x)} ({w.painter(x)})" for x in works if x.movement == m.id][:3]
+        examples = [f"{w.title(x)} ({w.painter(x)})" for x in examples_of(m, works, w)]
         common = dict(level=level, module="movements", key=m.id, image=None, sources=[], tags=tags)
         kinds["movement-period"].append(
             card(
@@ -421,6 +431,20 @@ def movement_cards(level: Level, works: list[Work], painters, w: Writer) -> list
                 )
             )
     return [c for group in kinds.values() for c in group]
+
+
+def examples_of(movement, works: list[Work], w: Writer) -> list[Work]:
+    """Three works: the movement's highlights first, then at most one work per painter."""
+    by_id = {x.id: x for x in works}
+    chosen = [by_id[h] for h in movement.highlights]
+    painters = {w.painter(x) for x in chosen}
+    for x in works:
+        if len(chosen) >= 3:
+            break
+        if x.movement == movement.id and x not in chosen and w.painter(x) not in painters:
+            chosen.append(x)
+            painters.add(w.painter(x))
+    return chosen[:3]
 
 
 def chronology_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
@@ -568,6 +592,7 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
     """Grouped by kind, reverses last: a card and its reverse are never introduced together."""
     lang = w.lang
     shown = {x.id: x for x in [*level.works, *level.training]}
+    own = shown.keys() | {p.id for p in level.self_portraits}
     kinds: dict[str, list[Card]] = {
         k: []
         for k in (
@@ -583,23 +608,24 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
     }
     text = dict(level=level, module="reading", image=None, sources=[])
     for scene in level.scenes:
-        work = shown[scene.work]
-        image, sources = image_of(w, work)
         tags = (f"scene::{scene.kind}",)
-        kinds["scene-image"].append(
-            card(
-                level,
-                "reading",
-                "scene-image",
-                scene.id,
-                question=w.text["scene_image"],
-                answer=scene.name[lang],
-                details=[scene.clues[lang], w.work_answer(work)],
-                image=image,
-                sources=sources,
-                tags=tags,
+        if scene.work not in own:  # Else a card of the level already shows the work.
+            work = level.scene_work(scene.work)
+            image, sources = image_of(w, work)
+            kinds["scene-image"].append(
+                card(
+                    level,
+                    "reading",
+                    "scene-image",
+                    scene.id,
+                    question=w.text["scene_image"],
+                    answer=scene.name[lang],
+                    details=[scene.clues[lang], w.work_answer(work)],
+                    image=image,
+                    sources=sources,
+                    tags=tags,
+                )
             )
-        )
         kinds["scene-clues"].append(
             card(
                 kind="scene-clues",
