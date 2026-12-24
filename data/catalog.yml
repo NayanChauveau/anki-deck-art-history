@@ -1,4 +1,4 @@
-# Généré par `make fetch` depuis Wikidata le 2026-12-23.
+# Généré par `make fetch` depuis Wikidata le 2026-12-24.
 # Ne pas corriger à la main : le fichier est réécrit à chaque import.
 # Les choix éditoriaux (titres français, dates, mouvements…) sont dans data/level-*.yml.
 works:
@@ -12682,12 +12682,6 @@ works:
     - Q156889
     source: commons.wikimedia.org/Le lancement du filet.jpg
     file: art-d3f0c0ef77b642fe98f9.jpg
-  Q124289382:
-    title:
-      fr: Portrait de Marjorie Ferry
-      en: Portrait of Marjorie Ferry
-    painters:
-    - Q229351
   Q60144024:
     title:
       fr: Udnie
@@ -12769,12 +12763,6 @@ works:
     - Q150312
     source: commons.wikimedia.org/Amrita Sger-Gil Bride's Toilet.jpg
     file: art-ab8788d1982a521d7417.jpg
-  Q10341184:
-    title:
-      fr: Operários
-      en: Workers
-    painters:
-    - Q466627
   Q16889867:
     title:
       fr: Dustheads
@@ -12912,6 +12900,1708 @@ works:
     - Q156889
     source: commons.wikimedia.org/Suzanne Valadon - Self-Portrait - 98.306 - Museum of Fine Arts, Houston.jpg
     file: art-4a29dfa3d145159c6a45.jpg
+  Q616159:
+    title:
+      fr: Point de vue du Gras
+      en: View from the Window at Le Gras
+    painters:
+    - Q188342
+    source: commons.wikimedia.org/Untitled (point de vue), Niépce 1827 — HRC 2020 (cropped).jpg
+    file: art-daec205e8382fe2bf312.jpg
+  Q848570:
+    title:
+      fr: Boulevard du Temple
+      en: Boulevard du Temple
+    painters:
+    - Q131405
+    source: commons.wikimedia.org/Boulevard du Temple by Daguerre.jpg
+    file: art-efb1f9ee09cc4d5e6ffe.jpg
+  Q12032120:
+    title:
+      fr: Nature morte avec statue de Jupiter tonnant
+      en: Still life with statue of Jupiter Tonans
+    painters:
+    - Q131405
+    source: commons.wikimedia.org/Kynžvart Daguerreotype (02).jpg
+    file: art-3e8573c7ea39ef7612c5.jpg
+  Q141093060:
+    title:
+      fr: Self‐Portrait as a Drowned Man
+      en: Self‐Portrait as a Drowned Man
+    painters:
+    - Q559668
+    source: commons.wikimedia.org/Hippolyte Bayard - Drownedman 1840.jpg
+    file: art-af76db97bd4cb609b5af.jpg
+  Q104213310:
+    title:
+      fr: The Open Door
+      en: The Open Door
+    painters:
+    - Q299565
+    source: commons.wikimedia.org/The Open Door MET DP148629.jpg
+    file: art-0df208b55d0ef3445395.jpg
+  Q29384101:
+    title:
+      fr: Newhaven Fishwives
+      en: Newhaven Fishwives
+    painters:
+    - Q3678920
+    source: commons.wikimedia.org/-Newhaven Fishwives- MET DP352694.jpg
+    file: art-5942dc75d099b67e7f6c.jpg
+  Q63930597:
+    title:
+      fr: Le Stryge
+      en: Le Stryge
+    painters:
+    - Q1065673
+    source: commons.wikimedia.org/Henri Le Secq near a Gargoyle.jpg
+    file: art-6b2f030c0127eb95e43e.jpg
+  Q18688219:
+    title:
+      fr: Pierrot photographe
+      en: Pierrot the photographer
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/Félix Nadar - Pierrot the photographer - Google Art Project.jpg
+    file: art-5c68e1634700a0a1a8f6.jpg
+  Q12404907:
+    title:
+      fr: Vallée de l'ombre de la mort
+      en: Valley of the Shadow of Death
+    painters:
+    - Q345666
+    source: commons.wikimedia.org/Valley of the shadow of death.jpg
+    file: art-589cc01360388cda2985.jpg
+  Q2925123:
+    title:
+      fr: Brick au clair de lune
+      en: Brig upon the Water
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Gustave Le Gray - Brig upon the Water - Google Art Project.jpg
+    file: art-d0f29a66c9bd6eec5933.jpg
+  Q101093591:
+    title:
+      fr: Isambard Kingdom Brunel Standing Before the Launching Chains of the Great Eastern
+      en: Isambard Kingdom Brunel Standing Before the Launching Chains of the Great Eastern
+    painters:
+    - Q7345653
+    source: commons.wikimedia.org/Robert Howlett (Isambard Kingdom Brunel Standing Before the Launching
+      Chains of the Great Eastern), The Metropolitan Museum of Art.jpg
+    file: art-2157af7a2ea27c4d7234.jpg
+  Q7485590:
+    title:
+      fr: Two ways of Life
+      en: Two ways of Life
+    painters:
+    - Q725390
+    source: commons.wikimedia.org/Oscar-gustave-rejlander two ways of life.jpg
+    file: art-8563c22e625606369052.jpg
+  Q3209564:
+    title:
+      fr: La Grande Vague, Sète
+      en: The Great Wave, Sete
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Gustave Le Gray-The Great Wave.jpg
+    file: art-73df8c7e793e014c7abc.jpg
+  Q64147629:
+    title:
+      fr: The Pyramids of Dahshoor From the East
+      en: The Pyramids of Dahshoor From the East
+    painters:
+    - Q978878
+    source: commons.wikimedia.org/Francis Frith, The Pyramids of Dahshoor From the East, 1857, NGA 92311.jpg
+    file: art-8c893c06b251c2ce7ff0.jpg
+  Q7484731:
+    title:
+      fr: Fading Away
+      en: Fading Away
+    painters:
+    - Q574144
+    source: commons.wikimedia.org/Henry Peach Robinson, Fading Away, 1858.jpg
+    file: art-94d0ad3ce0c751780c6b.jpg
+  Q29881716:
+    title:
+      fr: Alice Liddell en petite mendiante
+      en: Alice Liddell as "The Beggar Maid"
+    painters:
+    - Q38082
+    source: commons.wikimedia.org/Lewis Carroll (British, Daresbury, Cheshire 1832–1898 Guildford).jpg
+    file: art-eeb403dc1236fc3d8824.jpg
+  Q80218434:
+    title:
+      fr: Abraham Lincoln
+      en: Abraham Lincoln
+    painters:
+    - Q187850
+    source: commons.wikimedia.org/Photo of Lincoln (Cooper Union photo, 1860) LCCN2016823206.jpg
+    file: art-4169b73f07b7800f57f6.jpg
+  Q64147555:
+    title:
+      fr: Interior of the North Fort Taku After Its Capture on August 21, 1860
+      en: Interior of the North Fort Taku After Its Capture on August 21, 1860
+    painters:
+    - Q318352
+    source: commons.wikimedia.org/Felice Beato, Interior of the North Fort Taku After Its Capture on August
+      21, 1860, 1860, NGA 163373.jpg
+    file: art-e2fe6a78db748f8ea267.jpg
+  Q4258626:
+    title:
+      fr: Tartan Ribbon
+      en: Tartan Ribbon
+    painters:
+    - Q9095
+    source: commons.wikimedia.org/Tartan Ribbon.jpg
+    file: art-c68ecd82246daaa02aa6.jpg
+  Q80218343:
+    title:
+      fr: Cathedral Rock, Yosemite
+      en: Cathedral Rock, Yosemite
+    painters:
+    - Q2939083
+    source: commons.wikimedia.org/Carleton Watkins (American - Cathedral Rock--Yosemite, No. 20 - Google
+      Art Project.jpg
+    file: art-a15d48984586d13018f6.jpg
+  Q97580153:
+    title:
+      fr: A Harvest of Death
+      en: A Harvest of Death, Gettysburg, Pennsylvania
+    painters:
+    - Q1371063
+    - Q661176
+    source: commons.wikimedia.org/A Harvest of Death, Gettysburg, Pennsylvania MET DP274823.jpg
+    file: art-9738c50fa019309b9382.jpg
+  Q15836205:
+    title:
+      fr: Sarah Bernhardt
+      en: Portrait photograph of Sarah Bernhardt
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/Sarah Bernhardt by Félix Nadar 2.jpg
+    file: art-4d70314844b260c021ac.jpg
+  Q96807091:
+    title:
+      fr: Lewis Powell alias Lewis Payne
+      en: Lewis Powell alias Lewis Payne
+    painters:
+    - Q661176
+    source: commons.wikimedia.org/Lewis Powell -alias Lewis Payne- MET DP274837.jpg
+    file: art-f6cc044a127b9e624758.jpg
+  Q96760182:
+    title:
+      fr: Execution of the Conspirators
+      en: Execution of the Conspirators
+    painters:
+    - Q661176
+    source: commons.wikimedia.org/Execution of the Conspirators MET DP274826.jpg
+    file: art-cf28477fba3aace29895.jpg
+  Q96181758:
+    title:
+      fr: Mrs. Herbert Duckworth
+      en: Mrs. Herbert Duckworth
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/Mrs Herbert Duckworth (SM stf77).png
+    file: art-d999de2ea3ad77b6876c.jpg
+  Q96181776:
+    title:
+      fr: Sir John Herschel
+      en: Sir John Herschel
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/Sir John Herschel MET DT2539.jpg
+    file: art-ff30278e476215bca0e4.jpg
+  Q2865319:
+    title:
+      fr: Arthur Rimbaud par Carjat
+      en: Arthur Rimbaud
+    painters:
+    - Q2442116
+    source: commons.wikimedia.org/Carjat Arthur Rimbaud 1872.jpg
+    file: art-d90ce927e5bfde7155be.jpg
+  Q105787965:
+    title:
+      fr: Cadavres d'insurgés dans leurs cercueils
+      en: Communards in their coffins
+    painters:
+    - Q515461
+    source: commons.wikimedia.org/Paris 1871 - communards.jpg
+    file: art-83b4b7b1b97afab25ba0.jpg
+  Q18685701:
+    title:
+      fr: '''Hookey Alf'' of Whitechapel'
+      en: '''Hookey Alf'' of Whitechapel'
+    painters:
+    - Q736862
+    source: commons.wikimedia.org/John Thomson - 'Hookey Alf' of Whitechapel - Google Art Project.jpg
+    file: art-9039b759f9ef6eca8110.jpg
+  Q3924909:
+    title:
+      fr: Sallie Gardner au galop
+      en: Sallie Gardner at a Gallop
+    painters:
+    - Q190568
+    source: commons.wikimedia.org/The Horse in Motion high res.jpg
+    file: art-2aee71a5301072088cb9.jpg
+  Q64158751:
+    title:
+      fr: Gathering Water-Lilies
+      en: Gathering Water-Lilies
+    painters:
+    - Q515839
+    source: commons.wikimedia.org/Peter Henry Emerson, Gathering Water-Lilies, 1886, NGA 75222.jpg
+    file: art-649c31300c1fc6616d40.jpg
+  Q70804798:
+    title:
+      fr: The Water Rats
+      en: The Water Rats
+    painters:
+    - Q939537
+    source: commons.wikimedia.org/Waterrats by Francis Sutcliffe 1.jpg
+    file: art-2d373fb07cf01f020c77.jpg
+  Q50351176:
+    title:
+      fr: Hiver, cinquième avenue
+      en: 'Camera Work: Winter - Fifth Avenue'
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/Alfred Stieglitz Winter Fifth Avenue 1892.jpg
+    file: art-a484e59e63e233272c66.jpg
+  Q80348462:
+    title:
+      fr: Blessed Art Thou among Women
+      en: Blessed Art Thou among Women
+    painters:
+    - Q271918
+    source: commons.wikimedia.org/Blessed art thou among women, posed by Mrs. Francis Lee and her daughter
+      Peggy in Boston LCCN2006684246.jpg
+    file: art-5611db18c67e775b673e.jpg
+  Q115804429:
+    title:
+      fr: Rodin, le Monument à Victor Hugo et le Penseur
+      en: Rodin — The Thinker
+    painters:
+    - Q313899
+    source: commons.wikimedia.org/Steichen-rodin-le-penseur-1905.jpg
+    file: art-14a4124268992d66cb18.jpg
+  Q1960268:
+    title:
+      fr: L'Étang au clair de lune
+      en: The Pond—Moonlight
+    painters:
+    - Q313899
+    source: commons.wikimedia.org/ThePondMoonlight.jpg
+    file: art-bd808ae423c205db916d.jpg
+  Q80218317:
+    title:
+      fr: The Vanishing Race
+      en: The Vanishing Race
+    painters:
+    - Q433128
+    source: commons.wikimedia.org/The vanishing race-Navaho LCCN2004672871.jpg
+    file: art-f4b0fcf77115af333af6.jpg
+  Q16521953:
+    title:
+      fr: Mozgástanulmány
+      en: Mozgástanulmány
+    painters:
+    - Q79110
+    source: commons.wikimedia.org/Bewegungstudie (1925).jpg
+    file: art-7d2973694b4a635dc7d2.jpg
+  Q80218306:
+    title:
+      fr: Bandit's Roost, 59½ Mulberry Street
+      en: Bandit's Roost, 59½ Mulberry Street
+    painters:
+    - Q379211
+    source: commons.wikimedia.org/Bandits Roost, 59 and a half Mulberry Street.jpg
+    file: art-2c1446b41ae4917af170.jpg
+  Q79936329:
+    title:
+      fr: Rue de la Montagne-Sainte-Geneviève
+      en: Rue de la Montagne-Sainte-Geneviève
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget - Rue de la Montagne-Sainte-Geneviève - 1985.115 - Cleveland
+      Museum of Art.jpg
+    file: art-a45b7180efa96442eaf4.jpg
+  Q15418910:
+    title:
+      fr: Nsala de Wala dans le district de Nsongo
+      en: Nsala of Wala in the Nsongo District
+    painters:
+    - Q16595090
+    source: commons.wikimedia.org/Nsala of Wala in the Nsongo District.jpg
+    file: art-02714a8efa0cf13971a8.jpg
+  Q6675290:
+    title:
+      fr: Vue en descendant Sacramento Street, San Francisco, le 18 avril 1906
+      en: Looking Down Sacramento Street, San Francisco, April 18, 1906
+    painters:
+    - Q216070
+    source: commons.wikimedia.org/San Francisco Fire Sacramento Street 1906-04-18.jpg
+    file: art-62b2741abf3fdd76462c.jpg
+  Q80218266:
+    title:
+      fr: Cotton Mill Girl
+      en: Cotton Mill Girl
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Youngster working in Carolina cotton mill, 1908.jpg
+    file: art-69f2cf40298364987bcf.jpg
+  Q131378022:
+    title:
+      fr: An iceberg cave, with geologist T. Griffith Taylor and physicist Charles Wright, by Herbert
+        Ponting5 January 1911
+      en: An iceberg cave, with geologist T. Griffith Taylor and physicist Charles Wright, by Herbert
+        Ponting5 January 1911
+    painters:
+    - Q127805
+    source: commons.wikimedia.org/Hole in an iceberg 1911 SLNSW FL444971.jpg
+    file: art-8f895f3f51da6993ea89.jpg
+  Q61986851:
+    title:
+      fr: Three Farmers on Their Way to a Dance
+      en: Three Farmers on Their Way to a Dance
+    painters:
+    - Q61530
+    source: en.wikipedia.org/Young Farmers.jpg
+    file: art-16946d73ca9f5136e338.jpg
+  Q131423778:
+    title:
+      fr: Shackleton’s ship Endurance illuminated, Weddell Sea, Antarctica, 1915
+      en: Shackleton’s ship Endurance illuminated, Weddell Sea, Antarctica, 1915
+    painters:
+    - Q958587
+    source: commons.wikimedia.org/Endurance night 1915 SLNSW.jpg
+    file: art-fa7803ca37a2ff0f9bdd.jpg
+  Q23590398:
+    title:
+      fr: Power House Mechanic
+      en: Power House Mechanic
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Lewis Hine Power house mechanic working on steam pump.jpg
+    file: art-03fc43120e5a10a17c8d.jpg
+  Q79986402:
+    title:
+      fr: Le Parc de Sceaux [Avril 1925, 7 du matin]
+      en: The Park at Sceaux [April 1925, 7a.m.]
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget - The Park at Sceaux April 1925, 7a.m. - 2002.68 - Cleveland
+      Museum of Art.jpg
+    file: art-4436d2e337f388972d94.jpg
+  Q64147389:
+    title:
+      fr: Magasin, Avenue des Gobelins
+      en: Magasin, Avenue des Gobelins
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget, Magasin, Avenue des Gobelins, 1925, NGA 92719.jpg
+    file: art-8fe946a85ad5f28d7f7e.jpg
+  Q80218230:
+    title:
+      fr: Bricklayer
+      en: Bricklayer
+    painters:
+    - Q61530
+    source: en.wikipedia.org/Bricklayer by August Sander.jpg
+    file: art-6b8e92d26d60baac5d71.jpg
+  Q3332083:
+    title:
+      fr: Mère migrante
+      en: Migrant Mother, Nipomo, California
+    painters:
+    - Q230673
+    source: commons.wikimedia.org/Lange-MigrantMother02.jpg
+    file: art-e46382fc56ad603d91b7.jpg
+  Q115801617:
+    title:
+      fr: Fermier et ses fils marchant dans une tempête de poussière, Cimarron County, Oklahoma, 1936
+      en: Farmer and Sons Walking in the Face of a Dust Storm
+    painters:
+    - Q711226
+    source: commons.wikimedia.org/Farmer walking in dust storm Cimarron County Oklahoma2.jpg
+    file: art-d0d2ef87551befb168c7.jpg
+  Q134883036:
+    title:
+      fr: At the Time of the Louisville Flood
+      en: At the Time of the Louisville Flood
+    source: en.wikipedia.org/At the Time of the Louisville Flood.jpg
+    file: art-a925f3e8e1fd50271811.jpg
+  Q17522178:
+    title:
+      fr: American Gothic
+      en: American Gothic
+    painters:
+    - Q365682
+    source: commons.wikimedia.org/Gordon Parks - American Gothic.jpg
+    file: art-bddd6f4542f015a18f86.jpg
+  Q431732:
+    title:
+      fr: L'Entrepont
+      en: The Steerage
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/Alfred Stieglitz - The Steerage - Google Art Project.jpg
+    file: art-91eb9068b125dbe84dcb.jpg
+  Q7962610:
+    title:
+      fr: Wall Street
+      en: Wall Street
+    painters:
+    - Q453839
+    source: commons.wikimedia.org/Wall Street by Paul Strand, 1915.jpg
+    file: art-30d8ea3f7b0a47cb31f0.jpg
+  Q80218408:
+    title:
+      fr: Blind
+      en: Blind
+    painters:
+    - Q453839
+    source: commons.wikimedia.org/Blind Woman, edit.jpg
+    file: art-c0bc917238c567035d7c.jpg
+  Q6981512:
+    title:
+      fr: Nautilus
+      en: Nautilus
+    painters:
+    - Q346988
+    source: commons.wikimedia.org/Nautilus by Edward Weston.jpg
+    file: art-193619eb256c043173fc.jpg
+  Q131718673:
+    title:
+      fr: Femme de Tehuantepec
+      en: Woman of Tehuantepec
+    painters:
+    - Q466946
+    source: commons.wikimedia.org/Woman of Tehuantepec - Tina Modotti, Getty.jpg
+    file: art-f7e6b452d79c1deddefd.jpg
+  Q7166365:
+    title:
+      fr: Pepper No. 30
+      en: Pepper No. 30
+    painters:
+    - Q346988
+    source: commons.wikimedia.org/Pepper No. 30.jpg
+    file: art-a82b9de865a362752086.jpg
+  Q7068329:
+    title:
+      fr: Nude
+      en: Nude
+    painters:
+    - Q346988
+    source: commons.wikimedia.org/Nude (Charis, Santa Monica).jpg
+    file: art-04f04b85cef24a11cb59.jpg
+  Q17107995:
+    title:
+      fr: Moonrise, Hernandez, New Mexico
+      en: Moonrise, Hernandez, New Mexico
+    painters:
+    - Q60809
+    source: commons.wikimedia.org/Moonrise, Hernandez, New Mexico (cropped).jpg
+    file: art-f45834c043f9012818f2.jpg
+  Q97353990:
+    title:
+      fr: The Tetons and the Snake River
+      en: The Tetons and the Snake River
+    painters:
+    - Q60809
+    source: commons.wikimedia.org/Adams The Tetons and the Snake River.jpg
+    file: art-e696eea0a2227bb0b89e.jpg
+  Q3221739:
+    title:
+      fr: Le Constructeur
+      en: The Constructor
+    painters:
+    - Q152233
+    source: commons.wikimedia.org/El Lissitzky The Constructor, self-portrait, gelatin silver print, 107×118
+      mm, 1924 London, Victoria and Albert Museum, Inv. PH142-1985.jpg
+    file: art-ecd8e2467f2e8ad14fef.jpg
+  Q64156258:
+    title:
+      fr: Funkturm Berlin (Radio Tower Berlin)
+      en: Funkturm Berlin (Radio Tower Berlin)
+    painters:
+    - Q160448
+    source: commons.wikimedia.org/From the Radio Tower, Berlin MET DP146680.jpg
+    file: art-c6fe2771e32ea085de0f.jpg
+  Q64155175:
+    title:
+      fr: Self-Portrait with Leica
+      en: Self-Portrait with Leica
+    painters:
+    - Q85719
+    source: en.wikipedia.org/Ilse Bing self portrait 1931.jpg
+    file: art-fd50c04fd829229f3401.jpg
+  Q7691119:
+    title:
+      fr: Tea cup ballet
+      en: Tea cup ballet
+    painters:
+    - Q7087144
+    source: commons.wikimedia.org/Olive Cotton - Tea cup ballet, 1935.jpg
+    file: art-d941d044bb927f6e406a.jpg
+  Q3228161:
+    title:
+      fr: Le Violon d'Ingres
+      en: Ingres's Violin
+    painters:
+    - Q46139
+    source: en.wikipedia.org/Le Violon d'Ingres.png
+    file: art-da8c88a8a05b9ea68d12.jpg
+  Q3342747:
+    title:
+      fr: Noire et Blanche
+      en: Noire et Blanche
+    painters:
+    - Q46139
+    source: commons.wikimedia.org/Kiki Noire et Blanche - Man Ray (25781166518).jpg
+    file: art-a56b33c35ea71e708b13.jpg
+  Q24063772:
+    title:
+      fr: Larmes
+      en: Larmes
+    painters:
+    - Q46139
+    source: en.wikipedia.org/Man Ray Glass Tears 1932.png
+    file: art-ee6cf937c2d626b3d9ca.jpg
+  Q6809943:
+    title:
+      fr: Dalí Atomicus
+      en: Dalí Atomicus
+    painters:
+    - Q704572
+    source: commons.wikimedia.org/Salvador Dali A (Dali Atomicus) 09633u.jpg
+    file: art-b148844b699089048e52.jpg
+  Q64074257:
+    title:
+      fr: Pipe and Glasses, Paris
+      en: Pipe and Glasses, Paris
+    painters:
+    - Q241754
+    source: en.wikipedia.org/Paris, Mondrian's Glasses and Pipe.jpeg
+    file: art-1906706742b985e48ad7.jpg
+  Q104856358:
+    title:
+      fr: Behind the Gare Saint-Lazare
+      en: Behind the Gare Saint-Lazare
+    painters:
+    - Q156567
+    source: en.wikipedia.org/Henri Cartier-Bresson - Behind the Gare Saint-Lazare, 1932.jpg
+    file: art-880dc5c7e17d51a29113.jpg
+  Q3220202:
+    title:
+      fr: Le Baiser de l'hôtel de ville
+      en: The Kiss at the Hôtel de Ville
+    painters:
+    - Q154599
+    source: ru.wikipedia.org/Поцелуй у Отель-де-Виль.jpg
+    file: art-0873429fb6e97f346d3c.jpg
+  Q104861855:
+    title:
+      fr: Rue Mouffetard, Paris
+      en: Rue Mouffetard, Paris
+    painters:
+    - Q156567
+    source: en.wikipedia.org/Rue Mouffetard, Paris (photograph) Henri Cartier-Bresson.jpg
+    file: art-79b849265d45214ae114.jpg
+  Q80218202:
+    title:
+      fr: The Hague
+      en: The Hague
+    painters:
+    - Q65454
+    source: commons.wikimedia.org/The Hague Reparation Conference night session.png
+    file: art-2a997d61e563f3908455.jpg
+  Q7797346:
+    title:
+      fr: Trois garçons au lac Tanganyika
+      en: Three Boys at Lake Tanganyika
+    painters:
+    - Q708491
+    source: en.wikipedia.org/Three Boys at Lake Tanganyika Martin Munkácsi.jpg
+    file: art-1bda7206c5f1bacd56a5.jpg
+  Q469861:
+    title:
+      fr: Mort d'un soldat républicain
+      en: The Falling Soldier
+    painters:
+    - Q152524
+    source: en.wikipedia.org/Capa, Death of a Loyalist Soldier.jpg
+    file: art-eb5c007b6884772614b6.jpg
+  Q120170030:
+    title:
+      fr: Soldate républicaine à Barcelone
+      en: Woman training for a Republican militia
+    painters:
+    - Q77347
+    source: commons.wikimedia.org/RepublicanWoman1936GTaro.jpg
+    file: art-2a930794cef439c1105f.jpg
+  Q80218342:
+    title:
+      fr: The Hindenburg Disaster
+      en: The Hindenburg Disaster
+    painters:
+    - Q29937072
+    source: commons.wikimedia.org/Hindenburg disaster.jpg
+    file: art-950c063bf31e429a3d5b.jpg
+  Q701174:
+    title:
+      fr: Samedi sanglant
+      en: Bloody Saturday
+    painters:
+    - Q262117
+    source: commons.wikimedia.org/Bloody Saturday, Shanghai.jpg
+    file: art-3e687966855549bf99ee.jpg
+  Q3276885:
+    title:
+      fr: Attends moi, Papa
+      en: Wait for Me, Daddy!
+    painters:
+    - Q5128984
+    source: commons.wikimedia.org/British Columbia Regiment 1940.jpg
+    file: art-3d82d622cb5989027248.jpg
+  Q3496518:
+    title:
+      fr: Combat
+      en: Kombat
+    painters:
+    - Q709400
+    source: commons.wikimedia.org/RIAN archive 543 A battalion commander.jpg
+    file: art-b4a4a7ec1a0ffe9fa0fd.jpg
+  Q4143937:
+    title:
+      fr: Grief
+      en: Grief
+    painters:
+    - Q1964719
+    source: commons.wikimedia.org/Dmitri Baltermants (1942 ) Grief.png
+    file: art-b6bab6402d853e511a37.jpg
+  Q55409478:
+    title:
+      fr: Kozarčanka
+      en: Kozarčanka
+    painters:
+    - Q12751808
+    source: commons.wikimedia.org/Kozarčanka - Milja Marin.jpg
+    file: art-61a112a09b42bee76406.jpg
+  Q1191292:
+    title:
+      fr: Jour J
+      en: The Magnificent Eleven
+    painters:
+    - Q152524
+    source: commons.wikimedia.org/Normandy-June-6th-1944-US-troops-assault-Omaha-Beach-during-the-D-Day-landings.png
+    file: art-b79cd480b307180e1cab.jpg
+  Q85808437:
+    title:
+      fr: La Tondue de Chartres
+      en: The Shaved Woman of Chartres
+    painters:
+    - Q152524
+    source: commons.wikimedia.org/Robert Capa - La Tondue de Chartres, 1944.jpg
+    file: art-e9ea596418b2e1e38d7a.jpg
+  Q117693:
+    title:
+      fr: Élévation du drapeau sur Iwo Jima
+      en: Raising the Flag on Iwo Jima
+    painters:
+    - Q352870
+    source: commons.wikimedia.org/Raising the Flag on Iwo Jima, larger.jpeg
+    file: art-672da15d2025209e8cb9.jpg
+  Q1108564:
+    title:
+      fr: Vue de la tour sud de la mairie de Dresde
+      en: View from the City Hall Tower southwards
+    painters:
+    - Q84613
+    source: commons.wikimedia.org/Fotothek df ps 0000010 Blick vom Rathausturm.jpg
+    file: art-7b0d5b1c7f16c06300a3.jpg
+  Q702665:
+    title:
+      fr: Le Drapeau rouge sur le Reichstag
+      en: Raising a flag over the Reichstag
+    painters:
+    - Q361163
+    source: commons.wikimedia.org/Raising a flag over the Reichstag.jpg
+    file: art-8d859ba11480f5ff099e.jpg
+  Q626926:
+    title:
+      fr: V-J Day in Times Square
+      en: V-J Day in Times Square
+    painters:
+    - Q62081
+    source: en.wikipedia.org/Legendary kiss V–J day in Times Square Alfred Eisenstaedt.jpg
+    file: art-f2ad3a49970f33a82606.jpg
+  Q55437339:
+    title:
+      fr: nuage atomique sur Nagasaki
+      en: Atomic Cloud Rises Over Nagasaki
+    painters:
+    - Q55437350
+    source: commons.wikimedia.org/Nagasakibomb.jpg
+    file: art-fad94fb0fee1113cdf9f.jpg
+  Q85882217:
+    title:
+      fr: The Boy Standing by the Crematory
+      en: The Boy Standing by the Crematory
+    painters:
+    - Q352341
+    source: commons.wikimedia.org/The Boy Standing by the Crematory.jpg
+    file: art-06fc7df6961b01f3c739.jpg
+  Q72734119:
+    title:
+      fr: Gatehouse Auschwitz II (Stanislaw Mucha)
+      en: Gatehouse Auschwitz II (Stanislaw Mucha)
+    painters:
+    - Q9342630
+    source: commons.wikimedia.org/Auschwitz swavesey.jpg
+    file: art-4a2b1f73060c2d936d5a.jpg
+  Q80218194:
+    title:
+      fr: Gandhi and the Spinning Wheel
+      en: Gandhi and the Spinning Wheel
+    painters:
+    - Q238364
+    source: en.wikipedia.org/Gandhi spinning wheel.jpeg
+    file: art-99d046e86c0f62f196a6.jpg
+  Q5459303:
+    title:
+      fr: Flight of Refugees Across Wrecked Bridge in Korea
+      en: Flight of Refugees Across Wrecked Bridge in Korea
+    painters:
+    - Q29553099
+    source: commons.wikimedia.org/Max Desfor - Flight of Refugees Across Wrecked Bridge in Korea.jpg
+    file: art-3a43d7d999b32203b26c.jpg
+  Q131398667:
+    title:
+      fr: Albert Einstein tire la langue
+      en: Albert Einstein sticking out the tongue
+    painters:
+    - Q19599569
+    source: commons.wikimedia.org/Albert Einstein sticks his tongue.jpg
+    file: art-c6e777a2c00bc33c1de1.jpg
+  Q80218386:
+    title:
+      fr: Emmett Till
+      en: Emmett Till
+    painters:
+    - Q79765844
+    source: commons.wikimedia.org/Emmett Till parents at funeral.jpg
+    file: art-c5dd986be802815d1634.jpg
+  Q498216:
+    title:
+      fr: Guerrillero Heroico
+      en: Guerrillero Heroico
+    painters:
+    - Q215938
+    source: commons.wikimedia.org/Che Guevara - Guerrillero Heroico by Alberto Korda.jpg
+    file: art-af133fe1278a4f0bfd3f.jpg
+  Q27235230:
+    title:
+      fr: Saut vers la liberté
+      en: Jump to freedom
+    painters:
+    - Q5944708
+    source: en.wikipedia.org/Leap into Freedom.jpeg
+    file: art-b86db2cb5c51f19f60cb.jpg
+  Q80218432:
+    title:
+      fr: self-immolation of Thich Quang Duc picture
+      en: self-immolation of Thich Quang Duc picture
+    painters:
+    - Q952789
+    source: commons.wikimedia.org/Thích Quảng Đức self-immolation.jpg
+    file: art-38c0377fc04ad393978b.jpg
+  Q22955145:
+    title:
+      fr: La Fille à la fleur
+      en: The Ultimate Confrontation
+    painters:
+    - Q702625
+    source: en.wikipedia.org/Jan Rose Kasmir.jpg
+    file: art-36cd550175812b6afd28.jpg
+  Q30688535:
+    title:
+      fr: Paratroopers at the Western Wall
+      en: Paratroopers at the Western Wall
+    painters:
+    - Q214110
+    source: commons.wikimedia.org/צנחנים בכותל המערבי.jpg
+    file: art-3d311a4f103bc1c3f935.jpg
+  Q27969799:
+    title:
+      fr: Saigon Execution
+      en: Saigon Execution
+    painters:
+    - Q496027
+    source: commons.wikimedia.org/Saigon Execution.jpg
+    file: art-82ad94771b8ed2833e68.jpg
+  Q843864:
+    title:
+      fr: Lever de Terre
+      en: Earthrise
+    painters:
+    - Q19242
+    source: commons.wikimedia.org/NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg
+    file: art-eed74b9705d748e727c2.jpg
+  Q80218435:
+    title:
+      fr: A Man on the Moon
+      en: A Man on the Moon
+    painters:
+    - Q1615
+    source: commons.wikimedia.org/A Man on the Moon, AS11-40-5903.jpg
+    file: art-3c1567763d96a218b100.jpg
+  Q80218378:
+    title:
+      fr: Kent State Shootings
+      en: Kent State Shootings
+    painters:
+    - Q6233120
+    source: en.wikipedia.org/Mary Ann Vecchio Kent State May 4 1970 John Filo Photograph.jpg
+    file: art-5a21cbf4b876fdf7e7b6.jpg
+  Q17056137:
+    title:
+      fr: Tomoko Uemura in Her Bath
+      en: Tomoko Uemura in Her Bath
+    painters:
+    - Q551491
+    source: ru.wikipedia.org/Томоко Уэмура в ванне.webp
+    file: art-b98ae6680ccb892620c3.jpg
+  Q20184042:
+    title:
+      fr: The Terror of War
+      en: The Terror of War
+    painters:
+    - Q141565805
+    - Q141565986
+    - Q362337
+    source: commons.wikimedia.org/The Terror of War (hi-res).jpg
+    file: art-bd6b1c8e8846183e7c4a.jpg
+  Q80218277:
+    title:
+      fr: Munich Massacre
+      en: Munich Massacre
+    painters:
+    - Q79764336
+    source: en.wikipedia.org/Germany Israel Olympics Attack.jpg
+    file: art-01bee838eb7cf0d81db4.jpg
+  Q202014:
+    title:
+      fr: La Bille bleue
+      en: The Blue Marble
+    painters:
+    - Q108886
+    - Q158486
+    - Q313543
+    source: commons.wikimedia.org/The Blue Marble, AS17-148-22727.jpg
+    file: art-bdc412f30d92cb935b0f.jpg
+  Q23636116:
+    title:
+      fr: Mainbocher Corset
+      en: Mainbocher Corset
+    painters:
+    - Q65707
+    source: ru.wikipedia.org/Корсет. Хорст П. Хорст.jpg
+    file: art-9f984bc370fea087ec85.jpg
+  Q92731208:
+    title:
+      fr: Le Lion rugissant
+      en: The Roaring Lion
+    painters:
+    - Q312859
+    source: commons.wikimedia.org/Sir Winston Churchill - 19086236948.jpg
+    file: art-fbd363885b146704dfc3.jpg
+  Q115088812:
+    title:
+      fr: Queen Elizabeth II on her Coronation Day
+      en: Queen Elizabeth II on her Coronation Day
+    painters:
+    - Q697096
+    source: commons.wikimedia.org/Queen Elizabeth II on her Coronation Day.jpg
+    file: art-daf8be5c4953a8ba3464.jpg
+  Q10544831:
+    title:
+      fr: More Demi Moore
+      en: More Demi Moore
+    painters:
+    - Q225283
+    source: en.wikipedia.org/Vanity Fair August 1991.JPG
+    file: art-bcff3e65a36c2857d8b5.jpg
+  Q80218410:
+    title:
+      fr: The Critic
+      en: The Critic
+    painters:
+    - Q445857
+    source: commons.wikimedia.org/The Critic by Weegee.jpg
+    file: art-ecdfb1cf4ff15278b15c.jpg
+  Q5097937:
+    title:
+      fr: Child with Toy Hand Grenade in Central Park
+      en: Child with Toy Hand Grenade in Central Park
+    painters:
+    - Q234608
+    source: en.wikipedia.org/Childwithhandgrenadedianearbus.jpg
+    file: art-09b0e8f11acfed76cc57.jpg
+  Q2896045:
+    title:
+      fr: Identical Twins, Roselle, New Jersey
+      en: Identical Twins, Roselle, New Jersey
+    painters:
+    - Q234608
+    source: en.wikipedia.org/Identical Twins, Roselle, New Jersey, 1967 by Diane Arbus.jpg
+    file: art-4cdc033f1fafa46bcd29.jpg
+  Q7759850:
+    title:
+      fr: Greenwood, Mississippi
+      en: Greenwood, Mississippi
+    painters:
+    - Q389912
+    source: en.wikipedia.org/The Red Ceiling by William Eggleston.jpg
+    file: art-35c010c9ffe1de255258.jpg
+  Q388850:
+    title:
+      fr: Rhein II
+      en: Rhein II
+    painters:
+    - Q497712
+    source: en.wikipedia.org/Rhein II.jpg
+    file: art-2449d4b55c716ece3515.jpg
+  Q3600257:
+    title:
+      fr: 99 Cent II Diptych
+      en: 99 Cent II Diptychon
+    painters:
+    - Q497712
+    source: en.wikipedia.org/99 cent II, diptychon - Photo courtesy of Sotheby's.jpg
+    file: art-9cb32d57a37eb2254eba.jpg
+  Q80218322:
+    title:
+      fr: 'Untitled Film Still #21'
+      en: 'Untitled Film Still #21'
+    painters:
+    - Q229455
+    source: en.wikipedia.org/Untitled Film Still 21 (Cindy Sherman photograph).jpg
+    file: art-bd6869cc14feb209b096.jpg
+  Q14939588:
+    title:
+      fr: Picture for Women
+      en: Picture for Women
+    painters:
+    - Q550428
+    source: en.wikipedia.org/Picture for Women.jpg
+    file: art-076df0b189315b8c164b.jpg
+  Q1439445:
+    title:
+      fr: Homme en costume de polyester
+      en: Man in Polyester Suit
+    painters:
+    - Q312786
+    source: en.wikipedia.org/Artwork, Man In Polyester Suit, Robert Mapplethorpe, 1980.webp
+    file: art-bffc432d0ebc1e1b1750.jpg
+  Q17126271:
+    title:
+      fr: Untitled 96
+      en: Untitled 96
+    painters:
+    - Q229455
+    source: en.wikipedia.org/Cindy Sherman's photo Untitled 96.jpg
+    file: art-acf98ea4a880d15717b6.jpg
+  Q2417715:
+    title:
+      fr: Piss Christ
+      en: Piss Christ
+    painters:
+    - Q503335
+    source: en.wikipedia.org/Piss Christ by Serrano Andres (1987).jpg
+    file: art-c8f30e5e87abd5b6b0d5.jpg
+  Q23047046:
+    title:
+      fr: Dead Troops Talk
+      en: Dead Troops Talk
+    painters:
+    - Q550428
+    source: en.wikipedia.org/Dead Troops Talk (Wall photograph).jpg
+    file: art-ccbeb8c8a8594667d135.jpg
+  Q104854332:
+    title:
+      fr: A Sudden Gust of Wind
+      en: A Sudden Gust of Wind
+    source: en.wikipedia.org/A Sudden Gust of Wind (after Hokusai), Jeff Wall 1993.jpg
+    file: art-1176f79a30ec7a862144.jpg
+  Q80218406:
+    title:
+      fr: Soweto Uprising
+      en: Soweto Uprising
+    painters:
+    - Q2216589
+    source: en.wikipedia.org/Mbuyisa Makhubu carries Hector Pieterson at Soweto Uprising.jpg
+    file: art-916e5875f72fc61d4a68.jpg
+  Q80218199:
+    title:
+      fr: Firing Squad in Iran
+      en: Firing Squad in Iran
+    painters:
+    - Q1397244
+    source: commons.wikimedia.org/Firing Squad in Iran.jpg
+    file: art-0d6d72547486f81458d9.jpg
+  Q80218436:
+    title:
+      fr: Molotov Man
+      en: Molotov Man
+    painters:
+    - Q274604
+    source: en.wikipedia.org/Susan Meiselas - Molotov Man.jpg
+    file: art-a4036b02b75d41c45310.jpg
+  Q19819228:
+    title:
+      fr: Afghan Girl
+      en: Afghan Girl
+    painters:
+    - Q359815
+    source: en.wikipedia.org/Sharbat Gula.jpg
+    file: art-ad8f4fd50212ed464a8e.jpg
+  Q18589712:
+    title:
+      fr: Kvinnan med handväskan
+      en: The Woman with the Handbag
+    painters:
+    - Q19977203
+    source: en.wikipedia.org/A Woman Hitting a Neo-Nazi With Her Handbag.jpg
+    file: art-cf3cc9bcf784eb225835.jpg
+  Q61775619:
+    title:
+      fr: Homme de Tian'anmen
+      en: Tank Man
+    painters:
+    - Q2122902
+    source: en.wikipedia.org/Tank Man (Tiananmen Square protester).jpg
+    file: art-27b5f68b86395224f9ca.jpg
+  Q5960325:
+    title:
+      fr: La Fillette et le Vautour
+      en: The vulture and the little girl
+    painters:
+    - Q262660
+    source: en.wikipedia.org/Kevin-Carter-Child-Vulture-Sudan.jpg
+    file: art-98e389e29fcb132b4f87.jpg
+  Q80218339:
+    title:
+      fr: First Cell-Phone Picture
+      en: First Cell-Phone Picture
+    painters:
+    - Q1373386
+    source: commons.wikimedia.org/First camera phone picture.gif
+    file: art-58916dd47ea29e2fd2d9.jpg
+  Q1259460:
+    title:
+      fr: The Falling Man
+      en: The Falling Man
+    painters:
+    - Q1531836
+    source: en.wikipedia.org/The Falling Man.jpg
+    file: art-7df215a551c4b0814fac.jpg
+  Q80218349:
+    title:
+      fr: The Hooded Man
+      en: The Hooded Man
+    painters:
+    - Q4117001
+    source: commons.wikimedia.org/Abu Ghraib 17a.jpg
+    file: art-b65852d13a8d629038dd.jpg
+  Q2915674:
+    title:
+      fr: The Situation Room
+      en: Situation Room
+    painters:
+    - Q2073333
+    source: commons.wikimedia.org/Obama and Biden await updates on bin Laden.jpg
+    file: art-4f1770f9f9c3bbe130c7.jpg
+  Q17064943:
+    title:
+      fr: Étreinte finale
+      en: Final Embrace
+    painters:
+    - Q18612947
+    source: en.wikipedia.org/Final Embrace.jpg
+    file: art-4aea45829e20ec09be33.jpg
+  Q80218200:
+    title:
+      fr: Selfie lors de la 86e cérémonie des Oscars du cinéma
+      en: Oscars selfie
+    painters:
+    - Q205707
+    source: en.wikipedia.org/DeGeneres Oscars selfie 2014.jpeg
+    file: art-5de71196eb4dbf3bb44a.jpg
+  Q20900456:
+    title:
+      fr: photographie d'Aylan Kurdi
+      en: photograph of Alan Kurdi
+    painters:
+    - Q20900447
+    source: en.wikipedia.org/Alan Kurdi lifeless body.jpg
+    file: art-f4f9688e2295cd24e818.jpg
+  Q115861635:
+    title:
+      fr: Kandaka de la révolution soudanaise
+      en: Kandake of the Sudanese Revolution
+    painters:
+    - Q115861634
+    source: en.wikipedia.org/Alaa Salah by Lana H. Haroun.jpg
+    file: art-da9968a32a4a85c9fc2a.jpg
+  Q96181609:
+    title:
+      fr: The Mountain Nymph Sweet Liberty
+      en: The Mountain Nymph Sweet Liberty
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/The Mountain Nymph Sweet Liberty MET DP158035.jpg
+    file: art-2addf1b235d1db9e074b.jpg
+  Q96183228:
+    title:
+      fr: King Lear Alotting His Kingdom to His Three Daughters
+      en: King Lear Alotting His Kingdom to His Three Daughters
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/King Lear Alotting His Kingdom to His Three Daughters MET DP295205.jpg
+    file: art-80e20be253239e7efac3.jpg
+  Q96181763:
+    title:
+      fr: Kate Keown
+      en: Kate Keown
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/-Kate Keown- MET DP206678.jpg
+    file: art-768959ace15a00dd354d.jpg
+  Q96181749:
+    title:
+      fr: Queen Guinevere
+      en: Queen Guinevere
+    painters:
+    - Q230120
+    source: commons.wikimedia.org/Queen Guinevere MET DP158296.jpg
+    file: art-5220392fcbabad8b2f26.jpg
+  Q2891158:
+    title:
+      fr: Bateaux quittant le port du Havre
+      en: Bateaux quittant le port du Havre
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Bateaux quittant le port du Havre Le Gray.jpg
+    file: art-d39483049dcae4b7a2a0.jpg
+  Q64154685:
+    title:
+      fr: Beech Tree, Forest of Fontainebleau
+      en: Beech Tree, Forest of Fontainebleau
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Gustave Le Gray, Beech Tree, Forest of Fontainebleau, c. 1856, NGA 92223.jpg
+    file: art-3e3892a5c890e88c9f61.jpg
+  Q64154688:
+    title:
+      fr: Cavalry Maneuvers, Camp de Châlons
+      en: Cavalry Maneuvers, Camp de Châlons
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Gustave Le Gray, Cavalry Maneuvers, Camp de Châlons, 1857, NGA 136418.jpg
+    file: art-1dd8fc7d8cfb607e7fee.jpg
+  Q60757406:
+    title:
+      fr: Effet de soleil, Normandie
+      en: An Effect of the Sun, Normandy
+    painters:
+    - Q982549
+    source: commons.wikimedia.org/Gustave Le Gray - An Effect of the Sun, Normandy - 1987.54 - Cleveland
+      Museum of Art.jpg
+    file: art-63f48621efa80f8d899d.jpg
+  Q60780776:
+    title:
+      fr: Alexandre Dumas père
+      en: Alexandre Dumas père (1802-1870)
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/Alexander Dumas père par Nadar - Google Art Project.jpg
+    file: art-38f770acf151d2c52cfd.jpg
+  Q64158357:
+    title:
+      fr: Honoré Daumier
+      en: Honoré Daumier
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/Nadar, Honoré Daumier, 1856-1858, NGA 92770.jpg
+    file: art-c5922480ebc148037606.jpg
+  Q93995396:
+    title:
+      fr: Portrait de George Sand par Nadar
+      en: Portrait de George Sand par Nadar
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/George Sand by Nadar, 1864.jpg
+    file: art-5e11b9c58afd5d9de578.jpg
+  Q97009837:
+    title:
+      fr: Gioacchino Rossini
+      en: Gioacchino Rossini
+    painters:
+    - Q40116
+    source: commons.wikimedia.org/Gioacchino Rossini MET DT7047.jpg
+    file: art-60dde6adb346fd173fea.jpg
+  Q64147583:
+    title:
+      fr: Curio Shop
+      en: Curio Shop
+    painters:
+    - Q318352
+    source: commons.wikimedia.org/Felice Beato, Curio Shop, c. 1865, NGA 210207.jpg
+    file: art-d01ee29162b4dd487441.jpg
+  Q64147572:
+    title:
+      fr: Imperial Summer Palace Yuen Min Yuen, Pekin, Before the Burning, October 18, 1860
+      en: Imperial Summer Palace Yuen Min Yuen, Pekin, Before the Burning, October 18, 1860
+    painters:
+    - Q318352
+    source: commons.wikimedia.org/Felice Beato, Imperial Summer Palace Yuen Min Yuen, Pekin, Before the
+      Burning, October 18, 1860, 1860, NGA 163388.jpg
+    file: art-c426a1caedf3c5b044a2.jpg
+  Q92312716:
+    title:
+      fr: Prince Kung. Emperor of China
+      en: Prince Kung. Emperor of China
+    painters:
+    - Q318352
+    source: commons.wikimedia.org/Prince+Kung+Emperor+of+China+MET+DP-17301-205.jpg
+    file: art-767aa8d4fbf5b0dfd769.jpg
+  Q97580211:
+    title:
+      fr: General Robert E. Lee
+      en: General Robert E. Lee
+    painters:
+    - Q187850
+    source: commons.wikimedia.org/General Robert E. Lee MET DP248323.jpg
+    file: art-76f950e20b6a590046aa.jpg
+  Q97012700:
+    title:
+      fr: Frederick Douglass
+      en: Frederick Douglass
+    painters:
+    - Q187850
+    source: commons.wikimedia.org/Frederick Douglass MET DP254780.jpg
+    file: art-ff7f4ca8eab8ceb28e48.jpg
+  Q92314278:
+    title:
+      fr: Ralph Waldo Emerson
+      en: Ralph Waldo Emerson
+    painters:
+    - Q187850
+    source: commons.wikimedia.org/Ralph+Waldo+Emerson+MET+DP-17643-015.jpg
+    file: art-854ecf0a9b822671e64a.jpg
+  Q76990838:
+    title:
+      fr: The Yosemite falls
+      en: The Yosemite falls
+    painters:
+    - Q2939083
+    source: commons.wikimedia.org/9. The Yosemite falls.jpg
+    file: art-d4d7d3ec774a604c27c0.jpg
+  Q96999452:
+    title:
+      fr: Multnomah Falls Cascade, Columbia River
+      en: Multnomah Falls Cascade, Columbia River
+    painters:
+    - Q2939083
+    source: commons.wikimedia.org/Multnomah Falls Cascade, Columbia River MET DT203401.jpg
+    file: art-654fdeb0d0f43d998cb3.jpg
+  Q76991025:
+    title:
+      fr: Lake Tahoe from Tahoe City
+      en: Lake Tahoe from Tahoe City
+    painters:
+    - Q2939083
+    source: commons.wikimedia.org/62. Lake Tahoe from Tahoe City.jpg
+    file: art-54d136a584f456b46f8a.jpg
+  Q76990836:
+    title:
+      fr: The vernal fall, Yosemite valley
+      en: The vernal fall, Yosemite valley
+    painters:
+    - Q2939083
+    source: commons.wikimedia.org/8. The vernal fall, Yosemite valley.jpg
+    file: art-307e30912c03675571b4.jpg
+  Q115913817:
+    title:
+      fr: L'Entente Cordiale
+      en: L'Entente Cordiale
+    painters:
+    - Q345666
+    source: commons.wikimedia.org/Roger Fenton - L'Entente cordiale - Google Art Project.jpg
+    file: art-0915c31c592b94fabded.jpg
+  Q115911159:
+    title:
+      fr: Pasha and Bayadère
+      en: Pasha and Bayadère
+    painters:
+    - Q345666
+    source: commons.wikimedia.org/Pasha bayadere.jpg
+    file: art-4253c8299cf9b256b662.jpg
+  Q96995673:
+    title:
+      fr: Sebastopol from Cathcart's Hill
+      en: Sebastopol from Cathcart's Hill
+    painters:
+    - Q345666
+    source: commons.wikimedia.org/Sebastopol from Cathcart's Hill MET DP107963.jpg
+    file: art-42e315aa3502fc50cdc9.jpg
+  Q97009992:
+    title:
+      fr: Falls of the Llugwy, at Pont-y-Pair
+      en: Falls of the Llugwy, at Pont-y-Pair
+    painters:
+    - Q345666
+    source: commons.wikimedia.org/Falls of the Llugwy, at Pont-y-Pair MET DP107958.jpg
+    file: art-f2959576def378c06941.jpg
+  Q64169853:
+    title:
+      fr: Haystack
+      en: Haystack
+    painters:
+    - Q299565
+    source: commons.wikimedia.org/William Henry Fox Talbot, Haystack, 1844, NGA 137698.jpg
+    file: art-cb35809bc5cba6971b51.jpg
+  Q97009722:
+    title:
+      fr: Articles of Glass
+      en: Articles of Glass
+    painters:
+    - Q299565
+    source: commons.wikimedia.org/Articles of Glass MET DP161803.jpg
+    file: art-58bb0c7880084b81caf4.jpg
+  Q64171021:
+    title:
+      fr: Lace
+      en: Lace
+    painters:
+    - Q299565
+    source: commons.wikimedia.org/William Henry Fox Talbot, Lace, 1839-1844, NGA 92338.jpg
+    file: art-39188787fbf9aa9aeae0.jpg
+  Q64169852:
+    title:
+      fr: Trees and Reflections, Lacock Abbey
+      en: Trees and Reflections, Lacock Abbey
+    painters:
+    - Q299565
+    source: commons.wikimedia.org/William Henry Fox Talbot, Trees and Reflections, Lacock Abbey, c. 1843,
+      NGA 212101.jpg
+    file: art-016609a6f9b440365ff8.jpg
+  Q64147049:
+    title:
+      fr: Plate Number 504. Ascending and descending stairs
+      en: Plate Number 504. Ascending and descending stairs
+    painters:
+    - Q190568
+    source: commons.wikimedia.org/Eadweard Muybridge, Plate Number 504. Ascending and descending stairs,
+      1887, NGA 166941.jpg
+    file: art-cfc6698beefa84896efc.jpg
+  Q64147046:
+    title:
+      fr: Plate Number 188. Dancing (fancy)
+      en: Plate Number 188. Dancing (fancy)
+    painters:
+    - Q190568
+    source: commons.wikimedia.org/Eadweard Muybridge, Plate Number 188. Dancing (fancy), 1887, NGA 166682.jpg
+    file: art-80270d2fb1bc897a8138.jpg
+  Q64147044:
+    title:
+      fr: Animal Locomotion, Plate 733
+      en: Animal Locomotion, Plate 733
+    painters:
+    - Q190568
+    source: commons.wikimedia.org/Eadweard Muybridge, Animal Locomotion, Plate 733, 1887, NGA 136541.jpg
+    file: art-c09b86f24b26519a3bbe.jpg
+  Q64158754:
+    title:
+      fr: A Ruined Water-Mill
+      en: A Ruined Water-Mill
+    painters:
+    - Q515839
+    source: commons.wikimedia.org/Peter Henry Emerson, A Ruined Water-Mill, 1886, NGA 75224.jpg
+    file: art-0c63cf9507ad0c06fa60.jpg
+  Q64158810:
+    title:
+      fr: A Daughter of the Marshland
+      en: A Daughter of the Marshland
+    painters:
+    - Q515839
+    source: commons.wikimedia.org/Peter Henry Emerson, A Daughter of the Marshland, 1890-1891, NGA 205597.jpg
+    file: art-7b5931bf860991d614f0.jpg
+  Q64158803:
+    title:
+      fr: A Frosty Morning at Coltishall
+      en: A Frosty Morning at Coltishall
+    painters:
+    - Q515839
+    source: commons.wikimedia.org/Peter Henry Emerson, A Frosty Morning at Coltishall, 1890-1891, NGA
+      205591.jpg
+    file: art-cb19b5a1ac00cd502a99.jpg
+  Q64158799:
+    title:
+      fr: Children of the Broad
+      en: Children of the Broad
+    painters:
+    - Q515839
+    source: commons.wikimedia.org/Peter Henry Emerson, Children of the Broad, 1890-1891, NGA 205587.jpg
+    file: art-4c25082fea22ebe5d521.jpg
+  Q64154280:
+    title:
+      fr: The Manger
+      en: The Manger
+    painters:
+    - Q271918
+    source: commons.wikimedia.org/Gertrude Käsebier, The Manger, c.1900, NGA 150206.jpg
+    file: art-0cd921c57a07df94e06f.jpg
+  Q64154277:
+    title:
+      fr: The Bat
+      en: The Bat
+    painters:
+    - Q271918
+    source: commons.wikimedia.org/Gertrude Käsebier, The Bat, 1902, NGA 139520.jpg
+    file: art-df53c65272fbef149861.jpg
+  Q109972666:
+    title:
+      fr: Zitkala Sa, Sioux Indian and activist
+      en: Zitkala Sa, Sioux Indian and activist
+    painters:
+    - Q271918
+    source: commons.wikimedia.org/Zitkala-Sa.jpg
+    file: art-3f7009f8cbedd66c4d1a.jpg
+  Q64154278:
+    title:
+      fr: Family Group (Mrs. White, Maynard & Lewis)
+      en: Family Group (Mrs. White, Maynard & Lewis)
+    painters:
+    - Q271918
+    source: commons.wikimedia.org/Gertrude Käsebier, Family Group (Mrs. White, Maynard & Lewis), c. 1899,
+      NGA 139521.jpg
+    file: art-80af38faf1801a347cae.jpg
+  Q29384069:
+    title:
+      fr: The Ring Toss
+      en: The Ring Toss
+    painters:
+    - Q942472
+    source: commons.wikimedia.org/The Ring Toss MET DP259811.jpg
+    file: art-46381669d17c1e075478.jpg
+  Q64145874:
+    title:
+      fr: Spring
+      en: Spring
+    painters:
+    - Q942472
+    source: commons.wikimedia.org/Clarence H. White, Spring, 1899, NGA 127449.jpg
+    file: art-8343e7d4c9d75b5c8093.jpg
+  Q64145892:
+    title:
+      fr: Morning
+      en: Morning
+    painters:
+    - Q942472
+    source: commons.wikimedia.org/Clarence H. White, Morning, c.1905, NGA 150208.jpg
+    file: art-c55844570d1d9fd29ec9.jpg
+  Q60781033:
+    title:
+      fr: The Readers
+      en: The Readers
+    painters:
+    - Q942472
+    source: commons.wikimedia.org/Clevelandart 1980.134.jpg
+    file: art-7f3cc618d4352a5c322b.jpg
+  Q115707903:
+    title:
+      fr: Balzac, the Open Sky
+      en: Balzac, the Open Sky
+    painters:
+    - Q313899
+    source: commons.wikimedia.org/Steichen-rodin-balzac-1911.jpg
+    file: art-33a504910392120fdb7f.jpg
+  Q20427908:
+    title:
+      fr: Isadora Duncan au Parthénon, Athènes
+      en: Isadora Duncan in the Parthenon, Athens
+    painters:
+    - Q313899
+    source: commons.wikimedia.org/Edward Jean Steichen - Isadora Duncan in the Parthenon, Athens - Google
+      Art Project.jpg
+    file: art-4f38dd057cf1e0fa2841.jpg
+  Q111822108:
+    title:
+      fr: Road into the Valley -- Moonrise
+      en: Road into the Valley -- Moonrise
+    painters:
+    - Q313899
+    source: commons.wikimedia.org/Edward Steichen (American) - (Road into the Valley -- Moonrise) - Google
+      Art Project.jpg
+    file: art-5f2c50d628efa7f21638.jpg
+  Q104846931:
+    title:
+      fr: The Terminal
+      en: The Terminal
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/The Terminal MET DP232977 (color corrected).jpg
+    file: art-9ef66155d8b2bac8edd4.jpg
+  Q106910965:
+    title:
+      fr: The Hand of Man
+      en: The Hand of Man
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/Alfred Stieglitz - The Hand of Man - Google Art Project (color corrected).jpg
+    file: art-ba61fa117b2c82a975dd.jpg
+  Q104856052:
+    title:
+      fr: From the Back Window - 291
+      en: From the Back Window - 291
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/From the Back Window – 291 MET DT1185.jpg
+    file: art-54ec1be35418c750856e.jpg
+  Q106623519:
+    title:
+      fr: Georgia O'Keeffe - Torso
+      en: Georgia O'Keeffe - Torso
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/Georgia O'Keeffe—Torso MET DP232921.jpg
+    file: art-64e48ab18bf05e888c1a.jpg
+  Q104850540:
+    title:
+      fr: Spring Showers, the Coach
+      en: Spring Showers, the Coach
+    painters:
+    - Q313055
+    source: commons.wikimedia.org/Spring Showers, the Coach MET (color corrected).jpg
+    file: art-24f605092711821fefd7.jpg
+  Q64147453:
+    title:
+      fr: Saint-Cloud
+      en: Saint-Cloud
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget, Saint-Cloud, 1926, NGA 136284.jpg
+    file: art-b8cf062930740d3b1fb5.jpg
+  Q64147438:
+    title:
+      fr: A la Grappe d'Or, 4 place d'Aligre
+      en: A la Grappe d'Or, 4 place d'Aligre
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget, A la Grappe d'Or, 4 place d'Aligre, 1911, NGA 124994.jpg
+    file: art-e86e081e94408b9b8c07.jpg
+  Q64147450:
+    title:
+      fr: Interior of a Working Class Home, rue de Romainville
+      en: Interior of a Working Class Home, rue de Romainville
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget, Interior of a Working Class Home, rue de Romainville,
+      1909-10, NGA 131771.jpg
+    file: art-8c49b3e55a6268bec67b.jpg
+  Q79936333:
+    title:
+      fr: Versailles, fontaine d'Enceladus
+      en: Versailles, Fountain of Enceladus
+    painters:
+    - Q322030
+    source: commons.wikimedia.org/Eugène Atget - Versailles, Fountain of Enceladus - 1985.117 - Cleveland
+      Museum of Art.jpg
+    file: art-e928a46cb442851f0652.jpg
+  Q28584657:
+    title:
+      fr: Icarus, Empire State Building
+      en: Icarus, Empire State Building
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Icarus, Empire State Building MET DP106525.jpg
+    file: art-f38ce6f8d69e612e3b47.jpg
+  Q64157447:
+    title:
+      fr: Addie Card, 12 years old. Spinner in cotton mill, North Pownal, Vermont
+      en: Addie Card, 12 years old. Spinner in cotton mill, North Pownal, Vermont
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Lewis Hine, Addie Card, 12 years old. Spinner in cotton mill, North
+      Pownal, Vermont, 1910, NGA 165230.jpg
+    file: art-d282f9f9d93533faf940.jpg
+  Q64157444:
+    title:
+      fr: Hartford Newsboys
+      en: Hartford Newsboys
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Lewis Hine, Hartford Newsboys, 1909, NGA 115839.jpg
+    file: art-9442182a2974fbed2618.jpg
+  Q110561936:
+    title:
+      fr: Mill Children in Macon
+      en: Mill Children in Macon
+    painters:
+    - Q347194
+    source: commons.wikimedia.org/Mill Children in Macon.jpg
+    file: art-7578ad4b898e6a41e250.jpg
+  Q64158644:
+    title:
+      fr: Bols
+      en: Bowls
+    painters:
+    - Q453839
+    source: commons.wikimedia.org/Bowls, by Paul Strand, 1916.jpg
+    file: art-5b42359f6c1f6a999a5b.jpg
+  Q64158612:
+    title:
+      fr: The White Fence
+      en: The White Fence
+    painters:
+    - Q453839
+    source: commons.wikimedia.org/Paul Strand-Fence.jpg
+    file: art-f90d23840a57b853785d.jpg
+  Q112182539:
+    title:
+      fr: Abstraction, Porch Shadows
+      en: Abstraction, Porch Shadows
+    painters:
+    - Q453839
+    source: commons.wikimedia.org/Paul Strand. Abstraction, Twin Lakes, Connecticut. 1916.jpg
+    file: art-443a2a77407b77bc10f0.jpg
+  Q97356851:
+    title:
+      fr: Lodgepole Pines, Lyell Fork of the Merced River
+      en: Lodgepole Pines, Lyell Fork of the Merced River
+    painters:
+    - Q60809
+    source: commons.wikimedia.org/Lodgepole Pines photo by Ansel Adams.jpg
+    file: art-624f4dd3009c176ba42e.jpg
+  Q85786138:
+    title:
+      fr: Monolith, the Face of Half Dome
+      en: Monolith, the Face of Half Dome
+    painters:
+    - Q60809
+    source: commons.wikimedia.org/Ansel-adams-monolith-the-face-of-half-dome - edit1.jpg
+    file: art-f0c48a60cf33f32fd890.jpg
+  Q97163778:
+    title:
+      fr: Evening, McDonald Lake, Glacier National Park
+      en: Evening, McDonald Lake, Glacier National Park
+    painters:
+    - Q60809
+    source: commons.wikimedia.org/Looking across lake toward mountains, "Evening, McDonald Lake, Glacier
+      National Park," Montana., 1933 - 1942 - NARA - 519861.jpg
+    file: art-6281aae56bf97652cd22.jpg
 painters:
   Q102272:
     name:
@@ -15841,3 +17531,708 @@ painters:
       en: Massimo Stanzione
     born: 1585
     died: 1656
+  Q1065673:
+    name:
+      fr: Charles Nègre
+      en: Charles Nègre
+    born: 1820
+    died: 1880
+  Q131405:
+    name:
+      fr: Louis Daguerre
+      en: Louis Daguerre
+    born: 1787
+    died: 1851
+  Q1371063:
+    name:
+      fr: Timothy O'Sullivan
+      en: Timothy H. O'Sullivan
+    born: 1840
+    died: 1882
+  Q152233:
+    name:
+      fr: Lazar Lissitzky
+      en: El Lissitzky
+    born: 1890
+    died: 1941
+  Q152524:
+    name:
+      fr: Robert Capa
+      en: Robert Capa
+    born: 1913
+    died: 1954
+  Q154599:
+    name:
+      fr: Robert Doisneau
+      en: Robert Doisneau
+    born: 1912
+    died: 1994
+  Q156567:
+    name:
+      fr: Henri Cartier-Bresson
+      en: Henri Cartier-Bresson
+    born: 1908
+    died: 2004
+  Q160448:
+    name:
+      fr: László Moholy-Nagy
+      en: László Moholy-Nagy
+    born: 1895
+    died: 1946
+  Q187850:
+    name:
+      fr: Mathew Brady
+      en: Mathew Benjamin Brady
+    born: 1822
+    died: 1896
+  Q188342:
+    name:
+      fr: Nicéphore Niépce
+      en: Nicéphore Niépce
+    born: 1765
+    died: 1833
+  Q190568:
+    name:
+      fr: Eadweard Muybridge
+      en: Eadweard Muybridge
+    born: 1830
+    died: 1904
+  Q215938:
+    name:
+      fr: Alberto Korda
+      en: Alberto Korda
+    born: 1928
+    died: 2001
+  Q229455:
+    name:
+      fr: Cindy Sherman
+      en: Cindy Sherman
+    born: 1954
+  Q230120:
+    name:
+      fr: Julia Margaret Cameron
+      en: Julia Margaret Cameron
+    born: 1815
+    died: 1879
+  Q230673:
+    name:
+      fr: Dorothea Lange
+      en: Dorothea Lange
+    born: 1895
+    died: 1965
+  Q234608:
+    name:
+      fr: Diane Arbus
+      en: Diane Arbus
+    born: 1923
+    died: 1971
+  Q238364:
+    name:
+      fr: Margarette Bourke-White
+      en: Margaret Bourke-White
+    born: 1904
+    died: 1971
+  Q241754:
+    name:
+      fr: André Kertész
+      en: André Kertész
+    born: 1894
+    died: 1985
+  Q271918:
+    name:
+      fr: Gertrude Käsebier
+      en: Gertrude Käsebier
+    born: 1852
+    died: 1934
+  Q2939083:
+    name:
+      fr: Carleton Watkins
+      en: Carleton Watkins
+    born: 1829
+    died: 1916
+  Q299565:
+    name:
+      fr: William Henry Fox Talbot
+      en: William Henry Fox Talbot
+    born: 1800
+    died: 1877
+  Q312859:
+    name:
+      fr: Yousuf Karsh
+      en: Yousuf Karsh
+    born: 1908
+    died: 2002
+  Q313055:
+    name:
+      fr: Alfred Stieglitz
+      en: Alfred Stieglitz
+    born: 1864
+    died: 1946
+  Q313899:
+    name:
+      fr: Edward Steichen
+      en: Edward Steichen
+    born: 1879
+    died: 1973
+  Q318352:
+    name:
+      fr: Felice Beato
+      en: Felice Beato
+    born: 1832
+    died: 1909
+  Q322030:
+    name:
+      fr: Eugène Atget
+      en: Eugène Atget
+    born: 1857
+    died: 1927
+  Q345666:
+    name:
+      fr: Roger Fenton
+      en: Roger Fenton
+    born: 1819
+    died: 1869
+  Q346988:
+    name:
+      fr: Edward Weston
+      en: Edward Weston
+    born: 1886
+    died: 1958
+  Q347194:
+    name:
+      fr: Lewis Wickes Hine
+      en: Lewis Hine
+    born: 1874
+    died: 1940
+  Q352870:
+    name:
+      fr: Joe Rosenthal
+      en: Joe Rosenthal
+    born: 1911
+    died: 2006
+  Q359815:
+    name:
+      fr: Steve McCurry
+      en: Steve McCurry
+    born: 1950
+  Q3678920:
+    name:
+      fr: Hill & Adamson
+      en: Hill & Adamson
+  Q38082:
+    name:
+      fr: Lewis Carroll
+      en: Lewis Carroll
+    born: 1832
+    died: 1898
+  Q389912:
+    name:
+      fr: William Eggleston
+      en: William Eggleston
+    born: 1939
+  Q40116:
+    name:
+      fr: Nadar
+      en: Nadar
+    born: 1820
+    died: 1910
+  Q445857:
+    name:
+      fr: Weegee
+      en: Weegee
+    born: 1899
+    died: 1968
+  Q453839:
+    name:
+      fr: Paul Strand
+      en: Paul Strand
+    born: 1890
+    died: 1976
+  Q46139:
+    name:
+      fr: Man Ray
+      en: Man Ray
+    born: 1890
+    died: 1976
+  Q497712:
+    name:
+      fr: Andreas Gursky
+      en: Andreas Gursky
+    born: 1955
+  Q515839:
+    name:
+      fr: Peter Henry Emerson
+      en: Peter Henry Emerson
+    born: 1856
+    died: 1936
+  Q550428:
+    name:
+      fr: Jeff Wall
+      en: Jeff Wall
+    born: 1946
+  Q551491:
+    name:
+      fr: William Eugene Smith
+      en: W. Eugene Smith
+    born: 1918
+    died: 1978
+  Q559668:
+    name:
+      fr: Hippolyte Bayard
+      en: Hippolyte Bayard
+    born: 1801
+    died: 1887
+  Q574144:
+    name:
+      fr: Henry Peach Robinson
+      en: Henry Peach Robinson
+    born: 1830
+    died: 1901
+  Q60809:
+    name:
+      fr: Ansel Adams
+      en: Ansel Adams
+    born: 1902
+    died: 1984
+  Q61530:
+    name:
+      fr: August Sander
+      en: August Sander
+    born: 1876
+    died: 1964
+  Q62081:
+    name:
+      fr: Alfred Eisenstaedt
+      en: Alfred Eisenstaedt
+    born: 1898
+    died: 1995
+  Q661176:
+    name:
+      fr: Alexander Gardner
+      en: Alexander Gardner
+    born: 1821
+    died: 1882
+  Q725390:
+    name:
+      fr: Oscar Gustave Rejlander
+      en: Oscar Gustave Rejlander
+    born: 1813
+    died: 1875
+  Q7345653:
+    name:
+      fr: Robert Howlett
+      en: Robert Howlett
+    born: 1831
+    died: 1858
+  Q9095:
+    name:
+      fr: James Clerk Maxwell
+      en: James Clerk Maxwell
+    born: 1831
+    died: 1879
+  Q942472:
+    name:
+      fr: Clarence Hudson White
+      en: Clarence Hudson White
+    born: 1871
+    died: 1925
+  Q978878:
+    name:
+      fr: Francis Frith
+      en: Francis Frith
+    born: 1822
+    died: 1898
+  Q982549:
+    name:
+      fr: Gustave Le Gray
+      en: Gustave Le Gray
+    born: 1820
+    died: 1882
+  Q108886:
+    name:
+      fr: Harrison Schmitt
+      en: Harrison Schmitt
+    born: 1935
+  Q115861634:
+    name:
+      fr: Lana Haroun
+      en: Lana Haroun
+  Q12751808:
+    name:
+      fr: George Skrigin
+      en: Žorž Skrigin
+    born: 1910
+    died: 1997
+  Q127805:
+    name:
+      fr: Herbert Ponting
+      en: Herbert Ponting
+    born: 1870
+    died: 1935
+  Q1373386:
+    name:
+      fr: Philippe Kahn
+      en: Philippe Kahn
+    born: 1952
+  Q1397244:
+    name:
+      fr: Jahangir Razmi
+      en: Jahangir Razmi
+    born: 1947
+  Q141565805:
+    name:
+      fr: Nguyễn Thành Nghệ
+      en: Nguyễn Thành Nghệ
+    born: 1937
+  Q141565986:
+    name:
+      fr: Huỳnh Công Phúc
+      en: Huỳnh Công Phúc
+    born: 1937
+    died: 2009
+  Q1531836:
+    name:
+      fr: Richard Drew
+      en: Richard Drew
+    born: 1946
+  Q158486:
+    name:
+      fr: Eugene Cernan
+      en: Eugene Cernan
+    born: 1934
+    died: 2017
+  Q1615:
+    name:
+      fr: Neil Armstrong
+      en: Neil Armstrong
+    born: 1930
+    died: 2012
+  Q16595090:
+    name:
+      fr: Alice Seeley Harris
+      en: Alice Seeley Harris
+    born: 1870
+    died: 1970
+  Q18612947:
+    name:
+      fr: Taslima Akhter
+      en: Taslima Akhter
+    born: 1974
+  Q19242:
+    name:
+      fr: William Anders
+      en: Bill Anders
+    born: 1933
+    died: 2024
+  Q19599569:
+    name:
+      fr: Arthur Sasse
+      en: Arthur Sasse
+    born: 1899
+    died: 1991
+  Q1964719:
+    name:
+      fr: Dmitri Baltermants
+      en: Dmitry Baltermants
+    born: 1912
+    died: 1990
+  Q19977203:
+    name:
+      fr: Hans Runesson
+      en: Hans Runesson
+    born: 1947
+  Q205707:
+    name:
+      fr: Bradley Cooper
+      en: Bradley Cooper
+    born: 1975
+  Q2073333:
+    name:
+      fr: Pete Souza
+      en: Pete Souza
+    born: 1954
+  Q20900447:
+    name:
+      fr: Nilüfer Demir
+      en: Nilüfer Demir
+    born: 1986
+  Q2122902:
+    name:
+      fr: Jeff Widener
+      en: Jeff Widener
+    born: 1956
+  Q214110:
+    name:
+      fr: David Rubinger
+      en: David Rubinger
+    born: 1924
+    died: 2017
+  Q216070:
+    name:
+      fr: Arnold Genthe
+      en: Arnold Genthe
+    born: 1869
+    died: 1942
+  Q2216589:
+    name:
+      fr: Sam Nzima
+      en: Sam Nzima
+    born: 1934
+    died: 2018
+  Q225283:
+    name:
+      fr: Annie Leibovitz
+      en: Annie Leibovitz
+    born: 1949
+  Q2442116:
+    name:
+      fr: Étienne Carjat
+      en: Étienne Carjat
+    born: 1828
+    died: 1906
+  Q262117:
+    name:
+      fr: H. S. Wong
+      en: H. S. Wong
+    born: 1900
+    died: 1981
+  Q262660:
+    name:
+      fr: Kevin Carter
+      en: Kevin Carter
+    born: 1960
+    died: 1994
+  Q274604:
+    name:
+      fr: Susan Meiselas
+      en: Susan Meiselas
+    born: 1948
+  Q29553099:
+    name:
+      fr: Max Desfor
+      en: Max Desfor
+    born: 1913
+    died: 2018
+  Q29937072:
+    name:
+      fr: Sam Shere
+      en: Sam Shere
+    born: 1905
+    died: 1982
+  Q312786:
+    name:
+      fr: Robert Mapplethorpe
+      en: Robert Mapplethorpe
+    born: 1946
+    died: 1989
+  Q313543:
+    name:
+      fr: Ronald Evans
+      en: Ronald Evans
+    born: 1933
+    died: 1990
+  Q352341:
+    name:
+      fr: Joe O$Donnell
+      en: Joe O’Donnell
+    born: 1922
+    died: 2007
+  Q361163:
+    name:
+      fr: Evgueni Khaldei
+      en: Yevgeny Khaldei
+    born: 1916
+    died: 1997
+  Q362337:
+    name:
+      fr: Nick Ut
+      en: Nick Ut
+    born: 1951
+  Q365682:
+    name:
+      fr: Gordon Parks
+      en: Gordon Parks
+    born: 1912
+    died: 2006
+  Q379211:
+    name:
+      fr: Jacob Riis
+      en: Jacob Riis
+    born: 1849
+    died: 1914
+  Q4117001:
+    name:
+      fr: Ivan Frederick
+      en: Ivan Frederick
+    born: 1966
+  Q433128:
+    name:
+      fr: Edward Sheriff Curtis
+      en: Edward S. Curtis
+    born: 1868
+    died: 1952
+  Q466946:
+    name:
+      fr: Tina Modotti
+      en: Tina Modotti
+    born: 1896
+    died: 1942
+  Q496027:
+    name:
+      fr: Eddie Adams
+      en: Eddie Adams
+    born: 1933
+    died: 2004
+  Q503335:
+    name:
+      fr: Andres Serrano
+      en: Andres Serrano
+    born: 1950
+  Q5128984:
+    name:
+      fr: Claude P. Dettloff
+      en: Claude P. Dettloff
+    born: 1899
+    died: 1978
+  Q515461:
+    name:
+      fr: Eugène Disdéri
+      en: Eugène Disdéri
+    born: 1819
+    died: 1889
+  Q55437350:
+    name:
+      fr: Charles Levy
+      en: Charles Levy
+    born: 1918
+    died: 1997
+  Q5944708:
+    name:
+      fr: Peter Leibing
+      en: Peter Leibing
+    born: 1941
+    died: 2008
+  Q6233120:
+    name:
+      fr: John Filo
+      en: John Filo
+    born: 1948
+  Q65454:
+    name:
+      fr: Erich Salomon
+      en: Erich Salomon
+    born: 1886
+    died: 1944
+  Q65707:
+    name:
+      fr: Horst P. Horst
+      en: Horst P. Horst
+    born: 1906
+    died: 1999
+  Q697096:
+    name:
+      fr: Cecil Beaton
+      en: Cecil Beaton
+    born: 1904
+    died: 1980
+  Q702625:
+    name:
+      fr: Marc Riboud
+      en: Marc Riboud
+    born: 1923
+    died: 2016
+  Q704572:
+    name:
+      fr: Philippe Halsman
+      en: Philippe Halsman
+    born: 1906
+    died: 1979
+  Q708491:
+    name:
+      fr: Martin Munkácsi
+      en: Martin Munkácsi
+    born: 1896
+    died: 1963
+  Q7087144:
+    name:
+      fr: Olive Cotton
+      en: Olive Cotton
+    born: 1911
+    died: 2003
+  Q709400:
+    name:
+      fr: Max Alpert
+      en: Max Alpert
+    born: 1899
+    died: 1980
+  Q711226:
+    name:
+      fr: Arthur Rothstein
+      en: Arthur Rothstein
+    born: 1915
+    died: 1985
+  Q736862:
+    name:
+      fr: John Thomson
+      en: John Thomson
+    born: 1837
+    died: 1921
+  Q77347:
+    name:
+      fr: Gerda Taro
+      en: Gerda Taro
+    born: 1910
+    died: 1937
+  Q79110:
+    name:
+      fr: Rudolf Koppitz
+      en: Rudolf Koppitz
+    born: 1884
+    died: 1936
+  Q79764336:
+    name:
+      fr: Kurt Strumpf
+      en: Kurt Strumpf
+    died: 2014
+  Q79765844:
+    name:
+      fr: David Jackson
+      en: David Jackson
+    born: 1922
+    died: 1966
+  Q84613:
+    name:
+      fr: Richard Peter
+      en: Richard Peter
+    born: 1895
+    died: 1977
+  Q85719:
+    name:
+      fr: Ilse Bing
+      en: Ilse Bing
+    born: 1899
+    died: 1998
+  Q9342630:
+    name:
+      fr: Stanislaw Mucha
+      en: Stanisław Mucha
+    born: 1895
+    died: 1976
+  Q939537:
+    name:
+      fr: Francis Meadow Sutcliffe
+      en: Francis Meadow Sutcliffe
+    born: 1853
+    died: 1941
+  Q952789:
+    name:
+      fr: Malcolm Browne
+      en: Malcolm Browne
+    born: 1931
+    died: 2012
+  Q958587:
+    name:
+      fr: Frank Hurley
+      en: Frank Hurley
+    born: 1885
+    died: 1962

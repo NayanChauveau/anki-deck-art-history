@@ -7,6 +7,7 @@
 # events       : les jalons qui aident à dater une photo (une année chacun, toutes différentes).
 # photographers: les photographes qui ont leurs propres cartes (id = élément Wikidata), avec leur
 #                courant principal, leur pays et une anecdote.
+# creator_names: corrections des noms de photographes venus de Wikidata (jamais un peintre).
 # styles       : les indices qui trahissent le regard de chaque photographe entraîné.
 # photos       : les photos célèbres (id = élément Wikidata de la photo elle-même, permanent), moitié
 #                art (kind: art), moitié histoire (kind: history). Titre français usuel, date, courant,
@@ -291,7 +292,7 @@ movements:
     en: Richard Avedon
   - fr: Irving Penn
     en: Irving Penn
-  emblem: Q3038278
+  emblem: Q92731208
 - id: photographie-de-rue
   name:
     fr: Photographie de rue
@@ -944,23 +945,6 @@ photographers:
       fr: Rescapé du génocide arménien, il arriva au Canada à 16 ans et apprit le métier chez son oncle photographe.
       en: A survivor of the Armenian genocide, he reached Canada at 16 and learned the trade from his photographer
         uncle.
-  Q305497:
-    name: Richard Avedon
-    movement: portrait-et-mode
-    country: *id003
-    anecdote:
-      fr: Photographe de Harper's Bazaar, il inspira le héros de la comédie musicale Funny Face, joué par Fred Astaire.
-      en: A Harper's Bazaar photographer, he inspired the hero of the musical Funny Face, played by Fred Astaire.
-  Q467574:
-    name: Robert Frank
-    movement: photographie-de-rue
-    country:
-      fr: Suisse et États-Unis
-      en: Switzerland and United States
-    anecdote:
-      fr: Pour son livre Les Américains, il prit environ 27 000 photos en traversant les États-Unis et n'en garda
-        que 83.
-      en: For his book The Americans he took about 27,000 pictures crossing the United States and kept only 83.
   Q234608:
     name: Diane Arbus
     movement: photographie-de-rue
@@ -1021,16 +1005,37 @@ photographers:
     anecdote:
       fr: Il passa en Afghanistan en 1979 déguisé en habits locaux, ses pellicules cousues dans ses vêtements.
       en: He crossed into Afghanistan in 1979 in local dress, with his film sewn into his clothes.
-  Q781717:
-    name: Malick Sidibé
-    movement: portrait-et-mode
-    country:
-      fr: Mali
-      en: Mali
-    anecdote:
-      fr: Premier photographe à recevoir un Lion d'or de la Biennale de Venise pour l'ensemble de son œuvre, en
-        2007.
-      en: The first photographer to receive a Venice Biennale Golden Lion for lifetime achievement, in 2007.
+creator_names:
+  Q238364:
+    fr: Margaret Bourke-White
+    en: Margaret Bourke-White
+  Q152233:
+    fr: El Lissitzky
+    en: El Lissitzky
+  Q347194:
+    fr: Lewis Hine
+    en: Lewis Hine
+  Q551491:
+    fr: W. Eugene Smith
+    en: W. Eugene Smith
+  Q942472:
+    fr: Clarence H. White
+    en: Clarence H. White
+  Q187850:
+    fr: Mathew Brady
+    en: Mathew Brady
+  Q352341:
+    fr: Joe O'Donnell
+    en: Joe O'Donnell
+  Q433128:
+    fr: Edward S. Curtis
+    en: Edward S. Curtis
+  Q12751808:
+    fr: Žorž Skrigin
+    en: Žorž Skrigin
+  Q9342630:
+    fr: Stanisław Mucha
+    en: Stanisław Mucha
 styles:
   Q230120:
     fr: Gros plans flous à dessein, lumière latérale dramatique, modèles en costumes de légende ou d'allégorie.
@@ -2645,19 +2650,6 @@ photos:
     fr: 'La jeune reine en manteau d''hermine devant un décor peint de Westminster : Beaton fait d''elle une icône
       de conte.'
     en: 'The young queen in ermine before a painted backdrop of Westminster: Beaton makes her a fairy-tale icon.'
-- id: Q3038278
-  title:
-    fr: Dovima et les éléphants
-    en: Dovima with Elephants
-  date: '1955'
-  movement: portrait-et-mode
-  kind: art
-  context:
-    fr: Paris, Cirque d'Hiver, pour Harper's Bazaar
-    en: Paris, Cirque d'Hiver, for Harper's Bazaar
-  note:
-    fr: 'Le mannequin en robe Dior entre deux éléphants enchaînés : l''élégance contre la force brute.'
-    en: 'The model in a Dior gown between two chained elephants: elegance against brute force.'
 - id: Q10544831
   title:
     fr: More Demi Moore
