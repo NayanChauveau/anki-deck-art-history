@@ -388,7 +388,11 @@ def test_style_cards():
     built = cards(level=STYLE_LEVEL, catalog=STYLE_CATALOG)
     style = built["style-painter::Q11"]
     assert style.module == "style"
-    assert style.question == "Œuvre moins connue : qui l'a peinte ?"
+    assert style.question == "Autre œuvre : qui l'a peinte ?"
+    assert (
+        cards("en", level=STYLE_LEVEL, catalog=STYLE_CATALOG)["style-painter::Q11"].question
+        == "Another work: who painted it?"
+    )
     assert style.answer == "Peintre"
     assert style.details == ["« T11 »", "Mouvement : Renaissance", "Touche douce."]
     pair = built["style-pair::peintre-autre"]
@@ -702,3 +706,61 @@ def test_painter_dates_can_be_corrected_in_the_selection():
     assert built["painter-origin::Q2"].answer == "Italy · born 1450"
     with pytest.raises(ValueError, match="living"):
         Level.model_validate({**LEVEL, "key_painters": {"Q2": {**living, "died": 2000}}})
+
+
+def test_reading_templates_follow_gender_and_number():
+    agathe = {
+        "id": "agathe",
+        "name": {"fr": "Sainte Agathe", "en": "Saint Agatha"},
+        "attribute": {"fr": "Ses seins", "en": "Her breasts"},
+        "feminine": True,
+    }
+    fleurs = {
+        "id": "fleurs",
+        "symbol": {"fr": "Des fleurs fanées", "en": "Wilting flowers"},
+        "meaning": {"fr": "Le temps", "en": "Time"},
+        "plural": True,
+    }
+    level = {
+        **READING_LEVEL,
+        "saints": [*READING_LEVEL["saints"], agathe],
+        "symbols": [*READING_LEVEL["symbols"], fleurs],
+    }
+    fr = cards(level=level, catalog=STYLE_CATALOG)
+    assert (
+        fr["saint-attribute::pierre"].question == "Saint Pierre : à quel attribut le reconnaît-on ?"
+    )
+    assert (
+        fr["saint-attribute::agathe"].question
+        == "Sainte Agathe : à quel attribut la reconnaît-on ?"
+    )
+    assert fr["attribute-saint::agathe"].question == "Quelle sainte ? Ses seins"
+    assert fr["symbol-meaning::fleurs"].question == (
+        "Que symbolisent « des fleurs fanées » dans un tableau ?"
+    )
+    en = cards("en", level=level, catalog=STYLE_CATALOG)
+    assert en["saint-attribute::pierre"].question == "Saint Peter: which attribute identifies him?"
+    assert en["saint-attribute::agathe"].question == "Saint Agatha: which attribute identifies her?"
+    assert en["attribute-saint::agathe"].question == "Which saint? Her breasts"
+    assert (
+        en["symbol-meaning::fleurs"].question == "What do wilting flowers symbolise in a painting?"
+    )
+
+
+def test_reaction_question_fits_a_context():
+    assert cards(level=STEP_12)["movement-reaction::renaissance"].question == (
+        "Renaissance : en réaction à quoi, dans quel contexte ?"
+    )
+    assert cards("en", level=STEP_12)["movement-reaction::renaissance"].question == (
+        "Renaissance: reacting to what, in what context?"
+    )
+
+
+def test_a_circa_decade_reads_as_the_decade():
+    level = {**LEVEL, "works": [{**WORK, "date": "1530-1539"}]}
+    assert cards(level=level)["work-date::Q1"].answer == "années 1530"
+    assert cards("en", level=level)["work-date::Q1"].answer == "1530s"
+    exact = {**LEVEL, "works": [{**WORK, "date": "1530-1539", "circa": False}]}
+    assert cards(level=exact)["work-date::Q1"].answer == "1530–1539"
+    other = {**LEVEL, "works": [{**WORK, "date": "1530-1540"}]}
+    assert cards(level=other)["work-date::Q1"].answer == "v. 1530–1540"

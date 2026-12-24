@@ -163,6 +163,7 @@ class Saint(Strict):
     id: str
     name: Label
     attribute: Label
+    feminine: bool = False  # « Sainte Agathe : à quel attribut la reconnaît-on ? »
 
 
 class Genre(Strict):
@@ -178,6 +179,7 @@ class Symbol(Strict):
     id: str
     symbol: Label
     meaning: Label
+    plural: bool = False  # « Que symbolisent « des fleurs fanées »… »
 
 
 class Term(Strict):

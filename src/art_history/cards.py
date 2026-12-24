@@ -39,6 +39,7 @@ Step 1.3:
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 
 from art_history import media
@@ -109,6 +110,10 @@ class Writer:
         return self.text["title"].format(title=title)
 
     def date(self, work: Work) -> str:
+        """« 1503–1519 », « v. 1500 »; a circa decade (1530-1539) reads « années 1530 »."""
+        decade = re.fullmatch(r"(\d*)0-(\d*)9", work.date)
+        if work.circa and decade and decade.group(1) == decade.group(2):
+            return self.text["decade"].format(decade=decade.group(1) + "0")
         date = work.date.replace("-", "–")
         return self.text["circa"].format(date=date) if work.circa else date
 
@@ -551,6 +556,10 @@ def style_cards(level: Level, w: Writer) -> list[Card]:
     return cards
 
 
+def gendered(key: str, feminine: bool) -> str:
+    return key + "_f" if feminine else key
+
+
 def lower_first(text: str) -> str:
     return text[:1].lower() + text[1:]
 
@@ -607,7 +616,9 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
             card(
                 kind="saint-attribute",
                 key=saint.id,
-                question=w.text["saint_attribute"].format(name=saint.name[lang]),
+                question=w.text[gendered("saint_attribute", saint.feminine)].format(
+                    name=saint.name[lang]
+                ),
                 answer=saint.attribute[lang],
                 details=[],
                 **text,
@@ -617,7 +628,9 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
             card(
                 kind="attribute-saint",
                 key=saint.id,
-                question=w.text["attribute_saint"].format(attribute=saint.attribute[lang]),
+                question=w.text[gendered("attribute_saint", saint.feminine)].format(
+                    attribute=saint.attribute[lang]
+                ),
                 answer=saint.name[lang],
                 details=[],
                 **text,
@@ -665,7 +678,9 @@ def reading_cards(level: Level, w: Writer) -> list[Card]:
             card(
                 kind="symbol-meaning",
                 key=symbol.id,
-                question=w.text["symbol_meaning"].format(symbol=lower_first(symbol.symbol[lang])),
+                question=w.text[
+                    "symbol_meaning_plural" if symbol.plural else "symbol_meaning"
+                ].format(symbol=lower_first(symbol.symbol[lang])),
                 answer=symbol.meaning[lang],
                 details=[],
                 **text,
