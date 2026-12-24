@@ -265,7 +265,8 @@ def painter_cards(level: Level, works: list[Work], painters, w: Writer) -> list[
         if unknown := [h for h in painter.highlights if h not in by_id]:
             raise ValueError(f"{key}: highlights not painted by them: {unknown}")
         major = [by_id[h] for h in painter.highlights]
-        major += [x for x in own if x not in major]
+        if not painter.highlights_only:
+            major += [x for x in own if x not in major]
         life = w.lifespan(key)
         movement = level.movement(painter.movement).name[lang]
         common = dict(

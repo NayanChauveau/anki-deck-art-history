@@ -97,6 +97,13 @@ class KeyPainter(Person):
     country: Label | None = None  # Where they worked (step 1.4).
     anecdote: Label | None = None  # One memorable fact (step 1.4).
     highlights: list[QID] = []  # Their works of the level named first among the major works.
+    highlights_only: bool = False  # The major works are the highlights alone (near-twin titles).
+
+    @model_validator(mode="after")
+    def only_with_highlights(self):
+        if self.highlights_only and len(self.highlights) < 2:
+            raise ValueError("highlights_only needs at least two highlights")
+        return self
 
 
 class SelfPortrait(Strict):

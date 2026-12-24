@@ -775,6 +775,15 @@ def test_highlights_lead_the_major_works():
     assert works.back_images[0].endswith("art-Q6.jpg")
     with pytest.raises(ValueError, match="highlights"):
         Level.model_validate({**level, "key_painters": {"Q2": {**painter, "highlights": ["Q99"]}}})
+    only = {**painter, "highlights": ["Q6", "Q5"], "highlights_only": True}
+    works = cards(level={**level, "key_painters": {"Q2": only}}, catalog=catalog)[
+        "painter-works::Q2"
+    ]
+    assert works.answer == "« Troisième » · « Second »"
+    with pytest.raises(ValueError, match="highlights_only"):
+        Level.model_validate(
+            {**level, "key_painters": {"Q2": {**painter, "highlights_only": True}}}
+        )
 
 
 def test_movement_examples_take_one_work_per_painter_unless_chosen():
