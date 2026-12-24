@@ -13,7 +13,10 @@ from typing import Literal
 import yaml
 from pydantic import ValidationInfo, model_validator
 
-from art_history.selection import QID, Event, Label, Labels, Pair, Strict, TrainingWork
+from art_history.cards import WIKIDATA, Card, Writer, image_of
+from art_history.catalog import Catalog
+from art_history.locales import Edition
+from art_history.selection import QID, Event, Label, Labels, Level, Pair, Strict, TrainingWork
 
 
 class PhotoMovement(Strict):
@@ -128,3 +131,201 @@ def load_photo(root: Path, painting_movements: set[str]) -> PhotoBranch | None:
         return None
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     return PhotoBranch.model_validate(data, context={"painting_movements": set(painting_movements)})
+
+
+def photo_card(module: str, kind: str, key: str, **fields) -> Card:
+    return Card(id=f"{kind}::{key}", level=1, module=module, kind=kind, branch="photo", **fields)
+
+
+def photo_cards(
+    branch: PhotoBranch, catalog: Catalog, edition: Edition, painting_levels: list[Level]
+) -> list[Card]:
+    """The cards of the branch, module by module; a card and its reverse are never neighbours."""
+    w = Writer(catalog, edition, painting_levels)
+    w.names = {**w.names, **branch.creator_names}
+    return [*photos_cards(branch, w), *photographers_cards(branch, w)]
+
+
+def photographer_of(photo: Photo, w: Writer) -> str:
+    if photo.photographer_name:
+        return photo.photographer_name[w.lang]
+    return w.text["and"].join(w.name(p) for p in w.catalog.works[photo.id].painters)
+
+
+def photos_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
+    """Photographer, title, date, then (last) the photo recalled from its title."""
+    lang = w.lang
+    rank = {m.id: i for i, m in enumerate(branch.movements)}
+    movements = {m.id: m for m in branch.movements}
+    photos = sorted(branch.photos, key=lambda p: (rank[p.movement], p.start))
+    groups: dict[str, list[Card]] = {
+        k: [] for k in ("photo-photographer", "photo-title", "photo-date", "photo-recall")
+    }
+    for photo in photos:
+        title = w.quoted(photo.title[lang])
+        who = photographer_of(photo, w)
+        movement = w.text["movement"].format(value=movements[photo.movement].name[lang])
+        image, sources = image_of(w, photo)
+        tags = (f"photo-kind::{photo.kind}", f"movement::{photo.movement}")
+        common = dict(module="photos", key=photo.id, sources=sources, tags=tags)
+        groups["photo-photographer"].append(
+            photo_card(
+                kind="photo-photographer",
+                question=w.text["who_photographed"],
+                answer=who,
+                details=[title, w.date(photo), movement],
+                image=image,
+                **common,
+            )
+        )
+        groups["photo-title"].append(
+            photo_card(
+                kind="photo-title",
+                question=w.text["what_photo"],
+                answer=title,
+                details=[
+                    who,
+                    w.text["context"].format(value=photo.context[lang]),
+                    photo.note[lang],
+                ],
+                image=image,
+                **common,
+            )
+        )
+        groups["photo-date"].append(
+            photo_card(
+                kind="photo-date",
+                question=w.text["photo_date"],
+                answer=w.date(photo),
+                details=[title, who],
+                image=image,
+                **common,
+            )
+        )
+        groups["photo-recall"].append(
+            photo_card(
+                kind="photo-recall",
+                question=w.text["photo_recall"].format(title=title, photographer=who),
+                answer=w.date(photo),
+                details=[movement, w.text["context"].format(value=photo.context[lang])],
+                image=None,
+                back_images=(image,),
+                **common,
+            )
+        )
+    return [c for group in groups.values() for c in group]
+
+
+def photographers_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
+    lang = w.lang
+    rank = {m.id: i for i, m in enumerate(branch.movements)}
+    movements = {m.id: m for m in branch.movements}
+    people = sorted(
+        branch.photographers.items(),
+        key=lambda item: (rank[item[1].movement], w.catalog.painters[item[0]].born or 0),
+    )
+    photos = sorted(branch.photos, key=lambda p: (rank[p.movement], p.start))
+    kinds: dict[str, list[Card]] = {
+        k: [] for k in ("photographer-origin", "photographer-works", "photographer-anecdote")
+    }
+    for key, person in people:
+        name = w.name(key)
+        life = w.lifespan(key)
+        movement = movements[person.movement].name[lang]
+        own = [p for p in photos if key in w.catalog.works[p.id].painters]
+        common = dict(
+            module="photographers",
+            key=key,
+            image=None,
+            sources=[WIKIDATA + key],
+            tags=(f"movement::{person.movement}",),
+        )
+        if person.country:
+            kinds["photographer-origin"].append(
+                photo_card(
+                    kind="photographer-origin",
+                    question=w.text["photographer_origin"].format(name=name),
+                    answer=" · ".join(x for x in (person.country[lang], life, movement) if x),
+                    details=[],
+                    **common,
+                )
+            )
+        if len(own) >= 2:
+            shown = [(p, image_of(w, p)) for p in own[:3]]
+            kinds["photographer-works"].append(
+                photo_card(
+                    kind="photographer-works",
+                    question=w.text["photographer_works"].format(name=name),
+                    answer=" · ".join(w.quoted(p.title[lang]) for p, _ in shown),
+                    details=[movement],
+                    back_images=tuple(i for _, (i, _) in shown),
+                    **{**common, "sources": [s for _, (_, ss) in shown for s in ss]},
+                )
+            )
+        if person.anecdote:
+            kinds["photographer-anecdote"].append(
+                photo_card(
+                    kind="photographer-anecdote",
+                    question=w.text["photographer_anecdote"].format(text=person.anecdote[lang]),
+                    answer=name,
+                    details=[movement],
+                    **common,
+                )
+            )
+    return [c for group in kinds.values() for c in group] + style_photo_cards(branch, w)
+
+
+def style_photo_cards(branch: PhotoBranch, w: Writer) -> list[Card]:
+    """Training photos in rounds (one per photographer), then the confusable pairs."""
+    lang = w.lang
+    movements = {m.id: m for m in branch.movements}
+    by_person: dict[str, list[TrainingWork]] = {}
+    for t in branch.training:
+        by_person.setdefault(t.painter, []).append(t)
+    rounds = max((len(v) for v in by_person.values()), default=0)
+    ordered = [v[i] for i in range(rounds) for v in by_person.values() if i < len(v)]
+    cards = []
+    for t in ordered:
+        image, sources = image_of(w, t)
+        cards.append(
+            photo_card(
+                module="photographers",
+                kind="photo-style",
+                key=t.id,
+                question=w.text["photo_style"],
+                answer=w.name(t.painter),
+                details=[
+                    w.quoted(t.title[lang]),
+                    w.text["movement"].format(value=movements[t.movement].name[lang]),
+                    branch.styles[t.painter][lang],
+                ],
+                image=image,
+                sources=sources,
+                tags=(f"movement::{t.movement}",),
+            )
+        )
+    training = {t.id: t for t in branch.training}
+    for pair in branch.pairs:
+        left, right = (training[i] for i in pair.works)
+        names = sorted([w.name(left.painter), w.name(right.painter)])
+        left_image, left_sources = image_of(w, left)
+        right_image, right_sources = image_of(w, right)
+        cards.append(
+            photo_card(
+                module="photographers",
+                kind="photo-pair",
+                key=pair.id,
+                question=w.text["photo_pair"].format(a=names[0], b=names[1]),
+                answer=w.text["left_right"].format(
+                    left=w.name(left.painter), right=w.name(right.painter)
+                ),
+                details=[
+                    w.quoted(left.title[lang]) + " · " + w.quoted(right.title[lang]),
+                    pair.clue[lang],
+                ],
+                image=left_image,
+                second_image=right_image,
+                sources=left_sources + right_sources,
+            )
+        )
+    return cards

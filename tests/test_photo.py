@@ -174,3 +174,116 @@ def test_load_photo_reads_the_file(tmp_path):
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "photo-1.yml").write_text(yaml.safe_dump(PHOTO_BRANCH), encoding="utf-8")
     assert load_photo(tmp_path, {"surrealisme"}).level == 1
+
+
+# --- cards ---------------------------------------------------------------------------------
+
+from art_history.catalog import Catalog  # noqa: E402
+from art_history.locales import EDITIONS  # noqa: E402
+from art_history.photo import photo_cards  # noqa: E402
+
+CATALOG = Catalog.model_validate(
+    {
+        "works": {
+            "Q1": {"title": L("Baiser"), "painters": ["Q10"], "file": "art-1.jpg"},
+            "Q2": {"title": L("Milicien"), "painters": ["Q12"], "file": "art-2.jpg"},
+            "Q20": {"title": L("t20"), "painters": ["Q10"], "file": "art-20.jpg"},
+            "Q21": {"title": L("t21"), "painters": ["Q11"], "file": "art-21.jpg"},
+        },
+        "painters": {
+            "Q10": {"name": L("Robert Doisneau"), "born": 1912, "died": 1994},
+            "Q11": {"name": L("Man Ray"), "born": 1890, "died": 1976},
+            "Q12": {"name": L("Robert Capa"), "born": 1913, "died": 1954},
+        },
+    }
+)
+
+
+def cards(lang="fr"):
+    data = copy.deepcopy(PHOTO_BRANCH)
+    data["photographers"]["Q10"].update(
+        country=L("France", "France"), anecdote=L("Il photographiait Paris")
+    )
+    data["photos"].append(
+        {
+            "id": "Q3",
+            "title": L("Troisième"),
+            "date": "1955",
+            "movement": "humaniste",
+            "kind": "art",
+            "context": L("Ailleurs"),
+            "note": L("n"),
+            "photographer_name": L("Doisneau"),
+            "image": "commons.wikimedia.org/x.jpg",
+        }
+    )
+    data["photos"][0]["circa"] = True
+    cat = copy.deepcopy(CATALOG.model_dump())
+    cat["works"]["Q3"] = {"title": L("Troisième"), "painters": ["Q10"], "file": "art-3.jpg"}
+    return photo_cards(validate(data), Catalog.model_validate(cat), EDITIONS[lang], [])
+
+
+def by_id(lang="fr"):
+    return {c.id: c for c in cards(lang)}
+
+
+def test_each_photo_has_four_cards():
+    c = by_id()
+    for kind in ("photo-photographer", "photo-title", "photo-date", "photo-recall"):
+        assert f"{kind}::Q1" in c
+        assert c[f"{kind}::Q1"].branch == "photo"
+        assert c[f"{kind}::Q1"].module == "photos"
+    recall = c["photo-recall::Q1"]
+    assert recall.image is None and recall.back_images
+    assert c["photo-photographer::Q1"].answer == "Robert Doisneau"
+    assert c["photo-date::Q1"].answer == "v. 1950"
+
+
+def test_photo_card_and_its_reverse_are_not_neighbours():
+    ids = [c.id for c in cards()]
+    for i, cid in enumerate(ids[:-1]):
+        if cid.startswith("photo-title::"):
+            assert ids[i + 1] != "photo-recall::" + cid.split("::")[1]
+    titles = [i for i, c in enumerate(ids) if c.startswith("photo-title::")]
+    recalls = [i for i, c in enumerate(ids) if c.startswith("photo-recall::")]
+    assert max(titles) < min(recalls)
+    modules = [c.module for c in cards()]
+    assert modules.index("photographers") > max(i for i, m in enumerate(modules) if m == "photos")
+
+
+def test_photographer_cards():
+    c = by_id()
+    assert "France" in c["photographer-origin::Q10"].answer
+    assert "1912–1994" in c["photographer-origin::Q10"].answer
+    assert 2 <= len(c["photographer-works::Q10"].back_images) <= 3
+    assert "photographer-origin::Q11" not in c  # no country
+    assert "photographer-anecdote::Q11" not in c
+    assert "photographer-works::Q11" not in c  # fewer than two photos
+    assert c["photographer-anecdote::Q10"].answer == "Robert Doisneau"
+
+
+def test_style_and_pair_cards():
+    c = by_id()
+    assert c["photo-style::Q20"].answer == "Robert Doisneau"
+    assert "Scènes de rue" in c["photo-style::Q20"].details
+    pair = c["photo-pair::p1"]
+    assert pair.image and pair.second_image and pair.module == "photographers"
+
+
+def test_photo_tags():
+    c = by_id()
+    assert "photo-kind::history" in c["photo-title::Q2"].tags
+    assert "photo-kind::art" in c["photo-title::Q1"].tags
+    assert "movement::humaniste" in c["photo-date::Q2"].tags
+    assert c["photo-title::Q2"].answer == "« Le Milicien mourant »"
+    assert c["photo-photographer::Q2"].answer == "Robert Capa"
+
+
+def test_photo_texts_in_both_languages():
+    keys = (
+        "who_photographed what_photo photo_date photo_recall photographer_origin "
+        "photographer_works photographer_anecdote photo_style photo_pair context"
+    ).split()
+    for edition in EDITIONS.values():
+        assert all(k in edition.text for k in keys)
+    assert [c.id for c in cards("fr")] == [c.id for c in cards("en")]
