@@ -506,3 +506,21 @@ def test_photo_needs_a_known_photographer():
     data = copy.deepcopy(PHOTO_BRANCH)
     data["photos"][0]["photographer_name"] = L("Anonyme")
     check_shared_creators([SURREALISM], validate(data), cat)
+
+
+def test_fetch_reads_the_photographer_property(monkeypatch, tmp_path):
+    """Wikidata names a photograph's author with P14574 (photographer), not P170 (creator)."""
+    asked = {}
+
+    def claims(ids, props):
+        asked.update(props)
+        return {"Q1": {"creator": ["Q10"]}} if "P18" in props else {}
+
+    monkeypatch.setattr(catalog_module.wikidata, "claims", claims)
+    monkeypatch.setattr(catalog_module.wikidata, "labels", lambda ids: {i: L(i) for i in ids})
+    monkeypatch.setattr(catalog_module, "articles", lambda ids: {})
+    monkeypatch.setattr(catalog_module.media, "usable_image", lambda *a: "commons/x.jpg")
+    monkeypatch.setattr(catalog_module.media, "host_file", lambda *a: "art-1.jpg")
+    result = catalog_module.fetch([validate(PHOTO_BRANCH)], tmp_path, tmp_path, report=print)
+    assert asked["P14574"] == asked["P170"] == "creator"
+    assert result.works["Q1"].painters == ["Q10"]

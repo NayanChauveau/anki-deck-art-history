@@ -105,7 +105,8 @@ def fetch(
     ids = [w.id for w in works]
     claims: dict[str, dict[str, list[str]]] = {}
     for chunk in batches(ids):
-        claims |= wikidata.claims(chunk, {"P170": "creator", "P18": "image"})
+        # A photograph names its author with P14574 (photographer), a painting with P170.
+        claims |= wikidata.claims(chunk, {"P170": "creator", "P14574": "creator", "P18": "image"})
     creators = {
         c for key in ids for c in claims.get(key, {}).get("creator", []) if re.fullmatch(r"Q\d+", c)
     }
