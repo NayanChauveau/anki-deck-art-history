@@ -1,5 +1,7 @@
 # Histoire de l'art — Anki et Engrami
 
+[![Follow on Engrami](https://engrami.app/badge/nayan/art-history.svg)](https://engrami.app/fr/d/nayan/art-history)
+
 Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto au pop art, puis
 la photographie. Le deck se suit par branches et par niveaux, comme un cursus ; la vision
 complète est dans [la feuille de route](docs/ROADMAP.md).
