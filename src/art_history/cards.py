@@ -66,6 +66,7 @@ class Card:
     back_images: tuple[str, ...] = ()  # Shown on the back only (a painter's major works).
     branch: str = "painting"  # "painting", "photo" or "sculpture".
     answer_image: str | None = None  # The answer is this image (a photo recalled from its title).
+    answer_list: tuple[tuple[str, str], ...] = ()  # Shown in place of `answer`: (title, author).
 
 
 def roman(n: int) -> str:
@@ -786,11 +787,13 @@ def museum_cards(level: Level, works: list[Work], w: Writer) -> list[Card]:
         )
         shown = [by_id[i] for i in museum.highlights]
         pictures = [image_of(w, x) for x in shown[:2]]
+        listed = tuple((w.quoted(w.title(x)), w.painter(x)) for x in shown)
         highlights.append(
             card(
                 kind="museum-works",
                 question=w.text["museum_works"].format(museum=name),
-                answer=" · ".join(w.quoted(w.title(x)) for x in shown),
+                answer=" · ".join(f"{title} — {painter}" for title, painter in listed),
+                answer_list=listed,
                 details=[museum.city[lang]],
                 back_images=tuple(image for image, _ in pictures),
                 sources=[source for _, sources in pictures for source in sources],

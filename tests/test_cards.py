@@ -666,7 +666,12 @@ def test_museum_cards_and_tags():
     assert built["museum-city::musee"].answer == "Paris"
     assert built["museum-city::musee"].details == ["1 œuvres du niveau y sont conservées"]
     highlights = built["museum-works::musee"]
-    assert highlights.answer == "« Tableau »" and len(highlights.back_images) == 1
+    assert len(highlights.back_images) == 1
+    assert highlights.answer_list == (("« Tableau »", "Peintre"),)
+    assert highlights.answer == "« Tableau » — Peintre"
+    shown = fields(highlights)[3]
+    assert shown.startswith('<span style="display:block') and ">« Tableau »<span" in shown
+    assert ">Peintre</span></span>" in shown
     held = built["work-museum::Q1"]
     assert held.question == "Où peut-on voir cette œuvre ?" and held.answer == "Musée, Paris"
     assert "work-museum::Q5" not in built

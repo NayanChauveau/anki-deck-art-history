@@ -58,6 +58,14 @@ def fields(card: Card) -> list[str]:
         frame = '<div class="two">{}</div>' if len(card.back_images) > 1 else "{}"
         details = f'<div class="artwork">{frame.format(back)}</div>' + details
     answer = html.escape(card.answer)
+    if card.answer_list:
+        # One work per line, its author smaller below (inline styles: the notetype CSS is fixed).
+        answer = "".join(
+            f'<span style="display:block;margin:.35em 0">{html.escape(title)}'
+            f'<span style="display:block;font-size:.62em;font-weight:normal;opacity:.75">'
+            f"{html.escape(author)}</span></span>"
+            for title, author in card.answer_list
+        )
     if card.answer_image:
         url = html.escape(card.answer_image, quote=True)
         answer = f'<div class="artwork"><img src="{url}" alt=""></div>'
