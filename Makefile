@@ -17,12 +17,14 @@ REF ?= origin/main
 # Photography publication: make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"
 COMPARE_ARGS ?=
 .PHONY: baseline compare
-# Builds REF with REF's own code into build/baseline/engrami; compare then checks dist/engrami
-# against it and lists the changed notes in build/compare-changes.md.
+# Builds REF with REF's own code into build/baseline/engrami; compare then rebuilds dist/engrami
+# from the working tree, checks it against the baseline and lists the changed notes in
+# build/compare-changes.md.
 baseline:
 	rm -rf build/baseline && mkdir -p build/baseline/src
 	git archive $(REF) | tar -x -C build/baseline/src
 	cd build/baseline/src && PYTHONPATH=src uv run --frozen --project ../../.. python -m art_history.cli build --root .
 	mv build/baseline/src/dist/engrami build/baseline/engrami
 compare:
+	uv run --frozen art-history build >/dev/null
 	uv run --frozen art-history compare --baseline build/baseline/engrami $(COMPARE_ARGS)
