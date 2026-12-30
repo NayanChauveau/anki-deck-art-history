@@ -1,103 +1,100 @@
-# Branche Sculpture — document de conception
+# Sculpture branch — design document
 
-Date : 2026-12-24. Statut : approuvé par Nayan le 2026-12-24.
+Date: 24 December 2026. Status: approved by Nayan on 24 December 2026.
 
-## 1. Pourquoi
+## 1. Why
 
-Le deck « Histoire de l'art » a deux branches publiées : « Peinture » (trois niveaux) et
-« Photographie » (un niveau). Nayan avait imaginé la sculpture avec l'architecture et la photo ;
-l'architecture est mise en attente comme deck à part, la photo est faite. La sculpture devient
-la troisième branche du deck.
+The « Histoire de l'art » (Art history) deck has two published branches: « Peinture »
+(Painting, three levels) and « Photographie » (Photography, one level). Nayan had pictured
+sculpture together with architecture and photography. Architecture is on hold as a separate
+deck, and photography is done. Sculpture becomes the deck's third branch.
 
-Ce que la branche doit permettre, selon Nayan : **reconnaître l'œuvre et son auteur**, devant
-une sculpture, au musée ou en voyage. Quand l'auteur n'est pas connu, ce qu'on retient à sa
-place, c'est **d'où et de quand** elle vient (civilisation, région, époque).
+What the branch must make possible, according to Nayan: **recognise the work and its author**,
+in front of a sculpture, in a museum or while travelling. When the author is unknown, what you
+remember instead is **where and when** it comes from (civilisation, region, period).
 
-## 2. Objectifs, non-objectifs, anti-objectifs
+## 2. Goals, non-goals, anti-goals
 
-**Objectifs**
+**Goals**
 
-- Un sous-deck « Sculpture » à côté de « Peinture » et « Photographie », dans le même deck
-  Engrami, en français et en anglais.
-- **Le monde entier** (choix de Nayan) : de l'Égypte ancienne à aujourd'hui, l'Occident, mais
-  aussi l'Afrique, l'Asie et les Amériques.
-- **Deux tiers / un tiers** (choix de Nayan) : ≈ 100 sculptures occidentales (Grèce et Rome
-  comprises) et ≈ 50 du reste du monde.
-- Une première tranche, « Sculpture · 1 · Incontournables », complète à elle seule.
+- A « Sculpture » subdeck next to « Peinture » and « Photographie », in the same Engrami deck,
+  in French and English.
+- **The whole world** (Nayan's choice): from ancient Egypt to today, the West, but also
+  Africa, Asia and the Americas.
+- **Two thirds / one third** (Nayan's choice): ≈ 100 Western sculptures (Greece and Rome
+  included) and ≈ 50 from the rest of the world.
+- A first slice, « Sculpture · 1 · Incontournables » (Sculpture · 1 · Essentials), complete on
+  its own.
 
-**Non-objectifs**
+**Non-goals**
 
-- Les modules Lire une image, Vocabulaire et Musées, comme pour la photo : ils ne servent pas
-  l'objectif. Le lieu de conservation figure au verso, sans carte à lui.
-- Les techniques (taille, fonte à la cire perdue, matériaux) pour elles-mêmes : elles ne
-  servent qu'à situer, dans les textes de courants.
-- L'architecture et ses décors pris comme ensembles (une façade de cathédrale entière, un
-  temple) : ils relèvent du futur deck d'architecture. Une statue ou un relief précis tiré d'un
-  édifice reste possible (le Portail royal de Chartres non, une statue-colonne précise oui).
+- The Reading an image, Vocabulary and Museums modules, as for photography: they do not serve
+  the goal. The place where the work is held appears on the back, with no card of its own.
+- Techniques (carving, lost-wax casting, materials) for their own sake: they only help place a
+  work, in the movement texts.
+- Architecture and its decoration taken as wholes (a whole cathedral façade, a temple): they
+  belong to the future architecture deck. A specific statue or relief taken from a building is
+  still possible (the Royal Portal of Chartres, no; a specific column statue, yes).
 
-**Anti-objectifs**
+**Anti-goals**
 
-- **Casser la peinture ou la photo.** Aucune carte publiée ne change d'id, de contenu, de tags
-  ou de deck ; Nayan ne perd aucune révision.
-- Un « tour du monde » de façade : 50 œuvres hors Occident qui ne seraient que des curiosités.
-  Elles couvrent les grandes civilisations de sculpture et ont des cartes aussi solides que les
-  autres.
-- Des cartes qui donnent la réponse : une image où le nom de l'auteur ou le titre se lit, deux
-  cartes qui montrent la même image avec presque la même réponse, une carte « Qui ? » pour une
-  œuvre anonyme. (Leçon de la grande relecture du 2026-12-24.)
+- **Breaking painting or photography.** No published card changes its id, content, tags or
+  deck. Nayan loses no review.
+- A token "world tour": 50 non-Western works that would be mere curiosities. They cover the
+  great civilisations of sculpture and have cards as solid as the others.
+- Cards that give the answer away: an image where the author's name or the title can be read,
+  two cards that show the same image with almost the same answer, a "Who?" card for an
+  anonymous work. (Lesson from the big review of 24 December 2026.)
 
-## 3. Contraintes
+## 3. Constraints
 
-Celles du dépôt (AGENTS.md), toutes conservées : sélection écrite à la main ; catalogue généré
-par `make fetch`, jamais corrigé à la main ; aucune carte écrite à la main ; français et
-anglais pour chaque texte ; on ne renomme ni ne réutilise jamais un id de carte
-(`<kind>::<id>`), un id de mouvement, les espaces de noms, les ids de modèle ou de deck ; un id
-publié qui disparaît va dans `data/retired-cards.txt` ; les builds ne lisent que `data/` ; les
-images sont des liens vers le site GitHub Pages d'anki-deck-art-history-media, jamais
-renommées ni supprimées. Droits des images : ignorés, comme pour la peinture et la photo
-(choix de Nayan).
+The repository's constraints (AGENTS.md), all kept: selection written by hand; catalogue
+generated by `make fetch`, never corrected by hand; no card written by hand; French and English
+for each text; we never rename or reuse a card id (`<kind>::<id>`), a movement id, the
+namespaces, the model ids or the deck ids; a published id that goes away goes into
+`data/retired-cards.txt`; builds read only `data/`; images are links to the GitHub Pages site
+of anki-deck-art-history-media, never renamed or deleted. Image rights: ignored, as for
+painting and photography (Nayan's choice).
 
-Ce qui est propre à la sculpture :
+What is specific to sculpture:
 
-- **L'image est une photo de l'œuvre**, et Commons en a souvent des dizaines. L'image
-  Wikidata (P18) n'est pas toujours la meilleure vue : la sélection la remplace par une
-  surcharge `image:` quand une autre vue montre mieux l'œuvre (vue de face ou de trois quarts,
-  œuvre entière, fond lisible, pas de cartel lisible).
-- **L'auteur est souvent inconnu** pour l'Antiquité, le Moyen Âge et hors d'Occident. Une
-  œuvre anonyme est rattachée à une civilisation (champ de la sélection) au lieu d'un auteur.
-  Une attribution traditionnelle (« attribuée à Phidias ») n'est un auteur que si la sélection
-  le dit, avec la mention « attribué à ».
-- **Beaucoup de sculpteurs sont déjà des peintres du deck** (Michel-Ange, Léonard pour ses
-  projets, Degas, Gauguin, Matisse, Picasso, Modigliani…). Leur entrée de créateur et leur nom
-  restent ceux de la peinture (validation déjà écrite pour la photo).
-- **Copies romaines et répliques** : une œuvre grecque connue par une copie romaine est
-  présentée par sa copie la plus célèbre, avec une date double (« original v. 450 av. J.-C.,
-  copie romaine »). Plusieurs fontes d'un même bronze (Le Penseur) comptent pour une seule
-  œuvre.
-- Les dates avant notre ère s'écrivent « v. 190 av. J.-C. » / "c. 190 BC" ; les siècles
+- **The image is a photo of the work**, and Commons often has dozens. The Wikidata image (P18)
+  is not always the best view: the selection replaces it with an `image:` override when
+  another view shows the work better (front or three-quarter view, the whole work, a clear
+  background, no readable label).
+- **The author is often unknown** for Antiquity, the Middle Ages and outside the West. An
+  anonymous work is tied to a civilisation (a selection field) instead of an author. A
+  traditional attribution (« attribuée à Phidias », "attributed to Phidias") counts as an
+  author only if the selection says so, with the words « attribué à » ("attributed to").
+- **Many sculptors are already painters in the deck** (Michelangelo, Leonardo for his
+  projects, Degas, Gauguin, Matisse, Picasso, Modigliani…). Their creator entry and their name
+  stay those of painting (validation already written for photography).
+- **Roman copies and replicas**: a Greek work known through a Roman copy is shown through its
+  most famous copy, with a double date (« original v. 450 av. J.-C., copie romaine »,
+  "original c. 450 BC, Roman copy"). Several casts of the same bronze (The Thinker) count as
+  one work.
+- Dates before the Common Era are written « v. 190 av. J.-C. » / "c. 190 BC"; centuries
   « XIIe–XVe s. » / "12th–15th c.".
 
-Ce que fait l'extension Engrami (vérifié en publiant la photo) : elle ne déplace jamais une
-note installée ; elle crée les decks par leur nom ; une carte retirée reçoit le tag
-`Engrami::Deleted` et reste dans Anki.
+What the Engrami add-on does (checked while publishing photography): it never moves an
+installed note; it creates decks by their name; a retired card gets the tag
+`Engrami::Deleted` and stays in Anki.
 
-## 4. Approches envisagées
+## 4. Approaches considered
 
-- **A. Un module « sculpture » à part, sur le modèle de la photo — retenue par Nayan.**
-  `src/art_history/sculpture.py` et `data/sculpture-1.yml`, avec leurs propres modèles de
-  sélection, contrôles et types de cartes. Il reprend la mécanique de la photo et ajoute
-  l'œuvre anonyme rattachée à une civilisation. Le code de la peinture et de la photo ne bouge
-  pas.
-- **B. Généraliser d'abord la photo en un moteur commun « branche »**, puis y brancher la
-  sculpture. Écartée pour l'instant : il faudrait réécrire du code qui produit des cartes
-  publiées, juste après une grosse publication. On mettra en commun plus tard, avec trois
-  branches sous les yeux.
-- **C. La sculpture comme niveaux 4 et 5 de la peinture.** Écartée : Nayan a choisi des
-  branches séparées, et les ids de cartes porteraient des noms de peinture.
+- **A. A separate "sculpture" module, on the model of photography — chosen by Nayan.**
+  `src/art_history/sculpture.py` and `data/sculpture-1.yml`, with their own selection models,
+  checks and card kinds. It reuses the photography mechanics and adds the anonymous work tied
+  to a civilisation. The painting and photography code does not move.
+- **B. First generalise photography into a shared "branch" engine**, then plug sculpture into
+  it. Rejected for now: it would mean rewriting code that produces published cards, right
+  after a big release. We will share code later, with three branches in front of us.
+- **C. Sculpture as levels 4 and 5 of painting.** Rejected: Nayan chose separate branches, and
+  the card ids would carry painting names.
 
-## 5. Ce qui est décidé
+## 5. What is decided
 
-### 5.1 Place dans le deck
+### 5.1 Place in the deck
 
 ```
 Histoire de l'art
@@ -111,118 +108,117 @@ Histoire de l'art
       └─ Chronologie
 ```
 
-En anglais : `Art History::Sculpture::1 · Essentials::…` (noms anglais des modules au choix du
-constructeur, cohérents avec ceux de la photo).
+In English: `Art History::Sculpture::1 · Essentials::…` (English module names left to the
+builder, consistent with those of photography).
 
-### 5.2 Les modules et leurs cartes
+### 5.2 The modules and their cards
 
-Mêmes principes que la peinture et la photo : l'image d'abord, une seule chose par carte, un
-« à retenir » au verso, jamais une carte et son inverse l'une après l'autre, les sources au
-verso. Et les règles tirées de la grande relecture : aucune carte ne montre la même image
-qu'une autre carte du même niveau avec presque la même réponse ; les accords suivent le genre
-(« née », « sculptrice »…) ; les dates incertaines portent « v. ».
+Same principles as painting and photography: the image first, one thing per card, a "key
+point" on the back, never a card and its reverse one after the other, sources on the back.
+Plus the rules drawn from the big review: no card shows the same image as another card of the
+same level with almost the same answer; grammatical agreement follows gender (« née »,
+« sculptrice »…, the French feminine forms); uncertain dates carry « v. » (c.).
 
-**Sculptures célèbres.** Chaque œuvre a soit la carte « Qui ? », soit la carte « D'où et de
-quand ? », jamais les deux.
+**Famous sculptures.** Each work has either the "Who?" card or the "Where and when?" card,
+never both.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| l'œuvre (auteur connu) : « Qui a sculpté cette œuvre ? » | l'auteur, puis titre, date, lieu de conservation |
-| l'œuvre (anonyme) : « D'où et de quand vient-elle ? » | la civilisation et la région, l'époque, puis titre et lieu |
-| l'œuvre : « Quelle est cette œuvre ? » | le titre, et une ligne « à retenir » |
-| l'œuvre : « De quand date-t-elle ? » | la date (siècle ou année, « v. » si incertaine) |
-| titre et auteur (ou civilisation) | l'œuvre, en image (on se la représente avant de retourner) |
+| the work (known author): "Who sculpted this work?" | the author, then title, date, place where it is held |
+| the work (anonymous): "Where and when does it come from?" | the civilisation and the region, the period, then title and place |
+| the work: "Which work is this?" | the title, and a "key point" line |
+| the work: "When was it made?" | the date (century or year, « v. » if uncertain) |
+| title and author (or civilisation) | the work, as an image (you picture it before turning the card) |
 
-**Sculpteurs** (≈ 35, ceux qui ont leur propre fiche).
+**Sculptors** (≈ 35, those who have their own entry).
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le sculpteur | pays, dates, courant principal |
-| le sculpteur | 2 ou 3 œuvres phares, en images (choisies à la main) |
-| une anecdote marquante | le sculpteur |
-| une autre œuvre : « Qui l'a sculptée ? » | le sculpteur, et ce qui trahit sa main |
-| deux œuvres côte à côte (Canova ou Thorvaldsen, Rodin ou Camille Claudel, Brancusi ou Arp, Moore ou Hepworth…) | qui a fait chacune, et ce qui les distingue |
+| the sculptor | country, dates, main movement |
+| the sculptor | 2 or 3 major works, as images (chosen by hand) |
+| a striking anecdote | the sculptor |
+| another work: "Who sculpted it?" | the sculptor, and what gives away their hand |
+| two works side by side (Canova or Thorvaldsen, Rodin or Camille Claudel, Brancusi or Arp, Moore or Hepworth…) | who made each one, and what sets them apart |
 
-Un sculpteur déjà présent comme peintre dans la peinture (Michel-Ange, Degas, Picasso…) n'a
-pas de carte « pays, dates, courant » ni d'anecdote côté sculpture : ces faits sont déjà
-appris. Il garde ses œuvres phares sculptées, les cartes « autre œuvre » et les paires.
+A sculptor already present as a painter in painting (Michelangelo, Degas, Picasso…) gets no
+"country, dates, movement" card and no anecdote on the sculpture side: those facts are already
+learned. They keep their major sculpted works, the "another work" cards and the pairs.
 
-**Courants et civilisations.** Là où il y a des auteurs, ce sont des courants (Renaissance
-florentine, baroque, néoclassicisme, Rodin et la modernité, avant-gardes, sculpture
-contemporaine…) ; là où il n'y en a pas, des civilisations (Égypte ancienne, Grèce classique,
-Grèce hellénistique, Rome, art roman, art gothique, Ife et Bénin, Gandhara, art khmer,
-bronzes chola, Chine des Qin, Japon de Kamakura, Olmèques, Aztèques, Rapa Nui…).
+**Movements and civilisations.** Where there are authors, these are movements (Florentine
+Renaissance, Baroque, Neoclassicism, Rodin and modernity, the avant-gardes, contemporary
+sculpture…). Where there are none, they are civilisations (ancient Egypt, Classical Greece,
+Hellenistic Greece, Rome, Romanesque art, Gothic art, Ife and Benin, Gandhara, Khmer art, Chola
+bronzes, Qin China, Kamakura Japan, Olmecs, Aztecs, Rapa Nui…).
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le courant ou la civilisation | la période et le lieu |
-| le courant ou la civilisation | 3 traits visibles qui permettent de le reconnaître |
-| le courant | 2 ou 3 figures (pas pour une civilisation sans auteurs) |
-| l'œuvre emblématique (prise dans la période annoncée) | le courant ou la civilisation |
+| the movement or the civilisation | the period and the place |
+| the movement or the civilisation | 3 visible hallmarks that let you recognise it |
+| the movement | 2 or 3 figures (not for a civilisation without authors) |
+| the emblematic work (taken from the stated period) | the movement or the civilisation |
 
-Un courant peut renvoyer à un mouvement de peinture quand ils se répondent (baroque,
-néoclassicisme, cubisme…), dans un seul sens comme pour la photo : écrit côté sculpture, visible
-seulement sur les cartes de la sculpture. Les courants de la sculpture ont leurs propres ids,
-qui ne rencontrent jamais ceux de la peinture ni de la photo.
+A movement can link to a painting movement when they echo each other (Baroque, Neoclassicism,
+Cubism…), one way only as for photography: written on the sculpture side, visible only on the
+sculpture cards. Sculpture movements have their own ids, which never clash with those of
+painting or photography.
 
-**Chronologie** (≈ 15 jalons) : découverte du Laocoon (déjà en peinture : la carte sculpture
-doit poser une autre question), la Vénus de Milo retrouvée (1820), les marbres d'Elgin à Londres
-(1816), le David de Michel-Ange installé (1504), Rodin et *L'Âge d'airain* (1877), l'Armory
-Show (1913), la découverte de l'armée de terre cuite (1974), le procès Brancusi contre les
-États-Unis (1928)…
+**Chronology** (≈ 15 milestones): the discovery of the Laocoön (already in painting: the
+sculpture card must ask a different question), the Venus de Milo found (1820), the Elgin
+Marbles in London (1816), Michelangelo's David put in place (1504), Rodin and *The Age of
+Bronze* (1877), the Armory Show (1913), the discovery of the Terracotta Army (1974), the
+Brancusi v. United States trial (1928)…
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| un jalon | l'année et ce qu'il change |
-| une année et un lieu | ce qui s'y passe |
+| a milestone | the year and what it changes |
+| a year and a place | what happens there |
 
-### 5.3 La première tranche : « Sculpture · 1 · Incontournables »
+### 5.3 The first slice: « Sculpture · 1 · Incontournables »
 
-| Contenu | Volume |
+| Content | Volume |
 | --- | --- |
-| Sculptures célèbres | ≈ 150 : ≈ 100 Occident (Antiquité gréco-romaine comprise), ≈ 50 reste du monde |
-| Sculpteurs avec leur propre fiche | ≈ 35 |
-| Œuvres d'entraînement | ≈ 45 : 3 ou 4 pour ≈ 12 sculpteurs à la main reconnaissable |
-| Paires qu'on confond | ≈ 5 |
-| Courants et civilisations | ≈ 20 |
-| Jalons | ≈ 15 |
+| Famous sculptures | ≈ 150: ≈ 100 West (Greco-Roman Antiquity included), ≈ 50 rest of the world |
+| Sculptors with their own entry | ≈ 35 |
+| Training works | ≈ 45: 3 or 4 for ≈ 12 sculptors with a recognisable hand |
+| Pairs people confuse | ≈ 5 |
+| Movements and civilisations | ≈ 20 |
+| Milestones | ≈ 15 |
 
-Cela donne de l'ordre de 900 à 1 000 cartes par édition. Équilibre à tenir : toutes les
-grandes époques ont leur part, aucun sculpteur ne domine (4 œuvres célèbres au plus), les
-femmes sont présentes (Camille Claudel, Hepworth, Bourgeois, Kusama…), et les 50 œuvres hors
-Occident se répartissent entre l'Afrique, l'Asie et les Amériques (aucune des trois sous
-≈ 12).
+That gives on the order of 900 to 1,000 cards per edition. Balance to keep: all the major
+periods get their share, no sculptor dominates (4 famous works at most), women are present
+(Camille Claudel, Hepworth, Bourgeois, Kusama…), and the 50 non-Western works are spread
+across Africa, Asia and the Americas (none of the three below ≈ 12).
 
-### 5.4 Garanties pour ne rien casser
+### 5.4 Safeguards so nothing breaks
 
-- Aucun id existant ne change. Les nouveaux decks et types de cartes reçoivent des ids neufs,
-  préfixés (`sculpture-…`, `sculptor-…`) ; tags `branch::sculpture` et `level::sculpture-1`.
-- Les œuvres entrent dans `data/catalog.yml` sans toucher aux entrées existantes : 0 entrée
-  existante modifiée.
-- Avant la publication, `make compare` contre la version publiée : 0 note existante modifiée
-  ou retirée, seules des notes `branch::sculpture` ajoutées.
-- `make check`, `make verify-media` et la CI passent ; chaque image est ouverte au moins une
-  fois par quelqu'un pendant la sélection.
-- Avant la publication, une relecture de contenu de toutes les cartes de la branche (faits,
-  langue, images), comme la grande relecture du 2026-12-24.
-- La publication attend le feu vert de Nayan ; avant d'agir dans son Anki, Claude lui dit
-  exactement ce qu'il va y faire.
+- No existing id changes. New decks and card kinds get fresh, prefixed ids (`sculpture-…`,
+  `sculptor-…`); tags `branch::sculpture` and `level::sculpture-1`.
+- The works go into `data/catalog.yml` without touching existing entries: 0 existing entry
+  modified.
+- Before publishing, `make compare` against the published version: 0 existing note modified
+  or retired, only `branch::sculpture` notes added.
+- `make check`, `make verify-media` and the CI pass. Someone opens each image at least once
+  during the selection.
+- Before publishing, a content review of all the branch's cards (facts, language, images),
+  like the big review of 24 December 2026.
+- Publishing waits for Nayan's go-ahead. Before acting in his Anki, Claude tells him exactly
+  what it is going to do there.
 
-### 5.5 Le rythme dans Anki
+### 5.5 The pace in Anki
 
-Chaque module donne 1 nouvelle carte par jour : la branche ajoute 4 nouvelles cartes par jour.
-Après la publication, Claude règle par AnkiConnect : les 4 modules sur « Histoire de l'art —
-1 nouvelle/jour », « Sculpture » et son niveau sur « Histoire de l'art — niveaux », dont la
-limite passe de 28 à 32.
+Each module gives 1 new card per day: the branch adds 4 new cards per day. After publishing,
+Claude sets through AnkiConnect: the 4 modules on « Histoire de l'art — 1 nouvelle/jour »
+(1 new per day), « Sculpture » and its level on « Histoire de l'art — niveaux » (levels), whose
+limit goes from 28 to 32.
 
-## 6. Ce qui est laissé au constructeur
+## 6. What is left to the builder
 
-- L'organisation du code dans `sculpture.py` (modèles pydantic, contrôles, cartes), les textes
-  dans `locales.py`, l'intégration à `make fetch` et au build.
-- Les noms exacts des types de cartes et des clés de decks, avec des ids neufs.
-- Comment récupérer la civilisation : champ éditorial de la sélection (proposé), éventuellement
-  aidé par Wikidata (P2596, culture) sans en dépendre.
-- La sélection : les œuvres, les vues choisies, les sculpteurs, les textes, dans le respect des
-  volumes et des équilibres.
-- La documentation : `docs/sculpture-1.md` sur le modèle de `docs/photo-1.md`, la section
-  « Branches » du ROADMAP, le README.
+- The code layout in `sculpture.py` (pydantic models, checks, cards), the texts in
+  `locales.py`, the integration with `make fetch` and the build.
+- The exact names of the card kinds and the deck keys, with fresh ids.
+- How to get the civilisation: an editorial field in the selection (proposed), possibly helped
+  by Wikidata (P2596, culture) without depending on it.
+- The selection: the works, the chosen views, the sculptors, the texts, within the volumes and
+  the balances.
+- The documentation: `docs/sculpture-1.md` on the model of `docs/photo-1.md`, the "Branches"
+  section of the ROADMAP, the README.

@@ -1,130 +1,126 @@
-# Branche Photographie — document de conception
+# Photography branch — design document
 
-Date : 2026-12-24. Statut : approuvé par Nayan le 2026-12-24.
+Date: 24 December 2026. Status: approved by Nayan on 24 December 2026.
 
-## 1. Pourquoi
+## 1. Why
 
-Les trois niveaux de peinture sont terminés. Nayan veut ouvrir d'autres arts en **branches** à
-côté de la peinture, dans le même deck « Histoire de l'art ». La photographie vient en premier
-(l'architecture sera un deck à part, voir `2026-12-24-architecture-branch-design.md`).
+The three painting levels are finished. Nayan wants to open up other arts as **branches** next
+to painting, in the same « Histoire de l'art » (Art history) deck. Photography comes first
+(architecture will be a separate deck, see `2026-12-24-architecture-branch-design.md`).
 
-Ce que la branche doit permettre, et rien de plus :
+What the branch must make possible, and nothing more:
 
-1. **Reconnaître les photos célèbres** : devant la photo, dire son titre, son auteur, sa date et
-   son contexte.
-2. **Connaître les photographes** : qui ils sont, leurs photos phares, et reconnaître leur
-   regard sur une photo qu'on n'a jamais vue.
+1. **Recognise famous photographs**: in front of the photo, give its title, its author, its
+   date and its context.
+2. **Know the photographers**: who they are, their major photographs, and recognise their eye
+   in a photo you have never seen.
 
-La technique (procédés, appareils) et la lecture d'image ne sont là que pour situer, pas pour
-elles-mêmes.
+Technique (processes, cameras) and image reading are there only to place things, not for their
+own sake.
 
-## 2. Objectifs, non-objectifs, anti-objectifs
+## 2. Goals, non-goals, anti-goals
 
-**Objectifs**
+**Goals**
 
-- Ranger la peinture dans un sous-deck « Peinture » et ajouter un sous-deck « Photographie »,
-  dans le même deck Engrami, en français et en anglais.
-- Les photos célèbres **à parts égales** entre la photo comme art (Stieglitz, Weston,
-  Cartier-Bresson, Arbus, Gursky…) et les icônes de l'histoire (Iwo Jima, le Che de Korda, la
-  fillette au napalm, l'homme de Tiananmen, *Earthrise*…).
-- Une première tranche, « Photographie · 1 · Incontournables », complète à elle seule.
+- Move painting into a « Peinture » (Painting) subdeck and add a « Photographie »
+  (Photography) subdeck, in the same Engrami deck, in French and English.
+- Famous photographs split **equally** between photography as art (Stieglitz, Weston,
+  Cartier-Bresson, Arbus, Gursky…) and the icons of history (Iwo Jima, Korda's Che, the napalm
+  girl, Tank Man at Tiananmen, *Earthrise*…).
+- A first slice, « Photographie · 1 · Incontournables » (Photography · 1 · Essentials),
+  complete on its own.
 
-**Non-objectifs**
+**Non-goals**
 
-- Les modules Lire une image, Vocabulaire et Musées : ils ne servent pas les deux objectifs.
-- L'histoire des procédés pour elle-même : seuls les jalons qui aident à dater une photo
-  entrent dans la chronologie.
-- Les images d'institutions sans auteur identifié (*Pale Blue Dot*, photos de la NASA sans
-  photographe nommé) : chaque photo a un photographe connu.
+- The Reading an image, Vocabulary and Museums modules: they do not serve the two goals.
+- The history of processes for its own sake: only the milestones that help date a photo go
+  into the chronology.
+- Images from institutions with no identified author (*Pale Blue Dot*, NASA photos with no
+  named photographer): each photo has a known photographer.
 
-**Anti-objectifs**
+**Anti-goals**
 
-- **Casser la peinture.** Aucune carte de peinture ne change d'id, de contenu ou de tags, aucune
-  n'est retirée, et Nayan ne perd aucune révision. C'est la contrainte la plus forte de ce
-  chantier (voir 5.1 et 5.5).
-- Une branche qui ne serait qu'une liste de photos sans les photographes, ou l'inverse.
-- Un déséquilibre au profit des photos de guerre, ou au profit des seuls Américains : les
-  époques (des années 1820 à aujourd'hui) et les pays ont leur part.
+- **Breaking painting.** No painting card changes its id, content or tags, none is retired,
+  and Nayan loses no review. This is the strongest constraint of this work (see 5.1 and 5.5).
+- A branch that would only be a list of photos without the photographers, or the reverse.
+- An imbalance in favour of war photos, or of Americans alone: the periods (from the 1820s to
+  today) and the countries get their share.
 
-## 3. Contraintes
+## 3. Constraints
 
-Celles du dépôt (AGENTS.md), toutes conservées : sélection éditoriale écrite à la main ;
-catalogue généré par `make fetch`, jamais corrigé à la main ; aucune carte écrite à la main ;
-français et anglais pour chaque texte ; on ne renomme ni ne réutilise jamais un id de carte
-(`<kind>::<id>`), un id de mouvement, les espaces de noms, les ids de modèle ou de deck ; les
-builds ne lisent que `data/` ; les images sont des liens vers le site GitHub Pages
-d'anki-deck-art-history-media, jamais renommées ni supprimées.
+The repository's constraints (AGENTS.md), all kept: editorial selection written by hand;
+catalogue generated by `make fetch`, never corrected by hand; no card written by hand; French
+and English for each text; we never rename or reuse a card id (`<kind>::<id>`), a movement id,
+the namespaces, the model ids or the deck ids; builds read only `data/`; images are links to
+the GitHub Pages site of anki-deck-art-history-media, never renamed or deleted.
 
-Ce que disent les données (relevé du 2026-12-24) :
+What the data says (survey of 24 December 2026):
 
-- `make fetch` lit déjà, pour chaque œuvre, son auteur (P170) et son image (P18) : une photo a
-  exactement les mêmes données qu'un tableau.
-- Wikidata décrit mal les photos : environ 10 000 photos ont un auteur, mais beaucoup de photos
-  célèbres sont mal typées. La sélection se fait à la main, par id Wikidata, plus encore qu'en
-  peinture. Une photo célèbre sans élément Wikidata est écartée.
-- Les photos iconiques du XXe siècle sont pour la plupart protégées : leur image vient de
-  Wikipedia en anglais (droits ignorés, comme pour la peinture), souvent par une surcharge
-  `image:` dans la sélection.
+- `make fetch` already reads, for each work, its author (P170) and its image (P18): a photo has
+  exactly the same data as a painting.
+- Wikidata describes photos poorly: about 10,000 photos have an author, but many famous photos
+  have the wrong type. The selection is done by hand, by Wikidata id, even more than for
+  painting. A famous photo with no Wikidata item is left out.
+- Most iconic 20th-century photos are under copyright: their image comes from the English
+  Wikipedia (rights ignored, as for painting), often through an `image:` override in the
+  selection.
 
-Ce que fait l'extension Engrami dans Anki (lu dans son code, `engine.py`) :
+What the Engrami add-on does in Anki (read in its code, `engine.py`):
 
-- Elle ne déplace **jamais** une note déjà installée : le deck d'une note ne sert qu'à la
-  création. Une mise à jour ne touche que les champs et les tags.
-- Elle range les nouvelles notes en cherchant leur deck **par son nom**, et le crée s'il
-  n'existe pas.
+- It **never** moves a note that is already installed: a note's deck is used only at creation.
+  An update touches only the fields and the tags.
+- It files new notes by looking up their deck **by name**, and creates it if it does not exist.
 
-## 4. Approches envisagées
+## 4. Approaches considered
 
-- **A. Même catalogue, sélection et cartes propres à la photo — retenue.** Les photos et les
-  photographes entrent dans `data/catalog.yml` comme des œuvres et des créateurs, récupérés par
-  le même `make fetch`. La branche a sa propre sélection (`data/photo-1.yml`), ses propres
-  mouvements et ses propres types de cartes, formulés pour la photo (« Qui a pris cette
-  photo ? »). On réutilise images, contrôles, publication et presets.
-- **B. Réutiliser la machine des niveaux telle quelle**, la photo comme un niveau de plus avec
-  d'autres textes. Écartée : les ids de cartes porteraient pour toujours des noms de peinture
-  (`painter-…`), et les modules propres à la peinture n'ont pas de sens ici.
-- **C. Un catalogue séparé**, comme pour l'architecture. Écartée : inutile, une photo a les
-  mêmes données qu'un tableau.
+- **A. Same catalogue, selection and cards of its own for photography — chosen.** Photos and
+  photographers go into `data/catalog.yml` as works and creators, fetched by the same
+  `make fetch`. The branch has its own selection (`data/photo-1.yml`), its own movements and
+  its own card kinds, worded for photography (« Qui a pris cette photo ? », "Who took this
+  photo?"). We reuse images, checks, publishing and presets.
+- **B. Reuse the levels' machinery as is**, with photography as one more level with other
+  texts. Rejected: the card ids would carry painting names forever (`painter-…`), and the
+  painting-specific modules make no sense here.
+- **C. A separate catalogue**, as for architecture. Rejected: not needed, a photo has the same
+  data as a painting.
 
-Nayan a choisi A.
+Nayan chose A.
 
-## 5. Ce qui est décidé
+## 5. What is decided
 
-### 5.1 Étape 0 : ranger la peinture dans « Peinture »
+### 5.1 Step 0: move painting into « Peinture »
 
-Dans l'Anki de Nayan, c'est **déjà fait** (2026-12-24) : les cartes de chaque module ont été
-déplacées vers `Histoire de l'art::Peinture::<niveau>::<module>`, les anciens decks vides
-supprimés, les presets réappliqués ; les 6 670 cartes, les 71 cartes commencées et leurs 656
-révisions sont intactes.
+In Nayan's Anki, this is **already done** (24 December 2026): the cards of each module were
+moved to `Histoire de l'art::Peinture::<niveau>::<module>`, the old empty decks deleted, the
+presets applied again. The 6,670 cards, the 71 started cards and their 656 reviews are intact.
 
-Dans le dépôt, il reste à faire suivre le build :
+In the repository, the build still has to follow:
 
-- Les sous-decks deviennent `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`
-  (en anglais : `Art History::Painting::1 · Essentials::…`, selon les noms anglais actuels),
-  dans le `.apkg` comme dans `deck.json`. Seuls les **noms affichés** changent : les ids de
-  deck, les ids de cartes, l'espace de noms, le modèle et le deck Engrami restent les mêmes.
-- **Contrôle obligatoire avant toute publication** : comparer le `deck.json` produit à celui
-  de la version publiée. Attendu : 0 note retirée, 0 note ajoutée, 0 champ modifié, 0 tag
-  modifié ; seul le chemin de deck des notes change. Toute autre différence bloque la
-  publication.
-- Les noms produits pour l'édition française doivent être **exactement** ceux de l'Anki de
-  Nayan, caractère pour caractère (« · », apostrophes, accents), sinon Engrami créerait des
-  decks en double pour les prochaines cartes. Ses decks aujourd'hui :
+- The subdecks become `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`
+  (in English: `Art History::Painting::1 · Essentials::…`, following the current English
+  names), in the `.apkg` as in `deck.json`. Only the **displayed names** change: the deck ids,
+  the card ids, the namespace, the model and the Engrami deck stay the same.
+- **Required check before any publishing**: compare the `deck.json` produced with the one of
+  the published version. Expected: 0 note retired, 0 note added, 0 field modified, 0 tag
+  modified; only the deck path of the notes changes. Any other difference blocks publishing.
+- The names produced for the French edition must be **exactly** those in Nayan's Anki,
+  character for character (« · », apostrophes, accents). Otherwise Engrami would create
+  duplicate decks for the next cards. His decks today:
   `Histoire de l'art::Peinture::1 · Incontournables`, `…::2 · Amateur`, `…::3 · Amateur éclairé`,
-  chacun avec `Chefs-d'œuvre`, `Peintres`, `Mouvements`, `Chronologie`, `Style`,
-  `Lire un tableau`, `Vocabulaire`, `Musées`. Contrôle : lire ses noms de decks par AnkiConnect
-  (lecture seule) et les comparer aux chemins du `deck.json` français. Seule l'édition
-  française est installée chez lui ; en anglais, le deck intermédiaire s'appelle « Painting ».
-- La référence de la comparaison est le build du dernier commit publié (aujourd'hui
-  `e7616c2`, publié par la CI), refait en local avec le même `uv.lock` avant tout changement.
-- Le texte de description du deck mentionne la photographie à côté de la peinture.
-- Cette étape peut être publiée seule, avant la photo : elle ne change rien pour l'Anki de
-  Nayan (Engrami ne déplace pas les notes installées, et elles sont déjà au bon endroit).
+  each with `Chefs-d'œuvre`, `Peintres`, `Mouvements`, `Chronologie`, `Style`,
+  `Lire un tableau`, `Vocabulaire`, `Musées`. Check: read his deck names through AnkiConnect
+  (read only) and compare them with the paths in the French `deck.json`. Only the French
+  edition is installed on his side. In English, the intermediate deck is called « Painting ».
+- The reference for the comparison is the build of the last published commit (today
+  `e7616c2`, published by the CI), rebuilt locally with the same `uv.lock` before any change.
+- The deck's description text mentions photography next to painting.
+- This step can be published alone, before photography: it changes nothing for Nayan's Anki
+  (Engrami does not move installed notes, and they are already in the right place).
 
-**Pas avant** : ne rien publier avec de nouvelles cartes de peinture tant que cette étape
-n'est pas faite, sinon elles recréeraient les anciens decks.
+**Not before**: publish nothing with new painting cards until this step is done. Otherwise they
+would recreate the old decks.
 
-### 5.2 Place dans le deck
+### 5.2 Place in the deck
 
 ```
 Histoire de l'art
@@ -140,109 +136,107 @@ Histoire de l'art
       └─ Chronologie
 ```
 
-### 5.3 Les modules et leurs cartes
+### 5.3 The modules and their cards
 
-Mêmes principes que la peinture (ROADMAP, section 4) : l'image d'abord, une seule chose par
-carte, un « à retenir » au verso, les deux sens seulement quand c'est utile, jamais une carte
-et son inverse l'une après l'autre, les confusions traitées de front, les sources au verso.
+Same principles as painting (ROADMAP, section 4): the image first, one thing per card, a "key
+point" on the back, both directions only when useful, never a card and its reverse one after
+the other, confusions tackled head-on, sources on the back.
 
-**Photos célèbres.**
+**Famous photographs.**
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| la photo : « Qui a pris cette photo ? » | le photographe, puis titre, date, contexte |
-| la photo : « Quelle est cette photo ? » | le titre et le contexte (lieu, événement) ; une ligne « à retenir » |
-| la photo : « De quand date-t-elle ? » | l'année |
-| titre et photographe | la photo (on se la représente avant de retourner) |
+| the photo: "Who took this photo?" | the photographer, then title, date, context |
+| the photo: "Which photo is this?" | the title and the context (place, event); a "key point" line |
+| the photo: "When was it taken?" | the year |
+| title and photographer | the photo (you picture it before turning the card) |
 
-**Photographes.**
+**Photographers.**
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le photographe | pays, période, courant principal |
-| le photographe | 2 ou 3 photos phares, en images |
-| une anecdote marquante | le photographe |
-| une photo moins connue : « Qui a pris cette photo ? » | le photographe, et ce qui trahit son regard |
-| deux photos côte à côte (Cartier-Bresson ou Doisneau, Weston ou Adams, Avedon ou Penn…) | qui a pris chacune, et ce qui les distingue |
+| the photographer | country, period, main movement |
+| the photographer | 2 or 3 major photos, as images |
+| a striking anecdote | the photographer |
+| a lesser-known photo: "Who took this photo?" | the photographer, and what gives away their eye |
+| two photos side by side (Cartier-Bresson or Doisneau, Weston or Adams, Avedon or Penn…) | who took each one, and what sets them apart |
 
-**Mouvements** (en léger : de quoi situer un photographe).
+**Movements** (kept light: enough to place a photographer).
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le courant (pictorialisme, Straight photography, Nouvelle Vision, photographie humaniste, photojournalisme, école de Düsseldorf…) | la période et le lieu |
-| le courant | 3 traits visibles |
-| le courant | 2 ou 3 figures |
-| la photo emblématique du courant | le courant |
+| the movement (Pictorialism, Straight photography, New Vision, humanist photography, photojournalism, Düsseldorf School…) | the period and the place |
+| the movement | 3 visible hallmarks |
+| the movement | 2 or 3 figures |
+| the movement's emblematic photo | the movement |
 
-Un courant peut renvoyer à un mouvement de peinture des niveaux 1 à 3 quand ils se répondent
-(Man Ray et le surréalisme, Moholy-Nagy et le Bauhaus, le pictorialisme et l'impressionnisme).
-Le renvoi va **dans un seul sens** : il est écrit côté photo et n'apparaît que sur les cartes
-de la photo ; les cartes de peinture ne changent pas. Les courants de la photo ont leurs propres
-ids ; photos et photographes se rattachent à eux, jamais directement à un mouvement de
-peinture. Un créateur déjà présent côté peinture (Hockney, par exemple) garde son entrée et son
-nom : la sélection photo ne peut pas corriger le nom d'un créateur utilisé par la peinture
-(validation).
+A photography movement can link to a painting movement of levels 1 to 3 when they echo each
+other (Man Ray and Surrealism, Moholy-Nagy and the Bauhaus, Pictorialism and Impressionism).
+The link goes **one way only**: it is written on the photography side and appears only on the
+photography cards. The painting cards do not change. Photography movements have their own ids.
+Photos and photographers belong to them, never directly to a painting movement. A creator
+already present on the painting side (Hockney, for example) keeps their entry and their name:
+the photography selection cannot correct the name of a creator used by painting (validation).
 
-**Chronologie.**
+**Chronology.**
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| un jalon (Niépce 1827, daguerréotype 1839, Kodak 1888, Leica 1925, *Life* 1936, Magnum 1947, Polaroid 1948, *The Family of Man* 1955, l'appareil numérique…) | l'année et ce qu'il change |
-| une année et un lieu | ce qui s'y passe |
+| a milestone (Niépce 1827, daguerreotype 1839, Kodak 1888, Leica 1925, *Life* 1936, Magnum 1947, Polaroid 1948, *The Family of Man* 1955, the digital camera…) | the year and what it changes |
+| a year and a place | what happens there |
 
-(« De quand date cette photo ? » est dans Photos célèbres, comme « De quand date cette
-œuvre ? » est dans la Chronologie de la peinture : le constructeur choisit le module où la
-ranger, sans changer le contenu.)
+("When was this photo taken?" is in Famous photographs, as "When was this work made?" is in
+painting's Chronology: the builder chooses which module it goes in, without changing the
+content.)
 
-### 5.4 La première tranche : « Photographie · 1 · Incontournables »
+### 5.4 The first slice: « Photographie · 1 · Incontournables »
 
-| Contenu | Volume |
+| Content | Volume |
 | --- | --- |
-| Photos célèbres | ≈ 150 : ≈ 75 photo d'art, ≈ 75 icônes de l'histoire |
-| Photographes avec leurs propres cartes | ≈ 40 |
-| Photos d'entraînement | ≈ 60 : 3 à 5 pour ≈ 15 photographes au regard reconnaissable |
-| Paires qu'on confond | ≈ 6 |
-| Courants | ≈ 12 |
-| Jalons | ≈ 15 |
+| Famous photographs | ≈ 150: ≈ 75 art photos, ≈ 75 icons of history |
+| Photographers with their own cards | ≈ 40 |
+| Training photos | ≈ 60: 3 to 5 for ≈ 15 photographers with a recognisable eye |
+| Pairs people confuse | ≈ 6 |
+| Movements | ≈ 12 |
+| Milestones | ≈ 15 |
 
-Cela donne de l'ordre de 1 000 cartes par édition.
+That gives on the order of 1,000 cards per edition.
 
-### 5.5 Garanties pour ne rien casser
+### 5.5 Safeguards so nothing breaks
 
-- Aucun id existant ne change : ids de cartes, de decks, de modèle, espaces de noms, id du deck
-  Engrami. Les nouveaux decks et types de cartes reçoivent des ids neufs, préfixés pour ne
-  jamais rencontrer ceux de la peinture (par exemple `photo-…`).
-- Les photos entrent dans `data/catalog.yml` sans toucher aux entrées existantes : `make fetch`
-  est incrémental, il ne récupère que les nouvelles œuvres. Contrôle : 0 entrée existante
-  modifiée dans le catalogue.
-- Avant chaque publication, la comparaison du `deck.json` avec la version publiée : 0 note de
-  peinture retirée ou modifiée, seules les notes de la photo sont ajoutées.
-- `make check` (tests, validation, contrôles) passe, `make verify-media` confirme que toutes
-  les images sont servies, et la CI fait les mêmes contrôles avant de publier.
-- Les ids de la photo publiés deviennent permanents comme les autres ; un retrait passe par
+- No existing id changes: card ids, deck ids, model ids, namespaces, the Engrami deck id. New
+  decks and card kinds get fresh ids, prefixed so they never clash with the painting ones (for
+  example `photo-…`).
+- Photos go into `data/catalog.yml` without touching existing entries: `make fetch` is
+  incremental and fetches only new works. Check: 0 existing entry modified in the catalogue.
+- Before each publishing, the comparison of `deck.json` with the published version: 0 painting
+  note retired or modified, only photography notes added.
+- `make check` (tests, validation, checks) passes, `make verify-media` confirms that all the
+  images are served, and the CI runs the same checks before publishing.
+- Published photography ids become permanent like the others. A retirement goes through
   `data/retired-cards.txt`.
-- Chaque publication attend le feu vert de Nayan.
+- Each publishing waits for Nayan's go-ahead.
 
-### 5.6 Le rythme dans Anki
+### 5.6 The pace in Anki
 
-Chaque module donne 1 nouvelle carte par jour : la branche ajoute 4 nouvelles cartes par jour.
-Ces réglages ne sont pas dans le build ; ils vivent dans l'Anki de Nayan et Claude les règle
-par AnkiConnect après la publication, comme pour les niveaux. Aujourd'hui, la racine
-« Histoire de l'art », « Peinture » et les trois niveaux sont sur « Histoire de l'art —
-niveaux » (24 par jour) ; les modules sur « 1 nouvelle/jour ». Les modules de la photo prennent le preset « Histoire de
-l'art — 1 nouvelle/jour » ; « Photographie » et son « 1 · Incontournables » prennent
-« Histoire de l'art — niveaux », dont la limite passe de 24 à 28 (sans effet sur les niveaux de
-peinture, qui n'ont que 8 modules).
+Each module gives 1 new card per day: the branch adds 4 new cards per day. These settings are
+not in the build. They live in Nayan's Anki, and Claude sets them through AnkiConnect after
+publishing, as for the levels. Today, the root « Histoire de l'art », « Peinture » and the
+three levels are on « Histoire de l'art — niveaux » (levels; 24 per day), and the modules on
+« 1 nouvelle/jour » (1 new per day). The photography modules take the preset « Histoire de
+l'art — 1 nouvelle/jour »; « Photographie » and its « 1 · Incontournables » take « Histoire de
+l'art — niveaux », whose limit goes from 24 to 28 (no effect on the painting levels, which have
+only 8 modules).
 
-## 6. Ce qui est laissé au constructeur
+## 6. What is left to the builder
 
-- L'organisation du code : chargement de `data/photo-1.yml` à côté de `data/level-*.yml`,
-  modèles pydantic de la sélection photo, découpage de `cards.py`, textes dans `locales.py`.
-- Les noms exacts des types de cartes, des tags (proposition : `branch::photo`, en plus d'un
-  tag de niveau propre à la branche) et des clés de decks, avec des ids neufs.
-- La sélection : les photos, les photographes, les textes, dans le respect des volumes, de
-  l'équilibre art / histoire et de l'équilibre entre époques et pays.
-- Le découpage en étapes publiables : l'étape 0 seule d'abord, puis photos célèbres et
-  photographes, puis courants et chronologie.
-- La documentation : `docs/photo-1.md` sur le modèle de `docs/niveau-3.md`, une section
-  « Branches » dans docs/ROADMAP.md, le README.
+- The code layout: loading `data/photo-1.yml` next to `data/level-*.yml`, pydantic models for
+  the photography selection, how `cards.py` is split, texts in `locales.py`.
+- The exact names of the card kinds, the tags (proposal: `branch::photo`, plus a level tag of
+  the branch's own) and the deck keys, with fresh ids.
+- The selection: the photos, the photographers, the texts, within the volumes, the art /
+  history balance and the balance between periods and countries.
+- The split into publishable steps: step 0 alone first, then famous photographs and
+  photographers, then movements and chronology.
+- The documentation: `docs/photo-1.md` on the model of `docs/niveau-3.md`, a "Branches" section
+  in docs/ROADMAP.md, the README.

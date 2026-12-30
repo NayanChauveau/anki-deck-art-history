@@ -1,17 +1,18 @@
-# Branche Sculpture — plan de mise en œuvre
+# Sculpture branch — implementation plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Ajouter au deck « Histoire de l'art » une troisième branche, « Sculpture · 1 ·
-Incontournables » : ≈ 150 sculptures célèbres du monde entier (≈ 100 Occident, ≈ 50 reste du
-monde), ≈ 35 sculpteurs, courants et civilisations, chronologie. Rien ne change pour les cartes
-publiées.
+**Goal:** Add a third branch to the « Histoire de l'art » (Art history) deck, « Sculpture · 1 ·
+Incontournables » (Sculpture · 1 · Essentials): ≈ 150 famous sculptures from the whole world
+(≈ 100 West, ≈ 50 rest of the world), ≈ 35 sculptors, movements and civilisations, chronology.
+Nothing changes for the published cards.
 
-**Architecture:** Un module à part, `src/art_history/sculpture.py`, sur le modèle de
-`photo.py` : sélection (`data/sculpture-1.yml`), validation, cartes. Il partage le catalogue,
-`make fetch`, les images, le build, `make compare` et la publication. Nouveauté propre à la
-sculpture : une œuvre sans auteur connu est rattachée à une civilisation et reçoit la carte
-« D'où et de quand vient-elle ? » à la place de « Qui l'a sculptée ? ».
+**Architecture:** A separate module, `src/art_history/sculpture.py`, on the model of
+`photo.py`: selection (`data/sculpture-1.yml`), validation, cards. It shares the catalogue,
+`make fetch`, the images, the build, `make compare` and the publishing. What is new and
+specific to sculpture: a work with no known author is tied to a civilisation and gets the
+« D'où et de quand vient-elle ? » card ("Where and when does it come from?") instead of
+« Qui l'a sculptée ? » ("Who sculpted it?").
 
 **Tech Stack:** Python 3.13, uv (`uv run --frozen`), pydantic, PyYAML, genanki, pytest, ruff.
 
@@ -19,176 +20,176 @@ sculpture : une œuvre sans auteur connu est rattachée à une civilisation et r
 
 ## Global Constraints
 
-- Ne jamais renommer ni réutiliser un id de carte (`<kind>::<id>`), un id de mouvement, les espaces de noms (`art-history-v1`, `art-history-v1-en`), les ids de modèle (1725505381, 1849109135), les ids de deck existants, l'id du deck Engrami (`art-history`).
-- Aucune carte publiée (peinture, photo) ne change de champs, de tags ni de deck : `make compare COMPARE_ARGS="--new-tag branch::sculpture"` doit dire « 0 modifiées, 0 retirées », seules des notes `branch::sculpture` sont nouvelles.
-- `data/catalog.yml` n'est jamais édité à la main ; 0 entrée existante ne change après `make fetch`.
-- Chaque texte éditorial existe en français et en anglais ; typographie française du dépôt (apostrophe droite, « » avec espaces, espace avant : ; ! ?) ; anglais britannique.
-- Une œuvre a soit la carte « Qui ? » (auteur connu), soit « D'où et de quand ? » (anonyme), jamais les deux.
-- Aucune carte ne montre la même image qu'une autre carte du même niveau avec presque la même réponse ; aucune image où se lit le titre ou le nom de l'auteur.
-- Accords au genre (`feminine: true` → « née », « sculptrice ») ; dates incertaines avec « v. » / "c." ; dates avant notre ère « v. 190 av. J.-C. » / "c. 190 BC" ; siècles « XIIe–XVe s. » / "12th–15th c.".
-- Pas d'image dans le dépôt du deck ; les images vont dans `../anki-deck-art-history-media` (`make publish-media`), jamais renommées ni supprimées. Droits des images ignorés (choix de Nayan).
-- Pousser `main` publie sur engrami.app : **aucun push (deck ou images) sans le feu vert explicite de Nayan** ; avant d'agir dans son Anki, lui dire exactement ce qui sera fait.
-- Les commits finissent par `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Never rename or reuse a card id (`<kind>::<id>`), a movement id, the namespaces (`art-history-v1`, `art-history-v1-en`), the model ids (1725505381, 1849109135), the existing deck ids, the Engrami deck id (`art-history`).
+- No published card (painting, photography) changes its fields, tags or deck: `make compare COMPARE_ARGS="--new-tag branch::sculpture"` must say « 0 modifiées, 0 retirées » (0 modified, 0 retired), and only `branch::sculpture` notes are new.
+- `data/catalog.yml` is never edited by hand. 0 existing entries change after `make fetch`.
+- Every editorial text exists in French and English. The repository's French typography (straight apostrophe, « » with spaces, a space before : ; ! ?); British English.
+- A work has either the "Who?" card (known author) or the "Where and when?" card (anonymous), never both.
+- No card shows the same image as another card of the same level with almost the same answer. No image where the title or the author's name can be read.
+- Gender agreement (`feminine: true` → « née », « sculptrice », the French feminine forms); uncertain dates with « v. » / "c."; dates before the Common Era « v. 190 av. J.-C. » / "c. 190 BC"; centuries « XIIe–XVe s. » / "12th–15th c.".
+- No image in the deck repository. Images go into `../anki-deck-art-history-media` (`make publish-media`), never renamed or deleted. Image rights ignored (Nayan's choice).
+- Pushing `main` publishes on engrami.app: **no push (deck or images) without Nayan's explicit go-ahead**. Before acting in his Anki, tell him exactly what will be done.
+- Commits are authored by Nayan Chauveau <47757645+NayanChauveau@users.noreply.github.com>, with no Claude co-author line and no "Generated with Claude Code" line.
 
 ## Review Focus
 
-1. **Les dates avant notre ère et les siècles** (« v. 2500 av. J.-C. », « IVe s. ») s'affichent juste en français et en anglais et se trient dans le bon ordre (années négatives) → tests de la tâche 1 (`format_date`) et de la tâche 4 (ordre de la chronologie).
-2. **Une œuvre anonyme pour laquelle Wikidata donne quand même un auteur** (attribution traditionnelle), ou l'inverse : la sélection décide, jamais Wikidata seul → test de la tâche 1 (`is_anonymous`) et de la tâche 5 (contrôle catalogue).
-3. **Un sculpteur déjà peintre en peinture** (Michel-Ange, Degas, Picasso) : pas de carte « pays, dates » ni d'anecdote en double, et son nom n'est pas renommé → tests des tâches 3 et 5.
-4. **Une même image montrée par deux cartes du niveau avec presque la même réponse** (œuvre célèbre et œuvre d'entraînement, emblème) → test de la tâche 1 (validation) et de la tâche 3.
-5. **Une œuvre déjà présente dans une autre branche** (une sculpture citée en peinture ou en photo) → test de la tâche 5 (`check_distinct_works` sur trois branches).
+1. **Dates before the Common Era and centuries** (« v. 2500 av. J.-C. », « IVe s. ») display correctly in French and English and sort in the right order (negative years) → tests in task 1 (`format_date`) and task 4 (chronology order).
+2. **An anonymous work for which Wikidata still gives an author** (traditional attribution), or the reverse: the selection decides, never Wikidata alone → tests in task 1 (`is_anonymous`) and task 5 (catalogue check).
+3. **A sculptor who is already a painter in painting** (Michelangelo, Degas, Picasso): no duplicate "country, dates" or anecdote card, and their name is not renamed → tests in tasks 3 and 5.
+4. **The same image shown by two cards of the level with almost the same answer** (famous work and training work, emblem) → tests in task 1 (validation) and task 3.
+5. **A work already present in another branch** (a sculpture cited in painting or photography) → test in task 5 (`check_distinct_works` over three branches).
 
 ---
 
-### Task 1: La sélection sculpture et sa validation
+### Task 1: The sculpture selection and its validation
 
 **Files:**
-- Create: `src/art_history/sculpture.py` (modèles et chargement seulement dans cette tâche)
+- Create: `src/art_history/sculpture.py` (models and loading only in this task)
 - Test: `tests/test_sculpture.py`
 
 **Interfaces:**
-- Consumes: `Strict`, `QID`, `Label`, `Labels`, `Event`, `Person`, `TrainingWork`, `Pair` de `art_history.selection`.
+- Consumes: `Strict`, `QID`, `Label`, `Labels`, `Event`, `Person`, `TrainingWork`, `Pair` from `art_history.selection`.
 - Produces:
-  - `SculptureMovement(Strict)`: `id: str`, `kind: Literal["movement", "civilisation"]`, `name: Label`, `period: tuple[int, int]` (années, négatives avant notre ère), `place: Label`, `traits: Labels | None`, `figures: list[Label] = []` (vide pour une civilisation), `emblem: QID | None`, `painting: str | None` (mouvement de peinture qui lui répond).
-  - `Sculptor(Person)`: `name: str` (rappel), `movement: str`, `country: Label | None`, `anecdote: Label | None`, `highlights: list[QID] = []`.
-  - `Sculpture(Strict)`: `id: QID`, `title: Label`, `year: int`, `year_end: int | None = None`, `circa: bool = False`, `century: bool = False` (affiché en siècles), `copy: Label | None = None` (« copie romaine »), `movement: str`, `region: Literal["west", "africa", "asia", "americas"]`, `origin: Label | None = None` (civilisation et région affichées, obligatoire pour une œuvre anonyme), `anonymous: bool = False`, `attributed: bool = False` (« attribué à »), `sculptor_name: Label | None = None`, `place: Label` (lieu de conservation ou site), `note: Label`, `image: str | None = None`, `title_on_image: bool = False`.
-  - `SculptureBranch(Strict)`: `level: Literal[1]`, `movements`, `events: list[Event] = []`, `sculptors: dict[QID, Sculptor]`, `creator_names: dict[QID, Label] = {}`, `styles: dict[QID, Label] = {}`, `sculptures: list[Sculpture]`, `training: list[TrainingWork] = []`, `pairs: list[Pair] = []`; propriétés `all_works` et `key_painters` comme `PhotoBranch`.
-  - `load_sculpture(root: Path, other_movements: set[str]) -> SculptureBranch | None` (lit `data/sculpture-1.yml`, contexte de validation `other_movements` = ids de mouvements peinture + photo).
+  - `SculptureMovement(Strict)`: `id: str`, `kind: Literal["movement", "civilisation"]`, `name: Label`, `period: tuple[int, int]` (years, negative before the Common Era), `place: Label`, `traits: Labels | None`, `figures: list[Label] = []` (empty for a civilisation), `emblem: QID | None`, `painting: str | None` (the painting movement that echoes it).
+  - `Sculptor(Person)`: `name: str` (reminder), `movement: str`, `country: Label | None`, `anecdote: Label | None`, `highlights: list[QID] = []`.
+  - `Sculpture(Strict)`: `id: QID`, `title: Label`, `year: int`, `year_end: int | None = None`, `circa: bool = False`, `century: bool = False` (shown in centuries), `copy: Label | None = None` (« copie romaine », Roman copy), `movement: str`, `region: Literal["west", "africa", "asia", "americas"]`, `origin: Label | None = None` (civilisation and region shown, required for an anonymous work), `anonymous: bool = False`, `attributed: bool = False` (« attribué à », attributed to), `sculptor_name: Label | None = None`, `place: Label` (where it is held, or the site), `note: Label`, `image: str | None = None`, `title_on_image: bool = False`.
+  - `SculptureBranch(Strict)`: `level: Literal[1]`, `movements`, `events: list[Event] = []`, `sculptors: dict[QID, Sculptor]`, `creator_names: dict[QID, Label] = {}`, `styles: dict[QID, Label] = {}`, `sculptures: list[Sculpture]`, `training: list[TrainingWork] = []`, `pairs: list[Pair] = []`; properties `all_works` and `key_painters` like `PhotoBranch`.
+  - `load_sculpture(root: Path, other_movements: set[str]) -> SculptureBranch | None` (reads `data/sculpture-1.yml`; validation context `other_movements` = painting + photography movement ids).
   - `format_date(year: int, end: int | None, circa: bool, century: bool, lang: str) -> str`.
 
-- [ ] **Step 1: Write the failing tests** dans `tests/test_sculpture.py`, avec une mini-sélection en dict :
-  - `test_format_date` : `format_date(1504, None, False, False, "fr") == "1504"` ; `(-190, None, True, False, "fr") == "v. 190 av. J.-C."` ; `(-190, None, True, False, "en") == "c. 190 BC"` ; `(1100, 1499, False, True, "fr") == "XIIe–XVe s."` ; `(1100, 1499, False, True, "en") == "12th–15th c."` ; `(-450, -440, True, False, "fr") == "v. 450–440 av. J.-C."` ; `(-30, 14, False, False, "fr") == "30 av. J.-C.–14 apr. J.-C."`.
+- [ ] **Step 1: Write the failing tests** in `tests/test_sculpture.py`, with a small selection as a dict:
+  - `test_format_date`: `format_date(1504, None, False, False, "fr") == "1504"`; `(-190, None, True, False, "fr") == "v. 190 av. J.-C."`; `(-190, None, True, False, "en") == "c. 190 BC"`; `(1100, 1499, False, True, "fr") == "XIIe–XVe s."`; `(1100, 1499, False, True, "en") == "12th–15th c."`; `(-450, -440, True, False, "fr") == "v. 450–440 av. J.-C."`; `(-30, 14, False, False, "fr") == "30 av. J.-C.–14 apr. J.-C."`.
   - `test_valid_selection_loads`.
-  - Refus (chacun `pytest.raises(ValidationError)`) : `test_movement_ids_must_not_reuse_other_branches` (id présent dans `other_movements`), `test_civilisation_has_no_figures`, `test_anonymous_needs_origin_and_civilisation` (`anonymous: true` sans `origin`, ou rattaché à un `kind: movement`), `test_anonymous_cannot_name_a_sculptor` (`anonymous` avec `sculptor_name` ou `attributed`), `test_emblem_inside_period` (emblème daté hors de `period`), `test_training_is_not_a_famous_work` (même QID dans `sculptures` et `training`), `test_sculptor_highlights_are_his_works` (highlight absent des œuvres), `test_titles_unique_per_language`, `test_pair_needs_two_sculptors`, `test_events_distinct`.
+  - Rejections (each `pytest.raises(ValidationError)`): `test_movement_ids_must_not_reuse_other_branches` (id present in `other_movements`), `test_civilisation_has_no_figures`, `test_anonymous_needs_origin_and_civilisation` (`anonymous: true` without `origin`, or tied to a `kind: movement`), `test_anonymous_cannot_name_a_sculptor` (`anonymous` with `sculptor_name` or `attributed`), `test_emblem_inside_period` (emblem dated outside `period`), `test_training_is_not_a_famous_work` (same QID in `sculptures` and `training`), `test_sculptor_highlights_are_his_works` (a highlight missing from the works), `test_titles_unique_per_language`, `test_pair_needs_two_sculptors`, `test_events_distinct`.
 - [ ] **Step 2: Run** `uv run --frozen pytest tests/test_sculpture.py -v` → FAIL (`ModuleNotFoundError`).
-- [ ] **Step 3: Implement** les modèles, le validateur `references_resolve` (sur le modèle de `PhotoBranch.references_resolve`, plus les règles ci-dessus), `load_sculpture` et `format_date` (siècles en chiffres romains en français, ordinaux anglais ; « av. J.-C. » / "BC" sur les deux bornes seulement si les deux sont avant notre ère ; « apr. J.-C. » / "AD" seulement quand une plage traverse l'an 1).
-- [ ] **Step 4: Run** `uv run --frozen pytest tests/test_sculpture.py -v` → PASS ; `make check` → passe.
+- [ ] **Step 3: Implement** the models, the `references_resolve` validator (on the model of `PhotoBranch.references_resolve`, plus the rules above), `load_sculpture` and `format_date` (centuries in Roman numerals in French, English ordinals; « av. J.-C. » / "BC" on both ends only if both are before the Common Era; « apr. J.-C. » / "AD" only when a range crosses year 1).
+- [ ] **Step 4: Run** `uv run --frozen pytest tests/test_sculpture.py -v` → PASS; `make check` → passes.
 - [ ] **Step 5: Commit** `git commit -m "Add the sculpture selection model and its validation"`.
 
-### Task 2: Decks, ids et tags de la branche
+### Task 2: The branch's decks, ids and tags
 
 **Files:**
 - Modify: `src/art_history/locales.py`, `src/art_history/deck.py`
 - Test: `tests/test_cards.py`, `tests/test_sculpture.py`
 
 **Interfaces:**
-- Consumes: `Card.branch` (`"painting"` par défaut, `"photo"`).
-- Produces: `SCULPTURE_MODULES = ("sculptures", "sculptors", "civilisations", "chronology")` dans `locales.py` ; clés de deck `sculpture-1/<module>` avec 8 ids neufs (4 fr, 4 en), distincts de tous les ids existants ; textes `branch_sculpture` (« Sculpture » / "Sculpture"), `sculpture_level_1` (« 1 · Incontournables » / "1 · Essentials"), `sculptures` (« Sculptures célèbres » / "Famous sculptures"), `sculptors` (« Sculpteurs » / "Sculptors"), `civilisations` (« Courants et civilisations » / "Movements and civilisations") ; `chronology` existe déjà. `deck_key`, `subdeck_name` et `tags` gèrent `branch == "sculpture"` : tags `level::sculpture-1` et `branch::sculpture`.
-- La description du deck mentionne la sculpture à côté de la peinture et de la photographie (fr et en).
+- Consumes: `Card.branch` (`"painting"` by default, `"photo"`).
+- Produces: `SCULPTURE_MODULES = ("sculptures", "sculptors", "civilisations", "chronology")` in `locales.py`; deck keys `sculpture-1/<module>` with 8 fresh ids (4 fr, 4 en), distinct from all existing ids; texts `branch_sculpture` (« Sculpture » / "Sculpture"), `sculpture_level_1` (« 1 · Incontournables » / "1 · Essentials"), `sculptures` (« Sculptures célèbres » / "Famous sculptures"), `sculptors` (« Sculpteurs » / "Sculptors"), `civilisations` (« Courants et civilisations » / "Movements and civilisations"); `chronology` already exists. `deck_key`, `subdeck_name` and `tags` handle `branch == "sculpture"`: tags `level::sculpture-1` and `branch::sculpture`.
+- The deck description mentions sculpture next to painting and photography (fr and en).
 
-- [ ] **Step 1: Write the failing tests** :
-  - `test_sculpture_deck_names` : `subdeck_name("sculpture-1/civilisations", FR) == "Sculpture::1 · Incontournables::Courants et civilisations"` ; en `"Sculpture::1 · Essentials::Movements and civilisations"` ; idem pour les trois autres modules.
-  - `test_sculpture_tags` : une `Card(branch="sculpture", level=1, …)` porte `level::sculpture-1` et `branch::sculpture`, jamais `level::1`.
-  - `test_all_deck_ids_distinct` (toutes branches, deux éditions) et `test_fr_en_text_keys_identical` (existent peut-être : les étendre).
-  - `test_painting_and_photo_tags_unchanged` : les tags d'une carte peinture et d'une carte photo restent exactement ceux d'aujourd'hui.
+- [ ] **Step 1: Write the failing tests**:
+  - `test_sculpture_deck_names`: `subdeck_name("sculpture-1/civilisations", FR) == "Sculpture::1 · Incontournables::Courants et civilisations"`; en `"Sculpture::1 · Essentials::Movements and civilisations"`; the same for the other three modules.
+  - `test_sculpture_tags`: a `Card(branch="sculpture", level=1, …)` carries `level::sculpture-1` and `branch::sculpture`, never `level::1`.
+  - `test_all_deck_ids_distinct` (all branches, both editions) and `test_fr_en_text_keys_identical` (they may already exist: extend them).
+  - `test_painting_and_photo_tags_unchanged`: the tags of a painting card and of a photography card stay exactly as they are today.
 - [ ] **Step 2: Run** → FAIL.
-- [ ] **Step 3: Implement** dans `locales.py` et `deck.py`.
-- [ ] **Step 4: Run** `make check` → PASS ; `make build && make compare` → « 0 modifiées, 0 retirées, 0 nouvelles » (aucune carte sculpture encore).
+- [ ] **Step 3: Implement** in `locales.py` and `deck.py`.
+- [ ] **Step 4: Run** `make check` → PASS; `make build && make compare` → « 0 modifiées, 0 retirées, 0 nouvelles » (0 modified, 0 retired, 0 new: no sculpture card yet).
 - [ ] **Step 5: Commit** `git commit -m "Add the sculpture decks, ids and tags"`.
 
-### Task 3: Cartes « Sculptures célèbres » et « Sculpteurs »
+### Task 3: "Famous sculptures" and "Sculptors" cards
 
 **Files:**
 - Modify: `src/art_history/sculpture.py`, `src/art_history/locales.py`
 - Test: `tests/test_sculpture.py`
 
 **Interfaces:**
-- Consumes: Task 1 models, `format_date` ; Task 2 modules ; `Writer` (`name`, `lifespan`, `people`, `names`) et `image_of` de `cards.py`.
-- Produces: `sculpture_cards(branch: SculptureBranch, catalog: Catalog, edition: Edition, painting_levels: list[Level], photo: PhotoBranch | None) -> list[Card]` (modules dans l'ordre : sculptures, sculptors, civilisations, chronology ; les deux derniers en tâche 4), et `sculptor_of(s: Sculpture, w: Writer) -> str` (« attribué à » quand `attributed`).
-- Types de cartes (ids `<kind>::<QID>`) :
-  - `sculpture-sculptor` (œuvre non anonyme) : image, « Qui a sculpté cette œuvre ? » → auteur ; détails : titre, date, lieu.
-  - `sculpture-origin` (œuvre anonyme) : image, « D'où et de quand vient cette œuvre ? » → `origin`, date ; détails : titre, lieu.
-  - `sculpture-title` : image, « Quelle est cette œuvre ? » → titre ; détails : note « à retenir » (sautée si `title_on_image`).
-  - `sculpture-date` : image, « De quand date cette œuvre ? » → date (avec `copy` s'il y en a).
-  - `sculpture-recall` : « {titre} — {auteur ou origine} : à quoi ressemble cette œuvre ? » → l'image en réponse.
-  - `sculptor-origin`, `sculptor-anecdote` : seulement pour un sculpteur qui **n'est pas** un créateur de la peinture (ni peintre clé d'un niveau ni créateur d'une œuvre de peinture du catalogue).
-  - `sculptor-works` : 2 ou 3 œuvres phares, `highlights` d'abord, en images.
-  - `sculpture-style` (œuvre d'entraînement) : « Autre œuvre : qui l'a sculptée ? » → sculpteur ; détails : le style (`styles`).
-  - `sculpture-pair` : deux œuvres d'entraînement → qui a fait chacune, et l'indice.
+- Consumes: Task 1 models, `format_date`; Task 2 modules; `Writer` (`name`, `lifespan`, `people`, `names`) and `image_of` from `cards.py`.
+- Produces: `sculpture_cards(branch: SculptureBranch, catalog: Catalog, edition: Edition, painting_levels: list[Level], photo: PhotoBranch | None) -> list[Card]` (modules in order: sculptures, sculptors, civilisations, chronology; the last two in task 4), and `sculptor_of(s: Sculpture, w: Writer) -> str` (« attribué à » when `attributed`).
+- Card kinds (ids `<kind>::<QID>`):
+  - `sculpture-sculptor` (non-anonymous work): image, « Qui a sculpté cette œuvre ? » → author; details: title, date, place.
+  - `sculpture-origin` (anonymous work): image, « D'où et de quand vient cette œuvre ? » → `origin`, date; details: title, place.
+  - `sculpture-title`: image, « Quelle est cette œuvre ? » → title; details: the "key point" note (skipped if `title_on_image`).
+  - `sculpture-date`: image, « De quand date cette œuvre ? » → date (with `copy` if there is one).
+  - `sculpture-recall`: « {titre} — {auteur ou origine} : à quoi ressemble cette œuvre ? » → the image as the answer.
+  - `sculptor-origin`, `sculptor-anecdote`: only for a sculptor who **is not** a painting creator (neither a key painter of a level nor the creator of a painting work in the catalogue).
+  - `sculptor-works`: 2 or 3 major works, `highlights` first, as images.
+  - `sculpture-style` (training work): « Autre œuvre : qui l'a sculptée ? » → sculptor; details: the style (`styles`).
+  - `sculpture-pair`: two training works → who made each one, and the clue.
 
-- [ ] **Step 1: Write the failing tests** :
-  - `test_known_author_gets_who_card_only` et `test_anonymous_gets_origin_card_only` : jamais `sculpture-sculptor` et `sculpture-origin` pour le même QID.
-  - `test_attributed_shows_attribue_a` : fr « attribué à Phidias », en "attributed to Phidias".
-  - `test_bc_date_on_card` : la carte `sculpture-date` d'une œuvre `year: -190, circa: true` répond « v. 190 av. J.-C. ».
-  - `test_painter_sculptor_has_no_origin_or_anecdote` : un sculpteur qui est peintre clé d'un niveau de peinture n'a ni `sculptor-origin` ni `sculptor-anecdote`, mais a `sculptor-works`.
-  - `test_feminine_sculptor` : « née en » pour une sculptrice vivante.
+- [ ] **Step 1: Write the failing tests**:
+  - `test_known_author_gets_who_card_only` and `test_anonymous_gets_origin_card_only`: never both `sculpture-sculptor` and `sculpture-origin` for the same QID.
+  - `test_attributed_shows_attribue_a`: fr « attribué à Phidias », en "attributed to Phidias".
+  - `test_bc_date_on_card`: the `sculpture-date` card of a work with `year: -190, circa: true` answers « v. 190 av. J.-C. ».
+  - `test_painter_sculptor_has_no_origin_or_anecdote`: a sculptor who is a key painter of a painting level has neither `sculptor-origin` nor `sculptor-anecdote`, but has `sculptor-works`.
+  - `test_feminine_sculptor`: « née en » for a living woman sculptor.
   - `test_recall_answer_is_the_image`.
   - `test_title_on_image_skips_title_card`.
-  - `test_no_card_and_reverse_adjacent` : `sculpture-title` et `sculpture-recall` d'une même œuvre ne se suivent jamais (même règle que la photo).
-  - `test_no_image_twice_with_same_answer` : sur la sortie de la mini-sélection, deux cartes du niveau qui montrent la même image ont des réponses différentes.
+  - `test_no_card_and_reverse_adjacent`: `sculpture-title` and `sculpture-recall` of the same work never follow each other (same rule as photography).
+  - `test_no_image_twice_with_same_answer`: on the output of the small selection, two cards of the level that show the same image have different answers.
 - [ ] **Step 2: Run** → FAIL.
-- [ ] **Step 3: Implement** (sur le modèle de `photos_cards`, `photographers_cards`, `style_photo_cards`), textes fr/en dans `locales.py`.
-- [ ] **Step 4: Run** `uv run --frozen pytest tests/test_sculpture.py -v` → PASS ; `make check` → passe.
+- [ ] **Step 3: Implement** (on the model of `photos_cards`, `photographers_cards`, `style_photo_cards`), fr/en texts in `locales.py`.
+- [ ] **Step 4: Run** `uv run --frozen pytest tests/test_sculpture.py -v` → PASS; `make check` → passes.
 - [ ] **Step 5: Commit** `git commit -m "Generate the famous sculpture and sculptor cards"`.
 
-### Task 4: Cartes « Courants et civilisations » et « Chronologie »
+### Task 4: "Movements and civilisations" and "Chronology" cards
 
 **Files:**
 - Modify: `src/art_history/sculpture.py`, `src/art_history/locales.py`
 - Test: `tests/test_sculpture.py`
 
 **Interfaces:**
-- Consumes: Task 3 `sculpture_cards` (ajoute les deux derniers modules).
-- Produces: cartes `sculpture-movement-period`, `sculpture-movement-traits`, `sculpture-movement-figures` (seulement `kind: movement`), `sculpture-movement-emblem`, `sculpture-event-year`, `sculpture-year-event`. Questions distinctes pour courant et civilisation (« {nom} : quelle période, où ? » vaut pour les deux ; l'emblème : « À quel courant ou civilisation appartient cette œuvre ? »). Le renvoi à un mouvement de peinture apparaît seulement sur les cartes de la sculpture.
+- Consumes: Task 3 `sculpture_cards` (adds the last two modules).
+- Produces: cards `sculpture-movement-period`, `sculpture-movement-traits`, `sculpture-movement-figures` (only `kind: movement`), `sculpture-movement-emblem`, `sculpture-event-year`, `sculpture-year-event`. Distinct questions for movement and civilisation (« {nom} : quelle période, où ? » works for both; the emblem: « À quel courant ou civilisation appartient cette œuvre ? »). The link to a painting movement appears only on the sculpture cards.
 
-- [ ] **Step 1: Write the failing tests** :
+- [ ] **Step 1: Write the failing tests**:
   - `test_civilisation_has_no_figures_card`.
-  - `test_period_with_bc_years` : une période `(-3100, -30)` s'affiche « 3100–30 av. J.-C. » / "3100–30 BC" ; `(1880, 1917)` s'affiche « 1880–1917 ».
-  - `test_chronology_sorted_by_year` (années négatives comprises).
-  - `test_year_event_not_same_front_as_painting` : un événement sculpture de même année et même lieu qu'un événement de peinture est refusé par la validation (contexte `painting_events`), pour qu'aucune carte « {lieu}, {année} : … ? » n'existe deux fois.
-  - `test_painting_cards_unchanged` : les cartes de peinture générées sont identiques avec et sans branche sculpture.
+  - `test_period_with_bc_years`: a period `(-3100, -30)` displays « 3100–30 av. J.-C. » / "3100–30 BC"; `(1880, 1917)` displays « 1880–1917 ».
+  - `test_chronology_sorted_by_year` (negative years included).
+  - `test_year_event_not_same_front_as_painting`: a sculpture event with the same year and the same place as a painting event is rejected by validation (context `painting_events`), so that no « {lieu}, {année} : … ? » card exists twice.
+  - `test_painting_cards_unchanged`: the painting cards generated are identical with and without the sculpture branch.
 - [ ] **Step 2: Run** → FAIL.
 - [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** → PASS ; `make check` → passe.
+- [ ] **Step 4: Run** → PASS; `make check` → passes.
 - [ ] **Step 5: Commit** `git commit -m "Generate the sculpture movement, civilisation and chronology cards"`.
 
-### Task 5: Brancher la sculpture dans fetch, validate et build
+### Task 5: Wire sculpture into fetch, validate and build
 
 **Files:**
-- Modify: `src/art_history/cli.py`, `src/art_history/sculpture.py`, `src/art_history/photo.py` (seulement si `check_distinct_works` / `check_shared_creators` y sont généralisés ; sinon des fonctions sœurs dans `sculpture.py`), `Makefile` et README (commande compare documentée)
+- Modify: `src/art_history/cli.py`, `src/art_history/sculpture.py`, `src/art_history/photo.py` (only if `check_distinct_works` / `check_shared_creators` are generalised there; otherwise sister functions in `sculpture.py`), `Makefile` and README (compare command documented)
 - Test: `tests/test_sculpture.py`
 
 **Interfaces:**
 - Consumes: `load_sculpture`, `sculpture_cards`.
-- Produces: `check_distinct_works_across(branches: list) -> None` (aucun QID dans deux branches parmi peinture, photo, sculpture) et `check_sculpture_creators(levels, photo, sculpture, catalog) -> None` (la sculpture ne renomme pas un créateur de la peinture ou de la photo ; une œuvre non anonyme a un auteur, du catalogue ou `sculptor_name` ; une œuvre anonyme n'en reçoit pas de Wikidata sans que la sélection l'accepte : si le catalogue donne un auteur à une œuvre `anonymous`, erreur ; une œuvre d'entraînement est bien du sculpteur annoncé).
-- `make fetch` lit déjà P170 et P18 : rien à changer côté `catalog.py`, sauf si un test montre qu'une sculpture célèbre n'a son auteur que dans une autre propriété (le dire dans le rapport avant d'ajouter quoi que ce soit).
+- Produces: `check_distinct_works_across(branches: list) -> None` (no QID in two branches among painting, photography, sculpture) and `check_sculpture_creators(levels, photo, sculpture, catalog) -> None` (sculpture does not rename a painting or photography creator; a non-anonymous work has an author, from the catalogue or `sculptor_name`; an anonymous work does not get one from Wikidata unless the selection accepts it: if the catalogue gives an author to an `anonymous` work, error; a training work is indeed by the stated sculptor).
+- `make fetch` already reads P170 and P18: nothing to change on the `catalog.py` side, unless a test shows that a famous sculpture has its author only in another property (say so in the report before adding anything).
 
-- [ ] **Step 1: Write the failing tests** :
-  - `test_work_in_two_branches_is_refused` (peinture/sculpture et photo/sculpture).
+- [ ] **Step 1: Write the failing tests**:
+  - `test_work_in_two_branches_is_refused` (painting/sculpture and photography/sculpture).
   - `test_sculpture_cannot_rename_painting_creator`.
   - `test_anonymous_with_catalog_creator_is_refused`.
   - `test_named_work_without_author_is_refused`.
-  - `test_fetch_keeps_sculptures` : le catalogue produit par `catalog.fetch` (Wikidata simulé) contient les œuvres de la sculpture et garde les entrées existantes à l'identique.
+  - `test_fetch_keeps_sculptures`: the catalogue produced by `catalog.fetch` (simulated Wikidata) contains the sculpture works and keeps the existing entries identical.
 - [ ] **Step 2: Run** → FAIL.
-- [ ] **Step 3: Implement** dans `cli.py` : charger la sculpture après la photo (`other_movements` = peinture + photo), l'ajouter aux sources de `fetch`, aux contrôles, à `edition_cards`. Documenter dans le README et le commentaire du Makefile la commande de publication : `make compare COMPARE_ARGS="--new-tag branch::sculpture"`.
-- [ ] **Step 4: Run** `make check`, `make build`, `make compare COMPARE_ARGS="--new-tag branch::sculpture"` → 0 problème, 0 modifiée, 0 retirée.
+- [ ] **Step 3: Implement** in `cli.py`: load sculpture after photography (`other_movements` = painting + photography), add it to the `fetch` sources, to the checks, to `edition_cards`. Document the release command in the README and in the Makefile comment: `make compare COMPARE_ARGS="--new-tag branch::sculpture"`.
+- [ ] **Step 4: Run** `make check`, `make build`, `make compare COMPARE_ARGS="--new-tag branch::sculpture"` → 0 problems, 0 modified, 0 retired.
 - [ ] **Step 5: Commit** `git commit -m "Wire the sculpture branch into fetch, validate and build"`.
 
-### Task 6: La sélection « Sculpture · 1 · Incontournables »
+### Task 6: The « Sculpture · 1 · Incontournables » selection
 
 **Files:**
 - Create: `data/sculpture-1.yml`
-- Modify: `data/catalog.yml` (par `make fetch` seulement)
+- Modify: `data/catalog.yml` (by `make fetch` only)
 - Test: `tests/test_sculpture.py` (`test_sculpture_selection_is_balanced`)
 
 **Interfaces:**
-- Consumes: tout ce qui précède.
+- Consumes: everything above.
 
-- [ ] **Step 1: Write the failing test** `test_sculpture_selection_is_balanced` sur le vrai fichier : 140 à 160 sculptures ; `region == "west"` entre 90 et 110 ; `africa`, `asia`, `americas` chacune ≥ 12 ; 30 à 40 sculpteurs ; aucun auteur avec plus de 4 sculptures célèbres ; au moins 4 sculptrices (`feminine`) ; 35 à 55 œuvres d'entraînement, 3 ou 4 par sculpteur entraîné ; 4 à 6 paires ; 15 à 25 courants et civilisations ; 12 à 18 événements ; au moins une œuvre par grande époque (Égypte, Grèce, Rome, Moyen Âge, Renaissance, baroque, XIXe, XXe, XXIe).
-- [ ] **Step 2: Run** → FAIL (fichier absent).
-- [ ] **Step 3: Write** `data/sculpture-1.yml` par lots, avec un commit de progression par lot. Chaque œuvre : élément Wikidata vérifié (bonne œuvre, bon auteur ou bonne civilisation), date, lieu, note fr/en. Les sculpteurs : pays, anecdote vraie, `feminine` quand il le faut, dates corrigées par `born`/`died`/`circa_*` si Wikidata se trompe. Les vues : `image:` quand l'image Wikidata n'est pas la meilleure vue (œuvre entière, de face ou de trois quarts, sans cartel lisible).
-- [ ] **Step 4: Run** `ART_HISTORY_SPARQL=https://query.wikidata.org/sparql make fetch` ; vérifier que `git diff data/catalog.yml` n'a que des ajouts (et la date d'en-tête) ; ouvrir **chaque** nouvelle image (Read sur `../anki-deck-art-history-media/<fichier>`) et la confronter à sa carte.
-- [ ] **Step 5: Run** `make check`, `make build`, `make compare COMPARE_ARGS="--new-tag branch::sculpture"` → 0 problème ; le test d'équilibre passe ; tirer 20 cartes au hasard dans `dist/engrami/fr/deck.json` et les lire.
-- [ ] **Step 6: Commit** `git commit -m "Write the sculpture essentials selection"` (+ les commits de lots). Ne pas lancer `make publish-media` (c'est un push).
+- [ ] **Step 1: Write the failing test** `test_sculpture_selection_is_balanced` on the real file: 140 to 160 sculptures; `region == "west"` between 90 and 110; `africa`, `asia`, `americas` each ≥ 12; 30 to 40 sculptors; no author with more than 4 famous sculptures; at least 4 women sculptors (`feminine`); 35 to 55 training works, 3 or 4 per trained sculptor; 4 to 6 pairs; 15 to 25 movements and civilisations; 12 to 18 events; at least one work per major period (Egypt, Greece, Rome, Middle Ages, Renaissance, Baroque, 19th, 20th, 21st century).
+- [ ] **Step 2: Run** → FAIL (missing file).
+- [ ] **Step 3: Write** `data/sculpture-1.yml` in batches, with one progress commit per batch. Each work: a checked Wikidata item (right work, right author or right civilisation), date, place, fr/en note. The sculptors: country, a true anecdote, `feminine` when needed, dates corrected with `born`/`died`/`circa_*` if Wikidata is wrong. The views: `image:` when the Wikidata image is not the best view (the whole work, from the front or three-quarters, no readable label).
+- [ ] **Step 4: Run** `ART_HISTORY_SPARQL=https://query.wikidata.org/sparql make fetch`; check that `git diff data/catalog.yml` has only additions (and the header date); open **each** new image (Read on `../anki-deck-art-history-media/<file>`) and compare it with its card.
+- [ ] **Step 5: Run** `make check`, `make build`, `make compare COMPARE_ARGS="--new-tag branch::sculpture"` → 0 problems; the balance test passes; pick 20 cards at random in `dist/engrami/fr/deck.json` and read them.
+- [ ] **Step 6: Commit** `git commit -m "Write the sculpture essentials selection"` (+ the batch commits). Do not run `make publish-media` (it is a push).
 
-### Task 7: Documentation, relecture de contenu, publication et Anki
+### Task 7: Documentation, content review, publishing and Anki
 
 **Files:**
-- Create: `docs/sculpture-1.md` (sur le modèle de `docs/photo-1.md`)
-- Modify: `docs/ROADMAP.md` (section « Branches » : Sculpture ✅), `README.md` (modules, cartes, tags, fichier de sélection, nombre de cartes)
+- Create: `docs/sculpture-1.md` (on the model of `docs/photo-1.md`)
+- Modify: `docs/ROADMAP.md` ("Branches" section: Sculpture ✅), `README.md` (modules, cards, tags, selection file, number of cards)
 
-- [ ] **Step 1: Écrire la documentation** et vérifier chaque nombre contre le build.
-- [ ] **Step 2: Relecture de contenu** de toutes les cartes de la branche, fr et en (faits, langue, images, doublons, équilibre), comme la grande relecture du 2026-12-24 ; corriger dans la sélection et relancer `make check`, `make build`, `make compare`.
+- [ ] **Step 1: Write the documentation** and check each number against the build.
+- [ ] **Step 2: Content review** of all the branch's cards, fr and en (facts, language, images, duplicates, balance), like the big review of 24 December 2026; fix things in the selection and run `make check`, `make build`, `make compare` again.
 - [ ] **Step 3: Commit** `git commit -m "Document the sculpture branch"`.
-- [ ] **Step 4: Publier, avec le feu vert de Nayan.** Lui demander les deux pushs ; après accord : `make publish-media`, attendre que `make verify-media` passe, avancer `main` sur la branche, `git push`, suivre la CI jusqu'à « Publish to engrami.app ».
-- [ ] **Step 5: Anki, après avoir dit à Nayan ce qui sera fait.** Relevé AnkiConnect avant (decks, presets, cartes vues et leurs révisions) ; Outils › Engrami › Vérifier, puis Appliquer ; modules sculpture sur le preset 1797412717745 (« 1 nouvelle/jour ») ; `Histoire de l'art::Sculpture` et `…::Sculpture::1 · Incontournables` sur 1798020796888 (« niveaux »), dont la limite passe de 28 à 32 ; relevé après : cartes de peinture et de photo intactes, révisions inchangées, aucun deck en double.
+- [ ] **Step 4: Publish, with Nayan's go-ahead.** Ask him for the two pushes. Once he agrees: `make publish-media`, wait for `make verify-media` to pass, move `main` forward onto the branch, `git push`, follow the CI until "Publish to engrami.app".
+- [ ] **Step 5: Anki, after telling Nayan what will be done.** AnkiConnect snapshot before (decks, presets, cards seen and their reviews); Outils › Engrami › Vérifier (Tools › Engrami › Check), then Appliquer (Apply); sculpture modules on preset 1797412717745 (« 1 nouvelle/jour », 1 new per day); `Histoire de l'art::Sculpture` and `…::Sculpture::1 · Incontournables` on 1798020796888 (« niveaux », levels), whose limit goes from 28 to 32; snapshot after: painting and photography cards intact, reviews unchanged, no duplicate deck.

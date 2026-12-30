@@ -1,204 +1,217 @@
-# Histoire de l'art — Anki et Engrami
+# Art history — Anki and Engrami
 
-[![Follow on Engrami](https://engrami.app/badge/nayan/art-history.svg)](https://engrami.app/fr/d/nayan/art-history)
+[![Follow on Engrami](https://engrami.app/badge/nayan/art-history.svg)](https://engrami.app/en/d/nayan/art-history)
 
-Reconnaître les chefs-d'œuvre, leurs peintres et leurs mouvements, de Giotto au pop art, puis
-la photographie. Le deck se suit par branches et par niveaux, comme un cursus ; la vision
-complète est dans [la feuille de route](docs/ROADMAP.md).
+Learn to recognise masterpieces, their painters and their movements, from Giotto to Pop Art,
+then photography and sculpture. You follow the deck by branches and levels, like a course. The
+full vision is in [the roadmap](docs/ROADMAP.md).
 
-Aujourd'hui, en français et en anglais (installables côte à côte), trois branches :
-**Peinture** (trois niveaux), **Photographie** (un niveau) et **Sculpture** (un niveau).
+The deck comes in a French and an English edition. You can install both side by side. Today it
+has three branches: **Painting** (three levels), **Photography** (one level) and **Sculpture**
+(one level).
 
-### Peinture
+To follow the deck, open its page on [Engrami](https://engrami.app/en/d/nayan/art-history) (or
+click the badge above).
 
-- **Niveau 1 · Incontournables** ([liste](docs/niveau-1.md)) — 174 chefs-d'œuvre, 55 grands
-  peintres et 27 de leurs autoportraits, 22 mouvements, la frise, 16 événements clés,
-  112 œuvres d'entraînement au style, 25 scènes, 17 saints, les genres, 15 symboles, 26 termes
-  et 8 grands musées : 1 329 cartes par édition.
-- **Niveau 2 · Amateur** ([liste](docs/niveau-2.md)) — 388 œuvres de plus, 20 nouveaux
-  mouvements (gothique international, caravagisme européen, nabis, Blaue Reiter, De Stijl…),
-  81 nouveaux grands peintres et 15 autoportraits, 75 œuvres d'entraînement et 8 paires,
-  25 scènes, 12 saints, 12 symboles, 30 termes, 14 événements et 9 musées de plus.
-- **Niveau 3 · Amateur éclairé** ([liste](docs/niveau-3.md)) — 674 œuvres de plus, 20 nouveaux
-  mouvements (école du Danube, nazaréens, Hudson River School, Ambulants, macchiaioli, Color
-  Field…), 86 nouveaux grands peintres et 15 autoportraits, 101 œuvres d'entraînement et
-  10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et 12 musées de plus :
-  3 210 cartes, 6 657 au total par édition.
+The lists linked below are readable views of the French edition's data. They stay in French.
 
-### Photographie
+### Painting
 
-- **Niveau 1 · Incontournables** ([liste](docs/photo-1.md)) — 145 photographies célèbres
-  (73 photos d'art, 72 photos d'histoire), 43 photographes, 15 courants (des pionniers à la
-  photographie mise en scène et au photojournalisme contemporain), 17 événements, 66 photos
-  d'entraînement au regard et 6 paires de photographes qu'on confond : 851 cartes par édition.
-  Les courants renvoient au mouvement de peinture qui leur répond, quand il existe.
+- **Level 1 · Essentials** ([list](docs/niveau-1.md)): 174 masterpieces, 55 major painters and
+  27 of their self-portraits, 22 movements, the timeline, 16 key events, 112 style-training
+  works, 25 scenes, 17 saints, the genres, 15 symbols, 26 terms and 8 major museums:
+  1,329 cards per edition.
+- **Level 2 · Enthusiast** ([list](docs/niveau-2.md)): 388 more works, 20 new movements
+  (International Gothic, European Caravaggism, the Nabis, Blaue Reiter, De Stijl…), 81 new
+  major painters and 15 self-portraits, 75 training works and 8 pairs, 25 scenes, 12 saints,
+  12 symbols, 30 terms, 14 events and 9 more museums.
+- **Level 3 · Connoisseur** ([list](docs/niveau-3.md)): 674 more works, 20 new movements
+  (Danube School, Nazarenes, Hudson River School, Peredvizhniki, Macchiaioli, Color Field…),
+  86 new major painters and 15 self-portraits, 101 training works and 10 pairs, 30 scenes,
+  15 saints, 15 symbols, 40 terms, 15 events and 12 more museums: 3,210 cards, 6,657 in total
+  per edition.
+
+### Photography
+
+- **Level 1 · Essentials** ([list](docs/photo-1.md)): 145 famous photographs (73 art
+  photographs, 72 historical photographs), 43 photographers, 15 movements (from the pioneers to
+  staged photography and contemporary photojournalism), 17 events, 66 eye-training photographs
+  and 6 pairs of photographers people confuse: 851 cards per edition. Each movement links to
+  the painting movement that echoes it, when there is one.
 
 ### Sculpture
 
-- **Niveau 1 · Incontournables** ([liste](docs/sculpture-1.md)) — 151 sculptures célèbres
-  (81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
-  16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations (de la
-  préhistoire à la sculpture contemporaine), 15 jalons, 38 œuvres d'entraînement à la main du
-  sculpteur et 5 paires de sculpteurs qu'on confond : 750 cartes par édition.
-  Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et de
-  quand ? », jamais les deux.
+- **Level 1 · Essentials** ([list](docs/sculpture-1.md)): 151 famous sculptures (81 by a known
+  artist, 70 anonymous ones tied to a civilisation; 100 from the West, 19 from Asia, 16 from
+  Africa and 16 from the Americas), 35 sculptors, 25 movements and civilisations (from
+  prehistory to contemporary sculpture), 15 milestones, 38 works to train your eye for the
+  sculptor's hand and 5 pairs of sculptors people confuse: 750 cards per edition. A work by a
+  known artist gets the "Who?" card. An anonymous work gets the "Where and when?" card. Never
+  both.
 
-Les trois branches font **8 258 cartes** par édition. L'architecture est prévue comme un deck à
-part ([conception](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
+The three branches make **8,258 cards** per edition. Architecture is planned as a separate deck
+([design](docs/superpowers/specs/2026-12-24-architecture-branch-design.md)).
 
-Un niveau peut s'appuyer sur les précédents : ses œuvres appartiennent aux mouvements de
-n'importe quel niveau, et le tag `museum::…` réunit toutes les œuvres d'un musée, quel que soit
-leur niveau.
+A level can build on the earlier ones. Its works can belong to the movements of any level. The
+`museum::…` tag gathers all the works of a museum, whatever their level.
 
-## Les cartes
+## The cards
 
-Chaque branche est un sous-deck, qui contient un sous-deck par niveau, puis un par module :
-`Histoire de l'art › Peinture › 1 · Incontournables › Chefs-d'œuvre`.
+Each branch is a subdeck. It holds one subdeck per level, then one per module:
+`Histoire de l'art › Peinture › 1 · Incontournables › Chefs-d'œuvre` (in the English edition:
+`Art history › Painting › 1 · Essentials › Masterpieces`).
 
-| Module | Recto | Verso |
+The examples in the tables below are quoted from the French edition. The English edition asks
+the same questions in English.
+
+| Module | Front | Back |
 | --- | --- | --- |
-| Chefs-d'œuvre | l'image : « Qui a peint cette œuvre ? » | le peintre, puis le titre, la date et le mouvement |
-| Chefs-d'œuvre | l'image : « Quel est le titre de cette œuvre ? » | le titre, puis le peintre, le lieu de conservation et un « à retenir » |
-| Peintres | « À quel mouvement rattache-t-on Vermeer ? » | le mouvement principal, les dates, ses œuvres du deck |
-| Peintres | « Van Gogh : de quel pays, et quand ? » | le pays et les dates |
-| Peintres | « Quel peintre ? Il jouait du violon… » | le peintre |
-| Peintres | « Monet : quelles œuvres phares ? » | deux ou trois titres, et deux œuvres en images |
-| Peintres | un autoportrait : « Qui s'est représenté ici ? » | le peintre |
-| Peintres | « Qui fut le maître de Raphaël ? » | le maître, l'élève ou le rival |
-| Mouvements | « Impressionnisme : quand et où ? » | la période et le lieu, ses grands peintres, des œuvres |
-| Mouvements | « Impressionnisme : quels traits visuels ? », et l'inverse | trois traits qui le reconnaissent |
-| Mouvements | « Réalisme : en réaction à quoi, dans quel contexte ? » · « … : quels chefs de file ? » | ce contre quoi il réagit, ou d'où il naît · ses chefs de file |
-| Mouvements | une œuvre emblématique : « À quel mouvement appartient-elle ? » | le mouvement |
-| Chronologie | une œuvre : « De quand date-t-elle ? » | la date, le siècle, le mouvement |
-| Chronologie | « Frise : Romantisme → … → Impressionnisme » | le mouvement manquant |
-| Chronologie | « Invention du tube de peinture : en quelle année ? », et « Paris, 1874 : quel événement ? » | l'année ou l'événement, et ce qu'il change |
-| Lire un tableau | une autre version de la scène, que le deck ne montre pas ailleurs : « Quelle scène est représentée ? », et « L'Annonciation : comment la reconnaître ? » | la scène, ses indices |
-| Lire un tableau | « Saint Pierre : à quel attribut le reconnaît-on ? », et l'inverse | l'attribut ou le saint |
-| Lire un tableau | une œuvre : « À quel genre appartient ce tableau ? » · la hiérarchie des genres | le genre, l'ordre de l'Académie |
-| Lire un tableau | « Que symbolise un crâne dans un tableau ? » | le sens du symbole |
-| Vocabulaire | « Que désigne le terme sfumato ? », et l'inverse | la définition ou le terme, avec une œuvre en exemple |
-| Musées | une œuvre : « Où peut-on voir cette œuvre ? » | le musée et la ville |
-| Musées | « Musée du Prado : quelles œuvres phares y voir ? » · « … : dans quelle ville ? » | trois œuvres, en images · la ville |
-| Style | une œuvre d'entraînement : « Autre œuvre : qui l'a peinte ? » | le peintre, et les indices qui trahissent son style |
-| Style | deux œuvres côte à côte : « Monet ou Manet : qui a peint chacune ? » | qui est à gauche, qui est à droite, et comment les distinguer |
+| Chefs-d'œuvre (Masterpieces) | the image: « Qui a peint cette œuvre ? » | the painter, then the title, the date and the movement |
+| Chefs-d'œuvre (Masterpieces) | the image: « Quel est le titre de cette œuvre ? » | the title, then the painter, the place where it is held and a "key point" |
+| Peintres (Painters) | « À quel mouvement rattache-t-on Vermeer ? » | the main movement, the dates, the painter's works in the deck |
+| Peintres (Painters) | « Van Gogh : de quel pays, et quand ? » | the country and the dates |
+| Peintres (Painters) | « Quel peintre ? Il jouait du violon… » | the painter |
+| Peintres (Painters) | « Monet : quelles œuvres phares ? » | two or three titles, and two works as images |
+| Peintres (Painters) | a self-portrait: « Qui s'est représenté ici ? » | the painter |
+| Peintres (Painters) | « Qui fut le maître de Raphaël ? » | the master, the pupil or the rival |
+| Mouvements (Movements) | « Impressionnisme : quand et où ? » | the period and the place, its major painters, some works |
+| Mouvements (Movements) | « Impressionnisme : quels traits visuels ? », and the reverse | three hallmarks that identify it |
+| Mouvements (Movements) | « Réalisme : en réaction à quoi, dans quel contexte ? » · « … : quels chefs de file ? » | what it reacts against, or where it comes from · its leading figures |
+| Mouvements (Movements) | an emblematic work: « À quel mouvement appartient-elle ? » | the movement |
+| Chronologie (Chronology) | a work: « De quand date-t-elle ? » | the date, the century, the movement |
+| Chronologie (Chronology) | « Frise : Romantisme → … → Impressionnisme » | the missing movement |
+| Chronologie (Chronology) | « Invention du tube de peinture : en quelle année ? », and « Paris, 1874 : quel événement ? » | the year or the event, and what it changes |
+| Lire un tableau (Reading a painting) | another version of the scene, one the deck shows nowhere else: « Quelle scène est représentée ? », and « L'Annonciation : comment la reconnaître ? » | the scene, its clues |
+| Lire un tableau (Reading a painting) | « Saint Pierre : à quel attribut le reconnaît-on ? », and the reverse | the attribute or the saint |
+| Lire un tableau (Reading a painting) | a work: « À quel genre appartient ce tableau ? » · the hierarchy of genres | the genre, the Academy's order |
+| Lire un tableau (Reading a painting) | « Que symbolise un crâne dans un tableau ? » | the meaning of the symbol |
+| Vocabulaire (Vocabulary) | « Que désigne le terme sfumato ? », and the reverse | the definition or the term, with a work as an example |
+| Musées (Museums) | a work: « Où peut-on voir cette œuvre ? » | the museum and the city |
+| Musées (Museums) | « Musée du Prado : quelles œuvres phares y voir ? » · « … : dans quelle ville ? » | three works, as images · the city |
+| Style | a training work: « Autre œuvre : qui l'a peinte ? » | the painter, and the clues that give away the style |
+| Style | two works side by side: « Monet ou Manet : qui a peint chacune ? » | who is on the left, who is on the right, and how to tell them apart |
 
-Chaque carte de peinture porte les tags `level::1`, `kind::…` et, selon le cas, `movement::…`,
-`painter::…` ou `museum::…` : le tag d'un musée réunit toutes les cartes des œuvres qu'on y
-voit, pour réviser avant une visite.
+Each painting card has the tags `level::1`, `kind::…` and, depending on the card,
+`movement::…`, `painter::…` or `museum::…`. A museum's tag gathers the cards of all the works
+you can see there, so you can review before a visit.
 
-La photographie a ses modules (`Histoire de l'art › Photographie › 1 · Incontournables ›
-Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) et ses tags `branch::photo`,
-`level::photo-1`, `kind::…` et `movement::…` :
+Photography has its own modules (`Histoire de l'art › Photographie › 1 · Incontournables ›
+Photos célèbres`, `Photographes`, `Mouvements`, `Chronologie`) and its own tags
+`branch::photo`, `level::photo-1`, `kind::…` and `movement::…`:
 
-| Module | Recto | Verso |
+| Module | Front | Back |
 | --- | --- | --- |
-| Photos célèbres | l'image : « Qui a pris cette photo ? » · « Quelle est cette photo ? » | le photographe, puis le titre, la date et le courant · le titre, puis le photographe, le contexte et un « à retenir » |
-| Photos célèbres | l'image : « De quand date cette photo ? » · titre et photographe : « à quoi ressemble cette photo ? » | la date, puis le titre et le photographe · l'image, puis la date, le courant et le contexte |
-| Photographes | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | le pays, les dates et le courant · le photographe et son courant |
-| Photographes | « Nadar : quelles photos phares ? » | deux ou trois titres, et autant de photos en images |
-| Photographes | une autre photo du photographe : « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | le photographe, puis le titre, le courant et les indices de son regard · qui est à gauche, qui est à droite, et comment les distinguer |
-| Mouvements | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, et le mouvement de peinture qui lui répond s'il existe · trois traits · ses figures, trois au plus |
-| Mouvements | une photo emblématique : « À quel courant appartient-elle ? » | le courant et sa période |
-| Chronologie | « Paris, 1839 : quel événement marque la photographie ? », et l'inverse | l'événement, ou l'année, et ce que cela change |
+| Photos célèbres (Famous photographs) | the image: « Qui a pris cette photo ? » · « Quelle est cette photo ? » | the photographer, then the title, the date and the movement · the title, then the photographer, the context and a "key point" |
+| Photos célèbres (Famous photographs) | the image: « De quand date cette photo ? » · title and photographer: « à quoi ressemble cette photo ? » | the date, then the title and the photographer · the image, then the date, the movement and the context |
+| Photographes (Photographers) | « Nadar : de quel pays, et quand ? » · « Quel photographe ? Il fit… » | the country, the dates and the movement · the photographer and their movement |
+| Photographes (Photographers) | « Nadar : quelles photos phares ? » | two or three titles, and as many photographs as images |
+| Photographes (Photographers) | another photograph by the photographer: « Qui l'a prise ? » · « Stieglitz ou Steichen : qui a pris chacune ? » | the photographer, then the title, the movement and the clues to their eye · who is on the left, who is on the right, and how to tell them apart |
+| Mouvements (Movements) | « Pictorialisme : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | the period and the place, and the painting movement that echoes it if there is one · three hallmarks · its figures, three at most |
+| Mouvements (Movements) | an emblematic photograph: « À quel courant appartient-elle ? » | the movement and its period |
+| Chronologie (Chronology) | « Paris, 1839 : quel événement marque la photographie ? », and the reverse | the event, or the year, and what it changes |
 
-La sculpture a ses modules (`Histoire de l'art › Sculpture › 1 · Incontournables › Sculptures
-célèbres`, `Sculpteurs`, `Courants et civilisations`, `Chronologie`) et ses tags
-`branch::sculpture`, `level::sculpture-1`, `kind::…`, `movement::…` et
-`sculpture-region::west|africa|asia|americas` :
+Sculpture has its own modules (`Histoire de l'art › Sculpture › 1 · Incontournables ›
+Sculptures célèbres`, `Sculpteurs`, `Courants et civilisations`, `Chronologie`) and its own tags
+`branch::sculpture`, `level::sculpture-1`, `kind::…`, `movement::…` and
+`sculpture-region::west|africa|asia|americas`:
 
-| Module | Recto | Verso |
+| Module | Front | Back |
 | --- | --- | --- |
-| Sculptures célèbres | l'image : « Qui a sculpté cette œuvre ? » (auteur connu) · « D'où et de quand vient cette œuvre ? » (anonyme) | le sculpteur, puis le titre, la date et le lieu · la civilisation, la région et l'époque, puis le titre et le lieu |
-| Sculptures célèbres | l'image : « Quelle est cette œuvre ? » · « De quand date cette œuvre ? » (auteur connu) | le titre, puis un « à retenir » · la date, puis le titre et le sculpteur |
-| Sculptures célèbres | titre et sculpteur (ou civilisation) : « à quoi ressemble cette œuvre ? » | l'image, puis la date, le courant et le lieu |
-| Sculpteurs | « Rodin : de quel pays, et quand ? » · « Quel sculpteur ? Il… » | le pays, les dates et le courant · le sculpteur |
-| Sculpteurs | « Rodin : quelles sculptures phares ? » | deux ou trois titres, et autant de sculptures en images |
-| Sculpteurs | une autre œuvre : « Qui l'a sculptée ? » · « Canova ou Thorvaldsen : qui a sculpté chacune ? » | le sculpteur, puis le titre, le courant et les indices de sa main · qui est à gauche, qui est à droite, et comment les distinguer |
-| Courants et civilisations | « Art gothique : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | la période et le lieu, et le mouvement de peinture qui lui répond s'il existe · trois traits · ses figures, trois au plus (courants seulement) |
-| Courants et civilisations | une sculpture emblématique : « À quel courant ou civilisation appartient cette œuvre ? » | le courant ou la civilisation |
-| Chronologie | « Le David de Michel-Ange est dressé devant le Palazzo Vecchio : en quelle année ? », « Florence, 1504 : quel événement marque la sculpture ? » | l'année, le lieu et ce que cela change · l'événement |
+| Sculptures célèbres (Famous sculptures) | the image: « Qui a sculpté cette œuvre ? » (known artist) · « D'où et de quand vient cette œuvre ? » (anonymous) | the sculptor, then the title, the date and the place · the civilisation, the region and the period, then the title and the place |
+| Sculptures célèbres (Famous sculptures) | the image: « Quelle est cette œuvre ? » · « De quand date cette œuvre ? » (known artist) | the title, then a "key point" · the date, then the title and the sculptor |
+| Sculptures célèbres (Famous sculptures) | title and sculptor (or civilisation): « à quoi ressemble cette œuvre ? » | the image, then the date, the movement and the place |
+| Sculpteurs (Sculptors) | « Rodin : de quel pays, et quand ? » · « Quel sculpteur ? Il… » | the country, the dates and the movement · the sculptor |
+| Sculpteurs (Sculptors) | « Rodin : quelles sculptures phares ? » | two or three titles, and as many sculptures as images |
+| Sculpteurs (Sculptors) | another work: « Qui l'a sculptée ? » · « Canova ou Thorvaldsen : qui a sculpté chacune ? » | the sculptor, then the title, the movement and the clues to their hand · who is on the left, who is on the right, and how to tell them apart |
+| Courants et civilisations (Movements and civilisations) | « Art gothique : quand et où ? », « … : quels traits visuels ? » · « … : quelles figures ? » | the period and the place, and the painting movement that echoes it if there is one · three hallmarks · its figures, three at most (movements only) |
+| Courants et civilisations (Movements and civilisations) | an emblematic sculpture: « À quel courant ou civilisation appartient cette œuvre ? » | the movement or the civilisation |
+| Chronologie (Chronology) | « Le David de Michel-Ange est dressé devant le Palazzo Vecchio : en quelle année ? », « Florence, 1504 : quel événement marque la sculpture ? » | the year, the place and what it changes · the event |
 
-**Les images ne sont pas dans le deck** : les cartes contiennent des liens vers
-[notre site d'images](https://github.com/NayanChauveau/anki-deck-art-history-media), servi par
-GitHub Pages. Le deck reste léger (environ 300 Ko), mais il faut Internet pour voir les images.
+**The images are not in the deck.** The cards link to
+[our image site](https://github.com/NayanChauveau/anki-deck-art-history-media), served by
+GitHub Pages. The deck stays light (about 300 KB), but you need an Internet connection to see
+the images.
 
-## Fonctionnement
+## How it works
 
 ```text
 data/level-*.yml ────┐
 data/photo-1.yml ────┤
 data/sculpture-1.yml ┤
-  (éditorial)        ├─make fetch──▶ data/catalog.yml ─┐
-Wikidata (QLever) ───┘   (faits)       (versionné)     ├─make build──▶ dist/art-history-{fr,en}.apkg
+  (editorial)        ├─make fetch──▶ data/catalog.yml ─┐
+Wikidata (QLever) ───┘   (facts)       (versioned)     ├─make build──▶ dist/art-history-{fr,en}.apkg
                                                        │               dist/engrami/{fr,en}/deck.json
 data/level-*.yml, photo-1.yml, sculpture-1.yml ────────┘               build/preview/{fr,en}/index.html
 ```
 
-- **`data/level-<n>.yml` est écrit à la main** : les mouvements et leur période, les grands
-  peintres et leur mouvement principal, et pour chaque œuvre son identifiant Wikidata, son
-  titre français, sa date, son mouvement, son lieu de conservation et son « à retenir », en
-  français et en anglais. C'est là qu'on corrige ou qu'on ajoute.
-- **`data/photo-1.yml`** est la sélection de la branche photographie, écrite à la main aussi :
-  les courants, les événements, les photographes, les photos célèbres, celles d'entraînement
-  et les paires. Le photographe d'une photo (propriété P14574) et l'image
-  viennent de Wikidata.
-- **`data/sculpture-1.yml`** est la sélection de la branche sculpture, écrite à la main aussi :
-  les courants et les civilisations, les jalons, les sculpteurs, les sculptures célèbres,
-  celles d'entraînement et les paires. Le sculpteur d'une œuvre et l'image viennent de Wikidata ;
-  une œuvre anonyme porte à la place sa civilisation et sa région (`origin`), et une
-  surcharge `image:` remplace la vue de Wikidata quand une autre montre mieux l'œuvre.
-- **`make fetch`** complète les œuvres **nouvelles** depuis Wikidata, via [QLever](https://qlever.dev) :
-  peintre(s) et leurs dates, image. Il réécrit `data/catalog.yml`. L'image vient de Wikimedia
-  Commons ; si Commons n'en a pas (œuvres encore protégées) ou ne peut pas la servir, c'est
-  l'image de l'article Wikipédia anglais, puis français (`image:` dans la sélection pour en
-  imposer une). Chaque image est réduite (1 000 px au plus, JPEG) et écrite dans le dépôt
-  d'images voisin, `../anki-deck-art-history-media`, sous un nom tiré de son contenu : un
-  fichier publié ne change jamais.
-- **`make publish-media`** pousse ce dépôt ; GitHub Pages sert les nouvelles images en une
-  minute environ. `make verify-media` vérifie qu'elles sont toutes en ligne.
-- **`make build`** ne lit que `data/` et n'utilise pas le réseau.
-- **`make check`** lance ruff et pytest. La CI vérifie aussi les images en ligne, construit le
-  deck, le valide avec `engrami check` et le publie sur engrami.app à chaque push sur `main`.
+- **`data/level-<n>.yml` is written by hand.** It holds the movements and their period, the
+  major painters and their main movement, and for each work its Wikidata id, its French title,
+  its date, its movement, the place where it is held and its "key point", in French and
+  English. This is where you fix or add things.
+- **`data/photo-1.yml`** is the photography branch's selection, also written by hand: the
+  movements, the events, the photographers, the famous photographs, the training ones and the
+  pairs. The photographer of a photograph (property P14574) and the image come from Wikidata.
+- **`data/sculpture-1.yml`** is the sculpture branch's selection, also written by hand: the
+  movements and civilisations, the milestones, the sculptors, the famous sculptures, the
+  training ones and the pairs. The sculptor of a work and the image come from Wikidata. An
+  anonymous work carries its civilisation and region instead (`origin`). An `image:` override
+  replaces the Wikidata view when another one shows the work better.
+- **`make fetch`** fills in the **new** works from Wikidata, through [QLever](https://qlever.dev):
+  the painter(s) and their dates, the image. It rewrites `data/catalog.yml`. The image comes
+  from Wikimedia Commons. If Commons has none (works still under copyright) or cannot serve
+  it, the image comes from the English Wikipedia article, then the French one (set `image:` in
+  the selection to force one). Each image is reduced (1,000 px at most, JPEG) and written to
+  the sibling image repository, `../anki-deck-art-history-media`, under a name taken from its
+  content: a published file never changes.
+- **`make publish-media`** pushes that repository. GitHub Pages serves the new images in about
+  a minute. `make verify-media` checks that they are all online.
+- **`make build`** reads only `data/` and does not use the network.
+- **`make check`** runs ruff and pytest. The CI also checks the online images, builds the
+  deck, validates it with `engrami check` and publishes it on engrami.app on every push to
+  `main`.
 
-Le code est dans `src/art_history/` : `selection.py` (la sélection éditoriale), `wikidata.py`
-(requêtes), `catalog.py` (les faits importés), `media.py` (images), `locales.py` (les éditions),
-`photo.py` (la branche photographie), `sculpture.py` (la branche sculpture), `cards.py` (les
-types de cartes), `deck.py` (Anki, Engrami, aperçu).
+The code is in `src/art_history/`: `selection.py` (the editorial selection), `wikidata.py`
+(queries), `catalog.py` (the imported facts), `media.py` (images), `locales.py` (the editions),
+`photo.py` (the photography branch), `sculpture.py` (the sculpture branch), `cards.py` (the
+card kinds), `deck.py` (Anki, Engrami, preview).
 
-## Développer
+## Contributing
+
+Corrections and additions go into the hand-written selection in `data/`, in French and
+English. Read [AGENTS.md](AGENTS.md) for the rules every change follows.
 
 ```sh
 uv sync --frozen --extra dev
-make fetch           # après avoir modifié data/level-*.yml (--refresh : tout réimporter)
-make publish-media   # avant de pousser le deck : la CI refuse les images absentes
+make fetch           # after editing data/level-*.yml (--refresh: re-import everything)
+make publish-media   # before pushing the deck: the CI rejects missing images
 make build
 make check
-python3 -m http.server 8000 --bind 127.0.0.1 --directory build   # puis /preview/fr/ ou /preview/en/
+python3 -m http.server 8000 --bind 127.0.0.1 --directory build   # then /preview/fr/ or /preview/en/
 ```
 
-Avant de publier, comparer le deck construit à celui qui est en ligne :
+Before publishing, compare the built deck with the one online:
 
 ```sh
-make baseline        # construit origin/main (REF=… pour un autre commit) dans build/baseline/engrami
+make baseline        # builds origin/main (REF=… for another commit) into build/baseline/engrami
 make build
-make compare         # échoue si une note publiée disparaît sans être retirée, change de deck…
+make compare         # fails if a published note disappears without being retired, changes deck…
 ```
 
-`make compare` classe chaque note publiée : inchangée, modifiée (mêmes guid et modèle, champs ou
-tags différents : Engrami les met à jour et garde les révisions) ou retirée (son id doit être dans
-`data/retired-cards.txt`). Il écrit le détail des notes modifiées dans `build/compare-changes.md`.
-Pour la publication de la photographie (la peinture passait sous « Peinture », la photographie
-arrivait) :
+`make compare` sorts each published note into one of three groups: unchanged, modified (same
+guid and model, different fields or tags: Engrami updates them and keeps the reviews) or
+retired (its id must be in `data/retired-cards.txt`). It writes the details of the modified
+notes to `build/compare-changes.md`. For the photography release (painting moved under
+"Peinture", photography arrived):
 
 ```sh
 make compare COMPARE_ARGS="--prefix-fr Peinture:: --prefix-en Painting:: --new-tag branch::photo --allow-new style-painter::Q48808013,style-painter::Q12859122"
 ```
 
-Pour la publication de la sculpture (aucune note publiée ne change) :
+For the sculpture release (no published note changes):
 
 ```sh
 make compare COMPARE_ARGS="--new-tag branch::sculpture"
 ```
 
-Les identifiants de cartes (`<type>::<id>`), les espaces de noms, les identifiants de modèle
-et ceux des decks de chaque édition sont permanents : ne jamais les renommer ni les réutiliser.
+Card ids (`<kind>::<id>`), namespaces, model ids and each edition's deck ids are permanent:
+never rename or reuse them.

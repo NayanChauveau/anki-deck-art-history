@@ -1,264 +1,263 @@
-# Feuille de route — le deck idéal d'histoire de l'art
+# Roadmap — the ideal art history deck
 
-Ce document décrit le deck qu'on veut obtenir à terme, sans tenir compte de ce que les données
-permettent aujourd'hui. On y avancera par petites étapes ; chaque phase doit donner un deck
-utile à elle seule.
+This document describes the deck we want in the end, regardless of what the data allows today.
+We will get there in small steps. Each phase must give a deck that is useful on its own.
 
-## 1. La promesse
+## 1. The promise
 
-Quelqu'un qui a fait le deck entre dans n'importe quel grand musée (Louvre, Orsay, Prado,
-Offices, National Gallery, MoMA) et :
+Someone who has done the deck walks into any major museum (Louvre, Orsay, Prado, Uffizi,
+National Gallery, MoMA) and:
 
-1. **reconnaît les chefs-d'œuvre** : titre, peintre, et ce qu'il faut en savoir ;
-2. **situe un tableau qu'il n'a jamais vu** : siècle, mouvement, souvent le peintre, et sait
-   dire pourquoi (« touche visible, couleurs pures, lumière du moment : impressionnisme ») ;
-3. **raconte l'histoire de la peinture** comme une suite de mouvements qui se répondent :
-   qui réagit à qui, ce qui change, quand et où ;
-4. **lit ce qui est représenté** : la scène biblique ou mythologique, le saint grâce à son
-   attribut, les symboles d'une vanité ;
-5. **a le vocabulaire** pour en parler : sfumato, clair-obscur, glacis, perspective
-   atmosphérique, pointillisme…
+1. **recognises the masterpieces**: title, painter, and what to know about them;
+2. **places a painting they have never seen**: century, movement, often the painter, and can
+   say why ("visible brushwork, pure colours, the light of the moment: Impressionism");
+3. **tells the story of painting** as a sequence of movements that answer each other: who
+   reacts to whom, what changes, when and where;
+4. **reads what is depicted**: the biblical or mythological scene, the saint from their
+   attribute, the symbols of a vanitas;
+5. **has the vocabulary** to talk about it: sfumato, chiaroscuro, glaze, aerial perspective,
+   pointillism…
 
-Le cœur du deck est le point 2 : passer de « je connais ce tableau » à « je sais regarder
-un tableau ».
+The heart of the deck is point 2: going from "I know this painting" to "I know how to look at
+a painting".
 
-## 2. Trois niveaux, comme un cursus
+## 2. Three levels, like a course
 
-Le deck se construit et se suit **par niveaux**, à la manière d'un cursus à paliers (WSET pour
-le vin, HSK pour le chinois). Chaque niveau couvre **tous les modules** (chefs-d'œuvre, style,
-mouvements, chronologie, peintres, lecture, vocabulaire, musées), mais à sa propre échelle.
-Un niveau terminé est un palier complet ; le suivant élargit et approfondit, sans rien répéter.
+The deck is built and followed **by levels**, like a course with stages (WSET for wine, HSK for
+Chinese). Each level covers **all the modules** (masterpieces, style, movements, chronology,
+painters, reading, vocabulary, museums), but at its own scale. A finished level is a complete
+stage. The next one widens and deepens, without repeating anything.
 
-| Niveau | Pour qui | Œuvres | Peintres | Mouvements |
+| Level | For whom | Works | Painters | Movements |
 | --- | --- | --- | --- | --- |
-| 1. Les incontournables | culture générale solide | ≈ 150 | ≈ 50 | ≈ 20 |
-| 2. L'amateur | visites de musées sérieuses | ≈ 600 | ≈ 150 | ≈ 40 |
-| 3. L'amateur éclairé | écoles régionales, peintres secondaires | 1 500 et plus | 400 et plus | 60 et plus |
+| 1. The essentials | solid general knowledge | ≈ 150 | ≈ 50 | ≈ 20 |
+| 2. The enthusiast | serious museum visits | ≈ 600 | ≈ 150 | ≈ 40 |
+| 3. The connoisseur | regional schools, secondary painters | 1,500 and more | 400 and more | 60 and more |
 
-Dans Anki, chaque niveau de la branche Peinture est un sous-deck qui contient les sous-decks des modules
-(`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`) : on suit le niveau 1 seul, puis on
-ouvre le suivant quand on est prêt. Chaque carte porte aussi un tag `level::1`, `level::2`…
+In Anki, each level of the Painting branch is a subdeck that holds the module subdecks
+(`Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`). You follow level 1 alone,
+then open the next one when you are ready. Each card also has a tag `level::1`, `level::2`…
 
-L'équilibre entre les époques est voulu : de Giotto au pop art, chaque mouvement du niveau a
-sa part, plutôt que les seuls tableaux les plus célèbres (qui surreprésenteraient la
-Renaissance et le XIXe siècle).
+The balance between periods is deliberate: from Giotto to Pop Art, each movement of the level
+gets its share, rather than only the most famous paintings (which would over-represent the
+Renaissance and the 19th century).
 
-### Les mouvements du niveau 1
+### The movements of level 1
 
-Primitifs italiens (Giotto) · Primitifs flamands · Première Renaissance · Haute Renaissance ·
-Renaissance vénitienne · Renaissance nordique · Maniérisme · Baroque et caravagisme · Âge d'or
-hollandais · Classicisme français · Rococo · Néoclassicisme · Romantisme · Réalisme ·
-Impressionnisme · Postimpressionnisme · Symbolisme et Art nouveau · Fauvisme et expressionnisme ·
-Cubisme · Surréalisme · Abstraction et expressionnisme abstrait · Pop art.
+Italian primitives (Giotto) · Early Netherlandish painting · Early Renaissance · High
+Renaissance · Venetian Renaissance · Northern Renaissance · Mannerism · Baroque and Caravaggism ·
+Dutch Golden Age · French Classicism · Rococo · Neoclassicism · Romanticism · Realism ·
+Impressionism · Post-Impressionism · Symbolism and Art Nouveau · Fauvism and Expressionism ·
+Cubism · Surrealism · Abstraction and Abstract Expressionism · Pop Art.
 
-Cette liste est la colonne vertébrale du deck : chaque œuvre et chaque peintre s'y rattache à
-**un** mouvement principal.
+This list is the backbone of the deck: each work and each painter belongs to **one** main
+movement.
 
-## 3. Les modules
+## 3. The modules
 
-Huit modules, présents dans chaque niveau. Pour chaque module : ce qu'on veut savoir faire,
-puis les cartes qui l'entraînent. Les volumes de chaque niveau sont à la section 5.
+Eight modules, present in each level. For each module: what we want to be able to do, then the
+cards that train it. The volumes for each level are in section 5.
 
-### 3.1 Chefs-d'œuvre — reconnaître
+### 3.1 Masterpieces — recognise
 
-Savoir nommer un tableau célèbre et son auteur dès qu'on le voit, même en partie.
+Name a famous painting and its author as soon as you see it, even in part.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le tableau : « Qui l'a peint ? » | le peintre, puis titre, date, mouvement |
-| le tableau : « Quel est son titre ? » | le titre, puis peintre, lieu ; une ligne « à retenir » |
-| un **détail** recadré (le sourire, la perle, les montres molles) | le tableau entier, titre, peintre |
-| titre et peintre | le tableau (on se le représente avant de retourner) |
-| le tableau | le musée et la ville où il est conservé |
+| the painting: "Who painted it?" | the painter, then title, date, movement |
+| the painting: "What is its title?" | the title, then painter, place; a "key point" line |
+| a cropped **detail** (the smile, the pearl, the melting clocks) | the whole painting, title, painter |
+| title and painter | the painting (you picture it before turning the card) |
+| the painting | the museum and the city where it is held |
 
-### 3.2 Reconnaître un style — situer l'inconnu
+### 3.2 Recognising a style — placing the unknown
 
-Le module le plus précieux : des œuvres **moins connues**, 5 à 10 par peintre majeur, que l'on
-n'apprend pas par cœur mais qui entraînent l'œil.
+The most valuable module: **lesser-known** works, 5 to 10 per major painter. You do not learn
+them by heart, but they train the eye.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| une œuvre jamais vue | le mouvement et le siècle, avec les indices qui le trahissent |
-| une œuvre jamais vue | le peintre (peintres au style très reconnaissable seulement) |
-| deux œuvres côte à côte : « laquelle est de Monet ? » | la réponse, et ce qui distingue les deux |
+| a work never seen before | the movement and the century, with the clues that give it away |
+| a work never seen before | the painter (only painters with a very recognisable style) |
+| two works side by side: "which one is by Monet?" | the answer, and what sets the two apart |
 
-Les **paires qu'on confond** ont leurs propres cartes : Monet et Manet, Van Eyck et Van der
-Weyden, Titien et Giorgione, Braque et Picasso cubistes, Vermeer et Pieter de Hooch, Fragonard
-et Boucher, Ingres et David, Gauguin et Van Gogh de la période d'Arles.
+The **pairs people confuse** have their own cards: Monet and Manet, Van Eyck and Van der
+Weyden, Titian and Giorgione, Braque and Picasso in their Cubist years, Vermeer and Pieter de
+Hooch, Fragonard and Boucher, Ingres and David, Gauguin and Van Gogh in the Arles period.
 
-### 3.3 Mouvements — comprendre
+### 3.3 Movements — understand
 
-Pour chaque mouvement : quand, où, en réaction à quoi, ce qu'on voit sur la toile, qui en sont
-les chefs de file, et ce qui vient après.
+For each movement: when, where, in reaction to what, what you see on the canvas, who its
+leading figures are, and what comes next.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le mouvement | la période et le lieu |
-| le mouvement | 3 traits visuels caractéristiques |
-| un trait (« sujets du quotidien, refus de l'idéalisation ») | le mouvement |
-| le mouvement | ses 2 ou 3 chefs de file |
-| le mouvement | ce contre quoi il réagit, et ce qui lui succède |
-| l'œuvre emblématique du mouvement | le mouvement |
+| the movement | the period and the place |
+| the movement | 3 typical visual hallmarks |
+| a hallmark ("everyday subjects, refusal of idealisation") | the movement |
+| the movement | its 2 or 3 leading figures |
+| the movement | what it reacts against, and what follows it |
+| the movement's emblematic work | the movement |
 
-### 3.4 Chronologie — ordonner
+### 3.4 Chronology — put in order
 
-Avoir une frise en tête, de 1300 à 1970.
+Have a timeline in your head, from 1300 to 1970.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| un tableau | sa date, à 25 ans près |
-| deux mouvements | lequel vient avant, et l'écart |
-| une frise à trous : « Romantisme → … → Impressionnisme » | Réalisme |
-| un événement clé (photographie, 1839 ; tube de peinture, 1841 ; Salon des refusés, 1863 ; concile de Trente) | la date et ce qu'il change pour la peinture |
-| une année (« Paris, 1874 ») | ce qui s'y passe : la première exposition impressionniste |
+| a painting | its date, within 25 years |
+| two movements | which one comes first, and the gap |
+| a timeline with a gap: "Romanticism → … → Impressionism" | Realism |
+| a key event (photography, 1839; the paint tube, 1841; the Salon des Refusés, 1863; the Council of Trent) | the date and what it changes for painting |
+| a year ("Paris, 1874") | what happens then: the first Impressionist exhibition |
 
-### 3.5 Peintres — connaître les personnes
+### 3.5 Painters — know the people
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le peintre | siècle, pays, mouvement principal |
-| le peintre | 2 ou 3 œuvres phares, en images |
-| son autoportrait | le peintre |
-| le peintre | son maître, son élève ou son rival (Pérugin → Raphaël ; Michel-Ange contre Léonard) |
-| une anecdote marquante (l'oreille coupée, la cécité de Monet) | le peintre |
+| the painter | century, country, main movement |
+| the painter | 2 or 3 major works, as images |
+| their self-portrait | the painter |
+| the painter | their master, pupil or rival (Perugino → Raphael; Michelangelo against Leonardo) |
+| a striking anecdote (the cut-off ear, Monet's failing sight) | the painter |
 
-### 3.6 Lire un tableau — iconographie et genres
+### 3.6 Reading a painting — iconography and genres
 
-Savoir ce qu'on regarde, surtout dans l'art religieux et mythologique qui remplit les musées.
+Know what you are looking at, above all in the religious and mythological art that fills
+museums.
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| un tableau | la scène : Annonciation, Pietà, Déposition, Jugement de Pâris, Diane et Actéon… |
-| un attribut (les clés, la roue, le gril, la tour) | le saint : Pierre, Catherine, Laurent, Barbe |
-| la scène nommée | les éléments qui permettent de la reconnaître |
-| un tableau | son genre : histoire, portrait, scène de genre, paysage, nature morte, vanité |
-| la hiérarchie des genres | l'ordre et pourquoi elle compte jusqu'au XIXe siècle |
-| un détail symbolique (le crâne, la bougie éteinte, le chien) | ce qu'il signifie |
+| a painting | the scene: Annunciation, Pietà, Deposition, Judgement of Paris, Diana and Actaeon… |
+| an attribute (the keys, the wheel, the gridiron, the tower) | the saint: Peter, Catherine, Lawrence, Barbara |
+| the named scene | the elements that let you recognise it |
+| a painting | its genre: history, portrait, genre scene, landscape, still life, vanitas |
+| the hierarchy of genres | the order, and why it matters until the 19th century |
+| a symbolic detail (the skull, the snuffed-out candle, the dog) | what it means |
 
-### 3.7 Techniques et vocabulaire
+### 3.7 Techniques and vocabulary
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le mot (sfumato, ténébrisme, glacis, impasto, a tempera, fresque, trompe-l'œil, dripping) | sa définition, et un exemple en image |
-| un détail en gros plan | la technique qu'il montre |
-| la technique | le peintre ou le mouvement qui l'a rendue célèbre |
+| the word (sfumato, tenebrism, glaze, impasto, tempera, fresco, trompe-l'œil, dripping) | its definition, and an example as an image |
+| a close-up detail | the technique it shows |
+| the technique | the painter or the movement that made it famous |
 
-### 3.8 Musées — où voir quoi
+### 3.8 Museums — where to see what
 
-| Recto | Verso |
+| Front | Back |
 | --- | --- |
-| le musée | ses 5 œuvres à ne pas manquer |
-| l'œuvre | le musée et la ville |
+| the museum | its 5 works not to miss |
+| the work | the museum and the city |
 
-Utile avant un voyage : un tag par musée permet de réviser « ce que je vais voir au Prado ».
+Useful before a trip: one tag per museum lets you review "what I am going to see at the Prado".
 
-## 4. Principes de conception
+## 4. Design principles
 
-- **L'image d'abord.** Dès qu'une carte peut montrer un tableau, elle le montre, en grand.
-- **Une seule chose par carte.** Pas de réponse en liste de plus de trois éléments. Un peintre
-  a un mouvement principal ; les autres vont dans l'explication.
-- **Un « à retenir » au verso.** Une ou deux lignes qui donnent du sens (« premier grand nu
-  féminin profane depuis l'Antiquité »). On retient mieux ce qu'on comprend.
-- **Dans les deux sens quand c'est utile**, jamais deux sens l'un après l'autre.
-- **Apprendre d'abord, généraliser ensuite.** Les chefs-d'œuvre et les mouvements avant les
-  œuvres d'entraînement du module 3.2.
-- **Les confusions se traitent de front**, par des cartes de comparaison.
-- **Sources visibles** au verso, comme aujourd'hui.
+- **The image first.** Whenever a card can show a painting, it shows it, in a large size.
+- **One thing per card.** No answer that is a list of more than three items. A painter has one
+  main movement. The others go in the explanation.
+- **A "key point" on the back.** One or two lines that give meaning ("the first great secular
+  female nude since Antiquity"). We remember better what we understand.
+- **Both directions when useful**, never the two directions one after the other.
+- **Learn first, generalise next.** Masterpieces and movements come before the training works
+  of module 3.2.
+- **Confusions are tackled head-on**, with comparison cards.
+- **Sources shown** on the back, as today.
 
-## 5. Les étapes
+## 5. The steps
 
-On construit **un niveau après l'autre**. À l'intérieur d'un niveau, les modules arrivent dans
-l'ordre de leur utilité, et chaque étape est publiée seule, dans les deux langues.
+We build **one level after another**. Within a level, the modules arrive in order of
+usefulness, and each step is published on its own, in both languages.
 
-### Niveau 1 — Les incontournables
+### Level 1 — The essentials
 
-| Étape | Module | Contenu au niveau 1 |
+| Step | Module | Content at level 1 |
 | --- | --- | --- |
-| 1.1 ✅ | Chefs-d'œuvre et mouvements | les ≈ 20 mouvements avec leur période ; ≈ 150 chefs-d'œuvre équilibrés entre eux ; ≈ 50 peintres et leur mouvement principal ; un « à retenir » par œuvre |
-| 1.2 ✅ | Mouvements et chronologie | traits visuels, chefs de file, réactions et successions des 20 mouvements ; frise ; ≈ 15 événements clés ; tableau → date |
-| 1.3 ✅ | Reconnaître un style | 3 à 5 œuvres d'entraînement pour ≈ 25 peintres majeurs ; les paires confusables les plus courantes |
-| 1.4 ✅ | Peintres | identité, œuvres phares, autoportraits, quelques relations maître et élève |
-| 1.5 ✅ | Lire un tableau | ≈ 20 scènes bibliques et mythologiques, ≈ 15 attributs de saints, les genres et leur hiérarchie, les symboles de la vanité |
-| 1.6 ✅ | Vocabulaire | ≈ 25 termes essentiels, avec un exemple en image |
-| 1.7 ✅ | Musées | les œuvres du niveau dans ≈ 8 grands musées, tag par musée |
+| 1.1 ✅ | Masterpieces and movements | the ≈ 20 movements with their period; ≈ 150 masterpieces balanced across them; ≈ 50 painters and their main movement; one "key point" per work |
+| 1.2 ✅ | Movements and chronology | visual hallmarks, leading figures, reactions and successions of the 20 movements; timeline; ≈ 15 key events; painting → date |
+| 1.3 ✅ | Recognising a style | 3 to 5 training works for ≈ 25 major painters; the most common confusable pairs |
+| 1.4 ✅ | Painters | identity, major works, self-portraits, a few master and pupil relations |
+| 1.5 ✅ | Reading a painting | ≈ 20 biblical and mythological scenes, ≈ 15 saints' attributes, the genres and their hierarchy, the symbols of the vanitas |
+| 1.6 ✅ | Vocabulary | ≈ 25 essential terms, with an example as an image |
+| 1.7 ✅ | Museums | the level's works in ≈ 8 major museums, one tag per museum |
 
-À la fin du niveau 1, on reconnaît les grands tableaux, on situe un tableau inconnu dans l'un
-des 20 grands mouvements, et on sait raconter l'histoire de la peinture dans ses grandes lignes.
+At the end of level 1, you recognise the great paintings, you place an unknown painting in one
+of the 20 major movements, and you can tell the story of painting in broad strokes.
 
-### Niveau 2 — L'amateur ✅
+### Level 2 — The enthusiast ✅
 
-Fait : 388 œuvres de plus (≈ 560 au total), 43 mouvements dont 20 nouveaux, 81 nouveaux grands
-peintres, 75 œuvres d'entraînement et 8 paires, 25 scènes, 12 saints, 12 symboles, 30 termes,
-14 événements et 9 musées de plus. Pas de frise à trous au niveau 2 : la plupart des nouveaux
-mouvements sont parallèles à ceux du niveau 1, une frise linéaire serait trompeuse.
+Done: 388 more works (≈ 560 in total), 43 movements including 20 new ones, 81 new major
+painters, 75 training works and 8 pairs, 25 scenes, 12 saints, 12 symbols, 30 terms, 14 events
+and 9 more museums. No timeline with gaps at level 2: most of the new movements run in parallel
+with those of level 1, so a linear timeline would be misleading.
 
-Le plan d'origine :
+The original plan:
 
-Les mêmes étapes, élargies : ≈ 40 mouvements (les écoles se divisent : école de Fontainebleau,
-caravagisme d'Utrecht, nabis, école de Barbizon, préraphaélites…), ≈ 600 œuvres, ≈ 150
-peintres, davantage d'œuvres d'entraînement et de confusions, l'iconographie courante au
-complet, ≈ 15 musées.
+The same steps, widened: ≈ 40 movements (the schools split up: School of Fontainebleau, Utrecht
+Caravaggism, the Nabis, Barbizon School, Pre-Raphaelites…), ≈ 600 works, ≈ 150 painters, more
+training works and confusions, the common iconography in full, ≈ 15 museums.
 
-### Niveau 3 — L'amateur éclairé ✅
+### Level 3 — The connoisseur ✅
 
-Fait : 674 œuvres de plus (≈ 1 240 au total), 62 mouvements dont 20 nouveaux (écoles
-régionales : Ferrare, Danube, Bologne, Naples ; nazaréens, Biedermeier, Hudson River School,
-Ambulants, macchiaioli, Skagen ; rayonnisme, précisionnisme, Harlem Renaissance, abstraction
-lyrique, Color Field, néo-expressionnisme), 86 nouveaux grands peintres, 101 œuvres
-d'entraînement et 10 paires, 30 scènes, 15 saints, 15 symboles, 40 termes, 15 événements et
-12 musées de plus. Écartés faute de pouvoir les nourrir : CoBrA, op art, hyperréalisme.
+Done: 674 more works (≈ 1,240 in total), 62 movements including 20 new ones (regional schools:
+Ferrara, Danube, Bologna, Naples; Nazarenes, Biedermeier, Hudson River School, Peredvizhniki,
+Macchiaioli, Skagen; Rayonism, Precisionism, Harlem Renaissance, Lyrical Abstraction, Color
+Field, Neo-Expressionism), 86 new major painters, 101 training works and 10 pairs, 30 scenes,
+15 saints, 15 symbols, 40 terms, 15 events and 12 more museums. Left out because we could not
+feed them: CoBrA, Op Art, Hyperrealism.
 
-Le plan d'origine :
+The original plan:
 
-Écoles régionales et peintres secondaires, ≈ 60 mouvements et plus, iconographie rare,
-vocabulaire technique complet.
+Regional schools and secondary painters, ≈ 60 movements and more, rare iconography, complete
+technical vocabulary.
 
 ## Branches
 
-Le deck se divise en **branches** (Peinture, Photographie, Sculpture), chacune avec ses niveaux
-et ses modules. Dans Anki : `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`. Tout ce qui précède décrit la
-branche Peinture.
+The deck splits into **branches** (Painting, Photography, Sculpture), each with its own levels
+and modules. In Anki: `Histoire de l'art::Peinture::1 · Incontournables::Chefs-d'œuvre`.
+Everything above describes the Painting branch.
 
-### Peinture ✅
+### Painting ✅
 
-Les trois niveaux ci-dessus : 6 657 cartes par édition. Les identifiants de cartes, de
-mouvements et de decks n'ont pas changé quand le deck a été rangé sous `Peinture`.
+The three levels above: 6,657 cards per edition. The card, movement and deck ids did not change
+when the deck was moved under `Peinture`.
 
-### Photographie ✅
+### Photography ✅
 
-Un niveau, **1 · Incontournables** ([liste](photo-1.md)), avec quatre modules :
-Photos célèbres, Photographes, Mouvements, Chronologie. Fait : 145 photographies (73 photos
-d'art, 72 photos d'histoire), 43 photographes, 15 courants, 17 événements, 66 photos
-d'entraînement et 6 paires, soit 851 cartes par édition. Les courants renvoient au mouvement de
-peinture qui leur répond, quand il existe. Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents : ils ne
-servent pas les deux objectifs de la branche (reconnaître les photos célèbres et leurs
-photographes). Un seul niveau pour l'instant, aucun autre n'est prévu.
+One level, **1 · Incontournables** (Essentials) ([list](photo-1.md)), with four modules: Famous
+photographs, Photographers, Movements, Chronology. Done: 145 photographs (73 art photographs,
+72 historical photographs), 43 photographers, 15 movements, 17 events, 66 training photographs
+and 6 pairs, for 851 cards per edition. Each movement links to the painting movement that
+echoes it, when there is one. The "Reading an image", Vocabulary and Museums modules are left
+out on purpose: they do not serve the branch's two goals (recognising famous photographs and
+their photographers). Only one level for now, and no other is planned.
 
 ### Sculpture ✅
 
-Un niveau, **1 · Incontournables** ([liste](sculpture-1.md)), avec quatre modules :
-Sculptures célèbres, Sculpteurs, Courants et civilisations, Chronologie. Fait : 151 sculptures
-(81 d'auteur connu, 70 anonymes rattachées à une civilisation ; 100 d'Occident, 19 d'Asie,
-16 d'Afrique et 16 des Amériques), 35 sculpteurs, 25 courants et civilisations, 15 jalons,
-38 œuvres d'entraînement et 5 paires, soit 750 cartes par édition ; 8 258 avec la peinture et la
-photographie. Une œuvre d'auteur connu a la carte « Qui ? », une œuvre anonyme la carte « D'où et
-de quand ? ». Les modules « Lire une image », Vocabulaire et Musées sont volontairement absents,
-comme pour la photographie. Un seul niveau pour l'instant, aucun autre n'est prévu.
+One level, **1 · Incontournables** (Essentials) ([list](sculpture-1.md)), with four modules:
+Famous sculptures, Sculptors, Movements and civilisations, Chronology. Done: 151 sculptures
+(81 by a known artist, 70 anonymous ones tied to a civilisation; 100 from the West, 19 from
+Asia, 16 from Africa and 16 from the Americas), 35 sculptors, 25 movements and civilisations,
+15 milestones, 38 training works and 5 pairs, for 750 cards per edition; 8,258 with painting
+and photography. A work by a known artist gets the "Who?" card, an anonymous work the "Where and
+when?" card. The "Reading an image", Vocabulary and Museums modules are left out on purpose, as
+for photography. Only one level for now, and no other is planned.
 
-### Architecture — un deck à part (prévu)
+### Architecture — a separate deck (planned)
 
-Conçue comme un deck séparé, pas comme une branche de celui-ci : voir
-[la conception](superpowers/specs/2026-12-24-architecture-branch-design.md) (statut : à venir).
+Designed as a separate deck, not as a branch of this one: see
+[the design](superpowers/specs/2026-12-24-architecture-branch-design.md) (status: upcoming).
 
-### Plus tard
+### Later
 
-- **Art après 1970** : conceptuel, minimalisme, street art, art contemporain.
-- **Arts non occidentaux**, en commençant par ceux qui dialoguent avec la peinture européenne :
-  l'estampe japonaise (ukiyo-e) et le japonisme, les arts africains et le primitivisme.
+- **Art after 1970**: conceptual art, minimalism, street art, contemporary art.
+- **Non-Western arts**, starting with those in dialogue with European painting: the Japanese
+  print (ukiyo-e) and Japonisme, African arts and Primitivism.
 
-## 6. Ce qui reste à décider
+## 6. Still to decide
 
-- Le périmètre du niveau 1 : la liste des ≈ 20 mouvements ci-dessus et des ≈ 150 œuvres.
-- Le niveau des 19 cartes actuelles : elles relèvent toutes du niveau 1 et y seront rangées.
-- La place des modules 3.6 et 3.7 : sous-decks à part, ou mêlés aux chefs-d'œuvre.
-- Le ton des « à retenir » : factuel et sobre, ou plus narratif.
+- The scope of level 1: the list of ≈ 20 movements above and of the ≈ 150 works.
+- The level of the 19 current cards: they all belong to level 1 and will be filed there.
+- The place of modules 3.6 and 3.7: separate subdecks, or mixed with the masterpieces.
+- The tone of the "key points": factual and sober, or more narrative.
